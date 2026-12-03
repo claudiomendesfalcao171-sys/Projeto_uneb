@@ -84,6 +84,13 @@ const HISTORICAL_COVERAGE_2026=[
 function renderHistoricalPatterns(){
  return '<details class="card"><summary><b>Padrões observados nas provas anteriores</b></summary><p class="m">Amostra qualitativa identificada nos cadernos UNEB 2024, 2025 e 2026. As faixas abaixo descrevem a distribuição por disciplina no caderno de 2026; não são contagens de assuntos recorrentes.</p><div class="grid">'+HISTORICAL_COVERAGE_2026.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+'</b><p class="m">'+esc(x.range)+'</p><p>'+esc(x.pattern)+'</p><p class="m">Habilidade: '+esc(x.skills)+'</p></article>').join('')+'</div><h3>Habilidades transversais observadas</h3><ul><li>Interpretar textos-base e inferir sem extrapolar.</li><li>Ler mapas, gráficos, tabelas e imagens considerando legenda, escala e unidade.</li><li>Relacionar agentes, interesses, causas e consequências em História e Humanas.</li><li>Modelar situações contextualizadas em Matemática e aplicar conceitos em Ciências da Natureza.</li></ul><p class="m">Ainda não há ranking estatístico por assunto: isso exigirá classificar individualmente todas as questões dos cadernos completos. Os padrões acima orientam o treino, mas não devem ser interpretados como previsão de incidência.</p></details>';
 }
+function renderHistoricalComparison(data){
+ if(!data)return '';
+ const rows=data.disciplineDistribution.map(x=>'<tr><td>'+esc(x.discipline)+'</td>'+x.counts.map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('');
+ const themes=data.recurringThemes.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+' · '+esc(x.theme)+'</b><p class="m">'+esc(x.evidence)+'</p><p>'+esc(x.pattern)+'</p></article>').join('');
+ const caveats=data.caveats.map(x=>'<li>'+esc(x)+'</li>').join('');
+ return '<details class="card" open><summary><b>'+esc(data.title)+'</b></summary><p class="m">'+esc(data.method)+'</p><h3>Distribuição por disciplina</h3><table><thead><tr><th>Disciplina</th><th>2024</th><th>2025</th><th>2026</th></tr></thead><tbody>'+rows+'</tbody></table><h3>Temas identificados nas três edições</h3><div class="grid">'+themes+'</div><h3>Limites da comparação</h3><ul>'+caveats+'</ul><p class="m">A comparação orienta a revisão, mas não prevê a prova seguinte.</p></details>';
+}
 let HISTORICAL_QUESTION_DATA=null;
 function historicalQuestionPanel(){
  return '<section id="historical-question-analysis" class="card"><h3>Análise questão por questão</h3><p class="m">Carregando classificação verificada...</p></section>';
@@ -106,7 +113,7 @@ async function loadHistoricalQuestionAnalysis(){
     '<details><summary>Ver classificação das '+questions.length+' questões</summary><ol>'+questionRows+'</ol></details>'+
     '<p class="m">'+esc(edition.note)+'</p><p><a href="'+esc(edition.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Conferir publicação oficial da UNEB</a></p></details>';
   }).join("");
-  el.innerHTML='<h3>Análise questão por questão</h3>'+sections+'<p class="m">As frequências descrevem somente os cadernos classificados; não representam incidência histórica geral nem previsão para próximas provas.</p>';
+  el.innerHTML='<h3>Análise questão por questão</h3>'+renderHistoricalComparison(HISTORICAL_QUESTION_DATA.comparativeAnalysis)+sections+'<p class="m">As frequências descrevem somente os cadernos classificados; não representam incidência histórica geral nem previsão para próximas provas.</p>';
  }catch{el.innerHTML='<h3>Análise questão por questão</h3><p class="m" role="status">Não foi possível carregar a classificação agora. O acervo oficial continua disponível acima.</p>';}
 }
 function archiveStorageKey(){return "rota-uneb-official-exams-v1:"+encodeURIComponent(S.user||"anon")}
