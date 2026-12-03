@@ -25,7 +25,7 @@ button.p,nav button.on{background:var(--az);color:#fff;border-color:var(--az)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
 .n{font-size:30px;font-weight:800;color:var(--az)}.m{color:var(--mut);font-size:14px}
 .opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px}
-.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--no);color:#fff;border-color:var(--no)}.opt.selected{border:2px solid var(--az);background:var(--bg);font-weight:800}.sim-palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px}.sim-nav{padding:7px 5px;min-width:0}.sim-nav.current{background:var(--az);color:#fff;border-color:var(--az)}.sim-nav.answered{border-color:var(--ok)}.sim-nav.flagged{box-shadow:inset 0 -3px 0 var(--de)}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--no);color:#fff;border-color:var(--no)}.opt.selected{border:2px solid var(--az);background:var(--bg);font-weight:800}.sim-palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px}.sim-nav{padding:7px 5px;min-width:0}.sim-nav.current{background:var(--az);color:#fff;border-color:var(--az)}.sim-nav.answered{border-color:var(--ok)}.sim-nav.flagged{box-shadow:inset 0 -3px 0 var(--de)}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:10px}
 .bar{height:10px;background:var(--bd);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--az)}
 input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card)}
 textarea{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:inherit;font:inherit;resize:vertical}
@@ -593,6 +593,10 @@ function simSelect(option){
   const q=z.items[z.i];if(!Number.isInteger(option)||option<0||option>=q.o.length)return;
   trackSimTime();z.answers[q.id]=option;saveSimDraft();renderSimQuestion();
 }
+function simClearAnswer(){
+  const z=S.quiz;if(!z||z.mode!=="sim")return;
+  trackSimTime();delete z.answers[z.items[z.i].id];saveSimDraft();renderSimQuestion();
+}
 function simToggleFlag(){
   const z=S.quiz;if(!z||z.mode!=="sim")return;
   trackSimTime();
@@ -609,7 +613,7 @@ function renderSimQuestion(){
     return '<button class="sim-nav '+(index===z.i?'current ':'')+(answered?'answered ':'')+(z.marked.includes(item.id)?'flagged':'')+'" aria-label="Ir para questão '+(index+1)+(answered?', respondida':' não respondida')+(z.marked.includes(item.id)?', marcada para revisão':'')+'" onclick="simGo('+index+')">'+(index+1)+'</button>';
   }).join("");
   const options=q.o.map((option,index)=>'<button class="opt '+(selected===index?'selected':'')+'" aria-pressed="'+(selected===index)+'" onclick="simSelect('+index+')">'+("ABCD"[index])+') '+esc(option)+'</button>').join("");
-  shell('<div class="card"><div class="row" style="justify-content:space-between"><b>Simulado · questão '+(z.i+1)+' de '+z.items.length+'</b><b id="sim-clock" aria-live="off"></b></div><div class="bar"><i style="width:'+Math.round(Object.keys(z.answers).length/z.items.length*100)+'%"></i></div><p class="m">'+esc(q.area)+' · '+esc(q.disciplina)+' · '+esc(q.topic)+'</p>'+(q.apoio?'<div class="card"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':'')+(q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"></figure>':'')+'<h3>'+esc(q.q)+'</h3><div id="opts">'+options+'</div><div class="row"><button onclick="simGo(Math.max(0,S.quiz.i-1))" '+(z.i===0?'disabled':'')+'>Anterior</button><button onclick="simToggleFlag()">'+(flagged?'Desmarcar dúvida':'Marcar para revisar')+'</button><button class="p" onclick="simGo(Math.min(S.quiz.items.length-1,S.quiz.i+1))" '+(z.i===z.items.length-1?'disabled':'')+'>Próxima</button></div></div><div class="card"><h3>Navegação da prova</h3><div class="sim-palette">'+palette+'</div><p class="m">Borda verde: respondida · detalhe amarelo: marcada para revisão · azul: questão atual</p><div class="row"><button class="p" onclick="confirmFinishSim()">Entregar simulado</button></div></div>');
+  shell('<div class="card"><div class="row" style="justify-content:space-between"><b>Simulado · questão '+(z.i+1)+' de '+z.items.length+'</b><b id="sim-clock" aria-live="off"></b></div><div class="bar"><i style="width:'+Math.round(Object.keys(z.answers).length/z.items.length*100)+'%"></i></div><p class="m">'+esc(q.area)+' · '+esc(q.disciplina)+' · '+esc(q.topic)+'</p>'+(q.apoio?'<div class="card"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':'')+(q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"></figure>':'')+'<h3>'+esc(q.q)+'</h3><div id="opts">'+options+'</div><div class="row"><button onclick="simGo(Math.max(0,S.quiz.i-1))" '+(z.i===0?'disabled':'')+'>Anterior</button><button onclick="simToggleFlag()">'+(flagged?'Desmarcar dúvida':'Marcar para revisar')+'</button>'+(selected!==undefined?'<button onclick="simClearAnswer()">Limpar resposta</button>':'')+'<button class="p" onclick="simGo(Math.min(S.quiz.items.length-1,S.quiz.i+1))" '+(z.i===z.items.length-1?'disabled':'')+'>Próxima</button></div></div><div class="card"><h3>Navegação da prova</h3><div class="sim-palette">'+palette+'</div><p class="m">Borda verde: respondida · detalhe amarelo: marcada para revisão · azul: questão atual</p><div class="row"><button class="p" onclick="confirmFinishSim()">Entregar simulado</button></div></div>');
 }
 function makeSimAttemptId(){
   if(crypto.randomUUID)return crypto.randomUUID();
@@ -651,8 +655,15 @@ async function finalizeSim(timeExpired){
     return '<div style="padding:10px 0;border-bottom:1px solid var(--bd)"><div class="row" style="justify-content:space-between"><b>'+area+'</b><span class="m">'+row.correct+'/'+row.answered+' acertos · '+(row.answered?accuracy+'%':'sem respostas')+'</span></div><div class="bar"><i style="width:'+accuracy+'%"></i></div><p class="m">'+row.total+' questão(ões) · '+row.blank+' em branco</p></div>';
   }).join("");
   const pending=readQueue().length,marked=z.marked.length;
-  shell('<div class="card"><h2>Resultado do simulado</h2><div class="grid"><div><div class="n">'+correct+'/'+answered+'</div><div class="m">acertos entre respondidas</div></div><div><div class="n">'+(answered?Math.round(correct/answered*100):0)+'%</div><div class="m">aproveitamento</div></div><div><div class="n">'+formatSimTime(elapsed)+'</div><div class="m">tempo total</div></div></div><p>'+answered+' respondida(s) · '+(z.items.length-answered)+' em branco · '+marked+' marcada(s) para revisão</p>'+(timeExpired?'<p class="m">O tempo encerrou e a prova foi entregue automaticamente.</p>':'')+(pending?'<p class="m" role="status">'+pending+' resposta(s) aguardando sincronização neste dispositivo.</p>':'')+'<h3>Desempenho por área</h3>'+areaRows+'<div class="row"><button class="p" onclick="go(\'sim\')">Novo simulado</button><button onclick="go(\'prog\')">Ver meu progresso</button><button onclick="go(\'home\')">Início</button></div></div>');
-  S.quiz=null;S.view="done";
+  const answerReview=z.items.map((q,index)=>{
+    const has=Object.prototype.hasOwnProperty.call(z.answers,q.id),chosen=has?z.answers[q.id]:null;
+    const status=!has?"Em branco":chosen===q.a?"Correta":"Incorreta";
+    const selectedText=has?("ABCD"[chosen])+") "+esc(q.o[chosen]):"Nenhuma alternativa selecionada";
+    return '<details class="card"><summary>Questão '+(index+1)+' · '+status+(z.marked.includes(q.id)?' · Marcada para revisão':'')+' · '+esc(q.topic)+'</summary><p>'+esc(q.q)+'</p><p><b>Sua resposta:</b> '+selectedText+'</p><p><b>Gabarito:</b> '+("ABCD"[q.a])+') '+esc(q.o[q.a])+'</p><div class="exp">'+esc(q.e)+'</div></details>';
+  }).join("");
+  S.view="sim";
+  shell('<div class="card"><h2>Resultado do simulado</h2><div class="grid"><div><div class="n">'+correct+'/'+answered+'</div><div class="m">acertos entre respondidas</div></div><div><div class="n">'+(answered?Math.round(correct/answered*100):0)+'%</div><div class="m">aproveitamento</div></div><div><div class="n">'+formatSimTime(elapsed)+'</div><div class="m">tempo total</div></div></div><p>'+answered+' respondida(s) · '+(z.items.length-answered)+' em branco · '+marked+' marcada(s) para revisão</p>'+(timeExpired?'<p class="m">O tempo encerrou e a prova foi entregue automaticamente.</p>':'')+(pending?'<p class="m" role="status">'+pending+' resposta(s) aguardando sincronização neste dispositivo.</p>':'')+'<h3>Desempenho por área</h3>'+areaRows+'<h3>Gabarito comentado</h3><p class="m">Abra cada questão para conferir sua resposta, o gabarito e a explicação.</p>'+answerReview+'<div class="row"><button class="p" onclick="go(\'sim\')">Novo simulado</button><button onclick="go(\'prog\')">Ver meu progresso</button><button onclick="go(\'home\')">Início</button></div></div>');
+  S.quiz=null;
 }
 
 function startQuiz(mode){
