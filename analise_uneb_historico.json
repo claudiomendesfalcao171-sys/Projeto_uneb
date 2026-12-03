@@ -1,0 +1,270 @@
+{
+  "versao": 1,
+  "atualizadoEm": "2026-12-03",
+  "escopo": "Análise qualitativa inicial de padrões observáveis em cadernos oficiais localizados. Não representa ainda contagem estatística de incidência de todas as edições.",
+  "metodologia": [
+    "Separar a estrutura do edital (quantidade de questões por área) da incidência de assuntos dentro de cada disciplina.",
+    "Classificar cada item por assunto, habilidade cognitiva, tipo de texto ou representação, operação exigida e nível de integração entre conteúdos.",
+    "Contabilizar incidência apenas quando a questão completa e sua classificação forem verificadas no caderno; não inferir frequência a partir de menções ou de um único trecho indexado.",
+    "Criar questões autorais com cinco alternativas para simular o formato recente observado, sem copiar enunciados, textos ou alternativas de provas protegidas."
+  ],
+  "fontesOficiais": [
+    {
+      "ano": 2026,
+      "edicao": "Vestibular UNEB 2026",
+      "dia": "1",
+      "idioma": "Inglês",
+      "url": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+      "observacoes": "Caderno matriz do 1º dia; contém Português/Literatura, língua estrangeira e Humanas."
+    },
+    {
+      "ano": 2026,
+      "edicao": "Vestibular UNEB 2026",
+      "dia": "2",
+      "url": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+      "observacoes": "Caderno matriz do 2º dia; contém Matemática e Ciências da Natureza."
+    },
+    {
+      "ano": 2024,
+      "edicao": "Vestibular UNEB 2024",
+      "dia": "1",
+      "idioma": "Inglês",
+      "url": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+      "observacoes": "Caderno matriz de Inglês; texto-base sobre gratidão e cooperação humana, com questões de leitura e interpretação."
+    },
+    {
+      "ano": 2024,
+      "edicao": "Vestibular UNEB 2024",
+      "dia": "2",
+      "url": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/DIA-2-MT-CN-1-MATRIZ-1.pdf",
+      "observacoes": "Caderno matriz de Matemática e Ciências da Natureza."
+    },
+    {
+      "ano": 2025,
+      "edicao": "Vestibular UNEB 2025",
+      "url": "https://vestibular2025.uneb.br/?p=149",
+      "observacoes": "Página oficial que anuncia espelhos pós-recursos do 1º e 2º dias; PDFs individuais ainda precisam ser verificados e classificados na próxima rodada."
+    }
+  ],
+  "estruturaRecente": {
+    "dia1": {
+      "portuguesLiteratura": 15,
+      "ingles": 10,
+      "humanas": 20,
+      "redacao": "fora do escopo da plataforma"
+    },
+    "dia2": {
+      "matematica": 15,
+      "natureza": 25
+    },
+    "alternativasPorQuestao": 5,
+    "base": "Cadernos oficiais UNEB 2026"
+  },
+  "observacoesVerificadas": [
+    {
+      "ano": 2026,
+      "area": "Língua Portuguesa e Literatura",
+      "questoesObservadas": "1-15",
+      "padroes": [
+        "questões encadeadas por fragmentos literários",
+        "figuras de linguagem e efeitos de sentido",
+        "interpretação de trechos e caracterização de narrador/personagem",
+        "gênero ou sequência textual",
+        "formação de palavras e função sintática em contexto"
+      ],
+      "habilidades": [
+        "leitura atenta de texto-base",
+        "inferência sem extrapolação",
+        "análise linguística contextualizada"
+      ],
+      "confianca": "amostra qualitativa do caderno, sem frequência por tópico"
+    },
+    {
+      "ano": 2026,
+      "area": "Inglês",
+      "questoesObservadas": "16-25",
+      "padroes": [
+        "textos-base em inglês seguidos de questões relacionadas",
+        "compreensão global e intenção comunicativa",
+        "inferência contextual",
+        "referência pronominal e coesão",
+        "vocabulário e estruturas gramaticais a serviço da compreensão"
+      ],
+      "exemplosVerificados": [
+        "questões 16-17 associadas a narrativa curta sobre rotina de trabalho e constrangimento",
+        "questões 18-19 associadas a texto jornalístico sobre crise climática e furacão"
+      ],
+      "habilidades": [
+        "identificar ideia central",
+        "distinguir informação explícita de inferência",
+        "identificar referente pronominal",
+        "interpretar texto em contexto"
+      ],
+      "confianca": "amostra qualitativa do caderno"
+    },
+    {
+      "ano": 2024,
+      "area": "Inglês",
+      "questoesObservadas": "blocos de questões associados a texto-base",
+      "padroes": [
+        "texto autêntico/adaptado em inglês",
+        "compreensão de argumento e informação",
+        "vocabulário e relações semânticas no contexto"
+      ],
+      "exemploVerificado": "texto sobre gratidão como comportamento social e evolução humana",
+      "confianca": "amostra parcial indexada"
+    },
+    {
+      "ano": 2026,
+      "area": "História",
+      "questoesObservadas": "26-37",
+      "padroes": [
+        "comparação entre democracia antiga e moderna",
+        "processos históricos brasileiros como abolição",
+        "movimentos sociais rurais e estrutura fundiária",
+        "interpretação de fontes, imagens e textos históricos",
+        "relações entre Estado, grupos sociais e interesses econômicos"
+      ],
+      "exemplosVerificados": [
+        "democracia ateniense e representativa",
+        "abolição e interesses das elites agrárias",
+        "Canudos, Contestado, cangaço e concentração fundiária",
+        "trabalho infantil na Revolução Industrial"
+      ],
+      "habilidades": [
+        "contextualizar no tempo e espaço",
+        "relacionar causas, agentes e consequências",
+        "interpretar documento histórico"
+      ],
+      "confianca": "amostra qualitativa do caderno"
+    },
+    {
+      "ano": 2026,
+      "area": "Geografia e Atualidades",
+      "questoesObservadas": "38-45",
+      "padroes": [
+        "interpretação de mapas, imagens e dados",
+        "globalização, circulação cultural e hibridização",
+        "geopolítica e distribuição espacial de poder",
+        "conexão entre notícias e conceitos geográficos"
+      ],
+      "exemplosVerificados": [
+        "circulação global do hip-hop e hibridização cultural",
+        "mapa temático de arsenais nucleares e tensões geopolíticas"
+      ],
+      "habilidades": [
+        "ler representação visual e espacial",
+        "relacionar escalas local e global",
+        "interpretar dados com contexto"
+      ],
+      "confianca": "amostra qualitativa do caderno"
+    },
+    {
+      "ano": 2026,
+      "area": "Matemática",
+      "questoesObservadas": "1-15",
+      "padroes": [
+        "problemas contextualizados",
+        "operações aritméticas e proporcionalidade",
+        "MMC em situação de periodicidade",
+        "geometria plana e otimização",
+        "coordenadas cartesianas e distância",
+        "modelagem algébrica e funções"
+      ],
+      "exemplosVerificados": [
+        "intervalos periódicos de horários",
+        "área máxima de retângulo cercado em três lados",
+        "localização de pontos em plano cartesiano",
+        "percentual adicional em cálculo de área"
+      ],
+      "habilidades": [
+        "traduzir situação para modelo matemático",
+        "selecionar procedimento adequado",
+        "interpretar resultado e unidade"
+      ],
+      "confianca": "amostra qualitativa do caderno"
+    },
+    {
+      "ano": 2026,
+      "area": "Física",
+      "questoesObservadas": "16-23",
+      "padroes": [
+        "situações cotidianas com interpretação de fenômenos",
+        "óptica geométrica e lentes",
+        "transferência de calor",
+        "equilíbrio e torque"
+      ],
+      "habilidades": [
+        "identificar princípio físico aplicável",
+        "relacionar grandezas e unidades",
+        "interpretar esquema ou situação concreta"
+      ],
+      "confianca": "amostra parcial indexada"
+    },
+    {
+      "ano": 2026,
+      "area": "Química",
+      "questoesObservadas": "24-31",
+      "padroes": [
+        "química orgânica e materiais",
+        "energia e combustíveis",
+        "interpretação de propriedade físico-química, incluindo pH"
+      ],
+      "habilidades": [
+        "relacionar estrutura e propriedade",
+        "interpretar dados físico-químicos",
+        "aplicar conceito em contexto tecnológico"
+      ],
+      "confianca": "amostra parcial indexada"
+    },
+    {
+      "ano": 2026,
+      "area": "Biologia",
+      "questoesObservadas": "32-40",
+      "padroes": [
+        "fisiologia vegetal e hormônios",
+        "evolução e seleção natural",
+        "conceitos biológicos aplicados a situações contextualizadas"
+      ],
+      "habilidades": [
+        "aplicar conceito a fenômeno biológico",
+        "interpretar relações entre organismo e ambiente"
+      ],
+      "confianca": "amostra parcial indexada"
+    }
+  ],
+  "prioridadeTreinoInicial": [
+    {
+      "prioridade": "Muito alta",
+      "habilidade": "Interpretação de textos-base e inferência",
+      "motivo": "Aparece transversalmente em Português, Inglês e Humanas; frequentemente a resposta depende de relacionar o texto ao conteúdo."
+    },
+    {
+      "prioridade": "Muito alta",
+      "habilidade": "Leitura de mapas, imagens, gráficos e dados",
+      "motivo": "A prova recente utiliza representações visuais e dados como parte do raciocínio, não como decoração."
+    },
+    {
+      "prioridade": "Alta",
+      "habilidade": "Contextualização histórica e relação entre agentes, interesses e consequências",
+      "motivo": "Itens históricos observados exigem explicar processos e estruturas, não apenas memorizar datas."
+    },
+    {
+      "prioridade": "Alta",
+      "habilidade": "Modelagem matemática a partir de situações cotidianas",
+      "motivo": "Problemas de periodicidade, geometria, coordenadas e porcentagem pedem selecionar o modelo adequado."
+    },
+    {
+      "prioridade": "Alta",
+      "habilidade": "Aplicação conceitual em Ciências da Natureza",
+      "motivo": "Fenômenos cotidianos e contextos tecnológicos aparecem associados a princípios de Física, Química e Biologia."
+    }
+  ],
+  "limites": [
+    "A amostra atual não permite declarar que um tópico é estatisticamente o mais cobrado em toda a história da UNEB.",
+    "O número de questões por disciplina no edital não é frequência de assuntos dentro da disciplina.",
+    "A prova de 2025 está catalogada como fonte oficial, mas seus itens ainda não foram classificados nesta versão.",
+    "A plataforma mantém Inglês como única língua estrangeira por escolha do estudante.",
+    "Questões novas com estilo UNEB são autorais e não devem ser apresentadas como questões oficiais."
+  ]
+}
