@@ -1212,7 +1212,7 @@ function startQuiz(mode){
   if(mode==="sim"){startSim();return}
   let pool=Q,n=10;
   if(mode==="area"){pool=studyPool();const qty=$("#quantity")?.value||"10";n=qty==="all"?pool.length:(Number(qty)||10)}
-  if(mode==="uneb-style"){pool=Q.filter(q=>q.estiloBanca==="uneb-2026");n=Math.min(10,pool.length)}
+  if(mode==="uneb-style"){pool=Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-"));n=Math.min(10,pool.length)}
    if(mode==="review")pool=dueList();
   const items=pick(pool,n);
   if(!items.length){if(mode==="area"){updatePoolCount();$("#pool-count").textContent="Não há questões para os filtros selecionados.";}return;}
