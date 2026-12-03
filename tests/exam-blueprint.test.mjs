@@ -5,8 +5,10 @@ import { runInNewContext } from "node:vm";
 
 const questions = JSON.parse(readFileSync(new URL("../questoes.json", import.meta.url), "utf8"));
 const app = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const script = [...app.matchAll(/<script>([\\s\\S]*?)<\\/script>/gi)][0]?.[1];
-assert.ok(script, "script principal não encontrado");
+const scriptStart = app.indexOf("<script>") + 8;
+const scriptEnd = app.indexOf("</script>", scriptStart);
+const script = app.slice(scriptStart, scriptEnd);
+assert.ok(scriptStart >= 8 && scriptEnd > scriptStart, "script principal não encontrado");
 const selectionStart = script.indexOf("function pickExamGroup(");
 const selectionEnd = script.indexOf("function startUnebSim(", selectionStart);
 assert.ok(selectionStart >= 0 && selectionEnd > selectionStart, "seletor de provas UNEB não encontrado");
