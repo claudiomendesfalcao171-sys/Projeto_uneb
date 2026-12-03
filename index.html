@@ -326,7 +326,7 @@ function toggleFocus(){
   }
 }
 function shell(inner){
-  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["glossary","Glossário"],["favorites","Favoritos"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
+  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["glossary","Glossário"],["favorites","Favoritos"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"],["backup","Exportar dados"]];
   applyUiPrefs();
   $("#app").innerHTML=`<nav aria-label="Navegação principal">${tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>
   <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
@@ -804,6 +804,87 @@ function renderFormulas(){
   $("#formula-area").value=formulaArea;$("#formula-search").value=formulaSearch;renderFormulaResults();
 }
 
+/* ===== EXPORTAÇÃO SEGURA DOS DADOS DE ESTUDO ===== */
+function exportAccountKey(prefix){
+  return prefix+":"+encodeURIComponent(S.user||"anon");
+}
+function readExportLocal(key,fallback){
+  try{
+    const raw=localStorage.getItem(key);
+    return raw===null?fallback:JSON.parse(raw);
+  }catch{return fallback}
+}
+function buildStudyBackup(){
+  const username=String(S.user||"");
+  const safeUser=username.replace(/[^a-z0-9_.-]/gi,"").slice(0,30);
+  return {
+    app:"Rota UNEB",
+    backupVersion:1,
+    exportedAt:new Date().toISOString(),
+    account: safeUser || null,
+    notice:"Backup dos dados de estudo disponíveis neste navegador e do progresso sincronizado carregado nesta sessão. Não inclui senha, sessão, cookies ou credenciais.",
+    synchronizedProgress:S.d&&typeof S.d==="object"?S.d:null,
+    localStudy:{
+      completedLessons:readExportLocal(exportAccountKey("rota-uneb-lessons-v1"),{}),
+      planner:readExportLocal(exportAccountKey("rota-uneb-planner-v1"),null),
+      flashcards:readExportLocal(exportAccountKey("rota-uneb-flashcards-v1"),{version:1,customCards:[],progress:{}}),
+      favorites:readExportLocal(exportAccountKey("rota-uneb-favorites-v1"),[]),
+      notes:readExportLocal(exportAccountKey("rota-uneb-notes-v1"),{}),
+      pendingAnswers:readExportLocal(exportAccountKey("rota-uneb-outbox-v2"),[]),
+      simulationDraft:readExportLocal(exportAccountKey("rota-uneb-sim-draft-v1"),null)
+    }
+  };
+}
+function downloadStudyBackup(){
+  try{
+    const data=buildStudyBackup();
+    const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json;charset=utf-8"});
+    const url=URL.createObjectURL(blob);
+    const link=document.createElement("a");
+    const date=new Date().toISOString().slice(0,10);
+    link.href=url;
+    link.download="rota-uneb-backup-"+date+".json";
+    link.style.display="none";
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    const status=document.getElementById("backup-status");
+    if(status)status.textContent="Backup preparado. Verifique a pasta de downloads do dispositivo.";
+  }catch{
+    const status=document.getElementById("backup-status");
+    if(status)status.textContent="Não foi possível gerar o backup. Verifique o espaço disponível no dispositivo.";
+  }
+}
+function renderBackup(){
+  const queue=readQueue().length;
+  const notes=Object.keys(readNotes()).length;
+  const favorites=readFavorites().length;
+  const cards=readFlashData().customCards.length;
+  shell(`<section class="card">
+    <h2>Exportar seus dados de estudo</h2>
+    <p>Baixe um arquivo JSON com o progresso sincronizado carregado nesta sessão e os dados locais desta conta: aulas concluídas, planejamento, flashcards pessoais e avaliações, favoritos, anotações, respostas ainda não sincronizadas e rascunho de simulado.</p>
+    <div class="grid">
+      <div class="card"><b>${favorites}</b><div class="m">favoritos locais</div></div>
+      <div class="card"><b>${notes}</b><div class="m">anotações salvas</div></div>
+      <div class="card"><b>${cards}</b><div class="m">flashcards pessoais</div></div>
+      <div class="card"><b>${queue}</b><div class="m">respostas pendentes</div></div>
+    </div>
+    <button type="button" class="p" onclick="downloadStudyBackup()">Baixar backup de estudos (.json)</button>
+    <p id="backup-status" class="m" role="status" aria-live="polite"></p>
+  </section>
+  <section class="card">
+    <h3>O que você precisa saber</h3>
+    <ul>
+      <li>O arquivo contém dados pessoais de estudo. Guarde-o em local privado e não o compartilhe publicamente.</li>
+      <li>O backup inclui apenas o que está disponível neste navegador e o progresso sincronizado recebido pelo aplicativo nesta sessão.</li>
+      <li>Respostas que ainda estão na fila offline são incluídas separadamente; conecte-se à internet e aguarde a sincronização para atualizar o progresso da conta.</li>
+      <li>Este recurso gera uma cópia de segurança; ainda não restaura automaticamente um backup.</li>
+      <li>Senhas, cookies, tokens de sessão e credenciais não são exportados.</li>
+    </ul>
+  </section>`);
+}
+
 function go(v){
   if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
   S.view=v;S.quiz=null;
@@ -847,6 +928,7 @@ function go(v){
   if(v==="review")renderReview();
   if(v==="sim")renderSimSetup();
   if(v==="prog")prog();
+  if(v==="backup")renderBackup();
 }
 
 /* ===== SIMULADOS CONFIGURÁVEIS COM RETOMADA ===== */
