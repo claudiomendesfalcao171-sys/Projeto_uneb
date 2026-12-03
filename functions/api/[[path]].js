@@ -6,8 +6,7 @@ import QUESTIONS from "../../questoes.json";
 
 const DAY = 86400000;
 const SESSION_DAYS = 30;
-const PBKDF2_ITERATIONS = 310000;
-const LEGACY_PBKDF2_ITERATIONS = 100000;
+const PBKDF2_ITERATIONS = 100000;
 const encoder = new TextEncoder();
 
 const hex = (buffer) =>
@@ -326,28 +325,14 @@ async function handleLogin(env, request, body) {
   ).bind(username).first();
 
   if (!user) {
-    await passwordHash(password, "rota-uneb-dummy-salt", LEGACY_PBKDF2_ITERATIONS);
+    await passwordHash(password, "rota-uneb-dummy-salt", PBKDF2_ITERATIONS);
     return json({ error: "Usuário ou senha incorretos." }, 401);
   }
 
-  // Compatibilidade: contas antigas usam 100 mil iterações.
-  const legacyHash = await passwordHash(password, user.salt, LEGACY_PBKDF2_ITERATIONS);
-  let authenticated = safeEqual(legacyHash, user.pass_hash);
-
-  if (!authenticated) {
-    const modernHash = await passwordHash(password, user.salt, PBKDF2_ITERATIONS);
-    authenticated = safeEqual(modernHash, user.pass_hash);
-  }
-
-  if (!authenticated) return json({ error: "Usuário ou senha incorretos." }, 401);
-
-  // Atualiza hashes antigos para 310 mil iterações após login bem-sucedido.
-  if (safeEqual(legacyHash, user.pass_hash)) {
-    const newSalt = randomHex(16);
-    const newHash = await passwordHash(password, newSalt, PBKDF2_ITERATIONS);
-    await env.DB.prepare(
-      "UPDATE users SET salt=?, pass_hash=? WHERE id=?"
-    ).bind(newSalt, newHash, user.id).run();
+  // O WebCrypto do Cloudflare Workers limita PBKDF2 a 100 mil iterações.
+  const hash = await passwordHash(password, user.salt, PBKDF2_ITERATIONS);
+  if (!safeEqual(hash, user.pass_hash)) {
+    return json({ error: "Usuário ou senha incorretos." }, 401);
   }
 
   const sessionCookie = await createSession(env, user.id);
