@@ -44,6 +44,14 @@
       "edicao": "Vestibular UNEB 2025",
       "url": "https://vestibular2025.uneb.br/?p=149",
       "observacoes": "Página oficial que anuncia espelhos pós-recursos do 1º e 2º dias; PDFs individuais ainda precisam ser verificados e classificados na próxima rodada."
+    },
+    {
+      "ano": 2025,
+      "edicao": "Vestibular UNEB 2025",
+      "dia": "1",
+      "idioma": "Inglês",
+      "url": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+      "observacoes": "Caderno matriz com Inglês e seção de Ciências Humanas; questões de língua estrangeira e fontes históricas."
     }
   ],
   "estruturaRecente": {
@@ -231,6 +239,54 @@
         "interpretar relações entre organismo e ambiente"
       ],
       "confianca": "amostra parcial indexada"
+    },
+    {
+      "ano": 2025,
+      "area": "Inglês",
+      "questoesObservadas": "16-25",
+      "padroes": [
+        "falsos cognatos e vocabulário",
+        "compreensão de texto jornalístico com dados de pesquisa",
+        "condicional e estruturas verbais",
+        "phrasal verbs e preposições",
+        "interpretação de charge e intenção comunicativa"
+      ],
+      "exemplosVerificados": [
+        "false cognates em questão de verdadeiro/falso",
+        "texto sobre diálogo escolar a respeito de inteligência artificial",
+        "second conditional",
+        "phrasal verbs e preposições",
+        "charge sobre uso de IA em mensagem pessoal"
+      ],
+      "habilidades": [
+        "inferir vocabulário pelo contexto",
+        "distinguir informação explícita e inferência",
+        "relacionar forma gramatical e sentido",
+        "interpretar linguagem verbal e visual"
+      ],
+      "confianca": "amostra qualitativa do caderno oficial UNEB 2025"
+    },
+    {
+      "ano": 2025,
+      "area": "História",
+      "questoesObservadas": "26 em diante",
+      "padroes": [
+        "leitura de fontes primárias e relatos históricos",
+        "conquista das Américas e alianças entre grupos indígenas",
+        "administração colonial portuguesa",
+        "interpretação de texto filosófico articulado a tema histórico-social"
+      ],
+      "exemplosVerificados": [
+        "relato de Hernán Cortés e alianças indígenas",
+        "carta de Luís de Góis e criação do Governo-Geral",
+        "trecho de Rousseau sobre propriedade e desigualdade"
+      ],
+      "habilidades": [
+        "interpretar fonte histórica em seu contexto",
+        "identificar agentes e interesses",
+        "relacionar documento e processo histórico"
+      ],
+      "confianca": "amostra qualitativa do caderno oficial UNEB 2025"
     }
   ],
   "prioridadeTreinoInicial": [
@@ -263,8 +319,8 @@
   "limites": [
     "A amostra atual não permite declarar que um tópico é estatisticamente o mais cobrado em toda a história da UNEB.",
     "O número de questões por disciplina no edital não é frequência de assuntos dentro da disciplina.",
-    "A prova de 2025 está catalogada como fonte oficial, mas seus itens ainda não foram classificados nesta versão.",
     "A plataforma mantém Inglês como única língua estrangeira por escolha do estudante.",
-    "Questões novas com estilo UNEB são autorais e não devem ser apresentadas como questões oficiais."
+    "Questões novas com estilo UNEB são autorais e não devem ser apresentadas como questões oficiais.",
+    "A análise de 2025 cobre os exemplos identificados nos blocos de Inglês e História; a classificação completa de todas as questões da edição ainda está pendente."
   ]
 }
