@@ -20,7 +20,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q1",
@@ -43,7 +49,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q2",
@@ -66,7 +78,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q3",
@@ -89,7 +107,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q4",
@@ -112,7 +136,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q5",
@@ -135,7 +165,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q6",
@@ -158,7 +194,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q7",
@@ -181,7 +223,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q8",
@@ -204,7 +252,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q9",
@@ -227,7 +281,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q10",
@@ -250,7 +310,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórico-cultural",
+      "relação entre forma, linguagem e contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q11",
@@ -273,7 +339,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q12",
@@ -296,7 +368,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q13",
@@ -319,7 +397,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de fenômeno e aplicação de princípios",
+      "interpretação de grandezas e relações"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q14",
@@ -342,7 +426,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de fenômeno e aplicação conceitual",
+      "relação entre representação e processo químico"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q15",
@@ -365,7 +455,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q16",
@@ -388,7 +484,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de fenômeno e aplicação de princípios",
+      "interpretação de grandezas e relações"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q17",
@@ -411,7 +513,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q18",
@@ -434,7 +542,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q19",
@@ -457,7 +571,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "leitura espacial e cartográfica",
+      "relação sociedade-natureza e análise territorial"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q20",
@@ -480,7 +600,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "análise de fenômeno social e contexto",
+      "relação entre conceito e realidade social"
+    ],
+    "prioridadeEdital": "complementar"
   },
   {
     "id": "q21",
@@ -503,7 +629,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação conceitual e argumentativa",
+      "relação entre ideia e problema filosófico"
+    ],
+    "prioridadeEdital": "complementar"
   },
   {
     "id": "q22",
@@ -526,7 +658,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q23",
@@ -549,7 +687,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q24",
@@ -572,7 +716,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q25",
@@ -595,7 +745,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q26",
@@ -618,7 +774,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q27",
@@ -641,7 +803,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q28",
@@ -664,7 +832,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q29",
@@ -687,7 +861,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q30",
@@ -710,7 +890,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q31",
@@ -733,7 +919,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q32",
@@ -756,7 +948,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q33",
@@ -779,7 +977,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q34",
@@ -802,7 +1006,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q35",
@@ -825,7 +1035,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q36",
@@ -848,7 +1064,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q37",
@@ -871,7 +1093,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórico-cultural",
+      "relação entre forma, linguagem e contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q38",
@@ -894,7 +1122,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórico-cultural",
+      "relação entre forma, linguagem e contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q39",
@@ -917,7 +1151,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q40",
@@ -940,7 +1180,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q41",
@@ -963,7 +1209,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q42",
@@ -986,7 +1238,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q43",
@@ -1009,7 +1267,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q44",
@@ -1032,7 +1296,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q45",
@@ -1055,7 +1325,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q46",
@@ -1078,7 +1354,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de fenômeno e aplicação conceitual",
+      "relação entre representação e processo químico"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q47",
@@ -1101,7 +1383,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de fenômeno e aplicação conceitual",
+      "relação entre representação e processo químico"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q48",
@@ -1124,7 +1412,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de fenômeno e aplicação de princípios",
+      "interpretação de grandezas e relações"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q49",
@@ -1147,7 +1441,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de fenômeno e aplicação de princípios",
+      "interpretação de grandezas e relações"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q50",
@@ -1170,7 +1470,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q51",
@@ -1193,7 +1499,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de fenômeno e aplicação de princípios",
+      "interpretação de grandezas e relações"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q52",
@@ -1216,7 +1528,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de fenômeno e aplicação conceitual",
+      "relação entre representação e processo químico"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q53",
@@ -1239,7 +1557,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q54",
@@ -1262,7 +1586,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q55",
@@ -1285,7 +1615,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q56",
@@ -1308,7 +1644,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q57",
@@ -1331,7 +1673,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "leitura espacial e cartográfica",
+      "relação sociedade-natureza e análise territorial"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q58",
@@ -1354,7 +1702,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "leitura espacial e cartográfica",
+      "relação sociedade-natureza e análise territorial"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q59",
@@ -1377,7 +1731,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "análise de fenômeno social e contexto",
+      "relação entre conceito e realidade social"
+    ],
+    "prioridadeEdital": "complementar"
   },
   {
     "id": "q60",
@@ -1400,7 +1760,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação conceitual e argumentativa",
+      "relação entre ideia e problema filosófico"
+    ],
+    "prioridadeEdital": "complementar"
   },
   {
     "id": "q61",
@@ -1423,7 +1789,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "leitura espacial e cartográfica",
+      "relação sociedade-natureza e análise territorial"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q62",
@@ -1446,7 +1818,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação conceitual e argumentativa",
+      "relação entre ideia e problema filosófico"
+    ],
+    "prioridadeEdital": "complementar"
   },
   {
     "area": "Matemática",
@@ -1469,7 +1847,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1492,7 +1876,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1515,7 +1905,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1538,7 +1934,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1561,7 +1963,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1584,7 +1992,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1607,7 +2021,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1630,7 +2050,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1653,7 +2079,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Matemática",
@@ -1676,7 +2108,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem e resolução de problema",
+      "leitura de dados e representação matemática"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1699,7 +2137,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1722,7 +2166,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1745,7 +2195,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1768,7 +2224,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1791,7 +2253,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1814,7 +2282,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1837,7 +2311,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação e inferência textual",
+      "efeitos de sentido e relações linguísticas"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1860,7 +2340,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórico-cultural",
+      "relação entre forma, linguagem e contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1883,7 +2369,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórico-cultural",
+      "relação entre forma, linguagem e contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Linguagens",
@@ -1906,7 +2398,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórico-cultural",
+      "relação entre forma, linguagem e contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -1929,7 +2427,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -1952,7 +2456,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -1975,7 +2485,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -1998,7 +2514,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de conceito a fenômeno biológico",
+      "interpretação de relações e processos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -2021,7 +2543,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de fenômeno e aplicação de princípios",
+      "interpretação de grandezas e relações"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -2044,7 +2572,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de fenômeno e aplicação de princípios",
+      "interpretação de grandezas e relações"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -2067,7 +2601,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de fenômeno e aplicação de princípios",
+      "interpretação de grandezas e relações"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -2090,7 +2630,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de fenômeno e aplicação conceitual",
+      "relação entre representação e processo químico"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -2113,7 +2659,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de fenômeno e aplicação conceitual",
+      "relação entre representação e processo químico"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Natureza",
@@ -2136,7 +2688,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de fenômeno e aplicação conceitual",
+      "relação entre representação e processo químico"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Humanas",
@@ -2159,7 +2717,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Humanas",
@@ -2182,7 +2746,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Humanas",
@@ -2205,7 +2775,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "leitura espacial e cartográfica",
+      "relação sociedade-natureza e análise territorial"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Humanas",
@@ -2228,7 +2804,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "leitura espacial e cartográfica",
+      "relação sociedade-natureza e análise territorial"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "area": "Humanas",
@@ -2251,7 +2833,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "análise de fenômeno social e contexto",
+      "relação entre conceito e realidade social"
+    ],
+    "prioridadeEdital": "complementar"
   },
   {
     "area": "Humanas",
@@ -2274,7 +2862,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "análise de fenômeno social e contexto",
+      "relação entre conceito e realidade social"
+    ],
+    "prioridadeEdital": "complementar"
   },
   {
     "area": "Humanas",
@@ -2297,7 +2891,13 @@
     "referencia": null,
     "apoio": null,
     "imagemUrl": null,
-    "imagemAlt": null
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação conceitual e argumentativa",
+      "relação entre ideia e problema filosófico"
+    ],
+    "prioridadeEdital": "complementar"
   },
   {
     "id": "q101",
@@ -2315,7 +2915,13 @@
     ],
     "a": 1,
     "e": "The text explains that residents work together, grow vegetables and share knowledge. The central purpose is community cooperation and local food production.",
-    "apoio": "In a small neighborhood, an empty lot was transformed into a community garden. Residents meet twice a week to plant vegetables, exchange seeds and teach children where food comes from. The harvest is shared among volunteers and families in need."
+    "apoio": "In a small neighborhood, an empty lot was transformed into a community garden. Residents meet twice a week to plant vegetables, exchange seeds and teach children where food comes from. The harvest is shared among volunteers and families in need.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q102",
@@ -2333,7 +2939,13 @@
     ],
     "a": 1,
     "e": "Reliable means dependable or trustworthy. The context refers to information that can be trusted.",
-    "apoio": "Before sharing a news story, readers should check whether the source is reliable. A careful reader looks for the author, the date and evidence that supports the information."
+    "apoio": "Before sharing a news story, readers should check whether the source is reliable. A careful reader looks for the author, the date and evidence that supports the information.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q103",
@@ -2351,7 +2963,13 @@
     ],
     "a": 0,
     "e": "The passage presents public transportation as a way to reduce traffic and pollution, while acknowledging that it needs planning and investment.",
-    "apoio": "Public transportation is an important part of sustainable cities. When buses and trains are frequent, safe and accessible, more people may choose them instead of using private cars. This can reduce traffic and air pollution."
+    "apoio": "Public transportation is an important part of sustainable cities. When buses and trains are frequent, safe and accessible, more people may choose them instead of using private cars. This can reduce traffic and air pollution.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q104",
@@ -2369,7 +2987,13 @@
     ],
     "a": 1,
     "e": "The previous sentence identifies urban trees as the subject. Therefore, “They” refers to the trees.",
-    "apoio": "Urban trees provide shade and make streets more comfortable. They also help protect local species by offering food and shelter to birds and insects."
+    "apoio": "Urban trees provide shade and make streets more comfortable. They also help protect local species by offering food and shelter to birds and insects.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q105",
@@ -2387,7 +3011,13 @@
     ],
     "a": 2,
     "e": "Although introduces a concession: the second statement contrasts with the expectation created by the first.",
-    "apoio": "Although the project was expensive at first, the school decided to install solar panels because it expects to reduce electricity costs in the long term."
+    "apoio": "Although the project was expensive at first, the school decided to install solar panels because it expects to reduce electricity costs in the long term.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q106",
@@ -2405,7 +3035,13 @@
     ],
     "a": 0,
     "e": "The present perfect with “for” indicates a situation that started in the past and continues up to now.",
-    "apoio": "The students have studied the topic for two weeks, and they are preparing a presentation for their classmates."
+    "apoio": "The students have studied the topic for two weeks, and they are preparing a presentation for their classmates.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q107",
@@ -2423,7 +3059,13 @@
     ],
     "a": 1,
     "e": "The text recognizes the benefits of digital tools but warns that users should evaluate sources and protect their privacy. This indicates a balanced, critical attitude.",
-    "apoio": "Digital tools make it easier to communicate and find information. However, convenience does not guarantee accuracy. Users still need to compare sources, protect personal data and think carefully before sharing content."
+    "apoio": "Digital tools make it easier to communicate and find information. However, convenience does not guarantee accuracy. Users still need to compare sources, protect personal data and think carefully before sharing content.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q108",
@@ -2441,7 +3083,13 @@
     ],
     "a": 2,
     "e": "“Were collected” is a passive construction: the subject receives the action, and the agent is introduced by “by”.",
-    "apoio": "The samples were collected by researchers during the field study. After that, they were stored in a laboratory for analysis."
+    "apoio": "The samples were collected by researchers during the field study. After that, they were stored in a laboratory for analysis.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q109",
@@ -2459,7 +3107,13 @@
     ],
     "a": 0,
     "e": "The message gives the date, place and activity and directly invites residents to attend the event.",
-    "apoio": "COMMUNITY CLEAN-UP DAY! Join us this Saturday at 8 a.m. in Central Square. Bring a reusable water bottle and comfortable clothes. Everyone is welcome!"
+    "apoio": "COMMUNITY CLEAN-UP DAY! Join us this Saturday at 8 a.m. in Central Square. Bring a reusable water bottle and comfortable clothes. Everyone is welcome!",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
   },
   {
     "id": "q110",
@@ -2477,6 +3131,157 @@
     ],
     "a": 1,
     "e": "Reduce means to make something smaller or lower; its closest option is decrease.",
-    "apoio": "The initiative aims to reduce waste by encouraging people to repair objects, reuse materials and recycle products whenever possible."
+    "apoio": "The initiative aims to reduce waste by encouraging people to repair objects, reuse materials and recycle products whenever possible.",
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "compreensão global e localização de informação",
+      "inferência lexical e coesão em contexto"
+    ],
+    "prioridadeEdital": "alinhada"
+  },
+  {
+    "id": "q111",
+    "area": "Humanas",
+    "topic": "Independência da Bahia",
+    "fonte": "Autoral",
+    "q": "A participação popular nas lutas pela Independência da Bahia, consolidada em 2 de julho de 1823, evidencia que o processo de emancipação política:",
+    "o": [
+      "foi conduzido exclusivamente por autoridades portuguesas",
+      "envolveu conflitos e mobilização de diferentes grupos sociais na província",
+      "ocorreu sem resistência militar ou disputas locais",
+      "eliminou imediatamente as desigualdades sociais herdadas do período colonial"
+    ],
+    "a": 1,
+    "e": "A Independência da Bahia envolveu conflitos armados e participação de diferentes segmentos sociais. A consolidação em 2 de julho de 1823 mostra que a emancipação não se limitou ao episódio de 7 de setembro de 1822 e não eliminou automaticamente as desigualdades.",
+    "disciplina": "História",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "A separação política do Brasil em relação a Portugal teve ritmos e conflitos regionais distintos. Na Bahia, a resistência às forças portuguesas prosseguiu após setembro de 1822.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
+  },
+  {
+    "id": "q112",
+    "area": "Humanas",
+    "topic": "História da Bahia",
+    "fonte": "Autoral",
+    "q": "Ao comparar a Conjuração Baiana de 1798 com a Inconfidência Mineira de 1789, uma diferença frequentemente destacada é:",
+    "o": [
+      "a maior presença de setores populares e de reivindicações de igualdade social na Conjuração Baiana",
+      "a defesa da manutenção do domínio colonial pela Conjuração Baiana",
+      "a ausência de influência iluminista nos dois movimentos",
+      "o caráter exclusivamente religioso da Inconfidência Mineira"
+    ],
+    "a": 0,
+    "e": "A Conjuração Baiana teve participação expressiva de trabalhadores, soldados e artesãos e difundiu reivindicações de igualdade social, além de propostas emancipacionistas. A comparação exige observar composição social e projetos políticos.",
+    "disciplina": "História",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Movimentos emancipacionistas do final do século XVIII foram influenciados pela circulação de ideias iluministas e por revoluções atlânticas, mas apresentaram composições sociais e projetos distintos.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "contextualização histórica e relações de causa e consequência",
+      "comparação de processos e agentes históricos"
+    ],
+    "prioridadeEdital": "alinhada"
+  },
+  {
+    "id": "q113",
+    "area": "Humanas",
+    "topic": "Cartografia e escala",
+    "fonte": "Autoral",
+    "q": "Em um mapa de escala 1:200.000, a distância entre duas localidades é de 3 cm. A distância real em linha reta é:",
+    "o": [
+      "600 m",
+      "2 km",
+      "6 km",
+      "60 km"
+    ],
+    "a": 2,
+    "e": "Na escala 1:200.000, cada 1 cm no mapa representa 200.000 cm no terreno. Para 3 cm: 600.000 cm = 6.000 m = 6 km.",
+    "disciplina": "Geografia",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "A escala cartográfica expressa a relação entre uma medida no mapa e a medida correspondente no espaço real.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "leitura espacial e cartográfica",
+      "relação sociedade-natureza e análise territorial"
+    ],
+    "prioridadeEdital": "alinhada"
+  },
+  {
+    "id": "q114",
+    "area": "Humanas",
+    "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
+    "fonte": "Autoral",
+    "q": "Dois municípios recebem volume de chuva semelhante, mas um registra impactos muito maiores de enchentes. Qual fator ajuda a explicar essa diferença?",
+    "o": [
+      "A vulnerabilidade depende apenas da quantidade de chuva",
+      "A ocupação de áreas de risco, a impermeabilização do solo e a infraestrutura urbana influenciam os impactos",
+      "A vegetação urbana não interfere no escoamento superficial",
+      "A ocorrência de enchentes é independente do planejamento territorial"
+    ],
+    "a": 1,
+    "e": "Desastres resultam da interação entre ameaça e vulnerabilidade. Ocupação de áreas suscetíveis, drenagem insuficiente, impermeabilização e desigualdade socioespacial podem ampliar os danos mesmo quando a chuva é semelhante.",
+    "disciplina": "Atualidades",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Eventos extremos devem ser analisados considerando tanto os processos naturais quanto a forma como a sociedade ocupa e organiza o território.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "análise de problema contemporâneo com contexto socioespacial",
+      "relação entre processos globais e impactos locais"
+    ],
+    "prioridadeEdital": "alinhada"
+  },
+  {
+    "id": "q115",
+    "area": "Humanas",
+    "topic": "Globalização e geopolítica",
+    "fonte": "Autoral",
+    "q": "A dependência de diferentes países em relação a componentes, matérias-primas e rotas de transporte de uma mesma cadeia produtiva demonstra que a globalização:",
+    "o": [
+      "eliminou as desigualdades entre os países",
+      "tornou as economias nacionais completamente autossuficientes",
+      "ampliou a interdependência econômica, mas também pode gerar vulnerabilidades",
+      "acabou com a importância das decisões geopolíticas"
+    ],
+    "a": 2,
+    "e": "As cadeias produtivas conectam territórios e ampliam a interdependência. Ao mesmo tempo, crises logísticas, conflitos e disputas comerciais podem afetar vários países, revelando vulnerabilidades e assimetrias.",
+    "disciplina": "Atualidades",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "A organização econômica mundial envolve fluxos de mercadorias, capitais, informações e tecnologia entre países com diferentes níveis de poder e especialização.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "análise de problema contemporâneo com contexto socioespacial",
+      "relação entre processos globais e impactos locais"
+    ],
+    "prioridadeEdital": "alinhada"
   }
 ]
