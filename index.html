@@ -848,16 +848,19 @@ function prog(){
   Q.forEach(q=>{
     const r=S.d.s[q.id];
     const key=q.area+" · "+q.disciplina;
-    disciplines[key]=disciplines[key]||{area:q.area,discipline:q.disciplina,n:0,c:0,seen:0,total:0};
+    disciplines[key]=disciplines[key]||{area:q.area,discipline:q.disciplina,n:0,c:0,seen:0,total:0,totalMs:0,timeAttempts:0};
     disciplines[key].total++;
     if(r){disciplines[key].n+=r.n;disciplines[key].c+=r.c;disciplines[key].seen++}
+    const timing=S.d.timing&&S.d.timing[q.id];
+    if(timing){disciplines[key].totalMs+=Number(timing.totalMs)||0;disciplines[key].timeAttempts+=Number(timing.attempts)||0}
   });
-  const disciplineRows=Object.entries(disciplines).map(([key,v])=>({key,...v,acc:v.n?v.c/v.n:null}))
+  const disciplineRows=Object.entries(disciplines).map(([key,v])=>({key,...v,acc:v.n?v.c/v.n:null,avgSeconds:v.timeAttempts?v.totalMs/v.timeAttempts/1000:null}))
     .sort((a,b)=>(a.acc==null?-1:a.acc)-(b.acc==null?-1:b.acc));
   const disciplineHtml=`<div class="card"><h3>Diagnóstico por disciplina</h3>
     <p class="m">O percentual considera todas as tentativas registradas. “Sem dados” significa que você ainda não respondeu questões daquela disciplina.</p>
     ${disciplineRows.map(v=>`<div style="padding:9px 0;border-bottom:1px solid var(--bd)">
-      <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} questões vistas</span></div>
+      <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} vistas</span></div>
+      <div class="m">${v.avgSeconds==null?"Tempo médio indisponível":"Tempo médio: "+(v.avgSeconds<60?Math.round(v.avgSeconds)+" s":Math.floor(v.avgSeconds/60)+" min "+Math.round(v.avgSeconds%60)+" s")+" por questão"}</div>
       <div class="bar"><i style="width:${v.acc==null?0:Math.round(v.acc*100)}%"></i></div>
       <button style="margin-top:7px" onclick='go("study");document.querySelector("#area").value=${JSON.stringify(v.area)};document.querySelector("#discipline").value=${JSON.stringify(v.discipline)};fillTopics();updatePoolCount()'>Praticar disciplina</button>
     </div>`).join("")}</div>`;
@@ -873,6 +876,10 @@ function prog(){
   });
   const topicRows=Object.entries(T).map(([key,v])=>({key,...v,acc:v.n?v.c/v.n:0}))
     .sort((a,b)=>a.acc-b.acc||b.n-a.n);
+  const mastered=topicRows.filter(v=>v.n>=5&&v.acc>=0.8);
+  const masteredHtml=mastered.length?`<div class="card"><h3>Assuntos com bom domínio estimado</h3>
+    <p class="m">Critério indicativo: pelo menos 5 tentativas e 80% de acertos. Continue revisando para manter o conhecimento.</p>
+    ${mastered.slice(0,8).map(v=>`<div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--bd)"><b>${esc(v.key)}</b><span class="m">${Math.round(v.acc*100)}% · ${v.n} tentativas</span></div>`).join("")}</div>`:`<div class="card"><h3>Construindo domínio</h3><p class="m">Quando um assunto atingir pelo menos 5 tentativas e 80% de acertos, ele aparecerá aqui como domínio estimado.</p></div>`;
   const weak=topicRows.slice(0,5);
   const weakHtml=weak.length?`<div class="card"><h3>Assuntos que merecem atenção</h3>
     <p class="m">Ordenados pelo menor aproveitamento entre os assuntos praticados. Um número baixo de tentativas é apenas um sinal inicial, não uma conclusão definitiva.</p>
@@ -906,13 +913,18 @@ function prog(){
   const next=topicRows.length
     ?`Priorize <b>${esc(topicRows[0].key)}</b>, que apresenta o menor aproveitamento registrado.`
     :`Faça um primeiro treino para que o sistema comece a identificar seus pontos fortes e os assuntos que precisam de atenção.`;
-  const dias=[...Array(7)].map((_,i)=>{const d=dateOffset(i-6);return[d.slice(5),S.d.log[d]||0]});
-  const mx=Math.max(1,...dias.map(d=>d[1]));
+  const dias=[...Array(30)].map((_,i)=>{const date=dateOffset(i-29);return{date,count:S.d.log[date]||0}});
+  const mx=Math.max(1,...dias.map(d=>d.count));
+  const recentTotal=dias.reduce((sum,d)=>sum+d.count,0);
+  const recentActive=dias.filter(d=>d.count>0).length;
+  const chart=`<div role="img" aria-label="Atividade diária nos últimos 30 dias: ${recentTotal} questões em ${recentActive} dias ativos" style="display:flex;align-items:flex-end;gap:3px;height:100px;margin-top:12px">${dias.map((d,i)=>`<div title="${d.date}: ${d.count} questão(ões)" style="flex:1;min-width:2px;height:${Math.max(3,d.count/mx*72)}px;background:var(--az);opacity:${d.count?1:.22};border-radius:3px 3px 0 0"></div>`).join("")}</div>
+  <div class="row" style="justify-content:space-between"><span class="m">${dias[0].date.slice(5)}</span><span class="m">${dias[14].date.slice(5)}</span><span class="m">Hoje</span></div>`;
   shell(`<h2>Diagnóstico e progresso</h2>
   <div class="grid">
     <div class="card"><div class="n">${attempts}</div><div class="m">tentativas registradas</div></div>
     <div class="card"><div class="n">${accuracy==null?"—":accuracy+"%"}</div><div class="m">aproveitamento geral</div></div>
     <div class="card"><div class="n">${coverage}%</div><div class="m">do banco explorado</div></div>
+    <div class="card"><div class="n">${mastered.length}</div><div class="m">assuntos com domínio estimado</div></div>
   </div>
   <div class="card"><h3>Seu próximo passo</h3><p>${next}</p>
     <p class="m">${untouched} questão(ões) ainda não respondidas · ${due} revisão(ões) vencida(s).</p>
@@ -922,10 +934,9 @@ function prog(){
   ${rows}
   ${disciplineHtml}
   ${weakHtml}
+  ${masteredHtml}
   ${lessonHtml}
-  <div class="card"><b>Atividade nos últimos 7 dias</b>
-  <div class="row" style="align-items:flex-end;height:90px;margin-top:8px">${dias.map(d=>`<div style="flex:1;text-align:center"><div style="background:var(--de);height:${d[1]/mx*60}px;border-radius:4px 4px 0 0"></div><span class="m">${d[0]}</span></div>`).join("")}</div>
-  <p class="m">As barras representam questões registradas por dia.</p></div>
+  <div class="card"><h3>Atividade nos últimos 30 dias</h3><p class="m">${recentTotal} questões respondidas em ${recentActive} dias com atividade. Cada barra representa um dia; passe o cursor sobre ela para consultar a quantidade.</p>${chart}</div>
   <div class="card"><b>Como interpretar este diagnóstico</b><p class="m">As recomendações são regras automáticas baseadas no histórico de acertos, nas questões já vistas e nas aulas concluídas. O sistema ainda não consegue distinguir sozinho falta de conteúdo, dificuldade de interpretação, erro de cálculo ou distração.</p></div>`);
 }
 start();
