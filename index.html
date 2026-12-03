@@ -676,11 +676,11 @@ function noteEditor(key,label){
  return `<section class="card"><h3>Anotação pessoal</h3><label for="note-${safeKey}">${esc(label||"Suas observações")}</label><textarea id="note-${safeKey}" rows="3" maxlength="3000" placeholder="Registre dúvidas, lembretes ou observações...">${esc(value)}</textarea><div class="row"><button type="button" class="p" onclick="saveNote('${safeKey}','note-${safeKey}')">Salvar anotação</button><span id="note-status-${safeKey}" class="m" role="status" aria-live="polite"></span></div></section>`;
 }
 function saveNote(key,fieldId){
- const field=$("#"+fieldId);if(!field)return;
+ const field=document.getElementById(fieldId);if(!field)return;
  const notes=readNotes(),value=field.value.trim();
  if(value)notes[key]=value;else delete notes[key];
- try{localStorage.setItem(notesStorageKey(),JSON.stringify(notes));const status=$("#note-status-"+key);if(status)status.textContent=value?"Anotação salva neste dispositivo.":"Anotação removida."; }
- catch{const status=$("#note-status-"+key);if(status)status.textContent="Não foi possível salvar. Verifique o espaço disponível no navegador."}
+ try{localStorage.setItem(notesStorageKey(),JSON.stringify(notes));const status=document.getElementById("note-status-"+key);if(status)status.textContent=value?"Anotação salva neste dispositivo.":"Anotação removida."; }
+ catch{const status=document.getElementById("note-status-"+key);if(status)status.textContent="Não foi possível salvar. Verifique o espaço disponível no navegador."}
 }
 
 /* ===== GLOSSÁRIO DE CONCEITOS ===== */
