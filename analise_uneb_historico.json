@@ -447,7 +447,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
   },
-  "proximaPrioridadeTecnica": "Comparar os 2º dias de 2024, 2025 e 2026 por disciplina e tema, normalizando questões anuladas e explicitando o tamanho reduzido da amostra; depois iniciar a classificação do 1º dia de 2026.",
+  "proximaPrioridadeTecnica": "Iniciar a classificação questão a questão do 1º dia da UNEB 2026, começando por Língua Portuguesa/Literatura e Inglês, depois Ciências Humanas; manter redação fora do escopo da plataforma.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
@@ -499,5 +499,36 @@
       "Um link para a página oficial não deve ser apresentado como PDF direto.",
       "Não extrair incidência de assuntos sem classificação questão a questão do caderno integral."
     ]
+  },
+  "comparacaoSegundosDias": {
+    "status": "comparação descritiva concluída",
+    "edicoes": [
+      2024,
+      2025,
+      2026
+    ],
+    "distribuicaoPorDisciplina": {
+      "Matemática": [
+        15,
+        15,
+        15
+      ],
+      "Física": [
+        8,
+        8,
+        8
+      ],
+      "Química": [
+        8,
+        8,
+        8
+      ],
+      "Biologia": [
+        9,
+        9,
+        9
+      ]
+    },
+    "ressalva": "UNEB 2024 Q32 e UNEB 2026 Q25 foram reclassificadas após conferência dos índices temáticos."
   }
 }
