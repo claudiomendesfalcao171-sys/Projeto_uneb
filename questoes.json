@@ -26,7 +26,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q1",
@@ -55,7 +57,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q2",
@@ -84,7 +88,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q3",
@@ -113,7 +119,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q4",
@@ -142,7 +150,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q5",
@@ -171,7 +181,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q6",
@@ -200,7 +212,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q7",
@@ -229,7 +243,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q8",
@@ -258,7 +274,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q9",
@@ -287,7 +305,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q10",
@@ -316,7 +336,9 @@
       "contextualização histórico-cultural",
       "relação entre forma, linguagem e contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q11",
@@ -345,7 +367,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q12",
@@ -374,7 +398,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q13",
@@ -403,7 +429,9 @@
       "modelagem de fenômeno e aplicação de princípios",
       "interpretação de grandezas e relações"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q14",
@@ -432,7 +460,9 @@
       "interpretação de fenômeno e aplicação conceitual",
       "relação entre representação e processo químico"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q15",
@@ -461,7 +491,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q16",
@@ -490,7 +522,9 @@
       "modelagem de fenômeno e aplicação de princípios",
       "interpretação de grandezas e relações"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q17",
@@ -519,7 +553,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q18",
@@ -548,7 +584,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q19",
@@ -577,7 +615,9 @@
       "leitura espacial e cartográfica",
       "relação sociedade-natureza e análise territorial"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q20",
@@ -606,7 +646,9 @@
       "análise de fenômeno social e contexto",
       "relação entre conceito e realidade social"
     ],
-    "prioridadeEdital": "complementar"
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   },
   {
     "id": "q21",
@@ -635,7 +677,9 @@
       "interpretação conceitual e argumentativa",
       "relação entre ideia e problema filosófico"
     ],
-    "prioridadeEdital": "complementar"
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   },
   {
     "id": "q22",
@@ -664,7 +708,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q23",
@@ -693,7 +739,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q24",
@@ -722,7 +770,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q25",
@@ -751,7 +801,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q26",
@@ -780,7 +832,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q27",
@@ -809,7 +863,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q28",
@@ -838,7 +894,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q29",
@@ -867,7 +925,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q30",
@@ -896,7 +956,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q31",
@@ -925,7 +987,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q32",
@@ -954,7 +1018,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q33",
@@ -983,7 +1049,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q34",
@@ -1012,7 +1080,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q35",
@@ -1041,7 +1111,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q36",
@@ -1070,7 +1142,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q37",
@@ -1099,7 +1173,9 @@
       "contextualização histórico-cultural",
       "relação entre forma, linguagem e contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q38",
@@ -1128,7 +1204,9 @@
       "contextualização histórico-cultural",
       "relação entre forma, linguagem e contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q39",
@@ -1157,7 +1235,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q40",
@@ -1186,7 +1266,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q41",
@@ -1215,7 +1297,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q42",
@@ -1244,7 +1328,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q43",
@@ -1273,7 +1359,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q44",
@@ -1302,7 +1390,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q45",
@@ -1331,7 +1421,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q46",
@@ -1360,7 +1452,9 @@
       "interpretação de fenômeno e aplicação conceitual",
       "relação entre representação e processo químico"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q47",
@@ -1389,7 +1483,9 @@
       "interpretação de fenômeno e aplicação conceitual",
       "relação entre representação e processo químico"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q48",
@@ -1418,7 +1514,9 @@
       "modelagem de fenômeno e aplicação de princípios",
       "interpretação de grandezas e relações"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q49",
@@ -1447,7 +1545,9 @@
       "modelagem de fenômeno e aplicação de princípios",
       "interpretação de grandezas e relações"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q50",
@@ -1476,7 +1576,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q51",
@@ -1505,7 +1607,9 @@
       "modelagem de fenômeno e aplicação de princípios",
       "interpretação de grandezas e relações"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q52",
@@ -1534,7 +1638,9 @@
       "interpretação de fenômeno e aplicação conceitual",
       "relação entre representação e processo químico"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q53",
@@ -1563,7 +1669,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q54",
@@ -1592,7 +1700,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q55",
@@ -1621,7 +1731,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q56",
@@ -1650,7 +1762,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q57",
@@ -1679,7 +1793,9 @@
       "leitura espacial e cartográfica",
       "relação sociedade-natureza e análise territorial"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q58",
@@ -1708,7 +1824,9 @@
       "leitura espacial e cartográfica",
       "relação sociedade-natureza e análise territorial"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q59",
@@ -1737,7 +1855,9 @@
       "análise de fenômeno social e contexto",
       "relação entre conceito e realidade social"
     ],
-    "prioridadeEdital": "complementar"
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   },
   {
     "id": "q60",
@@ -1766,7 +1886,9 @@
       "interpretação conceitual e argumentativa",
       "relação entre ideia e problema filosófico"
     ],
-    "prioridadeEdital": "complementar"
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   },
   {
     "id": "q61",
@@ -1795,7 +1917,9 @@
       "leitura espacial e cartográfica",
       "relação sociedade-natureza e análise territorial"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q62",
@@ -1824,7 +1948,9 @@
       "interpretação conceitual e argumentativa",
       "relação entre ideia e problema filosófico"
     ],
-    "prioridadeEdital": "complementar"
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -1853,7 +1979,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -1882,7 +2010,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -1911,7 +2041,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -1940,7 +2072,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -1969,7 +2103,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -1998,7 +2134,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -2027,7 +2165,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -2056,7 +2196,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -2085,7 +2227,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Matemática",
@@ -2114,7 +2258,9 @@
       "modelagem e resolução de problema",
       "leitura de dados e representação matemática"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2143,7 +2289,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2172,7 +2320,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2201,7 +2351,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2230,7 +2382,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2259,7 +2413,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2288,7 +2444,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2317,7 +2475,9 @@
       "interpretação e inferência textual",
       "efeitos de sentido e relações linguísticas"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2346,7 +2506,9 @@
       "contextualização histórico-cultural",
       "relação entre forma, linguagem e contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2375,7 +2537,9 @@
       "contextualização histórico-cultural",
       "relação entre forma, linguagem e contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Linguagens",
@@ -2404,7 +2568,9 @@
       "contextualização histórico-cultural",
       "relação entre forma, linguagem e contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2433,7 +2599,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2462,7 +2630,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2491,7 +2661,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2520,7 +2692,9 @@
       "aplicação de conceito a fenômeno biológico",
       "interpretação de relações e processos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2549,7 +2723,9 @@
       "modelagem de fenômeno e aplicação de princípios",
       "interpretação de grandezas e relações"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2578,7 +2754,9 @@
       "modelagem de fenômeno e aplicação de princípios",
       "interpretação de grandezas e relações"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2607,7 +2785,9 @@
       "modelagem de fenômeno e aplicação de princípios",
       "interpretação de grandezas e relações"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2636,7 +2816,9 @@
       "interpretação de fenômeno e aplicação conceitual",
       "relação entre representação e processo químico"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2665,7 +2847,9 @@
       "interpretação de fenômeno e aplicação conceitual",
       "relação entre representação e processo químico"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Natureza",
@@ -2694,7 +2878,9 @@
       "interpretação de fenômeno e aplicação conceitual",
       "relação entre representação e processo químico"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Humanas",
@@ -2723,7 +2909,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Humanas",
@@ -2752,7 +2940,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Humanas",
@@ -2781,7 +2971,9 @@
       "leitura espacial e cartográfica",
       "relação sociedade-natureza e análise territorial"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Humanas",
@@ -2810,7 +3002,9 @@
       "leitura espacial e cartográfica",
       "relação sociedade-natureza e análise territorial"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "area": "Humanas",
@@ -2839,7 +3033,9 @@
       "análise de fenômeno social e contexto",
       "relação entre conceito e realidade social"
     ],
-    "prioridadeEdital": "complementar"
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   },
   {
     "area": "Humanas",
@@ -2868,7 +3064,9 @@
       "análise de fenômeno social e contexto",
       "relação entre conceito e realidade social"
     ],
-    "prioridadeEdital": "complementar"
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   },
   {
     "area": "Humanas",
@@ -2897,7 +3095,9 @@
       "interpretação conceitual e argumentativa",
       "relação entre ideia e problema filosófico"
     ],
-    "prioridadeEdital": "complementar"
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   },
   {
     "id": "q101",
@@ -2921,7 +3121,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q102",
@@ -2945,7 +3147,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q103",
@@ -2969,7 +3173,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q104",
@@ -2993,7 +3199,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q105",
@@ -3017,7 +3225,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q106",
@@ -3041,7 +3251,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q107",
@@ -3065,7 +3277,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q108",
@@ -3089,7 +3303,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q109",
@@ -3113,7 +3329,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q110",
@@ -3137,7 +3355,9 @@
       "compreensão global e localização de informação",
       "inferência lexical e coesão em contexto"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q111",
@@ -3166,7 +3386,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q112",
@@ -3195,7 +3417,9 @@
       "contextualização histórica e relações de causa e consequência",
       "comparação de processos e agentes históricos"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q113",
@@ -3224,7 +3448,9 @@
       "leitura espacial e cartográfica",
       "relação sociedade-natureza e análise territorial"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q114",
@@ -3253,7 +3479,9 @@
       "análise de problema contemporâneo com contexto socioespacial",
       "relação entre processos globais e impactos locais"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q115",
@@ -3282,7 +3510,9 @@
       "análise de problema contemporâneo com contexto socioespacial",
       "relação entre processos globais e impactos locais"
     ],
-    "prioridadeEdital": "alinhada"
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q116",
@@ -3314,7 +3544,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q117",
@@ -3346,7 +3578,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q118",
@@ -3378,7 +3612,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q119",
@@ -3410,7 +3646,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q120",
@@ -3442,7 +3680,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q121",
@@ -3474,7 +3714,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q122",
@@ -3506,7 +3748,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q123",
@@ -3538,7 +3782,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q124",
@@ -3570,7 +3816,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q125",
@@ -3602,7 +3850,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q126",
@@ -3634,7 +3884,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q127",
@@ -3666,7 +3918,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q128",
@@ -3698,7 +3952,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q129",
@@ -3730,7 +3986,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q130",
@@ -3762,7 +4020,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral e contextualizada; treina função quadrática e interpretação do vértice, não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral e contextualizada; treina função quadrática e interpretação do vértice, não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q131",
@@ -3794,7 +4054,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q132",
@@ -3826,7 +4088,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q133",
@@ -3858,7 +4122,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q134",
@@ -3890,7 +4156,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q135",
@@ -3922,7 +4190,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q136",
@@ -3954,7 +4224,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q137",
@@ -3986,7 +4258,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q138",
@@ -4018,7 +4292,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q139",
@@ -4051,7 +4327,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
-    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q140",
@@ -4084,7 +4362,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
-    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q141",
@@ -4116,7 +4396,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
-    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q142",
@@ -4148,7 +4430,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
-    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q143",
@@ -4181,7 +4465,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
-    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q144",
@@ -4214,7 +4500,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
-    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q145",
@@ -4247,7 +4535,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
-    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
   },
   {
     "id": "q146",
@@ -4280,6 +4570,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
-    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial.",
+    "prioridadeTreino": "complementar",
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
   }
 ]
