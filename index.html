@@ -326,7 +326,7 @@ function toggleFocus(){
   }
 }
 function shell(inner){
-  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
+  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["glossary","Glossário"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
   applyUiPrefs();
   $("#app").innerHTML=`<nav aria-label="Navegação principal">${tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>
   <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
@@ -664,6 +664,51 @@ function renderPlanner(){
   shell('<div class="card"><h2>Planejamento de estudos</h2><p>Organize sua semana com metas realistas, aulas, prática de questões e revisões pendentes. O plano é uma sugestão editável: você pode marcar tarefas concluídas e reorganizar sua disponibilidade.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutos</option>').join("")+'</select><button class="p" onclick="generatePlanner()">Gerar / atualizar minha semana</button></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta semanal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutos previstos</p><p class="m">Semana iniciada em '+esc(plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. As tarefas e a configuração ficam salvas neste navegador e separadas por conta.</p><p class="m">A conclusão de uma tarefa do calendário não substitui o registro de respostas ou a marcação de uma aula como concluída. Abra a atividade e registre seu estudo normalmente.</p></div>');
 }
 
+/* ===== GLOSSÁRIO DE CONCEITOS ===== */
+const GLOSSARY=[
+{id:"g-funcao",area:"Matemática",term:"Função",definition:"Relação que associa cada elemento de um conjunto de partida a exatamente um elemento de um conjunto de chegada.",example:"Em f(x)=2x+1, cada valor de x determina um único resultado."},
+{id:"g-razao",area:"Matemática",term:"Razão",definition:"Comparação entre duas grandezas por meio de uma divisão, respeitando as unidades envolvidas.",example:"Se há 2 meninas para 3 meninos, a razão entre as quantidades é 2/3."},
+{id:"g-proporcao",area:"Matemática",term:"Proporção",definition:"Igualdade entre duas razões. Em a/b=c/d, com denominadores não nulos, vale a·d=b·c.",example:"2/3 = 4/6 é uma proporção."},
+{id:"g-probabilidade",area:"Matemática",term:"Probabilidade",definition:"Medida da chance de um evento ocorrer. Em um espaço equiprovável, divide-se o número de casos favoráveis pelo total de casos possíveis.",example:"Em um dado honesto, a chance de obter número par é 3/6 = 1/2."},
+{id:"g-mediana",area:"Matemática",term:"Mediana",definition:"Valor central de uma lista de dados organizada em ordem. Com quantidade par de dados, é a média dos dois valores centrais.",example:"Em 2, 4, 7, 9, a mediana é (4+7)/2 = 5,5."},
+{id:"g-funcao-afim",area:"Matemática",term:"Função afim",definition:"Função escrita como f(x)=ax+b. Seu gráfico é uma reta; a indica a inclinação e b o ponto em que cruza o eixo y.",example:"f(x)=3x+2 é crescente porque a=3 é positivo."},
+{id:"g-inercia",area:"Física",term:"Inércia",definition:"Tendência de um corpo de manter seu estado de repouso ou de movimento retilíneo uniforme quando a força resultante é nula.",example:"Ao frear um ônibus, os passageiros tendem a continuar em movimento."},
+{id:"g-forca-resultante",area:"Física",term:"Força resultante",definition:"Soma vetorial de todas as forças que atuam sobre um corpo. É ela que determina sua aceleração pela segunda lei de Newton.",example:"Duas forças opostas de 10 N e 4 N produzem resultante de 6 N no sentido da maior."},
+{id:"g-energia",area:"Física",term:"Energia",definition:"Grandeza associada à capacidade de produzir transformações. Pode aparecer em formas como cinética, potencial, térmica e elétrica.",example:"Uma bola em movimento possui energia cinética."},
+{id:"g-potencia",area:"Física",term:"Potência",definition:"Taxa de transferência ou transformação de energia por unidade de tempo.",example:"Dois aparelhos realizam a mesma transferência de energia; o que faz isso em menos tempo tem maior potência média."},
+{id:"g-corrente",area:"Física",term:"Corrente elétrica",definition:"Movimento ordenado de cargas elétricas. Sua intensidade corresponde à quantidade de carga que atravessa uma seção por unidade de tempo.",example:"A unidade de corrente elétrica no SI é o ampère (A)."},
+{id:"g-resistencia",area:"Física",term:"Resistência elétrica",definition:"Grandeza que mede a oposição oferecida por um componente à passagem da corrente elétrica.",example:"No modelo ôhmico, mantendo a tensão, aumentar a resistência reduz a corrente."},
+{id:"g-atomo",area:"Química",term:"Átomo",definition:"Unidade básica de um elemento químico, formada por núcleo (prótons e nêutrons) e eletrosfera (elétrons).",example:"Um átomo neutro possui o mesmo número de prótons e elétrons."},
+{id:"g-isotopos",area:"Química",term:"Isótopos",definition:"Átomos do mesmo elemento químico, com igual número de prótons e diferentes números de nêutrons.",example:"Carbono-12 e carbono-14 são isótopos do carbono."},
+{id:"g-mol",area:"Química",term:"Mol",definition:"Unidade de quantidade de matéria. Um mol contém exatamente 6,02214076 × 10²³ entidades elementares.",example:"Um mol de moléculas de água contém esse número de moléculas de H₂O."},
+{id:"g-ph",area:"Química",term:"pH",definition:"Escala relacionada à atividade dos íons hidrogênio em solução aquosa. Em aproximações escolares, pH = −log[H⁺].",example:"Em condições usuais, pH menor que 7 indica solução ácida; maior que 7, básica."},
+{id:"g-ligacao",area:"Química",term:"Ligação covalente",definition:"Ligação química em que átomos compartilham pares de elétrons.",example:"Na molécula de água, o oxigênio compartilha elétrons com dois átomos de hidrogênio."},
+{id:"g-fotossintese",area:"Biologia",term:"Fotossíntese",definition:"Processo pelo qual organismos como plantas, algas e algumas bactérias convertem energia luminosa em energia química, formando matéria orgânica.",example:"Nas plantas, a fotossíntese utiliza água e dióxido de carbono e libera oxigênio."},
+{id:"g-respiracao",area:"Biologia",term:"Respiração celular",definition:"Conjunto de processos metabólicos pelos quais a célula obtém energia utilizável a partir de moléculas orgânicas.",example:"Na respiração aeróbia, a glicose é degradada com participação do oxigênio."},
+{id:"g-ecossistema",area:"Biologia",term:"Ecossistema",definition:"Conjunto formado pelos seres vivos de uma área, pelos fatores não vivos e pelas interações entre eles.",example:"Uma lagoa inclui organismos, água, luz, temperatura e suas relações."},
+{id:"g-selecao",area:"Biologia",term:"Seleção natural",definition:"Processo evolutivo em que características hereditárias que favorecem sobrevivência ou reprodução tendem a tornar-se mais frequentes ao longo das gerações.",example:"Em certo ambiente, indivíduos mais bem adaptados podem deixar mais descendentes."},
+{id:"g-tese",area:"Linguagens",term:"Tese",definition:"Ponto de vista central que um autor procura defender em um texto argumentativo.",example:"Em um texto sobre mobilidade urbana, a tese pode defender a ampliação do transporte público."},
+{id:"g-coesao",area:"Linguagens",term:"Coesão textual",definition:"Articulação entre palavras, frases e partes do texto por mecanismos como pronomes, conectivos e retomadas.",example:"O pronome 'isso' pode retomar uma ideia apresentada na frase anterior."},
+{id:"g-intertextualidade",area:"Linguagens",term:"Intertextualidade",definition:"Relação de diálogo entre textos, que pode ocorrer por citação, alusão, paródia ou outras formas.",example:"Uma charge que recria uma cena conhecida estabelece diálogo com a obra original."},
+{id:"g-denotacao",area:"Linguagens",term:"Denotação e conotação",definition:"Denotação é o sentido mais literal de uma expressão; conotação é o sentido figurado ou associado ao contexto.",example:"'Coração' pode indicar o órgão (denotação) ou sentimentos (conotação)."},
+{id:"g-republica",area:"Humanas",term:"República",definition:"Forma de governo em que a chefia do Estado não é hereditária e, em geral, ocorre por mandato e regras institucionais.",example:"A proclamação da República no Brasil ocorreu em 1889."},
+{id:"g-urbanizacao",area:"Humanas",term:"Urbanização",definition:"Processo de crescimento da população urbana em relação à população total, acompanhado de expansão e transformação das cidades.",example:"A migração campo-cidade pode contribuir para a urbanização."},
+{id:"g-globalizacao",area:"Humanas",term:"Globalização",definition:"Intensificação das conexões econômicas, culturais, políticas e tecnológicas entre diferentes regiões do mundo.",example:"Cadeias produtivas podem envolver matérias-primas, fábricas e consumidores de vários países."},
+{id:"g-cidadania",area:"Humanas",term:"Cidadania",definition:"Condição de participação na vida coletiva, envolvendo direitos, deveres e possibilidades de atuação política e social.",example:"Participar de decisões públicas e ter acesso a direitos são dimensões da cidadania."}
+];
+let glossaryArea="Todas",glossarySearch="";
+function renderGlossaryResults(){
+ const term=glossarySearch.trim().toLocaleLowerCase("pt-BR");
+ const list=GLOSSARY.filter(g=>(glossaryArea==="Todas"||g.area===glossaryArea)&&(!term||[g.term,g.area,g.definition,g.example].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
+ const target=$("#glossary-results");if(!target)return;
+ target.innerHTML=list.length?list.map(g=>`<article class="card"><p class="m">${esc(g.area)}</p><h3>${esc(g.term)}</h3><p>${esc(g.definition)}</p><p class="m"><b>Exemplo:</b> ${esc(g.example)}</p></article>`).join(""):'<div class="card" role="status">Nenhum conceito encontrado. Tente outra palavra ou área.</div>';
+ const count=$("#glossary-count");if(count)count.textContent=list.length+" conceito(s) encontrado(s)";
+}
+function renderGlossary(){
+ shell(`<section class="card"><h2>Glossário</h2><p>Consulte definições curtas de conceitos importantes, acompanhadas de exemplos para ajudar na compreensão e na revisão.</p><label for="glossary-area">Área do conhecimento</label><select id="glossary-area" onchange="glossaryArea=this.value;renderGlossaryResults()"><option>Todas</option><option>Matemática</option><option>Física</option><option>Química</option><option>Biologia</option><option>Linguagens</option><option>Humanas</option></select><label for="glossary-search">Pesquisar conceito</label><input id="glossary-search" type="search" placeholder="Ex.: seleção natural, tese, inércia" oninput="glossarySearch=this.value;renderGlossaryResults()"><p id="glossary-count" class="m" aria-live="polite"></p></section><div id="glossary-results"></div>`);
+ $("#glossary-area").value=glossaryArea;$("#glossary-search").value=glossarySearch;renderGlossaryResults();
+}
+
 /* ===== CADERNO DE FÓRMULAS ===== */
 const FORMULAS=[
 {id:"m-porcentagem",area:"Matemática",title:"Porcentagem",formula:"p% = p/100",use:"Transformar uma porcentagem em fração ou número decimal.",example:"15% = 15/100 = 0,15."},
@@ -719,6 +764,7 @@ function go(v){
   if(v==="plan")renderPlanner();
   if(v==="learn")renderLearn();
   if(v==="formulas")renderFormulas();
+  if(v==="glossary")renderGlossary();
   if(v==="flash")renderFlashcards(); 
   if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
     <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
