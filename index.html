@@ -317,10 +317,10 @@ function writeFlashData(data){
   catch{return false}
 }
 function clozeConcept(text){
-  const marks=[",",";",":","."].map(mark=>({mark,index:text.indexOf(mark)})).filter(x=>x.index>3&&x.index<=55).sort((a,b)=>a.index-b.index);
+  const marks=[",",";",":"].map(mark=>({mark,index:text.indexOf(mark)})).filter(x=>x.index>3&&x.index<=55).sort((a,b)=>a.index-b.index);
   if(marks.length){
     const cut=marks[0].index;
-    return text.slice(0,cut).trim()+" _____ "+text.slice(cut+1).trim();
+    return "_____ "+text.slice(cut).trim();
   }
   const words=text.trim().split(/\s+/),count=Math.min(2,Math.max(1,words.length-1));
   return "_____ "+words.slice(count).join(" ");
