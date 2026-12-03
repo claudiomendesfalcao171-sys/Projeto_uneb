@@ -29,7 +29,7 @@ function makeFlashcardHarness(initial = {}) {
   };
   runInNewContext(
     script.slice(start, end) +
-    "\nglobalThis.__flash={readFlashData,writeFlashData,flashDue,gradeFlashcard,flashcardLibrary};",
+    "\nglobalThis.__flash={readFlashData,writeFlashData,flashDue,gradeFlashcard,flashcardLibrary,setSession(value){FC=value}};",
     context
   );
   return { context, storage, flash: context.__flash };
@@ -38,7 +38,7 @@ function makeFlashcardHarness(initial = {}) {
 test("avaliação 'again' agenda revisão curta e registra lapso", () => {
   const { context, flash, storage } = makeFlashcardHarness();
   const before = Date.now();
-  context.FC = { flipped: true, session: { cards: [{ id: "custom:card-1" }], index: 0, reviewed: 0 } };
+  flash.setSession({ flipped: true, session: { cards: [{ id: "custom:card-1" }], index: 0, reviewed: 0 } });
   flash.gradeFlashcard("again");
   const data = flash.readFlashData();
   const progress = data.progress["custom:card-1"];
