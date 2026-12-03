@@ -472,9 +472,11 @@
         },
         "cadernos": {
           "dia1": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "dia2": "https://vestibular2025.uneb.br/?p=149"
+          "dia2": "https://vestibular2025.uneb.br/?p=149",
+          "dia1Tipo": "pdf-direto",
+          "dia2Tipo": "pagina-oficial"
         },
-        "confianca": "publicação oficial dos espelhos e rotas individuais de gabarito confirmadas; link direto do PDF do 2º dia ainda não confirmado"
+        "confianca": "publicação oficial dos espelhos e rotas individuais de gabarito confirmadas; o 1º dia possui PDF direto e o 2º dia permanece como página oficial, sem URL direta confirmada"
       },
       {
         "ano": 2026,
@@ -494,7 +496,8 @@
       "Os gabaritos são individualizados por candidato e podem exigir login no portal oficial.",
       "O caderno de Inglês é a variante de língua estrangeira selecionada para este projeto; não incluir espanhol ou francês no fluxo do usuário.",
       "Um link para a página oficial não deve ser apresentado como PDF direto.",
-      "Não extrair incidência de assuntos sem classificação questão a questão do caderno integral."
+      "Não extrair incidência de assuntos sem classificação questão a questão do caderno integral.",
+      "Na edição 2025, o link do 2º dia abre a página oficial de publicação dos espelhos, não um PDF direto; a interface identifica essa diferença para evitar confusão."
     ]
   }
 }
