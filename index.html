@@ -439,11 +439,28 @@ function flashStorageKey(){return "rota-uneb-flashcards-v1:"+encodeURIComponent(
 function readFlashData(){
   try{
     const raw=JSON.parse(localStorage.getItem(flashStorageKey())||"{}");
-    return {
-      version:1,
-      customCards:Array.isArray(raw.customCards)?raw.customCards.filter(c=>c&&typeof c.id==="string"&&/^custom:[a-zA-Z0-9-]{1,80}$/.test(c.id)&&typeof c.front==="string"&&typeof c.back==="string").slice(0,500):[],
-      progress:raw.progress&&typeof raw.progress==="object"&&!Array.isArray(raw.progress)?raw.progress:{}
-    };
+    const customCards=Array.isArray(raw.customCards)?raw.customCards.filter(c=>
+      c&&typeof c.id==="string"&&/^custom:[a-zA-Z0-9-]{1,80}$/.test(c.id)&&
+      typeof c.topic==="string"&&c.topic.length<=80&&
+      AREAS.concat("Geral").includes(c.area)&&
+      typeof c.front==="string"&&c.front.length>0&&c.front.length<=500&&
+      typeof c.back==="string"&&c.back.length>0&&c.back.length<=1500
+    ).slice(0,500):[];
+    const progress={};
+    if(raw.progress&&typeof raw.progress==="object"&&!Array.isArray(raw.progress)){
+      Object.entries(raw.progress).slice(0,5000).forEach(([id,p])=>{
+        if(typeof id!=="string"||id.length>180||!p||typeof p!=="object"||Array.isArray(p))return;
+        const reps=Number.isInteger(p.reps)&&p.reps>=0&&p.reps<=100000?p.reps:0;
+        const interval=Number.isFinite(p.interval)&&p.interval>=0&&p.interval<=36500?p.interval:0;
+        const ease=Number.isFinite(p.ease)?Math.min(3,Math.max(1.3,p.ease)):2.3;
+        const lapses=Number.isInteger(p.lapses)&&p.lapses>=0&&p.lapses<=100000?p.lapses:0;
+        const due=Number.isFinite(p.due)&&p.due>=0?p.due:0;
+        const last=Number.isFinite(p.last)&&p.last>=0?p.last:0;
+        const lastGrade=["again","hard","good","easy"].includes(p.lastGrade)?p.lastGrade:null;
+        progress[id]={reps,interval,ease,lapses,due,last,lastGrade};
+      });
+    }
+    return {version:1,customCards,progress};
   }catch{return {version:1,customCards:[],progress:{}}}
 }
 function writeFlashData(data){
