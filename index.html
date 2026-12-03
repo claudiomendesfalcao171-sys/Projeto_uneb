@@ -841,42 +841,92 @@ function prog(){
   const coverage=Math.round(answered.length/Math.max(1,Q.length)*100);
   const rows=AREAS.map(a=>{
     const x=areaAcc(a),tot=Q.filter(q=>q.area===a),vis=tot.filter(q=>S.d.s[q.id]).length;
-    return `<div class="card"><div class="row" style="justify-content:space-between"><b>${a}</b><span class="m">${x==null?"sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`;
+    return `<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(a)}</b><span class="m">${x==null?"sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} questões vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`;
   }).join("");
-  const dias=[...Array(7)].map((_,i)=>{const d=dateOffset(i-6);return[d.slice(5),S.d.log[d]||0]});
-  const mx=Math.max(1,...dias.map(d=>d[1]));
+
+  const disciplines={};
+  Q.forEach(q=>{
+    const r=S.d.s[q.id];
+    const key=q.area+" · "+q.disciplina;
+    disciplines[key]=disciplines[key]||{area:q.area,discipline:q.disciplina,n:0,c:0,seen:0,total:0};
+    disciplines[key].total++;
+    if(r){disciplines[key].n+=r.n;disciplines[key].c+=r.c;disciplines[key].seen++}
+  });
+  const disciplineRows=Object.entries(disciplines).map(([key,v])=>({key,...v,acc:v.n?v.c/v.n:null}))
+    .sort((a,b)=>(a.acc==null?-1:a.acc)-(b.acc==null?-1:b.acc));
+  const disciplineHtml=`<div class="card"><h3>Diagnóstico por disciplina</h3>
+    <p class="m">O percentual considera todas as tentativas registradas. “Sem dados” significa que você ainda não respondeu questões daquela disciplina.</p>
+    ${disciplineRows.map(v=>`<div style="padding:9px 0;border-bottom:1px solid var(--bd)">
+      <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} questões vistas</span></div>
+      <div class="bar"><i style="width:${v.acc==null?0:Math.round(v.acc*100)}%"></i></div>
+      <button style="margin-top:7px" onclick='go("study");document.querySelector("#area").value=${JSON.stringify(v.area)};document.querySelector("#discipline").value=${JSON.stringify(v.discipline)};fillTopics();updatePoolCount()'>Praticar disciplina</button>
+    </div>`).join("")}</div>`;
+
   const T={};
   Q.forEach(q=>{
     const r=S.d.s[q.id];
     if(r){
       const k=q.area+" · "+q.topic;
-      T[k]=T[k]||{c:0,n:0,area:q.area,topic:q.topic,questions:0};
-      T[k].c+=r.c;T[k].n+=r.n;T[k].questions++;
+      T[k]=T[k]||{c:0,n:0,area:q.area,topic:q.topic};
+      T[k].c+=r.c;T[k].n+=r.n;
     }
   });
-  const topicRows=Object.entries(T).map(([k,v])=>({key:k,...v,acc:v.n?v.c/v.n:0}))
-    .sort((a,b)=>a.acc-b.acc||a.n-b.n);
+  const topicRows=Object.entries(T).map(([key,v])=>({key,...v,acc:v.n?v.c/v.n:0}))
+    .sort((a,b)=>a.acc-b.acc||b.n-a.n);
   const weak=topicRows.slice(0,5);
   const weakHtml=weak.length?`<div class="card"><h3>Assuntos que merecem atenção</h3>
-    <p class="m">Ordenados pelo menor aproveitamento entre os assuntos que você já praticou.</p>
+    <p class="m">Ordenados pelo menor aproveitamento entre os assuntos praticados. Um número baixo de tentativas é apenas um sinal inicial, não uma conclusão definitiva.</p>
     ${weak.map(v=>`<div style="padding:9px 0;border-bottom:1px solid var(--bd)">
       <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${Math.round(v.acc*100)}% · ${v.n} tentativa(s)</span></div>
       <div class="bar"><i style="width:${Math.round(v.acc*100)}%"></i></div>
       <button style="margin-top:7px" onclick='startTopicQuiz(${JSON.stringify(v.area)},${JSON.stringify(v.topic)})'>Treinar este assunto</button>
     </div>`).join("")}</div>`:`<div class="card"><h3>Seu diagnóstico está começando</h3><p>Responda algumas questões para identificar quais assuntos precisam de reforço.</p><button class="p" onclick="go('study')">Escolher questões</button></div>`;
+
+  const lessonSuggestions=L.map(l=>{
+    const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic);
+    const seen=related.filter(q=>S.d.s[q.id]);
+    const n=seen.reduce((sum,q)=>sum+S.d.s[q.id].n,0);
+    const c=seen.reduce((sum,q)=>sum+S.d.s[q.id].c,0);
+    const acc=n?c/n:null;
+    return {lesson:l,related:related.length,seen:seen.length,n,acc,completed:isLessonCompleted(l.id)};
+  }).filter(x=>!x.completed)
+    .sort((a,b)=>{
+      const av=a.acc==null?-1:a.acc,bv=b.acc==null?-1:b.acc;
+      return av-bv||a.seen-b.seen;
+    }).slice(0,4);
+  const lessonHtml=lessonSuggestions.length?`<div class="card"><h3>Aulas recomendadas</h3>
+    <p class="m">Sugestões baseadas nos assuntos com baixo aproveitamento ou ainda sem tentativas. Concluir uma aula remove-a desta lista.</p>
+    ${lessonSuggestions.map(x=>`<div style="padding:10px 0;border-bottom:1px solid var(--bd)">
+      <b>${esc(x.lesson.title)}</b><div class="m">${esc(x.lesson.area)} · ${esc(x.lesson.disciplina)} · ${x.acc==null?"Ainda sem tentativas":Math.round(x.acc*100)+"% de acertos"} · ${x.related} questão(ões) relacionadas</div>
+      <button class="p" style="margin-top:7px" onclick='openLesson(${JSON.stringify(x.lesson.id)})'>Estudar esta aula</button>
+    </div>`).join("")}</div>`:`<div class="card"><h3>Biblioteca concluída</h3><p>Você marcou todas as aulas disponíveis como concluídas. Continue praticando e revisando os assuntos.</p><button onclick="go('learn')">Rever biblioteca</button></div>`;
+
   const untouched=Q.length-answered.length;
-  const next=topicRows.length?`Continue pelo assunto <b>${esc(topicRows[0].key)}</b>, que está com o menor aproveitamento registrado.`:"Faça um primeiro treino para gerar seu diagnóstico.";
-  shell(`<h2>Seu progresso</h2>
+  const due=dueList().length;
+  const next=topicRows.length
+    ?`Priorize <b>${esc(topicRows[0].key)}</b>, que apresenta o menor aproveitamento registrado.`
+    :`Faça um primeiro treino para que o sistema comece a identificar seus pontos fortes e os assuntos que precisam de atenção.`;
+  const dias=[...Array(7)].map((_,i)=>{const d=dateOffset(i-6);return[d.slice(5),S.d.log[d]||0]});
+  const mx=Math.max(1,...dias.map(d=>d[1]));
+  shell(`<h2>Diagnóstico e progresso</h2>
   <div class="grid">
     <div class="card"><div class="n">${attempts}</div><div class="m">tentativas registradas</div></div>
     <div class="card"><div class="n">${accuracy==null?"—":accuracy+"%"}</div><div class="m">aproveitamento geral</div></div>
-    <div class="card"><div class="n">${coverage}%</div><div class="m">banco explorado</div></div>
+    <div class="card"><div class="n">${coverage}%</div><div class="m">do banco explorado</div></div>
   </div>
-  <div class="card"><h3>Próximo passo recomendado</h3><p>${next}</p><p class="m">${untouched} questão(ões) ainda não respondidas.</p><button class="p" onclick="startQuiz('adapt')">Começar treino inteligente</button></div>
-  ${rows}${weakHtml}
-  <div class="card"><b>Últimos 7 dias</b>
+  <div class="card"><h3>Seu próximo passo</h3><p>${next}</p>
+    <p class="m">${untouched} questão(ões) ainda não respondidas · ${due} revisão(ões) vencida(s).</p>
+    <div class="row"><button class="p" onclick="startQuiz('adapt')">Treino inteligente</button><button onclick="go('review')">Abrir revisões</button></div>
+  </div>
+  <div class="card"><h3>Desempenho por área</h3><p class="m">Compare seu aproveitamento e a quantidade de questões que já explorou em cada área.</p></div>
+  ${rows}
+  ${disciplineHtml}
+  ${weakHtml}
+  ${lessonHtml}
+  <div class="card"><b>Atividade nos últimos 7 dias</b>
   <div class="row" style="align-items:flex-end;height:90px;margin-top:8px">${dias.map(d=>`<div style="flex:1;text-align:center"><div style="background:var(--de);height:${d[1]/mx*60}px;border-radius:4px 4px 0 0"></div><span class="m">${d[0]}</span></div>`).join("")}</div>
-  <p class="m">As barras representam questões registradas por dia.</p></div>`);
+  <p class="m">As barras representam questões registradas por dia.</p></div>
+  <div class="card"><b>Como interpretar este diagnóstico</b><p class="m">As recomendações são regras automáticas baseadas no histórico de acertos, nas questões já vistas e nas aulas concluídas. O sistema ainda não consegue distinguir sozinho falta de conteúdo, dificuldade de interpretação, erro de cálculo ou distração.</p></div>`);
 }
 start();
 </script>
