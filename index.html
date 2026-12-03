@@ -40,7 +40,25 @@ input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-rad
 /* ===== BANCO DE QUESTÕES (Parte 1: amostra autoral; Parte 3 importa provas oficiais) ===== */
 const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
 let Q=[];
-async function loadQ(){if(Q.length)return true;try{const r=await fetch("/questoes.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data)||!data.length)throw new Error();const ids=new Set();for(const q of data){if(!q||typeof q.id!=="string"||ids.has(q.id)||!Array.isArray(q.o)||q.o.length<2||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||typeof q.q!=="string"||typeof q.e!=="string")throw new Error();ids.add(q.id)}Q=data;return true}catch{$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar um banco de questões válido. Recarregue a página ou contate o administrador.</div>';return false}}
+async function loadQ(){if(Q.length)return true;try{
+  const r=await fetch("/questoes.json",{cache:"no-store"});
+  if(!r.ok)throw new Error();
+  const data=await r.json();
+  if(!Array.isArray(data)||!data.length)throw new Error();
+  const ids=new Set();
+  for(const q of data){
+    if(!q||typeof q.id!=="string"||ids.has(q.id)||typeof q.area!=="string"||typeof q.disciplina!=="string"||typeof q.topic!=="string"||!["Fácil","Intermediária","Difícil"].includes(q.dificuldade)||typeof q.fonte!=="string"||typeof q.q!=="string"||!Array.isArray(q.o)||q.o.length!==4||q.o.some(o=>typeof o!=="string")||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||typeof q.e!=="string")throw new Error();
+    if(q.apoio!=null&&typeof q.apoio!=="string")throw new Error();
+    if(q.imagemUrl!=null&&typeof q.imagemUrl!=="string")throw new Error();
+    if(q.imagemAlt!=null&&typeof q.imagemAlt!=="string")throw new Error();
+    if(q.ano!=null&&!Number.isInteger(q.ano))throw new Error();
+    if(q.instituicao!=null&&typeof q.instituicao!=="string")throw new Error();
+    if(q.referencia!=null&&typeof q.referencia!=="string")throw new Error();
+    if(q.imagemUrl&&!/^https:\/\//i.test(q.imagemUrl))throw new Error();
+    ids.add(q.id);
+  }
+  Q=data;return true;
+}catch{$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar um banco de questões válido. Recarregue a página ou contate o administrador.</div>';return false}}
 
 /* ===== ARMAZENAMENTO E FILA OFFLINE (Parte 2) ===== */
 // A função API é declarada após as rotinas da fila local.
@@ -259,6 +277,8 @@ function renderQ(){
   const q=z.items[z.i];
   z.qStart=Date.now();
   shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${esc(q.area)} · ${esc(q.topic)}${q.fonte?" · "+esc(q.fonte):""}</div>
+  ${q.apoio?'<div class="card" style="background:var(--bg)"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':""}
+  ${q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"><figcaption class="m">'+esc(q.imagemAlt||"Imagem de apoio")+'</figcaption></figure>':""}
   <h3>${esc(q.q)}</h3><div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCD"[k]}) ${esc(o)}</button>`).join("")}</div>
   <div id="fb"></div></div>`);
 }
