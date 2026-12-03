@@ -10,9 +10,9 @@
       "sourceType": "caderno oficial pós-recursos",
       "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
       "totalQuestions": 40,
-      "classifiedQuestions": 31,
-      "coverageStatus": "parcial",
-      "note": "Foram classificadas as questões cujo conteúdo e identificação puderam ser conferidos nas páginas indexadas do caderno oficial. As questões não listadas permanecem sem classificação; não foram inferidas.",
+      "classifiedQuestions": 40,
+      "coverageStatus": "completa",
+      "note": "As 40 questões objetivas foram classificadas individualmente. A categorização registra disciplina, assunto, habilidade e, quando a indicação de correção está explícita no espelho consultado, a letra correspondente. Não armazena enunciados, textos-base, imagens ou alternativas.",
       "questions": [
         {
           "number": 1,
@@ -268,6 +268,17 @@
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
         },
         {
+          "number": 24,
+          "discipline": "Biologia",
+          "topic": "Ecologia",
+          "subtopic": "Organismos marinhos e classificação ecológica",
+          "skill": "Relacionar grupos de organismos marinhos às características do habitat e ao modo de vida.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
           "number": 25,
           "discipline": "Química",
           "topic": "Radioatividade e química nuclear",
@@ -334,13 +345,24 @@
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
         },
         {
-          "number": 32,
+          "number": 31,
           "discipline": "Química",
-          "topic": "Propriedades da matéria",
-          "subtopic": "Temperaturas de fusão e ebulição",
-          "skill": "Interpretar propriedades físicas e mudança de estado de amostras líquidas.",
+          "topic": "Eletroquímica",
+          "subtopic": "Pilhas e potencial-padrão de redução",
+          "skill": "Calcular a força eletromotriz de uma associação de pilhas a partir dos potenciais de redução.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 32,
+          "discipline": "Física",
+          "topic": "Termologia",
+          "subtopic": "Comportamento térmico de gases e pressão",
+          "skill": "Relacionar propriedades térmicas de amostras e variação de pressão em recipiente fechado.",
           "officialAnswer": "B",
-          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
           "confidence": "alta",
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
         },
@@ -350,8 +372,85 @@
           "topic": "Mecânica",
           "subtopic": "Referencial e movimento relativo",
           "skill": "Interpretar repouso e movimento a partir da escolha do referencial.",
-          "officialAnswer": null,
-          "answerEvidence": "não registrada nesta extração",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 34,
+          "discipline": "Física",
+          "topic": "Mecânica",
+          "subtopic": "Transmissão de movimento por engrenagens",
+          "skill": "Relacionar número de dentes e velocidade angular em rodas dentadas acopladas.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 35,
+          "discipline": "Física",
+          "topic": "Mecânica",
+          "subtopic": "Máquina de Atwood e leis de Newton",
+          "skill": "Analisar aceleração de um sistema de massas e forças normais em referencial acelerado.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 36,
+          "discipline": "Física",
+          "topic": "Mecânica",
+          "subtopic": "Energia mecânica e força elástica",
+          "skill": "Aplicar conservação de energia e lei de Hooke a um sistema com cabo elástico.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 37,
+          "discipline": "Física",
+          "topic": "Termologia",
+          "subtopic": "Calorimetria e mistura térmica",
+          "skill": "Calcular a quantidade de água quente necessária para atingir uma temperatura de equilíbrio.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 38,
+          "discipline": "Física",
+          "topic": "Ondulatória e eletromagnetismo",
+          "subtopic": "Ressonância magnética nuclear",
+          "skill": "Reconhecer o princípio de ressonância associado à frequência natural dos núcleos em um campo magnético.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 39,
+          "discipline": "Física",
+          "topic": "Óptica",
+          "subtopic": "Reflexão total interna e fibra óptica",
+          "skill": "Relacionar índices de refração do núcleo e da casca à condução da luz em fibras ópticas.",
+          "officialAnswer": "C",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 40,
+          "discipline": "Física",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Circuitos elétricos e instrumentos de medida",
+          "skill": "Interpretar circuito com amperímetro, voltímetro e resistor ôhmico.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
           "confidence": "alta",
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
         }
