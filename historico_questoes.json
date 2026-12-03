@@ -463,16 +463,38 @@
       "sourceType": "página oficial dos espelhos pós-recursos; classificação temática cruzada com índices educacionais de questões",
       "sourceUrl": "https://vestibular2025.uneb.br/?paged=3",
       "totalQuestions": 40,
-      "classifiedQuestions": 37,
-      "coverageStatus": "parcial",
-      "note": "Classificação temática parcial de 37/40 questões. As questões 1, 3 e 14 ainda não foram classificadas. A questão 26 foi anulada e permanece identificada como tal. Os assuntos foram cruzados com indexação educacional secundária; respostas oficiais não foram registradas porque o gabarito definitivo é individualizado no portal da UNEB.",
+      "classifiedQuestions": 40,
+      "coverageStatus": "completa",
+      "note": "As 40 questões do caderno foram identificadas e classificadas tematicamente. A questão 26 está marcada como anulada. A classificação foi cruzada com indexadores educacionais de questões; as letras do gabarito definitivo não foram registradas porque a consulta oficial é individualizada. Não armazena enunciados, textos-base, imagens ou alternativas.",
       "questions": [
+        {
+          "number": 1,
+          "discipline": "Matemática",
+          "topic": "Análise combinatória",
+          "subtopic": "Permutação com repetição e ordenação lexicográfica",
+          "skill": "Determinar a posição de uma palavra em uma lista ordenada de anagramas.",
+          "officialAnswer": null,
+          "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2025.uneb.br/?paged=3"
+        },
         {
           "number": 2,
           "discipline": "Matemática",
           "topic": "Geometria espacial",
           "subtopic": "Volume de pirâmide",
           "skill": "Relacionar área da base e volume para determinar a altura de uma pirâmide.",
+          "officialAnswer": null,
+          "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2025.uneb.br/?paged=3"
+        },
+        {
+          "number": 3,
+          "discipline": "Matemática",
+          "topic": "Sequências e progressões",
+          "subtopic": "Progressão aritmética e progressão geométrica",
+          "skill": "Combinar as relações de uma PA e de uma PG para determinar termos e produto de uma sequência.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
           "confidence": "média",
@@ -583,6 +605,17 @@
           "topic": "Conjuntos e lógica",
           "subtopic": "Operações com conjuntos e raciocínio lógico",
           "skill": "Interpretar relações entre conjuntos e selecionar uma conclusão válida.",
+          "officialAnswer": null,
+          "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2025.uneb.br/?paged=3"
+        },
+        {
+          "number": 14,
+          "discipline": "Matemática",
+          "topic": "Matemática financeira",
+          "subtopic": "Juros compostos e equivalência de pagamentos",
+          "skill": "Modelar uma compra parcelada e o rendimento de uma aplicação para determinar o capital inicial.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
           "confidence": "média",
@@ -875,6 +908,10 @@
           "confidence": "média",
           "sourceUrl": "https://vestibular2025.uneb.br/?paged=3"
         }
+      ],
+      "sourceNotes": [
+        "Página oficial da UNEB com publicação dos espelhos pós-recursos e indicação do acesso individual ao gabarito definitivo.",
+        "Indexação temática complementar: Quanta Aulas (UNEB 2025, 2º dia) e Estuda.com (questões UNEB Dia 2 2025)."
       ]
     }
   ]
