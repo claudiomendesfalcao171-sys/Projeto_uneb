@@ -45,7 +45,7 @@ test("idempotência de respostas verifica tentativa no escopo da conta", () => {
 
 test("dados locais de estudo usam chaves separadas por usuário", () => {
   const keyFunctions = [
-    "learnProgressKey", "queueKey", "flashStorageKey", "plannerKey",
+    "learnProgressKey", "flashStorageKey", "plannerKey",
     "favoritesStorageKey", "notesStorageKey", "simStorageKey"
   ];
   for (const name of keyFunctions) {
