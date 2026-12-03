@@ -251,3 +251,18 @@ test("dados locais dos flashcards são validados e limitados antes do uso", () =
   assert.match(app, /p\.interval>=0&&p\.interval<=36500/);
   assert.match(app, /\["again","hard","good","easy"\]\.includes\(p\.lastGrade\)/);
 });
+
+
+test("planejamento gera e navega em períodos completos de quatro semanas", () => {
+  assert.match(app, /function plannerAddDays\(date,offset\)/);
+  assert.match(app, /function generatePlanner\(startDate=today\(\)\)/);
+  assert.match(app, /for\(let offset=0;offset<28;offset\+\+\)/);
+  assert.match(app, /periodDays:28/);
+  assert.match(app, /plannerAddDays\(\(readPlanner\(\)\.plan\?\.startDate\|\|readPlanner\(\)\.plan\?\.weekStart\|\|today\(\)\),28\)/);
+  assert.match(app, /Semana '\+\(weekIndex\+1\)/);
+});
+
+test("regenerar o planejamento preserva tarefas concluídas nas mesmas datas", () => {
+  assert.match(app, /oldDone\.add\(plannerTaskId\(day\.date,task\.type,task\.ref\)\)/);
+  assert.match(app, /task\.done=oldDone\.has\(plannerTaskId\(date,task\.type,task\.ref\)\)/);
+});
