@@ -1500,15 +1500,15 @@
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "fonte": "Autoral",
-    "q": "As raízes da equação x² − 5x + 6 = 0 são:",
+    "q": "As soluções da equação x² − 7x + 12 = 0 correspondem a:",
     "o": [
-      "1 e 6",
-      "−2 e −3",
-      "2 e 3",
-      "−1 e 6"
+      "2 e 6",
+      "3 e 4",
+      "−3 e −4",
+      "1 e 12"
     ],
-    "a": 2,
-    "e": "Procuramos dois números cujo produto seja 6 e cuja soma seja 5: 2 e 3. Assim, x² − 5x + 6 = (x − 2)(x − 3) = 0, resultando em x = 2 ou x = 3.",
+    "a": 1,
+    "e": "Procuramos dois números cujo produto seja 12 e cuja soma seja 7: 3 e 4. Assim, x² − 7x + 12 = (x − 3)(x − 4) = 0. Portanto, as soluções são x = 3 e x = 4.",
     "id": "q65",
     "ano": null,
     "instituicao": null,
