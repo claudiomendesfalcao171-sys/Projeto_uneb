@@ -326,7 +326,8 @@
     "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado.",
     "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral.",
     "UNEB 2026, 1º dia: classificação temática parcial de 41/45 questões; Q7–10 de Língua Portuguesa/Literatura permanecem pendentes. A Q42 de Geografia está anulada. Não tratar os temas desta edição isolada como incidência histórica.",
-    "UNEB 2026, 1º dia: 45/45 questões catalogadas, mas a Q42 está anulada. Q7–15 possuem confiança média por terem sido conferidas em transcrição indexada de espelho, já que o PDF oficial não pôde ser aberto diretamente nesta consulta."
+    "UNEB 2026, 1º dia: 45/45 questões catalogadas, mas a Q42 está anulada. Q7–15 possuem confiança média por terem sido conferidas em transcrição indexada de espelho, já que o PDF oficial não pôde ser aberto diretamente nesta consulta.",
+    "UNEB 2024, 1º dia: 44/45 questões catalogadas; Q25 permanece pendente por divergência na extração do caderno em Inglês. Q3 e Q32 aparecem anuladas no caderno consultado. Não tratar os dados de uma única edição como incidência histórica."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -545,11 +546,11 @@
   },
   "progressoPrimeiroDia2024": {
     "status": "parcial",
-    "questoesClassificadas": 15,
+    "questoesClassificadas": 44,
     "questoesObjetivas": 45,
-    "questoesAnuladas": 1,
-    "faixaConcluida": "Língua Portuguesa/Literatura: Q1–15",
-    "pendente": "Inglês Q16–25 e Ciências Humanas Q26–45",
-    "observacao": "A Q3 está anulada. A classificação de Inglês e Ciências Humanas ainda não foi realizada."
+    "questoesAnuladas": 2,
+    "faixaConcluida": "Português/Literatura: Q1–15; Inglês: Q16–24; Ciências Humanas: Q26–45",
+    "pendente": "Inglês: Q25",
+    "observacao": "44/45 questões catalogadas. Q3 e Q32 estão registradas como anuladas. Q25 permanece pendente devido a divergência de extração/numeração entre espelhos; não foi preenchida por suposição."
   }
 }
