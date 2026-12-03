@@ -59,6 +59,55 @@ body.focus-mode .focus-exit{display:block}
 <header><b>Rota UNEB</b><span id="who"></span></header>
 <main id="app"></main>
 <script>
+/* ===== ACERVO DE PROVAS OFICIAIS E FOLHA DE RESPOSTAS ===== */
+const EXAM_ARCHIVE=[
+{id:"uneb-2026",year:2026,title:"Vestibular UNEB 2026",source:"https://vestibular2026.uneb.br/",days:[
+{id:"day1",label:"1º dia — Linguagens e Humanas",questions:45,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",answerInfo:"O gabarito deve ser consultado na área oficial do candidato.",answerUrl:"https://vestibular2026.uneb.br/"},
+{id:"day2",label:"2º dia — Matemática e Natureza",questions:40,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",answerInfo:"O gabarito deve ser consultado na área oficial do candidato.",answerUrl:"https://vestibular2026.uneb.br/"}]},
+{id:"uneb-2025",year:2025,title:"Vestibular UNEB 2025",source:"https://vestibular2025.uneb.br/?paged=3",days:[
+{id:"day1",label:"1º dia — Linguagens e Humanas",questions:45,pdf:"https://vestibular2025.uneb.br/?p=149",answerInfo:"A publicação oficial informa acesso ao gabarito individual na área do candidato.",answerUrl:"https://vestibular2025.uneb.br/?p=147"},
+{id:"day2",label:"2º dia — Matemática e Natureza",questions:40,pdf:"https://vestibular2025.uneb.br/?p=149",answerInfo:"A publicação oficial informa acesso ao gabarito individual na área do candidato.",answerUrl:"https://vestibular2025.uneb.br/?p=147"}]},
+{id:"uneb-2024",year:2024,title:"Vestibular UNEB 2024",source:"https://vestibular2024.uneb.br/2023/",days:[
+{id:"day1",label:"1º dia — Linguagens e Humanas",questions:45,pdf:"https://vestibular2024.uneb.br/2023/",answerInfo:"A publicação oficial informa acesso ao gabarito individual na área do candidato.",answerUrl:"https://vestibular2024.uneb.br/2023/"},
+{id:"day2",label:"2º dia — Matemática e Natureza",questions:40,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2023/12/DIA-2-MT-CN-1-MATRIZ-1.pdf",answerInfo:"A publicação oficial informa acesso ao gabarito individual na área do candidato.",answerUrl:"https://vestibular2024.uneb.br/2023/"}]}
+];
+function archiveStorageKey(){return "rota-uneb-official-exams-v1:"+encodeURIComponent(S.user||"anon")}
+function readArchiveProgress(){try{const d=JSON.parse(localStorage.getItem(archiveStorageKey())||"{}");return d&&typeof d==="object"&&!Array.isArray(d)?d:{}}catch{return {}}}
+function saveArchiveField(examId,dayId,number,field,value){
+ const data=readArchiveProgress(),key=examId+":"+dayId;
+ if(!data[key]||typeof data[key]!=="object")data[key]={};
+ if(!data[key][number]||typeof data[key][number]!=="object")data[key][number]={};
+ data[key][number][field]=["","A","B","C","D","E"].includes(value)?value:"";
+ try{localStorage.setItem(archiveStorageKey(),JSON.stringify(data))}catch{}
+ updateArchiveScore(examId,dayId);
+}
+function updateArchiveScore(examId,dayId){
+ const exam=EXAM_ARCHIVE.find(x=>x.id===examId),day=exam&&exam.days.find(x=>x.id===dayId);
+ if(!day)return;
+ const data=readArchiveProgress()[examId+":"+dayId]||{};
+ let checked=0,correct=0,answered=0;
+ for(let n=1;n<=day.questions;n++){const x=data[n]||{};if(x.answer)answered++;if(x.answer&&x.key){checked++;if(x.answer===x.key)correct++}}
+ const el=document.getElementById("archive-score");
+ if(el)el.textContent=checked?correct+"/"+checked+" acertos nas "+checked+" questões com gabarito preenchido · "+answered+"/"+day.questions+" respondidas":answered+"/"+day.questions+" respondidas · preencha o gabarito para calcular os acertos";
+}
+function renderArchive(){
+ const previousExam=document.getElementById("archive-exam")?.value,previousDay=document.getElementById("archive-day")?.value;
+ const exam=EXAM_ARCHIVE.find(x=>x.id===previousExam)||EXAM_ARCHIVE[0];
+ const day=exam.days.find(x=>x.id===previousDay)||exam.days[0];
+ const data=readArchiveProgress()[exam.id+":"+day.id]||{};
+ const html='<section class="card"><h2>Acervo de provas oficiais</h2>'+
+ '<p>Resolva pelo caderno original da UNEB e registre suas respostas aqui. Os PDFs e páginas são fontes externas oficiais; a plataforma não reproduz o conteúdo protegido das provas.</p>'+
+ '<div class="row"><label for="archive-exam">Edição</label><select id="archive-exam" onchange="renderArchive()">'+EXAM_ARCHIVE.map(x=>'<option value="'+x.id+'" '+(x.id===exam.id?'selected':'')+'>'+x.title+'</option>').join('')+'</select>'+
+ '<label for="archive-day">Dia</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+x.id+'" '+(x.id===day.id?'selected':'')+'>'+x.label+'</option>').join('')+'</select></div>'+
+ '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Abrir caderno oficial / página da prova</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">Consultar publicação oficial do gabarito</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Site da edição</a></div>'+
+ '<p class="m">'+esc(day.answerInfo)+' Alguns gabaritos são individualizados e podem exigir acesso à área do candidato; não há chave pública universal confirmada nesta ferramenta.</p>'+
+ '<p class="m">A prova oficial inclui redação, mas esta plataforma não oferece correção nem registro dessa parte. A folha abaixo cobre somente as questões objetivas.</p>'+
+ '<h3>Folha de respostas</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
+ Array.from({length:day.questions},(_,i)=>{const n=i+1,x=data[n]||{};return '<div class="card" style="padding:9px;margin:0"><b>Questão '+n+'</b><label class="m" for="archive-a-'+n+'">Sua resposta</label><select id="archive-a-'+n+'" aria-label="Sua resposta na questão '+n+'" onchange="saveArchiveField(\\''+exam.id+'\\',\\''+day.id+'\\','+n+',\\'answer\\',this.value)"><option value="">Em branco</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.answer===v?'selected':'')+'>'+v+'</option>').join('')+'</select><label class="m" for="archive-k-'+n+'">Gabarito oficial</label><select id="archive-k-'+n+'" aria-label="Gabarito da questão '+n+'" onchange="saveArchiveField(\\''+exam.id+'\\',\\''+day.id+'\\','+n+',\\'key\\',this.value)"><option value="">Não informado</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.key===v?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'}).join('')+
+ '</div><p class="m">As respostas ficam salvas neste navegador e nesta conta local do aplicativo. Preencha o gabarito somente após conferir a versão definitiva correspondente ao seu caderno.</p></section>';
+ shell(html);updateArchiveScore(exam.id,day.id);
+}
+
 /* ===== BANCO DE QUESTÕES AUTORAIS ===== */
 const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
 let Q=[];
@@ -368,7 +417,7 @@ function toggleFocus(){
   }
 }
 function shell(inner){
-  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["glossary","Glossário"],["favorites","Favoritos"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"],["backup","Exportar dados"]];
+  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["glossary","Glossário"],["favorites","Favoritos"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"],["backup","Exportar dados"],["archive","Provas anteriores"]];
   applyUiPrefs();
   $("#app").innerHTML=`<nav aria-label="Navegação principal">${tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>
   <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
@@ -1019,6 +1068,7 @@ function go(v){
   if(v==="sim")renderSimSetup();
   if(v==="prog")prog();
   if(v==="backup")renderBackup();
+  if(v==="archive")renderArchive();
 }
 
 /* ===== SIMULADOS CONFIGURÁVEIS COM RETOMADA ===== */
@@ -1030,7 +1080,7 @@ function readSimDraft(){
     const ids=new Set(Q.map(q=>q.id));
     if(d.items.some(id=>typeof id!=="string"||!ids.has(id)))return null;
     const itemSet=new Set(d.items),answers={};
-    if(d.answers&&typeof d.answers==="object")Object.entries(d.answers).forEach(([id,value])=>{if(itemSet.has(id)&&Number.isInteger(value)&&value>=0&&value<4)answers[id]=value});
+    if(d.answers&&typeof d.answers==="object")Object.entries(d.answers).forEach(([id,value])=>{if(itemSet.has(id)&&Number.isInteger(value)&&value>=0&&value<5)answers[id]=value});
     return {version:1,items:d.items,answers,marked:Array.isArray(d.marked)?d.marked.filter(id=>itemSet.has(id)):[],currentIndex:Math.max(0,Math.min(d.items.length-1,d.currentIndex)),startedAt:d.startedAt,durationMinutes:Number.isInteger(d.durationMinutes)&&d.durationMinutes>=0?d.durationMinutes:0,deadlineAt:Number.isFinite(d.deadlineAt)?d.deadlineAt:0,timeSpent:d.timeSpent&&typeof d.timeSpent==="object"?d.timeSpent:{},examLabel:typeof d.examLabel==="string"?d.examLabel:"",examDay:Number.isInteger(d.examDay)?d.examDay:null};
   }catch{return null}
 }
