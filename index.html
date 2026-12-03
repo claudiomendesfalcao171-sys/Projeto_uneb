@@ -25,7 +25,7 @@ button.p,nav button.on{background:var(--az);color:#fff;border-color:var(--az)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
 .n{font-size:30px;font-weight:800;color:var(--az)}.m{color:var(--mut);font-size:14px}
 .opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px}
-.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--no);color:#fff;border-color:var(--no)}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--no);color:#fff;border-color:var(--no)}.opt.selected{border:2px solid var(--az);background:var(--bg);font-weight:800}.sim-palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px}.sim-nav{padding:7px 5px;min-width:0}.sim-nav.current{background:var(--az);color:#fff;border-color:var(--az)}.sim-nav.answered{border-color:var(--ok)}.sim-nav.flagged{box-shadow:inset 0 -3px 0 var(--de)}
 .bar{height:10px;background:var(--bd);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--az)}
 input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card)}
 textarea{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:inherit;font:inherit;resize:vertical}
@@ -458,6 +458,7 @@ function gradeFlashcard(grade){
 }
 
 function go(v){
+  if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
   S.view=v;S.quiz=null;
   if(v==="home"){
     const accs=AREAS.map(a=>[a,areaAcc(a)]).filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1]);
@@ -493,10 +494,169 @@ function go(v){
     <p class="m">O treino inteligente prioriza questões ainda não respondidas, assuntos com menor aproveitamento e revisões vencidas.</p></div>`); 
     fillTopics();updatePoolCount();
   if(v==="review")renderReview();
-  if(v==="sim")shell(`<div class="card"><h2>Simulado</h2><p>10 questões de todas as áreas, com cronômetro e sem feedback até o final.</p><button class="p" onclick="startQuiz('sim')">Iniciar simulado</button></div>`);
+  if(v==="sim")renderSimSetup();
   if(v==="prog")prog();
 }
+
+/* ===== SIMULADOS CONFIGURÁVEIS COM RETOMADA ===== */
+function simStorageKey(){return "rota-uneb-sim-draft-v1:"+encodeURIComponent(S.user||"anon")}
+function readSimDraft(){
+  try{
+    const d=JSON.parse(localStorage.getItem(simStorageKey())||"null");
+    if(!d||d.version!==1||!Array.isArray(d.items)||!d.items.length||!Number.isFinite(d.startedAt)||!Number.isInteger(d.currentIndex))return null;
+    const ids=new Set(Q.map(q=>q.id));
+    if(d.items.some(id=>typeof id!=="string"||!ids.has(id)))return null;
+    const itemSet=new Set(d.items),answers={};
+    if(d.answers&&typeof d.answers==="object")Object.entries(d.answers).forEach(([id,value])=>{if(itemSet.has(id)&&Number.isInteger(value)&&value>=0&&value<4)answers[id]=value});
+    return {version:1,items:d.items,answers,marked:Array.isArray(d.marked)?d.marked.filter(id=>itemSet.has(id)):[],currentIndex:Math.max(0,Math.min(d.items.length-1,d.currentIndex)),startedAt:d.startedAt,durationMinutes:Number.isInteger(d.durationMinutes)&&d.durationMinutes>=0?d.durationMinutes:0,deadlineAt:Number.isFinite(d.deadlineAt)?d.deadlineAt:0,timeSpent:d.timeSpent&&typeof d.timeSpent==="object"?d.timeSpent:{}};
+  }catch{return null}
+}
+function saveSimDraft(){
+  const z=S.quiz;if(!z||z.mode!=="sim")return true;
+  const data={version:1,items:z.items.map(q=>q.id),answers:z.answers,marked:z.marked,currentIndex:z.i,startedAt:z.startedAt,durationMinutes:z.durationMinutes,deadlineAt:z.deadlineAt,timeSpent:z.timeSpent};
+  try{localStorage.setItem(simStorageKey(),JSON.stringify(data));return true}catch{return false}
+}
+function clearSimDraft(){try{localStorage.removeItem(simStorageKey())}catch{}}
+function shuffleList(list){
+  const out=[...list];
+  for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}
+  return out;
+}
+function balancedSimItems(quantity){
+  if(quantity>=Q.length)return shuffleList(Q);
+  const groups=AREAS.map(area=>shuffleList(Q.filter(q=>q.area===area))),out=[];
+  while(out.length<quantity){
+    let moved=false;
+    for(const group of groups){if(group.length&&out.length<quantity){out.push(group.pop());moved=true}}
+    if(!moved)break;
+  }
+  return shuffleList(out);
+}
+function formatSimTime(ms){
+  const seconds=Math.max(0,Math.floor(ms/1000));
+  return String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0");
+}
+function renderSimSetup(){
+  const draft=readSimDraft();
+  let saved="";
+  if(draft){
+    const answered=draft.items.filter(id=>Object.prototype.hasOwnProperty.call(draft.answers,id)).length;
+    const remaining=draft.deadlineAt?Math.max(0,draft.deadlineAt-Date.now()):0;
+    saved='<div class="card"><h3>Há um simulado salvo</h3><p>'+draft.items.length+' questões · '+answered+' respondidas · '+draft.marked.length+' marcadas para revisão</p><p class="m">'+(draft.deadlineAt?'Tempo restante salvo: '+formatSimTime(remaining):'Sem limite de tempo')+'</p><div class="row"><button class="p" onclick="resumeSim()">Retomar simulado</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
+  }
+  shell('<div class="card"><h2>Simulados</h2><p>Monte uma prova de treino com questões distribuídas entre as quatro áreas, cronômetro opcional e navegação livre.</p><p class="m">O banco atual contém '+Q.length+' questões autorais. Estes simulados são exercícios de preparação, não reproduções de provas oficiais nem uma confirmação da estrutura oficial da UNEB.</p><label for="sim-quantity">Quantidade de questões</label><select id="sim-quantity"><option value="10">10 questões</option><option value="20">20 questões</option><option value="40">40 questões</option><option value="60">60 questões</option><option value="'+Q.length+'">Banco completo ('+Q.length+')</option></select><label for="sim-duration">Tempo disponível</label><select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutos</option><option value="60" selected>60 minutos</option><option value="90">90 minutos</option><option value="120">120 minutos</option></select><p class="m">Nas provas com menos de '+Q.length+' questões, a seleção é equilibrada entre Matemática, Linguagens, Natureza e Humanas, sem repetir questões.</p><button class="p" onclick="startSim()">Começar simulado</button></div>'+saved+'<div class="card"><h3>Como funciona</h3><p>Você pode mudar respostas, voltar a questões anteriores, marcar dúvidas e finalizar quando estiver pronto. As respostas são contabilizadas no seu progresso ao entregar a prova ou quando o tempo acabar.</p><p class="m">A tentativa em andamento é salva neste navegador e pode ser retomada pela sua conta neste mesmo dispositivo.</p></div>');
+}
+function startSim(){
+  const saved=readSimDraft();
+  if(saved&&!confirm("Já existe uma tentativa salva. Deseja descartá-la e começar outra?"))return;
+  if(saved)clearSimDraft();
+  const quantity=Math.max(1,Math.min(Q.length,Number($("#sim-quantity")?.value)||10));
+  const duration=Math.max(0,Number($("#sim-duration")?.value)||0),now=Date.now();
+  S.quiz={mode:"sim",items:balancedSimItems(quantity),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:duration?now+duration*60000:0,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
+  if(!saveSimDraft()){S.quiz=null;alert("Não foi possível salvar esta tentativa neste navegador. Verifique o espaço disponível e tente novamente.");renderSimSetup();return}
+  S.view="quiz";renderSimQuestion();startSimClock();
+}
+function resumeSim(){
+  const d=readSimDraft();if(!d){clearSimDraft();renderSimSetup();return}
+  const byId=new Map(Q.map(q=>[q.id,q])),now=Date.now();
+  S.quiz={mode:"sim",items:d.items.map(id=>byId.get(id)),answers:d.answers,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,currentEnteredAt:now,done:false,finalizing:false};
+  S.view="quiz";
+  if(S.quiz.deadlineAt&&S.quiz.deadlineAt<=now){finalizeSim(true);return}
+  renderSimQuestion();startSimClock();
+}
+function discardSimDraft(){
+  if(!confirm("Descartar definitivamente a tentativa salva?"))return;
+  clearSimDraft();S.quiz=null;stopSimClock();renderSimSetup();
+}
+function stopSimClock(){
+  if(window.simTimerInterval){clearInterval(window.simTimerInterval);window.simTimerInterval=null}
+}
+function startSimClock(){stopSimClock();updateSimClock();window.simTimerInterval=setInterval(updateSimClock,1000)}
+function updateSimClock(){
+  const z=S.quiz;if(!z||z.mode!=="sim")return;
+  if(z.deadlineAt&&Date.now()>=z.deadlineAt){finalizeSim(true);return}
+  const el=$("#sim-clock");
+  if(el){el.textContent=z.deadlineAt?formatSimTime(z.deadlineAt-Date.now()):formatSimTime(Date.now()-z.startedAt)+" decorridos";el.style.color=z.deadlineAt&&z.deadlineAt-Date.now()<=300000?"var(--no)":"var(--az)"}
+}
+function trackSimTime(){
+  const z=S.quiz;if(!z||z.mode!=="sim"||!z.items[z.i])return;
+  const id=z.items[z.i].id,start=z.currentEnteredAt||Date.now();
+  z.timeSpent[id]=Math.min(3600000,(z.timeSpent[id]||0)+Math.max(0,Date.now()-start));
+  z.currentEnteredAt=Date.now();
+}
+function simGo(index){
+  const z=S.quiz;if(!z||z.mode!=="sim"||!Number.isInteger(index)||index<0||index>=z.items.length)return;
+  trackSimTime();z.i=index;saveSimDraft();renderSimQuestion();
+}
+function simSelect(option){
+  const z=S.quiz;if(!z||z.mode!=="sim"||z.finalizing)return;
+  const q=z.items[z.i];if(!Number.isInteger(option)||option<0||option>=q.o.length)return;
+  trackSimTime();z.answers[q.id]=option;saveSimDraft();renderSimQuestion();
+}
+function simToggleFlag(){
+  const z=S.quiz;if(!z||z.mode!=="sim")return;
+  trackSimTime();
+  const id=z.items[z.i].id,index=z.marked.indexOf(id);
+  if(index>=0)z.marked.splice(index,1);else z.marked.push(id);
+  saveSimDraft();renderSimQuestion();
+}
+function renderSimQuestion(){
+  const z=S.quiz;if(!z||z.mode!=="sim")return;
+  const q=z.items[z.i];z.currentEnteredAt=Date.now();
+  const selected=z.answers[q.id],flagged=z.marked.includes(q.id);
+  const palette=z.items.map((item,index)=>{
+    const answered=Object.prototype.hasOwnProperty.call(z.answers,item.id);
+    return '<button class="sim-nav '+(index===z.i?'current ':'')+(answered?'answered ':'')+(z.marked.includes(item.id)?'flagged':'')+'" aria-label="Ir para questão '+(index+1)+(answered?', respondida':' não respondida')+(z.marked.includes(item.id)?', marcada para revisão':'')+'" onclick="simGo('+index+')">'+(index+1)+'</button>';
+  }).join("");
+  const options=q.o.map((option,index)=>'<button class="opt '+(selected===index?'selected':'')+'" aria-pressed="'+(selected===index)+'" onclick="simSelect('+index+')">'+("ABCD"[index])+') '+esc(option)+'</button>').join("");
+  shell('<div class="card"><div class="row" style="justify-content:space-between"><b>Simulado · questão '+(z.i+1)+' de '+z.items.length+'</b><b id="sim-clock" aria-live="off"></b></div><div class="bar"><i style="width:'+Math.round(Object.keys(z.answers).length/z.items.length*100)+'%"></i></div><p class="m">'+esc(q.area)+' · '+esc(q.disciplina)+' · '+esc(q.topic)+'</p>'+(q.apoio?'<div class="card"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':'')+(q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"></figure>':'')+'<h3>'+esc(q.q)+'</h3><div id="opts">'+options+'</div><div class="row"><button onclick="simGo(Math.max(0,S.quiz.i-1))" '+(z.i===0?'disabled':'')+'>Anterior</button><button onclick="simToggleFlag()">'+(flagged?'Desmarcar dúvida':'Marcar para revisar')+'</button><button class="p" onclick="simGo(Math.min(S.quiz.items.length-1,S.quiz.i+1))" '+(z.i===z.items.length-1?'disabled':'')+'>Próxima</button></div></div><div class="card"><h3>Navegação da prova</h3><div class="sim-palette">'+palette+'</div><p class="m">Borda verde: respondida · detalhe amarelo: marcada para revisão · azul: questão atual</p><div class="row"><button class="p" onclick="confirmFinishSim()">Entregar simulado</button></div></div>');
+}
+function makeSimAttemptId(){
+  if(crypto.randomUUID)return crypto.randomUUID();
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==="x"?r:(r&3|8)).toString(16)});
+}
+async function confirmFinishSim(){
+  const z=S.quiz;if(!z||z.mode!=="sim"||z.finalizing)return;
+  trackSimTime();
+  const blank=z.items.length-Object.keys(z.answers).length;
+  if(!confirm("Entregar o simulado? "+blank+" questão(ões) ainda estão sem resposta. Depois da entrega, não será possível alterar a tentativa."))return;
+  await finalizeSim(false);
+}
+async function finalizeSim(timeExpired){
+  const z=S.quiz;if(!z||z.mode!=="sim"||z.finalizing)return;
+  z.finalizing=true;trackSimTime();stopSimClock();
+  const queue=readQueue();
+  z.items.forEach(q=>{
+    if(!Object.prototype.hasOwnProperty.call(z.answers,q.id))return;
+    queue.push({qid:q.id,selected:z.answers[q.id],elapsedMs:Math.max(0,Math.min(3600000,Math.round(z.timeSpent[q.id]||0))),attemptId:makeSimAttemptId(),mode:"sim",createdAt:Date.now()});
+  });
+  try{writeQueue(queue)}
+  catch(error){
+    z.finalizing=false;
+    shell('<div class="card"><h2>Não foi possível guardar a entrega</h2><p>'+esc(error.message||"Erro ao salvar respostas.")+'</p><p>A tentativa permanece salva neste navegador. Libere espaço e tente entregar novamente.</p><button class="p" onclick="renderSimQuestion();startSimClock()">Voltar à prova</button></div>');
+    return;
+  }
+  clearSimDraft();
+  await flushPending();
+  const answered=Object.keys(z.answers).length;
+  const correct=z.items.filter(q=>Object.prototype.hasOwnProperty.call(z.answers,q.id)&&z.answers[q.id]===q.a).length;
+  const elapsed=Math.max(0,Date.now()-z.startedAt),byArea={};
+  z.items.forEach(q=>{
+    if(!byArea[q.area])byArea[q.area]={total:0,answered:0,correct:0,blank:0};
+    const row=byArea[q.area];row.total++;
+    if(Object.prototype.hasOwnProperty.call(z.answers,q.id)){row.answered++;if(z.answers[q.id]===q.a)row.correct++}else row.blank++;
+  });
+  const areaRows=AREAS.filter(area=>byArea[area]).map(area=>{
+    const row=byArea[area],accuracy=row.answered?Math.round(row.correct/row.answered*100):0;
+    return '<div style="padding:10px 0;border-bottom:1px solid var(--bd)"><div class="row" style="justify-content:space-between"><b>'+area+'</b><span class="m">'+row.correct+'/'+row.answered+' acertos · '+(row.answered?accuracy+'%':'sem respostas')+'</span></div><div class="bar"><i style="width:'+accuracy+'%"></i></div><p class="m">'+row.total+' questão(ões) · '+row.blank+' em branco</p></div>';
+  }).join("");
+  const pending=readQueue().length,marked=z.marked.length;
+  shell('<div class="card"><h2>Resultado do simulado</h2><div class="grid"><div><div class="n">'+correct+'/'+answered+'</div><div class="m">acertos entre respondidas</div></div><div><div class="n">'+(answered?Math.round(correct/answered*100):0)+'%</div><div class="m">aproveitamento</div></div><div><div class="n">'+formatSimTime(elapsed)+'</div><div class="m">tempo total</div></div></div><p>'+answered+' respondida(s) · '+(z.items.length-answered)+' em branco · '+marked+' marcada(s) para revisão</p>'+(timeExpired?'<p class="m">O tempo encerrou e a prova foi entregue automaticamente.</p>':'')+(pending?'<p class="m" role="status">'+pending+' resposta(s) aguardando sincronização neste dispositivo.</p>':'')+'<h3>Desempenho por área</h3>'+areaRows+'<div class="row"><button class="p" onclick="go(\'sim\')">Novo simulado</button><button onclick="go(\'prog\')">Ver meu progresso</button><button onclick="go(\'home\')">Início</button></div></div>');
+  S.quiz=null;S.view="done";
+}
+
 function startQuiz(mode){
+  if(mode==="sim"){startSim();return}
   let pool=Q,n=10;
   if(mode==="area"){pool=studyPool();const qty=$("#quantity")?.value||"10";n=qty==="all"?pool.length:(Number(qty)||10)}
   if(mode==="review")pool=dueList();
