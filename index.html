@@ -118,6 +118,16 @@ const DAY=864e5;
 function areaAcc(a){let s=0,c=0;Q.filter(q=>q.area===a).forEach(q=>{const r=S.d.s[q.id];if(r){s+=r.n;c+=r.c}});return s?c/s:null}
 function topicAcc(q){let s=0,c=0;Q.forEach(x=>{if(x.topic===q.topic&&x.area===q.area){const r=S.d.s[x.id];if(r){s+=r.n;c+=r.c}}});return s?c/s:null}
 function fillTopics(){const a=$("#area").value,t=[...new Set(Q.filter(q=>!a||q.area===a).map(q=>q.topic))].sort();$("#topic").innerHTML='<option value="">Todos os assuntos</option>'+t.map(x=>`<option>${esc(x)}</option>`).join("")}
+function studyPool(){
+  const a=$("#area")?.value||"",t=$("#topic")?.value||"",term=($("#qsearch")?.value||"").trim().toLocaleLowerCase("pt-BR");
+  return Q.filter(q=>(!a||q.area===a)&&(!t||q.topic===t)&&(!term||`${q.q} ${q.topic} ${q.area} ${q.fonte||""}`.toLocaleLowerCase("pt-BR").includes(term)));
+}
+function updatePoolCount(){
+  const el=$("#pool-count");if(!el)return;
+  const pool=studyPool(),qty=$("#quantity")?.value||"10";
+  const n=qty==="all"?pool.length:Math.min(Number(qty)||10,pool.length);
+  el.textContent=pool.length?`${pool.length} questão(ões) correspondem aos filtros. Seu treino terá ${n}.`:"Nenhuma questão encontrada. Altere os filtros ou a busca.";
+}
 function weight(q){
   const r=S.d.s[q.id],acc=areaAcc(q.area);
   let w=!r?2:(r.due<=Date.now()?4:0.3);
@@ -200,10 +210,22 @@ function go(v){
     <div class="card"><div class="n">${S.d.xp}</div><div class="m">pontos</div></div>
     <div class="card"><div class="n">${hoje}</div><div class="m">questões hoje</div></div></div>`);
   }
-  if(v==="study")shell(`<div class="card"><h2>Estudar por área</h2><div class="row">
-    <select id="area" aria-label="Área" onchange="fillTopics()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select><select id="topic" aria-label="Assunto"><option value="">Todos os assuntos</option></select>
-    <button class="p" onclick="startQuiz('area')">Começar</button></div>
-    <p class="m">As questões são escolhidas pelo sistema: mais peso para o que você erra e para o que está na hora de rever.</p></div>`);
+  if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
+    <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
+    <div class="row">
+      <select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
+      <select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select>
+    </div>
+    <div class="row">
+      <input id="qsearch" type="search" placeholder="Buscar palavra no enunciado ou assunto" aria-label="Buscar questão" oninput="updatePoolCount()">
+      <select id="quantity" aria-label="Quantidade de questões" onchange="updatePoolCount()">
+        <option value="5">5 questões</option><option value="10" selected>10 questões</option><option value="20">20 questões</option><option value="all">Todas as disponíveis</option>
+      </select>
+    </div>
+    <p class="m" id="pool-count" aria-live="polite"></p>
+    <button class="p" onclick="startQuiz('area')">Começar treino</button>
+    <p class="m">O treino inteligente prioriza questões ainda não respondidas, assuntos com menor aproveitamento e revisões vencidas.</p></div>`); 
+    fillTopics();updatePoolCount();
   if(v==="review"){const d=dueList();
     if(!d.length)shell(`<div class="card"><h2>Revisão em dia</h2><p>Quando você errar uma questão, ela volta aqui em 10 minutos. Acertos voltam em intervalos cada vez maiores.</p></div>`);
     else startQuiz("review")}
@@ -212,9 +234,11 @@ function go(v){
 }
 function startQuiz(mode){
   let pool=Q,n=10;
-  if(mode==="area"){const a=$("#area").value,t=$("#topic").value;if(a)pool=Q.filter(q=>q.area===a&&(!t||q.topic===t));n=20}
+  if(mode==="area"){pool=studyPool();const qty=$("#quantity")?.value||"10";n=qty==="all"?pool.length:(Number(qty)||10)}
   if(mode==="review")pool=dueList();
-  S.quiz={mode,items:mode==="sim"?pick(Q,10):pick(pool,n),i:0,ok:0,ans:[],t0:Date.now(),done:false};
+  const items=mode==="sim"?pick(Q,10):pick(pool,n);
+  if(!items.length){if(mode==="area"){updatePoolCount();$("#pool-count").textContent="Não há questões para os filtros selecionados.";}return;}
+  S.quiz={mode,items,i:0,ok:0,ans:[],t0:Date.now(),done:false};
   S.view="quiz";renderQ();
 }
 function renderQ(){

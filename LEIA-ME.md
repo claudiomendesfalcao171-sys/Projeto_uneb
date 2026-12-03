@@ -1,32 +1,27 @@
-# Rota UNEB — Parte 2: banco de dados e sincronização
+# Rota UNEB — Parte 3
+
+## O que esta entrega acrescenta
+- Filtro por área do conhecimento.
+- Filtro por assunto, atualizado conforme a área.
+- Busca textual no enunciado, assunto, área e fonte.
+- Escolha de 5, 10, 20 ou todas as questões encontradas.
+- Contagem dinâmica dos resultados antes de iniciar o treino.
+- Preserva treino adaptativo, revisão espaçada, simulado e sincronização offline das partes anteriores.
 
 ## Arquivos
-- `functions/api/[[path]].js`: API completa atualizada; mantém a conferência do gabarito no servidor e registra o modo de atividade.
-- `index.html`: interface completa com fila local de sincronização.
-- `schema.sql`: schema completo atualizado para banco novo.
-- `migration_part2.sql`: migração aditiva para banco D1 já existente.
+- `index.html`: substitua o arquivo atual da raiz.
+- `functions/api/[[path]].js`: mantenha/substitua pela versão incluída (compatível com as partes 1 e 2).
+- `schema.sql`: referência completa do esquema.
+- `migration_part2.sql`: incluído apenas para referência; não execute novamente se já aplicado.
+- `questoes.json`: mantenha o arquivo atual, sem alterações.
 
 ## Instalação
-1. Substitua `functions/api/[[path]].js` pelo arquivo deste pacote.
-2. Substitua `index.html`.
+1. Extraia o ZIP.
+2. Substitua `index.html` na raiz do projeto.
 3. Mantenha `questoes.json` na raiz.
-4. No D1 existente, execute `migration_part2.sql` uma única vez.
-5. Faça deploy no Cloudflare Pages.
+4. Mantenha `functions/api/[[path]].js` no caminho indicado.
+5. Não recrie nem apague o banco D1. Esta parte não exige nova migração.
+6. Faça commit e deploy no Cloudflare Pages.
 
-Não execute `schema.sql` sobre um banco que já contém usuários. Ele é apenas para criação de banco novo. Preserve também `RATE_LIMIT_SECRET` e o binding D1 `DB` configurados na Parte 1.
-
-## O que muda
-- As respostas são gravadas primeiro em uma fila local por usuário.
-- A fila é enviada ao servidor quando há conexão.
-- Cada resposta mantém o mesmo `attemptId` até confirmação, permitindo repetição segura sem pontuar duas vezes.
-- A fila é isolada por nome de usuário no mesmo navegador.
-- A sincronização tenta novamente ao recuperar conexão e quando a página volta a ficar visível.
-- O cabeçalho informa quantas respostas ainda estão pendentes.
-- O servidor armazena o modo `study`, `review` ou `sim` junto ao histórico.
-
-## Limitações e cuidados
-- A fila usa `localStorage` do navegador. Limpar os dados do site ou trocar de navegador/dispositivo antes da sincronização pode apagar respostas ainda pendentes.
-- A fila não substitui backup da conta nem permite sincronização offline entre dispositivos.
-- A sincronização ocorre em sequência para preservar a ordem dos eventos.
-- Se a sessão expirar, as respostas permanecem na fila local; entre novamente na mesma conta para tentar sincronizar.
-- Se o navegador bloquear o armazenamento local, o sistema interrompe o registro da resposta em vez de descartá-la silenciosamente.
+## Testes desta entrega
+Validação sintática do JavaScript embutido no HTML e do arquivo da API; teste local da filtragem com o banco atual. Não foi feito deploy nem teste de integração ao vivo no Cloudflare Pages/D1.
