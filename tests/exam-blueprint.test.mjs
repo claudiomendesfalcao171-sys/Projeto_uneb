@@ -2,64 +2,18 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { runInNewContext } from "node:vm";
-
-const questions = JSON.parse(readFileSync(new URL("../questoes.json", import.meta.url), "utf8"));
-const app = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const scriptStart = app.indexOf("<script>") + 8;
-const scriptEnd = app.indexOf("</script>", scriptStart);
-const script = app.slice(scriptStart, scriptEnd);
-assert.ok(scriptStart >= 8 && scriptEnd > scriptStart, "script principal não encontrado");
-const selectionStart = script.indexOf("function pickExamGroup(");
-const selectionEnd = script.indexOf("function startUnebSim(", selectionStart);
-assert.ok(selectionStart >= 0 && selectionEnd > selectionStart, "seletor de provas UNEB não encontrado");
-const examContext = { Q: questions, shuffleList: list => [...list] };
-runInNewContext(script.slice(selectionStart, selectionEnd) + ";globalThis.__unebExam=unebExamItems;", examContext);
-const unebExamItems = examContext.__unebExam;
-
-test("banco possui questões suficientes para o primeiro dia objetivo da UNEB 2027", () => {
-  assert.ok(questions.filter(q => ["Língua Portuguesa", "Literatura"].includes(q.disciplina)).length >= 15);
-  assert.ok(questions.filter(q => q.disciplina === "Inglês").length >= 10);
-  assert.ok(questions.filter(q => q.area === "Humanas").length >= 20);
-});
-
-test("banco possui questões suficientes para o segundo dia objetivo da UNEB 2027", () => {
-  assert.ok(questions.filter(q => q.disciplina === "Matemática").length >= 15);
-  assert.ok(questions.filter(q => q.area === "Natureza").length >= 25);
-});
-
-test("simulados UNEB usam quantidades e tempos previstos no edital", () => {
-  assert.ok(app.includes("duration=day===1?270:240"));
-  assert.ok(app.includes('15,"Português e Literatura"'));
-  assert.ok(app.includes('q.disciplina==="Inglês"),10,"Língua Estrangeira'));
-  assert.ok(app.includes('q.area==="Humanas"),20,"Ciências Humanas'));
-  assert.ok(app.includes('q.disciplina==="Matemática"),15,"Matemática'));
-  assert.ok(app.includes('q.area==="Natureza"),25,"Ciências da Natureza'));
-  assert.ok(app.includes('examLabel:z.examLabel||""'));
-});
-
-test("questões de inglês são autorais e têm estrutura válida", () => {
-  const english = questions.filter(q => q.disciplina === "Inglês");
-  assert.equal(english.length, 10);
-  for (const q of english) {
-    assert.equal(q.fonte, "Autoral");
-    assert.ok(typeof q.apoio === "string" && q.apoio.length > 30);
-    assert.equal(q.o.length, 4);
-    assert.ok(Number.isInteger(q.a) && q.a >= 0 && q.a < 4);
-    assert.ok(q.e.length > 30);
-  }
-});
-
-test("seletor executa as duas provas com quotas exatas e sem duplicatas", () => {
-  const day1 = unebExamItems(1);
-  assert.equal(day1.length, 45);
-  assert.equal(new Set(day1.map(q => q.id)).size, 45);
-  assert.equal(day1.filter(q => ["Língua Portuguesa", "Literatura"].includes(q.disciplina)).length, 15);
-  assert.equal(day1.filter(q => q.disciplina === "Inglês").length, 10);
-  assert.equal(day1.filter(q => q.area === "Humanas").length, 20);
-
-  const day2 = unebExamItems(2);
-  assert.equal(day2.length, 40);
-  assert.equal(new Set(day2.map(q => q.id)).size, 40);
-  assert.equal(day2.filter(q => q.disciplina === "Matemática").length, 15);
-  assert.equal(day2.filter(q => q.area === "Natureza").length, 25);
-});
+const questions=JSON.parse(readFileSync(new URL("../questoes.json",import.meta.url),"utf8"));
+const app=readFileSync(new URL("../index.html",import.meta.url),"utf8");
+const s=app.indexOf("<script>")+8,e=app.indexOf("</script>",s),script=app.slice(s,e);
+const a=script.indexOf("function pickExamGroup("),b=script.indexOf("function startUnebSim(",a);
+assert.ok(a>=0&&b>a,"seletor UNEB não encontrado");
+const ctx={Q:questions,shuffleList:x=>[...x]};
+runInNewContext(script.slice(a,b)+";globalThis.exam=unebExamItems;",ctx);
+const exam=ctx.exam;
+test("somente Inglês é mantido como língua estrangeira",()=>{assert.equal(questions.filter(q=>q.disciplina==="Inglês").length,10);assert.equal(questions.filter(q=>["Espanhol","Francês"].includes(q.disciplina)).length,0)});
+test("todas as questões têm origem e perfil de cobrança explícitos",()=>{for(const q of questions){assert.ok(["uneb","vestibular","autoral"].includes(q.origemTipo));assert.ok(q.perfilCobranca?.length);assert.ok(["alinhada","complementar"].includes(q.prioridadeEdital));if(q.origemTipo!=="autoral")assert.ok(q.instituicao&&q.ano&&q.referencia)}});
+test("20 itens de História, Geografia e Atualidades estão disponíveis",()=>assert.ok(questions.filter(q=>["História","Geografia","Atualidades"].includes(q.disciplina)).length>=20));
+test("interface oferece filtro de origem e consulta de provas",()=>{assert.ok(app.includes('id="source-type"'));assert.ok(app.includes("vestibular2022.uneb.br/provas-vestibulares-anteriores"));assert.ok(app.includes("startQuiz('uneb-style')"));assert.ok(app.includes('q.origemTipo==="uneb"'))});
+test("simulados respeitam o recorte de Humanas do edital",()=>{assert.ok(app.includes('["História","Geografia","Atualidades"].includes(q.disciplina)'));assert.ok(app.includes("duration=day===1?270:240"))});
+test("questões de Inglês são autorais e estruturalmente válidas",()=>{for(const q of questions.filter(q=>q.disciplina==="Inglês")){assert.equal(q.fonte,"Autoral");assert.equal(q.origemTipo,"autoral");assert.ok(q.apoio?.length>30);assert.equal(q.o.length,4);assert.ok(Number.isInteger(q.a)&&q.a>=0&&q.a<4);assert.ok(q.e.length>30)}});
+test("simulados executam com quotas exatas e sem duplicatas",()=>{const x=exam(1),y=exam(2);assert.equal(x.length,45);assert.equal(new Set(x.map(q=>q.id)).size,45);assert.equal(x.filter(q=>["Língua Portuguesa","Literatura"].includes(q.disciplina)).length,15);assert.equal(x.filter(q=>q.disciplina==="Inglês").length,10);assert.equal(x.filter(q=>["História","Geografia","Atualidades"].includes(q.disciplina)).length,20);assert.equal(y.length,40);assert.equal(new Set(y.map(q=>q.id)).size,40);assert.equal(y.filter(q=>q.disciplina==="Matemática").length,15);assert.equal(y.filter(q=>q.area==="Natureza").length,25)});
