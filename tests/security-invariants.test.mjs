@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { runInNewContext } from "node:vm";
 
 const api = readFileSync(new URL("../functions/api/[[path]].js", import.meta.url), "utf8");
 const schema = readFileSync(new URL("../schema.sql", import.meta.url), "utf8");
@@ -100,4 +101,69 @@ test("JavaScript do aplicativo e da API permanece sintaticamente válido", () =>
     .replace(/^import QUESTIONS from .*;\s*/m, "")
     .replace("export async function onRequest", "async function onRequest");
   assert.doesNotThrow(() => new Function(apiSource));
+});
+
+
+function makeQueueHarness({user="alice",cryptoImpl}={}) {
+  const script=[...app.matchAll(/<script>([\s\S]*?)<\/script>/gi)][0][1];
+  const start=script.indexOf("const QUEUE_PREFIX=");
+  const end=script.indexOf("const API=async",start);
+  assert.ok(start>=0&&end>start,"queue implementation block must exist");
+  const storage=new Map();
+  const context={
+    S:{user,d:null,syncing:false,syncError:false},
+    localStorage:{
+      getItem:key=>storage.has(key)?storage.get(key):null,
+      setItem:(key,value)=>storage.set(key,String(value)),
+      removeItem:key=>storage.delete(key)
+    },
+    navigator:{onLine:true},
+    window:{addEventListener(){}},
+    document:{addEventListener(){},visibilityState:"visible",querySelector(){return null}},
+    crypto:cryptoImpl||{randomUUID:()=>"123e4567-e89b-42d3-a456-426614174000"},
+    $:()=>null,
+    API:async()=>({ok:true,d:{owner:user}}),
+    console,
+    Date,Math,JSON,Number,String,Array,Object,Set,Error,Promise,encodeURIComponent
+  };
+  runInNewContext(script.slice(start,end)+"\nglobalThis.__queueApi={createAttemptId,readQueue,writeQueue,flushPending,queueKey};",context);
+  return {context,storage,queue:context.__queueApi};
+}
+
+test("UUID alternativo é válido mesmo sem crypto.randomUUID", () => {
+  const deterministicCrypto={
+    getRandomValues(bytes){for(let i=0;i<bytes.length;i++)bytes[i]=i;return bytes}
+  };
+  const {queue}=makeQueueHarness({cryptoImpl:deterministicCrypto});
+  const id=queue.createAttemptId();
+  assert.match(id,/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i);
+});
+
+test("fila migra IDs antigos e mantém respostas separadas por conta", () => {
+  const {queue,storage}=makeQueueHarness();
+  storage.set("rota-uneb-outbox-v2:alice",JSON.stringify([
+    {qid:"q1",selected:2,elapsedMs:1200,attemptId:"legacy-1700000",mode:"study",createdAt:1}
+  ]));
+  const alice=queue.readQueue("alice");
+  assert.equal(alice.length,1);
+  assert.match(alice[0].attemptId,/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i);
+  assert.equal(queue.readQueue("bob").length,0);
+  const persisted=JSON.parse(storage.get("rota-uneb-outbox-v2:alice"));
+  assert.equal(persisted[0].attemptId,alice[0].attemptId);
+});
+
+test("resposta em andamento não altera a sessão local após logout", async () => {
+  const {context,storage,queue}=makeQueueHarness();
+  const item={qid:"q1",selected:1,elapsedMs:900,attemptId:"123e4567-e89b-42d3-a456-426614174000",mode:"study",createdAt:1};
+  storage.set("rota-uneb-outbox-v2:alice",JSON.stringify([item]));
+  storage.set("rota-uneb-outbox-v2:bob",JSON.stringify([{...item,attemptId:"123e4567-e89b-42d3-a456-426614174001"}]));
+  context.S.d={owner:"before"};
+  context.API=async(path)=>{
+    if(path==="answer"){context.S.user=null;return{ok:true,d:{owner:"alice"}}}
+    return{ok:true,d:{owner:"alice"}};
+  };
+  await queue.flushPending();
+  assert.equal(context.S.d.owner,"before");
+  assert.equal(queue.readQueue("alice").length,0);
+  assert.equal(queue.readQueue("bob").length,1);
 });
