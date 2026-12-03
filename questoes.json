@@ -12,7 +12,7 @@
       "R$ 185"
     ],
     "a": 0,
-    "e": "15% de 200 = 30; 200 − 30 = 170.",
+    "e": "Calculamos 15% de R$ 200,00: 0,15 × 200 = R$ 30,00. Esse é o valor do desconto. Subtraindo-o do preço original, 200 − 30 = R$ 170,00.",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -35,7 +35,7 @@
       "20% menor"
     ],
     "a": 1,
-    "e": "1,2 × 0,8 = 0,96, ou seja, 4% menor.",
+    "e": "Podemos considerar um valor inicial de 100. Após o aumento de 20%, ele passa a 120. A redução seguinte é de 20% sobre 120, isto é, 24; portanto, o resultado é 96. Como 96 corresponde a 4% menos que 100, o valor final fica 4% abaixo do inicial. Percentuais sucessivos incidem sobre bases diferentes.",
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -81,7 +81,7 @@
       "36 cm²"
     ],
     "a": 1,
-    "e": "A = π r² = 3 · 9 = 27.",
+    "e": "A área do círculo é calculada por A = πr². Como o raio mede 3 cm e o enunciado determina π = 3, temos A = 3 × 3² = 3 × 9 = 27 cm².",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -104,7 +104,7 @@
       "2/3"
     ],
     "a": 2,
-    "e": "Pares: 2, 4, 6 → 3 de 6 = 1/2.",
+    "e": "Um dado comum possui seis resultados igualmente prováveis: 1, 2, 3, 4, 5 e 6. Três deles são pares (2, 4 e 6). Assim, P = casos favoráveis/casos possíveis = 3/6 = 1/2, ou 50%.",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -127,7 +127,7 @@
       "420 km"
     ],
     "a": 2,
-    "e": "80 km/h × 5 h = 400 km.",
+    "e": "Primeiro calculamos a velocidade: 240 km ÷ 3 h = 80 km/h. Mantendo essa velocidade por 5 horas, a distância será d = v·t = 80 × 5 = 400 km.",
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -196,7 +196,7 @@
       "alunos muito"
     ],
     "a": 2,
-    "e": "Quem pratica a ação: 'Os alunos'.",
+    "e": "O sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda. Na oração, “Os alunos” é o sujeito; “estudaram” é o verbo e “muito” funciona como advérbio que modifica a ação.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -380,7 +380,7 @@
       "9 N"
     ],
     "a": 2,
-    "e": "F = m·a = 2·3 = 6 N.",
+    "e": "Aplicamos a segunda lei de Newton: Fresultante = m·a. Com massa de 2 kg e aceleração de 3 m/s², F = 2 × 3 = 6 kg·m/s², unidade equivalente a 6 newtons (N).",
     "disciplina": "Física",
     "dificuldade": "Fácil",
     "ano": null,
@@ -495,7 +495,7 @@
       "Kant"
     ],
     "a": 1,
-    "e": "O cogito é de René Descartes.",
+    "e": "A expressão “Penso, logo existo” corresponde ao cogito de René Descartes. Ao duvidar de tudo, Descartes identifica o próprio ato de pensar como uma certeza: se pensa, existe enquanto ser pensante.",
     "disciplina": "Filosofia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -541,7 +541,7 @@
       "6"
     ],
     "a": 3,
-    "e": "2x = 12, logo x = 6.",
+    "e": "Isolamos a incógnita: 2x + 7 = 19. Subtraindo 7 dos dois lados, obtemos 2x = 12. Dividindo ambos os lados por 2, chegamos a x = 6.",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -564,7 +564,7 @@
       "19"
     ],
     "a": 1,
-    "e": "20 + 21 = 41; o maior é 21.",
+    "e": "Se os números são consecutivos, podemos representá-los por n e n + 1. A soma é n + (n + 1) = 41; então 2n + 1 = 41, 2n = 40 e n = 20. O maior número é 21.",
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -610,7 +610,7 @@
       "10"
     ],
     "a": 3,
-    "e": "Pitágoras: 36 + 64 = 100; raiz = 10.",
+    "e": "Pelo teorema de Pitágoras, a hipotenusa h satisfaz h² = 6² + 8². Logo, h² = 36 + 64 = 100 e h = √100 = 10. A hipotenusa mede 10 unidades.",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -679,7 +679,7 @@
       "R$ 50"
     ],
     "a": 0,
-    "e": "J = 1000 · 0,02 · 5 = 100.",
+    "e": "Nos juros simples, o juro é calculado por J = C·i·t. Substituindo o capital de R$ 1.000, a taxa de 0,02 ao mês e o prazo de 5 meses: J = 1.000 × 0,02 × 5 = R$ 100,00.",
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -702,7 +702,7 @@
       "2 e 3"
     ],
     "a": 3,
-    "e": "Soma 5 e produto 6: 2 e 3.",
+    "e": "Na equação x² − 5x + 6 = 0, procuramos dois números cuja soma seja 5 e cujo produto seja 6: 2 e 3. Assim, x² − 5x + 6 = (x − 2)(x − 3), de modo que as raízes são x = 2 e x = 3.",
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -794,7 +794,7 @@
       "adição"
     ],
     "a": 1,
-    "e": "'Mas' liga ideias contrárias: oposição.",
+    "e": "“Mas” é uma conjunção coordenativa adversativa. Ela introduz uma ideia de contraste: esperava-se que a chegada cedo ajudasse a encontrar alguém, porém isso não aconteceu.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -840,7 +840,7 @@
       "pleonasmo"
     ],
     "a": 2,
-    "e": "Comparação implícita entre tempo e rio.",
+    "e": "A metáfora estabelece uma relação de sentido sem usar conectivo comparativo. Ao dizer que “o tempo é um rio”, o enunciado aproxima o fluxo contínuo do rio da passagem do tempo, sugerindo movimento e irreversibilidade.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1024,7 +1024,7 @@
       "50%"
     ],
     "a": 0,
-    "e": "AA, Aa, Aa, aa: 1 em 4.",
+    "e": "No cruzamento Aa × Aa, cada progenitor pode transmitir A ou a. As combinações possíveis são AA, Aa, aA e aa. Apenas uma das quatro combinações é aa; portanto, a probabilidade é 1/4 = 25%, supondo segregação mendeliana simples.",
     "disciplina": "Biologia",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -1070,7 +1070,7 @@
       "So"
     ],
     "a": 0,
-    "e": "Na vem do latim natrium.",
+    "e": "O símbolo do sódio é Na, derivado de seu nome latino, natrium. O símbolo químico nem sempre corresponde às primeiras letras do nome do elemento em português.",
     "disciplina": "Química",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1093,7 +1093,7 @@
       "3 átomos de hidrogênio"
     ],
     "a": 2,
-    "e": "O índice 2 refere-se ao hidrogênio.",
+    "e": "Na fórmula H₂O, a ausência de índice após O indica um átomo de oxigênio, enquanto o índice 2 após H indica dois átomos de hidrogênio. Portanto, cada molécula de água possui dois átomos de hidrogênio e um de oxigênio.",
     "disciplina": "Química",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1162,7 +1162,7 @@
       "não participam do ciclo"
     ],
     "a": 1,
-    "e": "Fungos e bactérias reciclam nutrientes.",
+    "e": "Decompositores, como muitos fungos e bactérias, degradam restos de seres vivos e resíduos orgânicos. Nesse processo, devolvem nutrientes ao ambiente, permitindo sua reutilização pelos produtores e contribuindo para a ciclagem da matéria.",
     "disciplina": "Biologia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1185,7 +1185,7 @@
       "0,5 A"
     ],
     "a": 1,
-    "e": "i = U/R = 20/10 = 2 A.",
+    "e": "Pela lei de Ohm, U = R·i. Isolando a corrente, i = U/R. Com tensão de 20 V e resistência de 10 Ω, i = 20/10 = 2 A.",
     "disciplina": "Física",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1208,7 +1208,7 @@
       "composto"
     ],
     "a": 0,
-    "e": "Apresenta duas fases visíveis.",
+    "e": "Água e óleo formam duas fases porque não se misturam uniformemente nas condições comuns. Uma mistura que apresenta mais de uma fase é classificada como heterogênea.",
     "disciplina": "Química",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1254,7 +1254,7 @@
       "a criação da CLT"
     ],
     "a": 2,
-    "e": "Assinada pela Princesa Isabel.",
+    "e": "A Lei Áurea, assinada em 13 de maio de 1888, extinguiu legalmente a escravidão no Brasil. A lei não veio acompanhada de medidas amplas de inclusão social, acesso à terra ou reparação para a população liberta.",
     "disciplina": "História",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1300,7 +1300,7 @@
       "Lei do Ventre Livre"
     ],
     "a": 0,
-    "e": "A CLT reuniu a legislação trabalhista.",
+    "e": "Em 1943, durante o Estado Novo de Getúlio Vargas, foi promulgada a Consolidação das Leis do Trabalho (CLT), que reuniu e sistematizou normas trabalhistas existentes. Ela se tornou um marco da legislação do trabalho no país.",
     "disciplina": "História",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1323,7 +1323,7 @@
       "mineração"
     ],
     "a": 2,
-    "e": "É o processo de urbanização.",
+    "e": "Urbanização é o processo de crescimento da população urbana e de expansão das cidades, associado a transformações econômicas e sociais. A migração do campo para a cidade pode contribuir para esse processo, mas não é seu único fator.",
     "disciplina": "Geografia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1346,7 +1346,7 @@
       "rio Amazonas"
     ],
     "a": 2,
-    "e": "Liga Sudeste e Nordeste.",
+    "e": "O rio São Francisco recebeu historicamente o apelido de “rio da integração nacional” por atravessar diferentes áreas do território e conectar regiões, com importância para o abastecimento, a agricultura, a geração de energia e os transportes.",
     "disciplina": "Geografia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1392,7 +1392,7 @@
       "Aristóteles"
     ],
     "a": 1,
-    "e": "Expressa a humildade socrática.",
+    "e": "A frase “Só sei que nada sei” é tradicionalmente associada a Sócrates e sintetiza sua postura de reconhecer os limites do próprio conhecimento. É uma formulação popular que resume ideias transmitidas principalmente pelos diálogos de Platão, não uma citação literal seguramente registrada.",
     "disciplina": "Filosofia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1415,7 +1415,7 @@
       "proximidade de montanhas"
     ],
     "a": 1,
-    "e": "Os raios chegam mais perpendiculares.",
+    "e": "Nas proximidades do Equador, os raios solares incidem, em média, mais perpendicularmente ao longo do ano. A energia fica concentrada em uma área menor do que quando os raios chegam muito inclinados, favorecendo temperaturas médias elevadas.",
     "disciplina": "Geografia",
     "dificuldade": "Fácil",
     "ano": null,
