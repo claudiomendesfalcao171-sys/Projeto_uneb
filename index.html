@@ -32,9 +32,30 @@ textarea{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-
 .exp{border-left:4px solid var(--de);padding:6px 12px;margin-top:10px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .5s}}
+
+:root{--font-scale:1}
+:root[data-theme="light"]{color-scheme:light;--bg:#eef3f1;--card:#fff;--ink:#12303b;--mut:#5b7480;--az:#1d4e9e;--de:#e8a317;--ok:#1e8e5a;--no:#c23b3b;--bd:#d3dedb}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1c24;--card:#152a35;--ink:#e6f0ee;--mut:#a9bec6;--az:#83adf5;--de:#f0c45b;--ok:#4cc68c;--no:#ef8585;--bd:#35515e}
+body{font-size:calc(16px * var(--font-scale))}
+.m{font-size:calc(14px * var(--font-scale))}
+button,select,input,textarea{font-size:1em}
+button:disabled{cursor:not-allowed;opacity:.55}
+a,button,input,select,textarea,[tabindex]:not([tabindex="-1"]){scroll-margin-top:12px}
+:focus-visible{outline:3px solid var(--de)!important;outline-offset:3px!important}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:var(--card);color:var(--ink);padding:10px 14px;border:2px solid var(--az);border-radius:8px}
+.skip-link:focus{top:12px}
+.settings-toolbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.settings-toolbar button{padding:6px 10px;font-size:.9em}
+.settings-toolbar .setting-label{font-size:.85em;color:var(--mut);align-self:center}
+.focus-exit{display:none;margin:8px 0}
+body.focus-mode nav,body.focus-mode .settings-toolbar{display:none}
+body.focus-mode .focus-exit{display:block}
+@media(max-width:520px){header{align-items:flex-start;flex-direction:column}header #who{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:5px}main{padding:10px}nav button{flex:1 1 auto}.settings-toolbar button{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#app">Pular para o conteúdo</a>
 <header><b>Rota UNEB</b><span id="who"></span></header>
 <main id="app"></main>
 <script>
@@ -232,9 +253,41 @@ async function logout(){
   S.d=null;S.user=null;login();
 }
 
+const PREF_KEY="rota-uneb-ui-preferences-v1";
+const UI_PREF_DEFAULTS={theme:"system",fontScale:1,focus:false};
+function readUiPrefs(){
+  try{const raw=JSON.parse(localStorage.getItem(PREF_KEY)||"{}");return{theme:["system","light","dark"].includes(raw.theme)?raw.theme:"system",fontScale:[0.9,1,1.1,1.2].includes(raw.fontScale)?raw.fontScale:1,focus:raw.focus===true}}catch{return{...UI_PREF_DEFAULTS}}
+}
+let UI_PREFS=readUiPrefs();
+function saveUiPrefs(){try{localStorage.setItem(PREF_KEY,JSON.stringify(UI_PREFS))}catch{}}
+function applyUiPrefs(){
+  const root=document.documentElement;
+  if(UI_PREFS.theme==="system")root.removeAttribute("data-theme");else root.setAttribute("data-theme",UI_PREFS.theme);
+  root.style.setProperty("--font-scale",String(UI_PREFS.fontScale));
+  document.body.classList.toggle("focus-mode",UI_PREFS.focus);
+}
+function cycleTheme(){
+  const order=["system","light","dark"],next=order[(order.indexOf(UI_PREFS.theme)+1)%order.length];
+  UI_PREFS.theme=next;saveUiPrefs();applyUiPrefs();shell($("#app").innerHTML.replace(/^<nav[\\s\\S]*?<\\/nav>/,"").replace(/^<div class="settings-toolbar"[\\s\\S]*?<\\/div>/,""));
+}
+function changeFont(delta){
+  UI_PREFS.fontScale=Math.max(.9,Math.min(1.2,Math.round((UI_PREFS.fontScale+delta)*100)/100));
+  saveUiPrefs();applyUiPrefs();
+}
+function toggleFocus(){
+  UI_PREFS.focus=!UI_PREFS.focus;saveUiPrefs();applyUiPrefs();
+  const btn=$("#focus-toggle");if(btn)btn.textContent=UI_PREFS.focus?"Ativar navegação":"Modo concentração";
+}
 function shell(inner){
   const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
-  $("#app").innerHTML=`<nav aria-label="Seções">${tabs.map(t=>`<button class="${S.view===t[0]?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>${inner}`;
+  applyUiPrefs();
+  $("#app").innerHTML=`<nav aria-label="Navegação principal">${tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>
+  <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
+    <span class="setting-label">Aparência:</span><button type="button" onclick="cycleTheme()" aria-label="Alternar tema">Tema: ${UI_PREFS.theme==="system"?"Sistema":UI_PREFS.theme==="light"?"Claro":"Escuro"}</button>
+    <span class="setting-label">Fonte:</span><button type="button" onclick="changeFont(-.1)" aria-label="Diminuir tamanho da fonte" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button><button type="button" onclick="changeFont(.1)" aria-label="Aumentar tamanho da fonte" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
+    <button id="focus-toggle" type="button" onclick="toggleFocus()">${UI_PREFS.focus?"Ativar navegação":"Modo concentração"}</button>
+  </div>
+  <div class="focus-exit"><button type="button" onclick="toggleFocus()">Sair do modo concentração</button></div>${inner}`;
 }
 function renderLearn(){
   const areas=["Todas",...AREAS];
