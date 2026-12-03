@@ -321,9 +321,9 @@
     "O número de questões por disciplina no edital não é frequência de assuntos dentro da disciplina.",
     "A plataforma mantém Inglês como única língua estrangeira por escolha do estudante.",
     "Questões novas com estilo UNEB são autorais e não devem ser apresentadas como questões oficiais.",
-    "A análise de 2025 cobre os exemplos identificados nos blocos de Inglês e História; a classificação completa de todas as questões da edição ainda está pendente.",
     "As questões q116–q146 são autorais, ainda que usem a etiqueta de padrão UNEB; não são questões oficiais da banca.",
-    "A edição UNEB 2024, 2º dia, foi classificada integralmente (40/40); a amostra de uma edição ainda não permite generalizar incidência histórica para todas as provas."
+    "A edição UNEB 2024, 2º dia, foi classificada integralmente (40/40); a amostra de uma edição ainda não permite generalizar incidência histórica para todas as provas.",
+    "UNEB 2025, 2º dia: classificação temática parcial de 37/40 questões; questões 1, 3 e 14 ainda sem classificação. A questão 26 foi anulada. Gabarito definitivo individualizado; nenhuma letra foi inferida."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -446,7 +446,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte."
   },
-  "proximaPrioridadeTecnica": "Concluir a classificação questão a questão das provas UNEB 2025 e 2026, começando pelo 2º dia de 2025 após confirmar o PDF oficial direto; publicar frequências somente para amostras integrais verificadas.",
+  "proximaPrioridadeTecnica": "Completar as três questões ainda não classificadas do 2º dia de 2025 (1, 3 e 14) e depois iniciar a classificação questão a questão do 2º dia de 2026.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
