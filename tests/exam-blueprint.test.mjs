@@ -17,13 +17,13 @@ test("banco possui questões suficientes para o segundo dia objetivo da UNEB 202
 });
 
 test("simulados UNEB usam quantidades e tempos previstos no edital", () => {
-  assert.match(app, /duration=day===1\?270:240/);
-  assert.match(app, /15,"Português e Literatura"/);
-  assert.match(app, /disciplina==="Inglês"\),10,"Língua Estrangeira/);
-  assert.match(app, /"Ciências Humanas"\),20/);
-  assert.match(app, /"Matemática"\),15/);
-  assert.match(app, /"Ciências da Natureza"\),25/);
-  assert.match(app, /examLabel:z\.examLabel\|\|""/);
+  assert.ok(app.includes("duration=day===1?270:240"));
+  assert.ok(app.includes('15,"Português e Literatura"'));
+  assert.ok(app.includes('q.disciplina==="Inglês"),10,"Língua Estrangeira'));
+  assert.ok(app.includes('q.area==="Humanas"),20,"Ciências Humanas'));
+  assert.ok(app.includes('q.disciplina==="Matemática"),15,"Matemática'));
+  assert.ok(app.includes('q.area==="Natureza"),25,"Ciências da Natureza'));
+  assert.ok(app.includes('examLabel:z.examLabel||""'));
 });
 
 test("questões de inglês são autorais e têm estrutura válida", () => {
