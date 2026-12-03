@@ -89,5 +89,292 @@
       "Relacione esses elementos à maior participação de setores populares, sem supor que todos os participantes defendiam exatamente as mesmas propostas."
     ],
     "tip": "Para contextualizar, relacione o movimento à Salvador colonial, à desigualdade social e à circulação de ideias iluministas."
+  },
+  {
+    "id": "mat-funcoes",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Funções",
+    "title": "Funções: relações entre grandezas",
+    "summary": "Uma função associa cada elemento do domínio a exatamente um elemento do contradomínio. Ela permite representar relações entre grandezas por tabelas, gráficos e expressões.",
+    "concepts": [
+      "Domínio: valores de entrada permitidos.",
+      "Contradomínio: conjunto de chegada definido para a função.",
+      "Imagem: valores que a função efetivamente assume.",
+      "Em f(x), x é a variável independente e f(x) representa o valor associado.",
+      "No gráfico, cada valor de x deve corresponder a um único y para representar uma função."
+    ],
+    "example": "Considere f(x) = 2x + 3. Determine a imagem de 4.",
+    "solution": [
+      "Substitua x por 4: f(4) = 2 · 4 + 3.",
+      "Calcule a multiplicação: 8 + 3.",
+      "Logo, f(4) = 11."
+    ],
+    "tip": "Em gráficos, use o teste da reta vertical: se uma reta vertical cruzar o gráfico em mais de um ponto, ele não representa uma função de x."
+  },
+  {
+    "id": "mat-geometria",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Geometria",
+    "title": "Geometria plana: perímetro e área",
+    "summary": "Perímetro mede o contorno de uma figura; área mede a superfície ocupada. As unidades e as fórmulas variam conforme a figura.",
+    "concepts": [
+      "Perímetro é a soma dos comprimentos dos lados.",
+      "Área do retângulo: base × altura.",
+      "Área do triângulo: (base × altura)/2.",
+      "Área do círculo: πr²; comprimento da circunferência: 2πr.",
+      "Converta as medidas para a mesma unidade antes de calcular."
+    ],
+    "example": "Um retângulo tem 8 cm de base e 5 cm de altura. Calcule sua área e seu perímetro.",
+    "solution": [
+      "Área: 8 × 5 = 40 cm².",
+      "Perímetro: 8 + 5 + 8 + 5 = 26 cm.",
+      "Portanto, a área é 40 cm² e o perímetro é 26 cm."
+    ],
+    "tip": "Área usa unidades quadradas (cm², m²); perímetro usa unidades lineares (cm, m)."
+  },
+  {
+    "id": "mat-probabilidade",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Probabilidade",
+    "title": "Probabilidade: chance de ocorrência",
+    "summary": "Em situações equiprováveis, a probabilidade é a razão entre o número de resultados favoráveis e o número total de resultados possíveis.",
+    "concepts": [
+      "P(A) = casos favoráveis / casos possíveis, quando os resultados são equiprováveis.",
+      "A probabilidade varia de 0 a 1, ou de 0% a 100%.",
+      "Evento impossível tem probabilidade 0; evento certo tem probabilidade 1.",
+      "O complementar de A tem probabilidade 1 − P(A).",
+      "Em eventos independentes, a probabilidade conjunta é o produto das probabilidades."
+    ],
+    "example": "Em um dado comum e honesto, qual a probabilidade de sair um número par?",
+    "solution": [
+      "Os resultados possíveis são 1, 2, 3, 4, 5 e 6: seis casos.",
+      "Os casos favoráveis são 2, 4 e 6: três casos.",
+      "P = 3/6 = 1/2 = 50%."
+    ],
+    "tip": "Antes de aplicar a fórmula, verifique se os resultados são realmente equiprováveis."
+  },
+  {
+    "id": "mat-estatistica",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Estatística",
+    "title": "Estatística: média, mediana e moda",
+    "summary": "Medidas de tendência central resumem um conjunto de dados. A escolha da medida depende da distribuição e do que se deseja representar.",
+    "concepts": [
+      "Média aritmética: soma dos valores dividida pela quantidade de valores.",
+      "Mediana: valor central após ordenar os dados; com quantidade par, é a média dos dois centrais.",
+      "Moda: valor que aparece com maior frequência.",
+      "Valores extremos podem alterar bastante a média.",
+      "Gráficos e tabelas devem ser lidos observando título, escala, legenda e unidade."
+    ],
+    "example": "Considere os valores 2, 4, 4, 6 e 9. Determine média, mediana e moda.",
+    "solution": [
+      "Média: (2 + 4 + 4 + 6 + 9)/5 = 25/5 = 5.",
+      "Mediana: o terceiro valor da lista ordenada é 4.",
+      "Moda: 4 aparece duas vezes, mais que os demais."
+    ],
+    "tip": "Ordene os dados antes de encontrar a mediana; não confunda mediana com média."
+  },
+  {
+    "id": "ling-gramatica",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Gramática",
+    "title": "Classes de palavras e efeitos de sentido",
+    "summary": "As classes gramaticais identificam o papel das palavras na construção das frases. Em interpretação, importa observar também o efeito de sentido produzido por essas escolhas.",
+    "concepts": [
+      "Substantivos nomeiam seres, objetos, lugares, sentimentos e ideias.",
+      "Adjetivos caracterizam substantivos e podem expressar avaliação.",
+      "Verbos indicam ações, estados ou fenômenos e marcam tempo, modo e pessoa.",
+      "Advérbios modificam verbos, adjetivos ou outros advérbios, indicando circunstâncias ou intensidade.",
+      "Pronomes retomam ou acompanham nomes e ajudam na coesão textual."
+    ],
+    "example": "Na frase “A pesquisadora apresentou cuidadosamente os resultados”, identifique o advérbio.",
+    "solution": [
+      "Localize o verbo: “apresentou”.",
+      "Pergunte como a ação foi realizada.",
+      "“Cuidadosamente” modifica o verbo e indica modo."
+    ],
+    "tip": "Em questões de texto, não basta nomear a classe: explique o efeito que a palavra produz no contexto."
+  },
+  {
+    "id": "ling-modernismo",
+    "area": "Linguagens",
+    "disciplina": "Literatura",
+    "topic": "Modernismo brasileiro",
+    "title": "Modernismo brasileiro: ruptura e identidade",
+    "summary": "O Modernismo brasileiro buscou renovar a linguagem artística e discutir a identidade nacional, rompendo com padrões estéticos tradicionais.",
+    "concepts": [
+      "A Semana de Arte Moderna de 1922 é um marco simbólico do movimento.",
+      "A primeira fase modernista valorizou experimentação, irreverência e ruptura formal.",
+      "A linguagem aproximou-se da oralidade e de temas do cotidiano brasileiro.",
+      "A segunda fase ampliou a crítica social e a reflexão sobre questões regionais e nacionais.",
+      "O movimento não foi homogêneo: reuniu autores e propostas diferentes."
+    ],
+    "example": "Uma questão apresenta um poema com versos livres, linguagem coloquial e crítica a modelos literários tradicionais.",
+    "solution": [
+      "Observe a liberdade formal e a linguagem próxima da fala.",
+      "Relacione a ruptura estética às propostas modernistas.",
+      "Considere o contexto de renovação artística associado ao início do século XX."
+    ],
+    "tip": "Associe o Modernismo à experimentação, mas evite reduzir todo o movimento a uma única característica."
+  },
+  {
+    "id": "nat-genetica",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Genética",
+    "title": "Genética: genes, alelos e hereditariedade",
+    "summary": "A genética estuda a transmissão e a expressão das características hereditárias. Genes são segmentos de DNA que participam da determinação de características.",
+    "concepts": [
+      "DNA armazena informação genética; genes são segmentos funcionais do DNA.",
+      "Alelos são versões de um mesmo gene.",
+      "Genótipo corresponde à constituição genética; fenótipo resulta da interação entre genótipo e ambiente.",
+      "Em modelos mendelianos simples, alelo dominante manifesta-se no heterozigoto.",
+      "A meiose contribui para a formação de gametas com metade do número de cromossomos."
+    ],
+    "example": "Em um modelo simples, A é dominante sobre a. Qual o resultado do cruzamento Aa × Aa?",
+    "solution": [
+      "Cada genitor pode formar gametas A ou a.",
+      "As combinações possíveis são AA, Aa, Aa e aa.",
+      "A proporção genotípica é 1 AA : 2 Aa : 1 aa.",
+      "Com dominância completa, a proporção fenotípica é 3 dominante : 1 recessivo."
+    ],
+    "tip": "As proporções mendelianas dependem das hipóteses do problema; leia se há dominância completa, codominância ou herança ligada ao sexo."
+  },
+  {
+    "id": "nat-cinematica",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Cinemática",
+    "title": "Cinemática: posição, velocidade e aceleração",
+    "summary": "A cinemática descreve os movimentos sem investigar suas causas. As grandezas mais usadas são posição, deslocamento, velocidade e aceleração.",
+    "concepts": [
+      "Deslocamento é a diferença entre posição final e inicial.",
+      "Velocidade média é deslocamento dividido pelo intervalo de tempo.",
+      "No movimento uniforme, a velocidade é constante e a posição varia linearmente com o tempo.",
+      "Aceleração média é a variação da velocidade dividida pelo intervalo de tempo.",
+      "Converta unidades com atenção, especialmente km/h e m/s."
+    ],
+    "example": "Um móvel percorre 100 m em 20 s, em linha reta e no mesmo sentido. Determine a velocidade média.",
+    "solution": [
+      "Use vₘ = Δs/Δt.",
+      "Substitua: vₘ = 100/20.",
+      "A velocidade média é 5 m/s."
+    ],
+    "tip": "Velocidade média considera deslocamento; rapidez média considera a distância total percorrida."
+  },
+  {
+    "id": "nat-tabela-periodica",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Tabela periódica",
+    "title": "Tabela periódica: organização dos elementos",
+    "summary": "A tabela periódica organiza os elementos químicos em ordem crescente de número atômico e evidencia padrões de propriedades.",
+    "concepts": [
+      "Número atômico (Z) é a quantidade de prótons no núcleo.",
+      "Períodos são as linhas; grupos ou famílias são as colunas.",
+      "Elementos de uma mesma família tendem a apresentar propriedades químicas semelhantes.",
+      "Metais, ametais e gases nobres ocupam regiões características da tabela.",
+      "A posição do elemento ajuda a prever distribuição eletrônica e comportamento químico."
+    ],
+    "example": "Um elemento está no grupo 1 e no terceiro período. Identifique sua posição geral e o elemento.",
+    "solution": [
+      "O terceiro período corresponde à terceira linha da tabela.",
+      "O grupo 1 corresponde à primeira coluna, desconsiderado o hidrogênio.",
+      "O elemento nessa posição é o sódio (Na)."
+    ],
+    "tip": "Não confunda número do período com número de elétrons de valência em todos os elementos; use a configuração eletrônica quando necessário."
+  },
+  {
+    "id": "hum-brasil-imperio",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "Brasil Império",
+    "title": "Brasil Império: formação e conflitos",
+    "summary": "O período imperial brasileiro, de 1822 a 1889, foi marcado pela construção do Estado nacional, disputas políticas, conflitos regionais e manutenção da escravidão durante grande parte do período.",
+    "concepts": [
+      "A Independência ocorreu em 1822 e manteve D. Pedro I como imperador.",
+      "O Primeiro Reinado enfrentou tensões políticas e terminou com a abdicação em 1831.",
+      "O Período Regencial foi marcado por revoltas e disputas sobre a centralização do poder.",
+      "O Segundo Reinado teve expansão cafeeira, conflitos externos e crescimento do movimento abolicionista.",
+      "A Lei Áurea, de 1888, aboliu juridicamente a escravidão, sem garantir inclusão social aos libertos."
+    ],
+    "example": "Uma questão relaciona revoltas regenciais à organização política do Brasil após a abdicação de D. Pedro I.",
+    "solution": [
+      "Localize o contexto: período entre 1831 e 1840.",
+      "Identifique tensões entre projetos centralizadores e demandas provinciais.",
+      "Relacione as revoltas às disputas por poder, autonomia e condições sociais."
+    ],
+    "tip": "Organize o período em três etapas: Primeiro Reinado, Regências e Segundo Reinado."
+  },
+  {
+    "id": "hum-geografia-urbana",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Geografia urbana",
+    "title": "Urbanização: crescimento e desigualdades",
+    "summary": "Urbanização é o aumento da proporção da população que vive em cidades. O processo envolve transformações econômicas, espaciais e sociais.",
+    "concepts": [
+      "Urbanização não é sinônimo de crescimento da população total: refere-se ao aumento da população urbana em relação à população total.",
+      "A industrialização e a oferta de serviços atraem população para as cidades.",
+      "A expansão urbana pode ocorrer de forma desigual, com segregação socioespacial.",
+      "Conurbação é a união física das manchas urbanas de municípios vizinhos.",
+      "Mobilidade, saneamento, habitação e acesso a equipamentos públicos são desafios urbanos."
+    ],
+    "example": "Uma região metropolitana apresenta municípios com áreas urbanizadas que se encontram fisicamente.",
+    "solution": [
+      "Observe que as manchas urbanas de municípios diferentes estão conectadas.",
+      "Esse processo é denominado conurbação.",
+      "A integração física não elimina necessariamente as divisões administrativas."
+    ],
+    "tip": "Diferencie metrópole, região metropolitana, conurbação e megalópole: são conceitos relacionados, mas não equivalentes."
+  },
+  {
+    "id": "hum-sociologia-desigualdade",
+    "area": "Humanas",
+    "disciplina": "Sociologia",
+    "topic": "Desigualdade social",
+    "title": "Desigualdade social: estruturas e oportunidades",
+    "summary": "A desigualdade social envolve diferenças sistemáticas no acesso a renda, educação, saúde, moradia, trabalho e participação política.",
+    "concepts": [
+      "Desigualdade não se limita à renda; possui dimensões sociais, territoriais, raciais e de gênero.",
+      "Estratificação social organiza grupos em posições desiguais na sociedade.",
+      "Mobilidade social é a mudança de posição de indivíduos ou grupos na estrutura social.",
+      "A meritocracia enfatiza esforço individual, mas pode ignorar desigualdades nas condições de partida.",
+      "Políticas públicas podem reduzir barreiras e ampliar o acesso a direitos."
+    ],
+    "example": "Duas pessoas têm desempenho semelhante, mas uma delas não dispõe de acesso equivalente a transporte, internet e materiais de estudo.",
+    "solution": [
+      "Identifique a diferença nas condições de partida.",
+      "Relacione os recursos desiguais às oportunidades educacionais.",
+      "Conclua que resultados não dependem apenas do esforço individual."
+    ],
+    "tip": "Em questões sociológicas, procure explicações estruturais e evite atribuir fenômenos sociais exclusivamente a escolhas individuais."
+  },
+  {
+    "id": "hum-filosofia-etica",
+    "area": "Humanas",
+    "disciplina": "Filosofia",
+    "topic": "Ética",
+    "title": "Ética: reflexão sobre a ação humana",
+    "summary": "A ética investiga princípios e critérios que orientam a ação humana, discutindo o que pode ser considerado justo, correto ou desejável.",
+    "concepts": [
+      "Ética é reflexão filosófica sobre valores e normas; moral refere-se a normas e costumes vividos por grupos.",
+      "A ética das virtudes, associada a Aristóteles, destaca a formação do caráter e a busca do justo meio.",
+      "A ética kantiana enfatiza o dever e princípios que possam valer universalmente.",
+      "O utilitarismo avalia ações por suas consequências para o bem-estar geral.",
+      "Dilemas éticos envolvem conflitos entre valores ou deveres."
+    ],
+    "example": "Uma decisão beneficia muitas pessoas, mas prejudica gravemente uma pessoa. Diferentes teorias éticas podem avaliá-la de modos distintos.",
+    "solution": [
+      "Uma abordagem utilitarista considera as consequências gerais para o bem-estar.",
+      "Uma abordagem kantiana pergunta se a ação respeita a dignidade e princípios universalizáveis.",
+      "Compare os critérios usados, em vez de presumir que as teorias chegam à mesma conclusão."
+    ],
+    "tip": "Associe cada corrente ao seu critério central: virtude e caráter; dever; ou consequências."
   }
 ]
