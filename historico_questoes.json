@@ -1802,6 +1802,175 @@
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
         }
       ]
+    },
+    {
+      "year": 2024,
+      "day": 1,
+      "edition": "UNEB 2024 — 1º dia (Português/Literatura classificado; demais áreas pendentes)",
+      "sourceType": "caderno oficial matriz pós-recursos, versão de Inglês",
+      "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf",
+      "totalQuestions": 45,
+      "classifiedQuestions": 15,
+      "coverageStatus": "parcial",
+      "note": "15/45 questões classificadas: Português/Literatura Q1–15. A Q3 está anulada. Inglês Q16–25 e Ciências Humanas Q26–45 permanecem pendentes; a edição não será considerada completa até a conferência dessas áreas.",
+      "sourceNotes": [
+        "Caderno oficial matriz pós-recursos, versão de Inglês: https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf",
+        "Questão 3 identificada como anulada no próprio caderno.",
+        "A classificação é temática; gabaritos não foram incluídos."
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Gramática e sintaxe",
+          "subtopic": "Transitividade verbal",
+          "skill": "Comparar a transitividade de verbos em diferentes contextos.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 2,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Literatura brasileira",
+          "subtopic": "Modernismo e geração de 1930",
+          "skill": "Reconhecer características das fases modernistas e situar Jorge Amado no contexto literário.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 3,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Pontuação e sintaxe",
+          "subtopic": "Reescrita e organização sintática",
+          "skill": "Avaliar a reescrita de uma construção, preservando o sentido e a adequação à norma-padrão.",
+          "officialAnswer": null,
+          "status": "anulada",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 4,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Figuras de linguagem",
+          "subtopic": "Prosopopeia",
+          "skill": "Identificar figura de linguagem e seus efeitos de sentido em texto literário.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 5,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Sintaxe",
+          "subtopic": "Classificação do sujeito",
+          "skill": "Reconhecer sujeito paciente em construção com partícula apassivadora.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 6,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Variação linguística",
+          "subtopic": "Linguagem coloquial e marcas de oralidade",
+          "skill": "Identificar marcas de informalidade e variação linguística em texto literário.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 7,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Literatura brasileira e crítica social",
+          "subtopic": "Preconceito e injustiça social em Tenda dos Milagres",
+          "skill": "Interpretar a dimensão social e crítica de obra literária.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 8,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Coesão e semântica",
+          "subtopic": "Conjunção adversativa",
+          "skill": "Reconhecer o valor semântico de conectivo e sua substituição contextual.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 9,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Sintaxe",
+          "subtopic": "Função sintática do sujeito",
+          "skill": "Identificar a função sintática de um sintagma nominal em oração.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 10,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Teoria narrativa",
+          "subtopic": "Foco narrativo e narrador onisciente",
+          "skill": "Distinguir narrador participante, observador e onisciente a partir das informações narradas.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 11,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Funções da linguagem",
+          "subtopic": "Função emotiva",
+          "skill": "Reconhecer a função da linguagem predominante em poema centrado na expressão subjetiva.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 12,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Literatura brasileira e sociedade",
+          "subtopic": "Migração nordestina e consequências sociais em Essa Terra",
+          "skill": "Interpretar tema e enredo de romance associado à migração e às transformações sociais.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 13,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Sintaxe",
+          "subtopic": "Adjunto adverbial de modo",
+          "skill": "Identificar função sintática de expressão adverbial em contexto.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 14,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Morfologia",
+          "subtopic": "Formação de palavras: parassíntese e sufixação",
+          "skill": "Distinguir processos de formação de palavras.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 15,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Coesão e relações lógico-semânticas",
+          "subtopic": "Relação de oposição entre períodos",
+          "skill": "Identificar relação semântica entre períodos, especialmente contraste ou oposição.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        }
+      ]
     }
   ],
   "comparativeAnalysis": {
