@@ -38,11 +38,11 @@ input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-rad
 /* ===== BANCO DE QUESTÕES (Parte 1: amostra autoral; Parte 3 importa provas oficiais) ===== */
 const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
 let Q=[];
-async function loadQ(){if(Q.length)return;try{Q=await (await fetch("/questoes.json")).json()}catch{$("#app").innerHTML='<div class="card">Não foi possível carregar as questões. Recarregue a página.</div>'}}
+async function loadQ(){if(Q.length)return true;try{const r=await fetch("/questoes.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data)||!data.length)throw new Error();const ids=new Set();for(const q of data){if(!q||typeof q.id!=="string"||ids.has(q.id)||!Array.isArray(q.o)||q.o.length<2||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||typeof q.q!=="string"||typeof q.e!=="string")throw new Error();ids.add(q.id)}Q=data;return true}catch{$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar um banco de questões válido. Recarregue a página ou contate o administrador.</div>';return false}}
 
 /* ===== ARMAZENAMENTO (Parte 2 troca por API Cloudflare D1, mantendo estas funções) ===== */
-const API=async(path,body)=>{try{const r=await fetch("/api/"+path,{method:body?"POST":"GET",headers:body?{"Content-Type":"application/json"}:{},body:body?JSON.stringify(body):undefined,credentials:"same-origin"});const j=await r.json().catch(()=>({}));return{...j,ok:r.ok}}catch{return{ok:false,error:"Sem conexão. Tente de novo."}}};
-const DB={commit(q){const r=S.d.s[q.id],t=today();API("sync",{qid:q.id,rec:r,xp:S.d.xp,streak:S.d.streak,last:S.d.last,day:t,count:S.d.log[t]})}};
+const API=async(path,body)=>{try{const r=await fetch("/api/"+path,{method:body!==undefined?"POST":"GET",headers:body!==undefined?{"Content-Type":"application/json"}:{},body:body!==undefined?JSON.stringify(body):undefined,credentials:"same-origin",cache:"no-store"});const j=await r.json().catch(()=>({}));return{...j,ok:r.ok,status:r.status}}catch{return{ok:false,error:"Sem conexão. Verifique sua internet e tente novamente."}}};
+// O servidor registra cada resposta e calcula XP, sequência e revisão.
 const S={d:null,view:"home",quiz:null};
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -68,17 +68,17 @@ function pick(pool,n){
   }
   return out;
 }
-function record(q,ok){
-  const r=S.d.s[q.id]||{n:0,c:0,ease:2.3,iv:0,due:0};
-  r.n++;if(ok)r.c++;
-  if(ok){r.iv=r.iv?Math.round(r.iv*r.ease):1;r.ease=Math.min(3,r.ease+0.1);r.due=Date.now()+r.iv*DAY}
-  else{r.iv=0;r.ease=Math.max(1.3,r.ease-0.2);r.due=Date.now()+10*60*1000}
-  S.d.s[q.id]=r;
-  S.d.xp+=ok?10:2;
-  const t=today();
-  if(S.d.last!==t){S.d.streak=(S.d.last===new Date(Date.now()-DAY).toISOString().slice(0,10))?S.d.streak+1:1;S.d.last=t}
-  S.d.log[t]=(S.d.log[t]||0)+1;
-  DB.commit(q);
+async function record(q,selected,elapsedMs){
+  const attemptId=crypto.randomUUID();
+  const result=await API("answer",{
+    qid:q.id,
+    selected,
+    elapsedMs:Math.max(0,Math.min(3600000,Math.round(elapsedMs))),
+    attemptId
+  });
+  if(!result.ok)throw new Error(result.error||"Não foi possível salvar sua resposta.");
+  S.d=result.d;
+  return result;
 }
 
 /* ===== TELAS ===== */
@@ -87,19 +87,19 @@ function login(msg){
   $("#app").innerHTML=`<div class="card"><h1>Estude para a UNEB com um plano que aprende com você</h1>
   <p class="m">Gratuito. Cada pessoa tem seu próprio acompanhamento.</p>
   <input id="u" placeholder="Nome de usuário" autocomplete="username">
-  <input id="p" type="password" placeholder="Senha (mín. 6 caracteres)" autocomplete="current-password">
-  <p id="msg" style="color:var(--no)" role="alert">${msg||""}</p>
+  <input id="p" type="password" placeholder="Senha (10+ caracteres para novas contas)" autocomplete="current-password" maxlength="128">
+  <p id="msg" style="color:var(--no)" role="alert">${esc(msg||"")}</p>
   <div class="row"><button class="p" onclick="auth(1)">Entrar</button><button onclick="auth(0)">Criar conta</button></div></div>`;
 }
 async function auth(isLogin){
   const u=$("#u").value.trim().toLowerCase(),p=$("#p").value;
-  if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<6)return login("Usuário: 3 a 30 letras, números, ponto, _ ou -. Senha: 6+ caracteres.");
+  if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<1||p.length>128)return login("Informe um usuário válido e uma senha de até 128 caracteres.");
   const r=await API(isLogin?"login":"register",{u,p});
   if(!r.ok)return login(r.error||"Erro. Tente de novo.");
   S.user=r.user;S.d=r.d;boot();
 }
 async function start(){const r=await API("me");if(r.ok){S.user=r.user;S.d=r.d;boot()}else login()}
-async function boot(){await loadQ();$("#who").innerHTML=`${esc(S.user)} <button onclick="logout()">Sair</button>`;go("home")}
+async function boot(){const loaded=await loadQ();if(!loaded)return;$("#who").innerHTML=`${esc(S.user)} <button onclick="logout()">Sair</button>`;go("home")}
 async function logout(){await API("logout",{});S.d=null;login()}
 
 function shell(inner){
@@ -141,18 +141,29 @@ function renderQ(){
   const z=S.quiz;
   if(z.i>=z.items.length)return finish();
   const q=z.items[z.i];
-  shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${q.area} · ${q.topic}${q.fonte?" · "+esc(q.fonte):""}</div>
+  z.qStart=Date.now();
+  shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${esc(q.area)} · ${esc(q.topic)}${q.fonte?" · "+esc(q.fonte):""}</div>
   <h3>${esc(q.q)}</h3><div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCD"[k]}) ${esc(o)}</button>`).join("")}</div>
   <div id="fb"></div></div>`);
 }
-function answer(k){
+async function answer(k){
   const z=S.quiz,q=z.items[z.i],ok=k===q.a;
-  if(z.locked)return;z.locked=true;
-  record(q,ok);if(ok)z.ok++;z.ans.push(ok);
-  if(z.mode==="sim"){z.locked=false;z.i++;return renderQ()}
-  document.querySelectorAll(".opt").forEach((b,i)=>{b.disabled=true;if(i===q.a)b.classList.add("ok");else if(i===k)b.classList.add("no")});
-  $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correto! +10":"Quase. +2 pela tentativa"}</b><br>${esc(q.e)}</div>
-  <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Próxima":"Ver resultado"}</button></p>`;
+  if(z.locked)return;
+  z.locked=true;
+  document.querySelectorAll(".opt").forEach(b=>b.disabled=true);
+  try{
+    await record(q,k,Date.now()-(z.qStart||Date.now()));
+    if(ok)z.ok++;
+    z.ans.push(ok);
+    if(z.mode==="sim"){z.locked=false;z.i++;return renderQ()}
+    document.querySelectorAll(".opt").forEach((b,i)=>{if(i===q.a)b.classList.add("ok");else if(i===k)b.classList.add("no")});
+    $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correto! +10":"Quase. +2 pela tentativa"}</b><br>${esc(q.e)}</div>
+    <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Próxima":"Ver resultado"}</button></p>`;
+  }catch(error){
+    z.locked=false;
+    document.querySelectorAll(".opt").forEach(b=>b.disabled=false);
+    $("#fb").innerHTML=`<div class="exp" role="alert">${esc(error.message)} Sua resposta não foi contabilizada. Tente novamente.</div>`;
+  }
 }
 function next(){S.quiz.locked=false;S.quiz.i++;renderQ()}
 function finish(){
