@@ -42,6 +42,11 @@
             "Variação linguística"
           ],
           "pattern": "Relacionar variedade, situação comunicativa, identidade e adequação."
+        },
+        {
+          "label": "Intertextualidade e formas do discurso",
+          "topics": [],
+          "pattern": "Paráfrase, paródia, citação e formas direta, indireta e indireta livre ainda precisam de itens específicos."
         }
       ]
     },
@@ -119,6 +124,11 @@
             "Prepositions of time and place"
           ],
           "pattern": "Reconhecer a função de estruturas gramaticais dentro do texto."
+        },
+        {
+          "label": "Classes de palavras e formação de palavras",
+          "topics": [],
+          "pattern": "Substantivos, artigos, demonstrativos, adjetivos, numerais, advérbios e derivação por prefixos e sufixos ainda precisam de questões específicas."
         }
       ]
     },
@@ -173,6 +183,11 @@
             "Risco ambiental e urbanização"
           ],
           "pattern": "Relacionar acontecimentos e problemas atuais a processos históricos, sociais e ambientais."
+        },
+        {
+          "label": "Mundo feudal e formação do mundo islâmico",
+          "topics": [],
+          "pattern": "Comparar estruturas políticas, sociais e culturais do período medieval."
         }
       ],
       "disciplines": [
@@ -225,6 +240,11 @@
             "Geopolítica e leitura de mapas"
           ],
           "pattern": "Contextualizar contrastes regionais, características socioeconômicas e organização territorial."
+        },
+        {
+          "label": "Espaço agrário, indústria, energia e redes de transporte",
+          "topics": [],
+          "pattern": "Analisar produção, estrutura fundiária, fontes energéticas, circulação e impactos socioambientais."
         }
       ]
     },
@@ -288,6 +308,16 @@
             "Estatística"
           ],
           "pattern": "Ler dados, comparar distribuições e interpretar medidas."
+        },
+        {
+          "label": "Sistemas lineares, matrizes e determinantes",
+          "topics": [],
+          "pattern": "Resolver situações com sistemas e interpretar operações matriciais e determinantes."
+        },
+        {
+          "label": "Trigonometria e resolução de triângulos",
+          "topics": [],
+          "pattern": "Aplicar razões trigonométricas, relações métricas e resolução de triângulos."
         }
       ]
     },
@@ -336,6 +366,11 @@
             "Física moderna e nuclear"
           ],
           "pattern": "Radioatividade, meia-vida, fissão, fusão e natureza da luz."
+        },
+        {
+          "label": "Movimento harmônico simples e fenômenos ondulatórios",
+          "topics": [],
+          "pattern": "Relacionar período, frequência, amplitude, comprimento de onda e velocidade."
         }
       ]
     },
@@ -380,6 +415,11 @@
             "Polímeros e materiais"
           ],
           "pattern": "Aplicar conceitos a pilhas, eletrólise, materiais e impactos socioambientais."
+        },
+        {
+          "label": "Química orgânica: funções, nomenclatura e propriedades",
+          "topics": [],
+          "pattern": "Reconhecer funções orgânicas, propriedades e aplicações a partir de estruturas."
         }
       ]
     },
@@ -421,6 +461,11 @@
             "Saúde"
           ],
           "pattern": "Relacionar processos biológicos a fatores sociais, ambientais e históricos."
+        },
+        {
+          "label": "Divisão celular, reprodução e desenvolvimento",
+          "topics": [],
+          "pattern": "Relacionar mitose, meiose, fecundação, reprodução e desenvolvimento dos organismos."
         }
       ]
     }
