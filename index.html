@@ -84,6 +84,28 @@ const HISTORICAL_COVERAGE_2026=[
 function renderHistoricalPatterns(){
  return '<details class="card"><summary><b>Padrões observados nas provas anteriores</b></summary><p class="m">Amostra qualitativa identificada nos cadernos UNEB 2024, 2025 e 2026. As faixas abaixo descrevem a distribuição por disciplina no caderno de 2026; não são contagens de assuntos recorrentes.</p><div class="grid">'+HISTORICAL_COVERAGE_2026.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+'</b><p class="m">'+esc(x.range)+'</p><p>'+esc(x.pattern)+'</p><p class="m">Habilidade: '+esc(x.skills)+'</p></article>').join('')+'</div><h3>Habilidades transversais observadas</h3><ul><li>Interpretar textos-base e inferir sem extrapolar.</li><li>Ler mapas, gráficos, tabelas e imagens considerando legenda, escala e unidade.</li><li>Relacionar agentes, interesses, causas e consequências em História e Humanas.</li><li>Modelar situações contextualizadas em Matemática e aplicar conceitos em Ciências da Natureza.</li></ul><p class="m">Ainda não há ranking estatístico por assunto: isso exigirá classificar individualmente todas as questões dos cadernos completos. Os padrões acima orientam o treino, mas não devem ser interpretados como previsão de incidência.</p></details>';
 }
+let HISTORICAL_QUESTION_DATA=null;
+function historicalQuestionPanel(){
+ return '<section id="historical-question-analysis" class="card"><h3>Análise questão por questão</h3><p class="m">Carregando classificação verificada...</p></section>';
+}
+async function loadHistoricalQuestionAnalysis(){
+ const el=document.getElementById("historical-question-analysis");if(!el)return;
+ try{
+  if(!HISTORICAL_QUESTION_DATA){const response=await fetch("/historico_questoes.json",{cache:"no-store"});if(!response.ok)throw new Error("arquivo indisponível");HISTORICAL_QUESTION_DATA=await response.json();}
+  const edition=HISTORICAL_QUESTION_DATA.editions.find(x=>x.year===2024&&x.day===2);if(!edition)throw new Error("edição não encontrada");
+  const questions=edition.questions||[],byDiscipline={},byTopic={};
+  for(const q of questions){byDiscipline[q.discipline]=(byDiscipline[q.discipline]||0)+1;const key=q.discipline+" — "+q.topic;byTopic[key]=(byTopic[key]||0)+1;}
+  const disciplineRows=Object.entries(byDiscipline).sort((a,b)=>b[1]-a[1]).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
+  const topicRows=Object.entries(byTopic).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"pt-BR")).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
+  const pct=Math.round(questions.length/edition.totalQuestions*100);
+  el.innerHTML='<h3>Análise questão por questão — UNEB 2024, 2º dia</h3>'+
+   '<p><b>'+questions.length+' de '+edition.totalQuestions+' questões classificadas ('+pct+'%).</b> A análise é parcial: as questões não listadas continuam sem classificação, não foram presumidas.</p>'+
+   '<div class="grid"><article class="card" style="padding:10px;margin:0"><b>Questões por disciplina</b><ul>'+disciplineRows+'</ul></article>'+
+   '<article class="card" style="padding:10px;margin:0"><b>Assuntos identificados</b><ul>'+topicRows+'</ul></article></div>'+
+   '<p class="m">A frequência exibida corresponde somente à amostra classificada deste caderno; não representa incidência histórica geral nem previsão para próximas provas.</p>'+
+   '<p><a href="'+esc(edition.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Conferir caderno oficial pós-recursos</a></p>';
+ }catch{el.innerHTML='<h3>Análise questão por questão</h3><p class="m" role="status">Não foi possível carregar a classificação agora. O acervo oficial continua disponível acima.</p>';}
+}
 function archiveStorageKey(){return "rota-uneb-official-exams-v1:"+encodeURIComponent(S.user||"anon")}
 function readArchiveProgress(){try{const d=JSON.parse(localStorage.getItem(archiveStorageKey())||"{}");return d&&typeof d==="object"&&!Array.isArray(d)?d:{}}catch{return {}}}
 function saveArchiveField(examId,dayId,number,field,value){
@@ -117,8 +139,8 @@ function renderArchive(){
  '<p class="m">A prova oficial inclui redação, mas esta plataforma não oferece correção nem registro dessa parte. A folha abaixo cobre somente as questões objetivas.</p>'+
  '<h3>Folha de respostas</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
  Array.from({length:day.questions},(_,i)=>{const n=i+1,x=data[n]||{};return '<div class="card" style="padding:9px;margin:0"><b>Questão '+n+'</b><label class="m" for="archive-a-'+n+'">Sua resposta</label><select id="archive-a-'+n+'" aria-label="Sua resposta na questão '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'answer\',this.value)"><option value="">Em branco</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.answer===v?'selected':'')+'>'+v+'</option>').join('')+'</select><label class="m" for="archive-k-'+n+'">Gabarito oficial</label><select id="archive-k-'+n+'" aria-label="Gabarito da questão '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'key\',this.value)"><option value="">Não informado</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.key===v?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'}).join('')+
- '</div><p class="m">As respostas ficam salvas neste navegador e nesta conta local do aplicativo. Preencha o gabarito somente após conferir a versão definitiva correspondente ao seu caderno.</p></section>'+renderHistoricalPatterns();
- shell(html);updateArchiveScore(exam.id,day.id);
+ '</div><p class="m">As respostas ficam salvas neste navegador e nesta conta local do aplicativo. Preencha o gabarito somente após conferir a versão definitiva correspondente ao seu caderno.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
+ shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();
 }
 
 /* ===== BANCO DE QUESTÕES AUTORAIS ===== */
