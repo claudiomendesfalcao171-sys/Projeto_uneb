@@ -92,20 +92,21 @@ async function loadHistoricalQuestionAnalysis(){
  const el=document.getElementById("historical-question-analysis");if(!el)return;
  try{
   if(!HISTORICAL_QUESTION_DATA){const response=await fetch("/historico_questoes.json",{cache:"no-store"});if(!response.ok)throw new Error("arquivo indisponível");HISTORICAL_QUESTION_DATA=await response.json();}
-  const edition=HISTORICAL_QUESTION_DATA.editions.find(x=>x.year===2024&&x.day===2);if(!edition)throw new Error("edição não encontrada");
-  const questions=edition.questions||[],byDiscipline={},byTopic={};
-  for(const q of questions){byDiscipline[q.discipline]=(byDiscipline[q.discipline]||0)+1;const key=q.discipline+" — "+q.topic;byTopic[key]=(byTopic[key]||0)+1;}
-  const disciplineRows=Object.entries(byDiscipline).sort((a,b)=>b[1]-a[1]).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
-  const topicRows=Object.entries(byTopic).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"pt-BR")).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
-  const questionRows=questions.map(q=>'<li><b>Q'+q.number+' · '+esc(q.discipline)+'</b> — '+esc(q.topic)+' <span class="m">('+esc(q.subtopic)+')</span></li>').join("");
-  const pct=Math.round(questions.length/edition.totalQuestions*100),complete=edition.coverageStatus==="completa";
-  el.innerHTML='<h3>Análise questão por questão — UNEB 2024, 2º dia</h3>'+
-   '<p><b>'+questions.length+' de '+edition.totalQuestions+' questões classificadas ('+pct+'%).</b> '+(complete?'Cobertura integral deste caderno objetivo.':'A análise é parcial: as questões não listadas continuam sem classificação, não foram presumidas.')+'</p>'+
-   '<div class="grid"><article class="card" style="padding:10px;margin:0"><b>Questões por disciplina</b><ul>'+disciplineRows+'</ul></article>'+
-   '<article class="card" style="padding:10px;margin:0"><b>Assuntos identificados</b><ul>'+topicRows+'</ul></article></div>'+
-   '<details><summary>Ver classificação das '+questions.length+' questões</summary><ol>'+questionRows+'</ol></details>'+
-   '<p class="m">As frequências descrevem somente este caderno de 2024; não representam incidência histórica geral nem previsão para próximas provas.</p>'+
-   '<p><a href="'+esc(edition.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Conferir caderno oficial pós-recursos</a></p>';
+  const sections=HISTORICAL_QUESTION_DATA.editions.map(edition=>{
+   const questions=edition.questions||[],byDiscipline={},byTopic={};
+   for(const q of questions){byDiscipline[q.discipline]=(byDiscipline[q.discipline]||0)+1;const key=q.discipline+" — "+q.topic;byTopic[key]=(byTopic[key]||0)+1;}
+   const disciplineRows=Object.entries(byDiscipline).sort((a,b)=>b[1]-a[1]).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
+   const topicRows=Object.entries(byTopic).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"pt-BR")).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
+   const questionRows=questions.map(q=>'<li><b>Q'+q.number+' · '+esc(q.discipline)+'</b> — '+esc(q.topic)+' <span class="m">('+esc(q.subtopic)+')</span>'+(q.status==="anulada"?' <b>· anulada</b>':'')+'</li>').join("");
+   const pct=Math.round(questions.length/edition.totalQuestions*100),complete=edition.coverageStatus==="completa";
+   return '<details '+(edition.year===2025?'open':'')+'><summary><b>'+esc(edition.edition)+'</b> — '+questions.length+'/'+edition.totalQuestions+' ('+pct+'%)</summary>'+
+    '<p><b>'+questions.length+' de '+edition.totalQuestions+' questões classificadas.</b> '+(complete?'Cobertura integral deste caderno objetivo.':'Classificação parcial; as questões não listadas continuam sem classificação.')+'</p>'+
+    '<div class="grid"><article class="card" style="padding:10px;margin:0"><b>Questões por disciplina</b><ul>'+disciplineRows+'</ul></article>'+
+    '<article class="card" style="padding:10px;margin:0"><b>Assuntos identificados</b><ul>'+topicRows+'</ul></article></div>'+
+    '<details><summary>Ver classificação das '+questions.length+' questões</summary><ol>'+questionRows+'</ol></details>'+
+    '<p class="m">'+esc(edition.note)+'</p><p><a href="'+esc(edition.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Conferir publicação oficial da UNEB</a></p></details>';
+  }).join("");
+  el.innerHTML='<h3>Análise questão por questão</h3>'+sections+'<p class="m">As frequências descrevem somente os cadernos classificados; não representam incidência histórica geral nem previsão para próximas provas.</p>';
  }catch{el.innerHTML='<h3>Análise questão por questão</h3><p class="m" role="status">Não foi possível carregar a classificação agora. O acervo oficial continua disponível acima.</p>';}
 }
 function archiveStorageKey(){return "rota-uneb-official-exams-v1:"+encodeURIComponent(S.user||"anon")}
