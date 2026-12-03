@@ -1020,7 +1020,7 @@ function readSimDraft(){
     if(d.items.some(id=>typeof id!=="string"||!ids.has(id)))return null;
     const itemSet=new Set(d.items),answers={};
     if(d.answers&&typeof d.answers==="object")Object.entries(d.answers).forEach(([id,value])=>{if(itemSet.has(id)&&Number.isInteger(value)&&value>=0&&value<4)answers[id]=value});
-    return {version:1,items:d.items,answers,marked:Array.isArray(d.marked)?d.marked.filter(id=>itemSet.has(id)):[],currentIndex:Math.max(0,Math.min(d.items.length-1,d.currentIndex)),startedAt:d.startedAt,durationMinutes:Number.isInteger(d.durationMinutes)&&d.durationMinutes>=0?d.durationMinutes:0,deadlineAt:Number.isFinite(d.deadlineAt)?d.deadlineAt:0,timeSpent:d.timeSpent&&typeof d.timeSpent==="object"?d.timeSpent:{}};
+    return {version:1,items:d.items,answers,marked:Array.isArray(d.marked)?d.marked.filter(id=>itemSet.has(id)):[],currentIndex:Math.max(0,Math.min(d.items.length-1,d.currentIndex)),startedAt:d.startedAt,durationMinutes:Number.isInteger(d.durationMinutes)&&d.durationMinutes>=0?d.durationMinutes:0,deadlineAt:Number.isFinite(d.deadlineAt)?d.deadlineAt:0,timeSpent:d.timeSpent&&typeof d.timeSpent==="object"?d.timeSpent:{},examLabel:typeof d.examLabel==="string"?d.examLabel:"",examDay:Number.isInteger(d.examDay)?d.examDay:null};
   }catch{return null}
 }
 function saveSimDraft(){
