@@ -244,13 +244,14 @@ function renderLearn(){
   shell(`<div class="card"><h2>Aprender</h2><p>Estude a teoria, acompanhe suas aulas concluídas e pratique questões relacionadas.</p>
   <div class="row"><div style="flex:1;min-width:150px"><label for="learn-area">Área</label><select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a)}</option>`).join("")}</select></div>
   <div style="flex:1;min-width:150px"><label for="learn-discipline">Disciplina</label><select id="learn-discipline" onchange="learnDiscipline=this.value;renderLearn()">${disciplines.map(d=>`<option value="${esc(d)}" ${d===learnDiscipline?"selected":""}>${esc(d)}</option>`).join("")}</select></div></div>
-  <label for="learn-search">Buscar conteúdo</label><input id="learn-search" type="search" placeholder="Digite um assunto, conceito ou título" value="${esc(learnSearch)}" oninput="learnSearch=this.value;renderLearn()">
+  <label for="learn-search">Buscar conteúdo</label><input id="learn-search" type="search" placeholder="Digite um assunto, conceito ou título" value="${esc(learnSearch)}" oninput="updateLearnSearch(this.value)">
   <p class="m" aria-live="polite">${completed} de ${L.length} aulas concluídas · ${Math.round(completed/Math.max(1,L.length)*100)}% da biblioteca</p><div class="bar"><i style="width:${Math.round(completed/Math.max(1,L.length)*100)}%"></i></div>
   <p class="m">${list.length} conteúdo(s) encontrado(s).</p></div>
   <div class="grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<div class="card"><div class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${related} questão(ões)</div><h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p><p class="m">${done?"✓ Aula concluída":"Ainda não concluída"}</p><button class="p" onclick="openLesson('${esc(l.id)}')"> ${done?"Revisar conteúdo":"Estudar conteúdo"}</button></div>`}).join("")}</div>
   ${list.length?"":'<div class="card">Nenhum conteúdo corresponde à sua busca e aos filtros selecionados.</div>'}
   <p class="m">O progresso das aulas fica salvo neste dispositivo e separado por conta. As respostas das questões continuam sincronizadas pela conta.</p>`);
 }
+function updateLearnSearch(value){learnSearch=value;renderLearn();const input=$("#learn-search");if(input){input.focus();input.setSelectionRange(learnSearch.length,learnSearch.length)}}
 function openLesson(id){
   const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
   const done=isLessonCompleted(id);
