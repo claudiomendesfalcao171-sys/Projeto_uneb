@@ -450,7 +450,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
   },
-  "proximaPrioridadeTecnica": "Completar a classificação do 1º dia da UNEB 2026: Português/Literatura Q5–10, Inglês Q16–25 e Ciências Humanas Q26–45, com evidência por questão; depois ampliar para as edições anteriores.",
+  "proximaPrioridadeTecnica": "Recuperar e validar o caderno oficial do 1º dia da UNEB 2025 (a página oficial de espelhos pós-recursos está publicada, mas o PDF ainda não foi recuperado); em seguida classificar Q1–45 e atualizar a comparação dos três primeiros dias.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
@@ -551,5 +551,22 @@
     "questoesAnuladas": 2,
     "faixaConcluida": "Português/Literatura: Q1–15; Inglês: Q16–25; Ciências Humanas: Q26–45",
     "observacao": "45/45 questões catalogadas a partir do espelho oficial matriz pós-recursos em Inglês. Q3 e Q32 aparecem anuladas no caderno consultado. A classificação temática não registra letras de gabarito."
+  },
+  "comparacaoPrimeirosDias": {
+    "status": "preliminar",
+    "edicoesComparadas": [
+      2024,
+      2026
+    ],
+    "estrutura": "15 questões de Português/Literatura, 10 de Língua Estrangeira e 20 de Ciências Humanas",
+    "observacoes": [
+      "Português/Literatura e Inglês mantêm foco em leitura contextualizada, inferência, análise linguística aplicada e interpretação de textos.",
+      "Em Ciências Humanas, as famílias temáticas recorrentes incluem desigualdade e estruturas sociais, história do Brasil, geografia econômica, espaço urbano e relações socioambientais.",
+      "A distribuição interna entre História e Geografia variou: 2024 teve 12 questões classificadas como Geografia e 8 como História; 2026 teve 8 de Geografia e 12 de História, antes de considerar as anuladas."
+    ],
+    "limites": [
+      "A amostra contempla somente 2024 e 2026. O primeiro dia de 2025 permanece pendente porque, embora a UNEB publique a página oficial dos espelhos pós-recursos, o arquivo do caderno não foi recuperado nesta etapa.",
+      "Não transformar duas edições em previsão estatística de incidência. A análise serve para orientar revisão e priorização, não para excluir conteúdos do edital."
+    ]
   }
 }
