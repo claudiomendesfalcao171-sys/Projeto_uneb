@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rota UNEB — preparação gratuita</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f1;--card:#fff;--ink:#12303b;--mut:#5b7480;--az:#1d4e9e;--de:#e8a317;--ok:#1e8e5a;--no:#c23b3b;--bd:#d3dedb}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1c24;--card:#152a35;--ink:#e6f0ee;--mut:#8fa8b2;--az:#6ea0f0;--de:#f0b53a;--ok:#4cc68c;--no:#ef7a7a;--bd:#25414f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Bricolage Grotesque',system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1,h2,h3{line-height:1.2;margin:.2em 0 .5em}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:3px solid var(--az);background:var(--card)}
+header b{font-size:20px;font-weight:800}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--bd);background:var(--card);padding:9px 14px;border-radius:8px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--de);outline-offset:2px}
+button.p,nav button.on{background:var(--az);color:#fff;border-color:var(--az)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.n{font-size:30px;font-weight:800;color:var(--az)}.m{color:var(--mut);font-size:14px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--no);color:#fff;border-color:var(--no)}
+.bar{height:10px;background:var(--bd);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--az)}
+input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card)}
+.exp{border-left:4px solid var(--de);padding:6px 12px;margin-top:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .5s}}
+</style>
+</head>
+<body>
+<header><b>Rota UNEB</b><span id="who"></span></header>
+<main id="app"></main>
+<script>
+/* ===== BANCO DE QUESTÕES (Parte 1: amostra autoral; Parte 3 importa provas oficiais) ===== */
+const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
+const Q=[
+["Matemática","Porcentagem","Um produto de R$ 200 recebe desconto de 15%. Qual o preço final?",["R$ 170","R$ 175","R$ 180","R$ 185"],0,"15% de 200 = 30; 200 − 30 = 170."],
+["Matemática","Porcentagem","Um valor sobe 20% e depois cai 20%. O resultado em relação ao valor inicial é:",["igual","4% menor","4% maior","20% menor"],1,"1,2 × 0,8 = 0,96, ou seja, 4% menor."],
+["Matemática","Funções","Se f(x) = 3x − 5, quanto vale f(4)?",["5","7","12","17"],1,"3·4 − 5 = 7."],
+["Matemática","Geometria","A área de um círculo de raio 3 cm é (use π = 3):",["18 cm²","27 cm²","9 cm²","36 cm²"],1,"A = π r² = 3 · 9 = 27."],
+["Matemática","Probabilidade","Ao lançar um dado comum, a probabilidade de sair número par é:",["1/6","1/3","1/2","2/3"],2,"Pares: 2, 4, 6 → 3 de 6 = 1/2."],
+["Matemática","Razão e proporção","Um carro percorre 240 km em 3 h. Mantendo a velocidade, quanto percorre em 5 h?",["300 km","360 km","400 km","420 km"],2,"80 km/h × 5 h = 400 km."],
+["Matemática","Estatística","A média de 4, 6, 8 e 10 é:",["6","7","8","9"],1,"28 ÷ 4 = 7."],
+["Linguagens","Interpretação","Em 'O sertão vai virar mar', a expressão tem sentido predominantemente:",["denotativo","figurado","técnico","literal"],1,"Há transformação impossível no plano real: linguagem figurada."],
+["Linguagens","Gramática","Em 'Os alunos estudaram muito', o sujeito é:",["muito","estudaram","Os alunos","alunos muito"],2,"Quem pratica a ação: 'Os alunos'."],
+["Linguagens","Gramática","Qual frase está correta quanto à concordância?",["Fazem dois anos que cheguei.","Faz dois anos que cheguei.","Houveram muitos problemas.","Haviam muitas pessoas."],1,"'Fazer' indicando tempo é impessoal; fica no singular."],
+["Linguagens","Literatura","O Modernismo brasileiro de 1922 tem como marca central:",["culto à forma perfeita","ruptura com padrões e valorização da identidade nacional","idealização do amor","retorno ao Arcadismo"],1,"A Semana de 22 rompeu com a tradição e buscou uma arte brasileira."],
+["Linguagens","Interpretação","Uma charge se caracteriza principalmente por:",["narrar fatos neutros","criticar fatos atuais com humor","descrever paisagens","dar instruções"],1,"Charge é humor crítico sobre fatos da atualidade."],
+["Natureza","Biologia","O organismo que produz o próprio alimento por fotossíntese é chamado de:",["heterótrofo","decompositor","autótrofo","parasita"],2,"Autótrofos sintetizam matéria orgânica a partir de luz, água e CO₂."],
+["Natureza","Física","A unidade de força no Sistema Internacional é:",["joule","watt","newton","pascal"],2,"Força: newton (N)."],
+["Natureza","Química","O pH de uma solução neutra a 25 °C é:",["0","7","10","14"],1,"Neutro: pH 7."],
+["Natureza","Ecologia","A queima de combustíveis fósseis intensifica principalmente:",["o efeito estufa","a camada de ozônio","a maré vermelha","a erosão costeira"],0,"A emissão de CO₂ reforça o efeito estufa."],
+["Natureza","Física","Um corpo de 2 kg sob aceleração de 3 m/s² sofre força resultante de:",["1,5 N","5 N","6 N","9 N"],2,"F = m·a = 2·3 = 6 N."],
+["Humanas","História","O ciclo econômico que marcou o Nordeste colonial, baseado no engenho, foi o do:",["ouro","café","açúcar","borracha"],2,"A economia açucareira dominou o litoral nordestino, inclusive o Recôncavo baiano."],
+["Humanas","História","A capital do Brasil colonial até 1763 foi:",["Rio de Janeiro","Salvador","Recife","São Paulo"],1,"Salvador foi a primeira capital, de 1549 a 1763."],
+["Humanas","Geografia","O bioma predominante no semiárido nordestino é a:",["Caatinga","Amazônia","Mata Atlântica","Pampa"],0,"A Caatinga é exclusivamente brasileira e típica do semiárido."],
+["Humanas","Sociologia","Para Durkheim, os fatos sociais são caracterizados por serem:",["individuais e privados","exteriores, coercitivos e gerais","apenas biológicos","aleatórios"],1,"Exterioridade, coercitividade e generalidade."],
+["Humanas","Filosofia","'Penso, logo existo' é uma formulação de:",["Platão","Descartes","Marx","Kant"],1,"O cogito é de René Descartes."],
+["Humanas","História","A Independência da Bahia é comemorada em:",["7 de setembro","2 de julho","15 de novembro","21 de abril"],1,"2 de Julho de 1823, data da vitória sobre as tropas portuguesas em Salvador."]
+].map((r,i)=>({id:"q"+i,area:r[0],topic:r[1],q:r[2],o:r[3],a:r[4],e:r[5]}));
+
+/* ===== ARMAZENAMENTO (Parte 2 troca por API Cloudflare D1, mantendo estas funções) ===== */
+const DB={
+  users(){try{return JSON.parse(localStorage.getItem("ru_users")||"{}")}catch{return{}}},
+  save(u){localStorage.setItem("ru_users",JSON.stringify(u))},
+  me(){return localStorage.getItem("ru_me")},
+  data(){const u=this.users()[this.me()];return u&&u.d},
+  commit(){const us=this.users();us[this.me()].d=S.d;this.save(us)}
+};
+const S={d:null,view:"home",quiz:null};
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hash=async t=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,"0")).join("");
+const today=()=>new Date().toISOString().slice(0,10);
+const DAY=864e5;
+
+/* ===== INTELIGÊNCIA: repetição espaçada + seleção adaptativa ===== */
+function areaAcc(a){let s=0,c=0;Q.filter(q=>q.area===a).forEach(q=>{const r=S.d.s[q.id];if(r){s+=r.n;c+=r.c}});return s?c/s:null}
+function weight(q){
+  const r=S.d.s[q.id],acc=areaAcc(q.area);
+  let w=!r?2:(r.due<=Date.now()?4:0.3);
+  w*=1+(acc==null?0.5:1-acc);
+  return w;
+}
+function pick(pool,n){
+  const out=[],p=[...pool];
+  while(out.length<n&&p.length){
+    const ws=p.map(weight),t=ws.reduce((a,b)=>a+b,0);let x=Math.random()*t,i=0;
+    while(i<p.length-1&&(x-=ws[i])>0)i++;
+    out.push(p.splice(i,1)[0]);
+  }
+  return out;
+}
+function record(q,ok){
+  const r=S.d.s[q.id]||{n:0,c:0,ease:2.3,iv:0,due:0};
+  r.n++;if(ok)r.c++;
+  if(ok){r.iv=r.iv?Math.round(r.iv*r.ease):1;r.ease=Math.min(3,r.ease+0.1);r.due=Date.now()+r.iv*DAY}
+  else{r.iv=0;r.ease=Math.max(1.3,r.ease-0.2);r.due=Date.now()+10*60*1000}
+  S.d.s[q.id]=r;
+  S.d.xp+=ok?10:2;
+  const t=today();
+  if(S.d.last!==t){S.d.streak=(S.d.last===new Date(Date.now()-DAY).toISOString().slice(0,10))?S.d.streak+1:1;S.d.last=t}
+  S.d.log[t]=(S.d.log[t]||0)+1;
+  DB.commit();
+}
+
+/* ===== TELAS ===== */
+function login(msg){
+  $("#who").innerHTML="";
+  $("#app").innerHTML=`<div class="card"><h1>Estude para a UNEB com um plano que aprende com você</h1>
+  <p class="m">Gratuito. Cada pessoa tem seu próprio acompanhamento.</p>
+  <input id="u" placeholder="Nome de usuário" autocomplete="username">
+  <input id="p" type="password" placeholder="Senha (mín. 6 caracteres)" autocomplete="current-password">
+  <p id="msg" style="color:var(--no)" role="alert">${msg||""}</p>
+  <div class="row"><button class="p" onclick="auth(1)">Entrar</button><button onclick="auth(0)">Criar conta</button></div></div>`;
+}
+async function auth(isLogin){
+  const u=$("#u").value.trim().toLowerCase(),p=$("#p").value;
+  if(u.length<3||p.length<6)return login("Use usuário com 3+ letras e senha com 6+ caracteres.");
+  const us=DB.users(),h=await hash(u+":"+p);
+  if(isLogin){if(!us[u]||us[u].h!==h)return login("Usuário ou senha incorretos.")}
+  else{if(us[u])return login("Esse usuário já existe. Escolha outro ou entre.");
+    us[u]={h,d:{s:{},xp:0,streak:0,last:"",log:{}}};DB.save(us)}
+  localStorage.setItem("ru_me",u);start();
+}
+function start(){S.d=DB.data();if(!S.d)return login();
+  $("#who").innerHTML=`${esc(DB.me())} <button onclick="logout()">Sair</button>`;go("home")}
+function logout(){localStorage.removeItem("ru_me");login()}
+
+function shell(inner){
+  const tabs=[["home","Início"],["study","Estudar"],["review","Revisão"],["sim","Simulado"],["prog","Progresso"]];
+  $("#app").innerHTML=`<nav aria-label="Seções">${tabs.map(t=>`<button class="${S.view===t[0]?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>${inner}`;
+}
+function dueList(){return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.due<=Date.now()})}
+function go(v){
+  S.view=v;S.quiz=null;
+  if(v==="home"){
+    const accs=AREAS.map(a=>[a,areaAcc(a)]).filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1]);
+    const weak=accs[0],due=dueList().length,hoje=S.d.log[today()]||0;
+    shell(`<div class="card"><h2>Seu plano de hoje</h2>
+    <p>${due?`Você tem <b>${due}</b> questão(ões) para revisar agora.`:"Nenhuma revisão pendente."} ${weak?`Seu ponto mais fraco é <b>${weak[0]}</b> (${Math.round(weak[1]*100)}% de acertos).`:"Responda algumas questões para eu descobrir seus pontos fracos."}</p>
+    <div class="row"><button class="p" onclick="startQuiz('adapt')">Treino inteligente (10)</button>
+    ${due?`<button onclick="go('review')">Revisar agora</button>`:""}</div></div>
+    <div class="grid"><div class="card"><div class="n">${S.d.streak}</div><div class="m">dias seguidos</div></div>
+    <div class="card"><div class="n">${S.d.xp}</div><div class="m">pontos</div></div>
+    <div class="card"><div class="n">${hoje}</div><div class="m">questões hoje</div></div></div>`);
+  }
+  if(v==="study")shell(`<div class="card"><h2>Estudar por área</h2><div class="row">
+    <select id="area" aria-label="Área"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
+    <button class="p" onclick="startQuiz('area')">Começar</button></div>
+    <p class="m">As questões são escolhidas pelo sistema: mais peso para o que você erra e para o que está na hora de rever.</p></div>`);
+  if(v==="review"){const d=dueList();
+    if(!d.length)shell(`<div class="card"><h2>Revisão em dia</h2><p>Quando você errar uma questão, ela volta aqui em 10 minutos. Acertos voltam em intervalos cada vez maiores.</p></div>`);
+    else startQuiz("review")}
+  if(v==="sim")shell(`<div class="card"><h2>Simulado</h2><p>10 questões de todas as áreas, com cronômetro e sem feedback até o final.</p><button class="p" onclick="startQuiz('sim')">Iniciar simulado</button></div>`);
+  if(v==="prog")prog();
+}
+function startQuiz(mode){
+  let pool=Q,n=10;
+  if(mode==="area"){const a=$("#area").value;if(a)pool=Q.filter(q=>q.area===a)}
+  if(mode==="review")pool=dueList();
+  S.quiz={mode,items:mode==="sim"?pick(Q,10):pick(pool,n),i:0,ok:0,ans:[],t0:Date.now(),done:false};
+  S.view="quiz";renderQ();
+}
+function renderQ(){
+  const z=S.quiz;
+  if(z.i>=z.items.length)return finish();
+  const q=z.items[z.i];
+  shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${q.area} · ${q.topic}</div>
+  <h3>${esc(q.q)}</h3><div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCD"[k]}) ${esc(o)}</button>`).join("")}</div>
+  <div id="fb"></div></div>`);
+}
+function answer(k){
+  const z=S.quiz,q=z.items[z.i],ok=k===q.a;
+  if(z.locked)return;z.locked=true;
+  record(q,ok);if(ok)z.ok++;z.ans.push(ok);
+  if(z.mode==="sim"){z.locked=false;z.i++;return renderQ()}
+  document.querySelectorAll(".opt").forEach((b,i)=>{b.disabled=true;if(i===q.a)b.classList.add("ok");else if(i===k)b.classList.add("no")});
+  $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correto! +10":"Quase. +2 pela tentativa"}</b><br>${esc(q.e)}</div>
+  <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Próxima":"Ver resultado"}</button></p>`;
+}
+function next(){S.quiz.locked=false;S.quiz.i++;renderQ()}
+function finish(){
+  const z=S.quiz,m=Math.round((Date.now()-z.t0)/60000);
+  const por={};z.items.forEach((q,i)=>{por[q.area]=por[q.area]||[0,0];por[q.area][1]++;if(z.ans[i])por[q.area][0]++});
+  shell(`<div class="card"><h2>Resultado: ${z.ok} de ${z.items.length}</h2><p class="m">Tempo: ${m||"<1"} min</p>
+  ${Object.entries(por).map(([a,v])=>`<p>${a}: ${v[0]}/${v[1]}</p>`).join("")}
+  <div class="row"><button class="p" onclick="startQuiz('${z.mode==="sim"?"sim":"adapt"}')">Mais um</button><button onclick="go('home')">Início</button></div></div>`);
+  S.view="done";
+}
+function prog(){
+  const rows=AREAS.map(a=>{const x=areaAcc(a),tot=Q.filter(q=>q.area===a),vis=tot.filter(q=>S.d.s[q.id]).length;
+    return `<div class="card"><div class="row" style="justify-content:space-between"><b>${a}</b><span class="m">${x==null?"sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`}).join("");
+  const dias=[...Array(7)].map((_,i)=>{const d=new Date(Date.now()-(6-i)*DAY).toISOString().slice(0,10);return[d.slice(5),S.d.log[d]||0]});
+  const mx=Math.max(1,...dias.map(d=>d[1]));
+  shell(`<h2>Seu progresso</h2>${rows}<div class="card"><b>Últimos 7 dias</b>
+  <div class="row" style="align-items:flex-end;height:90px;margin-top:8px">${dias.map(d=>`<div style="flex:1;text-align:center"><div style="background:var(--de);height:${d[1]/mx*60}px;border-radius:4px 4px 0 0"></div><span class="m">${d[0]}</span></div>`).join("")}</div></div>`);
+}
+DB.me()&&DB.users()[DB.me()]?start():login();
+</script>
+</body>
+</html>
