@@ -64,17 +64,11 @@ const Q=[
 ].map((r,i)=>({id:"q"+i,area:r[0],topic:r[1],q:r[2],o:r[3],a:r[4],e:r[5]}));
 
 /* ===== ARMAZENAMENTO (Parte 2 troca por API Cloudflare D1, mantendo estas funções) ===== */
-const DB={
-  users(){try{return JSON.parse(localStorage.getItem("ru_users")||"{}")}catch{return{}}},
-  save(u){localStorage.setItem("ru_users",JSON.stringify(u))},
-  me(){return localStorage.getItem("ru_me")},
-  data(){const u=this.users()[this.me()];return u&&u.d},
-  commit(){const us=this.users();us[this.me()].d=S.d;this.save(us)}
-};
+const API=async(path,body)=>{try{const r=await fetch("/api/"+path,{method:body?"POST":"GET",headers:body?{"Content-Type":"application/json"}:{},body:body?JSON.stringify(body):undefined,credentials:"same-origin"});const j=await r.json().catch(()=>({}));return{...j,ok:r.ok}}catch{return{ok:false,error:"Sem conexão. Tente de novo."}}};
+const DB={commit(q){const r=S.d.s[q.id],t=today();API("sync",{qid:q.id,rec:r,xp:S.d.xp,streak:S.d.streak,last:S.d.last,day:t,count:S.d.log[t]})}};
 const S={d:null,view:"home",quiz:null};
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const hash=async t=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,"0")).join("");
 const today=()=>new Date().toISOString().slice(0,10);
 const DAY=864e5;
 
@@ -105,7 +99,7 @@ function record(q,ok){
   const t=today();
   if(S.d.last!==t){S.d.streak=(S.d.last===new Date(Date.now()-DAY).toISOString().slice(0,10))?S.d.streak+1:1;S.d.last=t}
   S.d.log[t]=(S.d.log[t]||0)+1;
-  DB.commit();
+  DB.commit(q);
 }
 
 /* ===== TELAS ===== */
@@ -120,16 +114,14 @@ function login(msg){
 }
 async function auth(isLogin){
   const u=$("#u").value.trim().toLowerCase(),p=$("#p").value;
-  if(u.length<3||p.length<6)return login("Use usuário com 3+ letras e senha com 6+ caracteres.");
-  const us=DB.users(),h=await hash(u+":"+p);
-  if(isLogin){if(!us[u]||us[u].h!==h)return login("Usuário ou senha incorretos.")}
-  else{if(us[u])return login("Esse usuário já existe. Escolha outro ou entre.");
-    us[u]={h,d:{s:{},xp:0,streak:0,last:"",log:{}}};DB.save(us)}
-  localStorage.setItem("ru_me",u);start();
+  if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<6)return login("Usuário: 3 a 30 letras, números, ponto, _ ou -. Senha: 6+ caracteres.");
+  const r=await API(isLogin?"login":"register",{u,p});
+  if(!r.ok)return login(r.error||"Erro. Tente de novo.");
+  S.user=r.user;S.d=r.d;boot();
 }
-function start(){S.d=DB.data();if(!S.d)return login();
-  $("#who").innerHTML=`${esc(DB.me())} <button onclick="logout()">Sair</button>`;go("home")}
-function logout(){localStorage.removeItem("ru_me");login()}
+async function start(){const r=await API("me");if(r.ok){S.user=r.user;S.d=r.d;boot()}else login()}
+function boot(){$("#who").innerHTML=`${esc(S.user)} <button onclick="logout()">Sair</button>`;go("home")}
+async function logout(){await API("logout",{});S.d=null;login()}
 
 function shell(inner){
   const tabs=[["home","Início"],["study","Estudar"],["review","Revisão"],["sim","Simulado"],["prog","Progresso"]];
@@ -200,7 +192,7 @@ function prog(){
   shell(`<h2>Seu progresso</h2>${rows}<div class="card"><b>Últimos 7 dias</b>
   <div class="row" style="align-items:flex-end;height:90px;margin-top:8px">${dias.map(d=>`<div style="flex:1;text-align:center"><div style="background:var(--de);height:${d[1]/mx*60}px;border-radius:4px 4px 0 0"></div><span class="m">${d[0]}</span></div>`).join("")}</div></div>`);
 }
-DB.me()&&DB.users()[DB.me()]?start():login();
+start();
 </script>
 </body>
 </html>
