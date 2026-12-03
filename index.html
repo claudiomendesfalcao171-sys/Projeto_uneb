@@ -40,6 +40,9 @@ input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-rad
 /* ===== BANCO DE QUESTÕES (Parte 1: amostra autoral; Parte 3 importa provas oficiais) ===== */
 const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
 let Q=[];
+let L=[];
+let learnArea="Todas";
+let currentLesson=null;
 async function loadQ(){if(Q.length)return true;try{
   const r=await fetch("/questoes.json",{cache:"no-store"});
   if(!r.ok)throw new Error();
@@ -59,6 +62,8 @@ async function loadQ(){if(Q.length)return true;try{
   }
   Q=data;return true;
 }catch{$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar um banco de questões válido. Recarregue a página ou contate o administrador.</div>';return false}}
+
+async function loadLessons(){if(L.length)return true;try{const r=await fetch("/conteudos.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data)||!data.length)throw new Error();const ids=new Set();for(const l of data){if(!l||typeof l.id!=="string"||ids.has(l.id)||!AREAS.includes(l.area)||typeof l.disciplina!=="string"||typeof l.topic!=="string"||typeof l.title!=="string"||typeof l.summary!=="string"||!Array.isArray(l.concepts)||!l.concepts.length||typeof l.example!=="string"||!Array.isArray(l.solution)||!l.solution.length||typeof l.tip!=="string")throw new Error();ids.add(l.id)}L=data;return true}catch{$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar os conteúdos de aprendizagem. Recarregue a página ou contate o administrador.</div>';return false}}
 
 /* ===== ARMAZENAMENTO E FILA OFFLINE (Parte 2) ===== */
 // A função API é declarada após as rotinas da fila local.
@@ -205,7 +210,7 @@ async function auth(isLogin){
 }
 async function start(){const r=await API("me");if(r.ok){S.user=r.user;S.d=r.d;boot()}else login()}
 async function boot(){
-  const loaded=await loadQ();if(!loaded)return;
+  const loaded=await loadQ();if(!loaded)return;\n  const lessonsLoaded=await loadLessons();if(!lessonsLoaded)return;
   $("#who").innerHTML=`${esc(S.user)} <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sair</button>`;
   updateSyncStatus();
   go("home");
@@ -219,8 +224,20 @@ async function logout(){
 }
 
 function shell(inner){
-  const tabs=[["home","Início"],["study","Estudar"],["review","Revisão"],["sim","Simulado"],["prog","Progresso"]];
+  const tabs=[["home","Início"],["learn","Aprender"],["study","Estudar"],["review","Revisão"],["sim","Simulado"],["prog","Progresso"]];
   $("#app").innerHTML=`<nav aria-label="Seções">${tabs.map(t=>`<button class="${S.view===t[0]?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>${inner}`;
+}
+function renderLearn(){
+  const areas=["Todas",...AREAS];
+  const list=L.filter(l=>learnArea==="Todas"||l.area===learnArea);
+  shell(`<div class="card"><h2>Aprender</h2><p>Conteúdos organizados por área, com conceitos essenciais, exemplos resolvidos e acesso às questões relacionadas.</p><label for="learn-area">Filtrar por área</label><select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a)}</option>`).join("")}</select></div>
+  <div class="grid">${list.map(l=>`<div class="card"><div class="m">${esc(l.area)} · ${esc(l.disciplina)}</div><h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p><button class="p" onclick="openLesson('${esc(l.id)}')">Estudar conteúdo</button></div>`).join("")}</div>
+  ${list.length?"":'<div class="card">Ainda não há conteúdos cadastrados para esta área.</div>'}
+  <p class="m">Biblioteca inicial: ${L.length} conteúdos. Novos assuntos serão acrescentados gradualmente.</p>`);
+}
+function openLesson(id){
+  const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
+  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos conteúdos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)}</p><h2>${esc(l.title)}</h2><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button></div>`);
 }
 function dueList(){return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.due<=Date.now()})}
 function go(v){
@@ -236,7 +253,7 @@ function go(v){
     <div class="card"><div class="n">${S.d.xp}</div><div class="m">pontos</div></div>
     <div class="card"><div class="n">${hoje}</div><div class="m">questões hoje</div></div></div>`);
   }
-  if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
+  if(v==="learn")renderLearn();\n  if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
     <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
     <div class="row">
       <select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
