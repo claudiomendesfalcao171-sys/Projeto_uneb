@@ -2452,5 +2452,85 @@
       "https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2025-dia2-prova/",
       "https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2026-dia2-prova/"
     ]
+  },
+  "comparativeFirstDay": {
+    "sampleYears": [
+      2024,
+      2026
+    ],
+    "scope": "Primeiro dia, questões objetivas Q1–45; comparação temática preliminar",
+    "areaStructure": {
+      "portuguesLiteratura": 15,
+      "linguaEstrangeira": 10,
+      "cienciasHumanas": 20
+    },
+    "disciplineDistribution": [
+      {
+        "year": 2024,
+        "portuguesLiteratura": 15,
+        "ingles": 10,
+        "geografia": 12,
+        "historia": 8,
+        "annulled": [
+          3,
+          32
+        ]
+      },
+      {
+        "year": 2026,
+        "portuguesLiteratura": 15,
+        "ingles": 10,
+        "geografia": 8,
+        "historia": 12,
+        "annulled": [
+          42
+        ]
+      }
+    ],
+    "recurringThemeFamilies": [
+      {
+        "area": "Língua Portuguesa e Literatura",
+        "themes": [
+          "leitura literária e inferência",
+          "sintaxe e relações lógico-semânticas",
+          "morfologia e formação de palavras",
+          "literatura e crítica social"
+        ],
+        "evidence": "Temas presentes nos dois cadernos; a seleção de obras, gêneros e habilidades específicas varia por edição."
+      },
+      {
+        "area": "Inglês",
+        "themes": [
+          "compreensão e inferência textual",
+          "vocabulário e semântica contextual",
+          "gramática aplicada ao sentido do texto"
+        ],
+        "evidence": "As duas edições combinam leitura global/detalhada com itens linguísticos contextualizados."
+      },
+      {
+        "area": "História",
+        "themes": [
+          "desigualdade e estruturas sociais",
+          "história do Brasil e conflitos sociais",
+          "processos políticos e relações de poder"
+        ],
+        "evidence": "Famílias amplas identificadas em itens distintos; não significam repetição de conteúdo ou de abordagem."
+      },
+      {
+        "area": "Geografia",
+        "themes": [
+          "geografia econômica e atividades produtivas",
+          "espaço urbano e relações socioambientais",
+          "dinâmicas territoriais e redes"
+        ],
+        "evidence": "Famílias amplas observadas nos dois cadernos, com pesos e recortes diferentes."
+      }
+    ],
+    "caveats": [
+      "A comparação considera apenas duas edições com classificação temática concluída (2024 e 2026); 2025 ainda não foi classificada.",
+      "As categorias são agrupamentos amplos para orientar estudo, não uma estimativa estatística robusta de incidência.",
+      "A distribuição por disciplina considera a classificação temática original; questões anuladas permanecem identificadas e não devem ser contadas como itens válidos.",
+      "A proporção entre História e Geografia mudou entre as duas edições: 2024 teve mais itens classificados em Geografia; 2026 teve mais em História."
+    ]
   }
 }
