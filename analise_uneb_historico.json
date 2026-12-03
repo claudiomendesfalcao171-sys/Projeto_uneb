@@ -325,7 +325,8 @@
     "A edição UNEB 2024, 2º dia, foi classificada integralmente (40/40); a amostra de uma edição ainda não permite generalizar incidência histórica para todas as provas.",
     "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado.",
     "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral.",
-    "UNEB 2026, 1º dia: classificação temática parcial de 41/45 questões; Q7–10 de Língua Portuguesa/Literatura permanecem pendentes. A Q42 de Geografia está anulada. Não tratar os temas desta edição isolada como incidência histórica."
+    "UNEB 2026, 1º dia: classificação temática parcial de 41/45 questões; Q7–10 de Língua Portuguesa/Literatura permanecem pendentes. A Q42 de Geografia está anulada. Não tratar os temas desta edição isolada como incidência histórica.",
+    "UNEB 2026, 1º dia: 45/45 questões catalogadas, mas a Q42 está anulada. Q7–15 possuem confiança média por terem sido conferidas em transcrição indexada de espelho, já que o PDF oficial não pôde ser aberto diretamente nesta consulta."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -533,11 +534,13 @@
     "ressalva": "UNEB 2024 Q32 e UNEB 2026 Q25 foram reclassificadas após conferência dos índices temáticos."
   },
   "progressoPrimeiroDia2026": {
-    "status": "parcial",
-    "questoesClassificadas": 41,
+    "status": "completa",
+    "questoesClassificadas": 45,
     "questoesObjetivas": 45,
-    "faixaConcluida": "Língua Portuguesa/Literatura: Q1–6 e Q11–15; Inglês: Q16–25; Ciências Humanas: Q26–45",
-    "pendente": "Língua Portuguesa/Literatura: Q7–10",
-    "observacao": "41 questões classificadas com evidência suficiente no caderno oficial; Q7–10 não foram preenchidas por inferência. A Q42 de Geografia está anulada."
+    "questoesValidas": 44,
+    "questoesAnuladas": 1,
+    "faixaConcluida": "Língua Portuguesa/Literatura: Q1–15; Inglês: Q16–25; Ciências Humanas: Q26–45",
+    "pendente": "Nenhuma questão pendente de classificação temática",
+    "observacao": "45 questões catalogadas; Q42 anulada, totalizando 44 questões válidas. Q7–15 estão com confiança média porque foram verificadas em transcrição indexada de espelho do caderno matriz, cotejada com o endereço do PDF oficial. Gabaritos oficiais não foram inferidos."
   }
 }
