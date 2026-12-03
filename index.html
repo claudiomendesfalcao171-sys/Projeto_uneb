@@ -326,7 +326,7 @@ function toggleFocus(){
   }
 }
 function shell(inner){
-  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["glossary","Glossário"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
+  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["glossary","Glossário"],["favorites","Favoritos"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
   applyUiPrefs();
   $("#app").innerHTML=`<nav aria-label="Navegação principal">${tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>
   <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
@@ -357,7 +357,7 @@ function openLesson(id){
   const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
   const done=isLessonCompleted(id);
   const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;
-  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos conteúdos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questão(ões) relacionadas</p><h2>${esc(l.title)}</h2><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
+  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos conteúdos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questão(ões) relacionadas</p><h2>${esc(l.title)}</h2><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
   ${noteEditor("lesson:"+l.id,"Anotações sobre esta aula")}<div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Desmarcar conclusão":"Marcar como concluída"}</button></div><p class="m" role="status">${done?"Esta aula está marcada como concluída.":"Marque a aula como concluída quando terminar o estudo."}</p></div>`);
 }
 function toggleLessonCompleted(id){const next=!isLessonCompleted(id);if(!setLessonCompleted(id,next)){alert("Não foi possível salvar o progresso neste dispositivo. Verifique o espaço de armazenamento do navegador.");return}openLesson(id)}
@@ -664,6 +664,45 @@ function renderPlanner(){
   shell('<div class="card"><h2>Planejamento de estudos</h2><p>Organize sua semana com metas realistas, aulas, prática de questões e revisões pendentes. O plano é uma sugestão editável: você pode marcar tarefas concluídas e reorganizar sua disponibilidade.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutos</option>').join("")+'</select><button class="p" onclick="generatePlanner()">Gerar / atualizar minha semana</button></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta semanal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutos previstos</p><p class="m">Semana iniciada em '+esc(plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. As tarefas e a configuração ficam salvas neste navegador e separadas por conta.</p><p class="m">A conclusão de uma tarefa do calendário não substitui o registro de respostas ou a marcação de uma aula como concluída. Abra a atividade e registre seu estudo normalmente.</p></div>');
 }
 
+/* ===== FAVORITOS ===== */
+function favoritesStorageKey(){return "rota-uneb-favorites-v1:"+encodeURIComponent(S.user||"anon")}
+function readFavorites(){
+ try{const data=JSON.parse(localStorage.getItem(favoritesStorageKey())||"[]");return Array.isArray(data)?data.filter(x=>x&&["lesson","formula","question"].includes(x.type)&&typeof x.id==="string"):[]}
+ catch{return []}
+}
+function isFavorite(type,id){return readFavorites().some(x=>x.type===type&&x.id===id)}
+function toggleFavorite(type,id){
+ const list=readFavorites(),exists=list.some(x=>x.type===type&&x.id===id);
+ const next=exists?list.filter(x=>!(x.type===type&&x.id===id)):[...list,{type,id}];
+ try{localStorage.setItem(favoritesStorageKey(),JSON.stringify(next))}
+ catch{alert("Não foi possível salvar o favorito. Verifique o espaço disponível no navegador.");return}
+ if(S.view==="favorites")renderFavorites();
+ else if(type==="question"&&S.quiz)renderQ();
+ else if(type==="lesson"&&currentLesson)openLesson(currentLesson);
+ else if(type==="formula")renderFormulaResults();
+}
+function favoriteButton(type,id){
+ const safeId=esc(id),active=isFavorite(type,id);
+ return `<button type="button" onclick="toggleFavorite('${type}','${safeId}')">${active?"★ Remover dos favoritos":"☆ Adicionar aos favoritos"}</button>`;
+}
+function openFavorite(type,id){
+ if(type==="lesson"){if(L.some(x=>x.id===id))openLesson(id);return}
+ if(type==="formula"){if(FORMULAS.some(x=>x.id===id)){formulaArea="Todas";formulaSearch="";go("formulas");}return}
+ if(type==="question"){const q=Q.find(x=>x.id===id);if(!q)return;S.quiz={mode:"study",items:[q],i:0,ok:0,ans:[],t0:Date.now(),done:false};S.view="quiz";renderQ()}
+}
+function renderFavorites(){
+ const list=readFavorites();
+ const lessonIds=new Set(L.map(x=>x.id)),formulaIds=new Set(FORMULAS.map(x=>x.id)),questionIds=new Set(Q.map(x=>x.id));
+ const valid=list.filter(x=>x.type==="lesson"?lessonIds.has(x.id):x.type==="formula"?formulaIds.has(x.id):questionIds.has(x.id));
+ if(valid.length!==list.length){try{localStorage.setItem(favoritesStorageKey(),JSON.stringify(valid))}catch{}}
+ const groups=[
+  {type:"lesson",title:"Aulas",items:valid.filter(x=>x.type==="lesson").map(x=>{const v=L.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.disciplina+" · "+v.topic}})},
+  {type:"formula",title:"Fórmulas",items:valid.filter(x=>x.type==="formula").map(x=>{const v=FORMULAS.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.area+" · "+v.formula}})},
+  {type:"question",title:"Questões",items:valid.filter(x=>x.type==="question").map(x=>{const v=Q.find(y=>y.id===x.id);return {id:x.id,title:v.q,detail:v.area+" · "+v.topic}})}
+ ];
+ shell(`<div class="card"><h2>Meus favoritos</h2><p>Reúna questões, aulas e fórmulas importantes para encontrar rapidamente durante seus estudos.</p><p class="m">${valid.length} item(ns) salvo(s) neste dispositivo, separado(s) por conta.</p></div>${groups.map(g=>`<section class="card"><h3>${g.title} · ${g.items.length}</h3>${g.items.length?g.items.map(item=>`<div style="padding:10px 0;border-bottom:1px solid var(--bd)"><b>${esc(item.title)}</b><p class="m">${esc(item.detail)}</p><div class="row"><button class="p" onclick="openFavorite('${g.type}','${esc(item.id)}')">Abrir</button><button onclick="toggleFavorite('${g.type}','${esc(item.id)}')">Remover</button></div></div>`).join(""):'<p class="m">Nenhum item favoritado nesta categoria.</p>'}</section>`).join("")}`);
+}
+
 /* ===== ANOTAÇÕES PESSOAIS ===== */
 function notesStorageKey(){return "rota-uneb-notes-v1:"+encodeURIComponent(S.user||"anon")}
 function readNotes(){
@@ -758,7 +797,7 @@ function renderFormulaResults(){
   const term=formulaSearch.trim().toLocaleLowerCase("pt-BR");
   const list=FORMULAS.filter(f=>(formulaArea==="Todas"||f.area===formulaArea)&&(!term||[f.title,f.area,f.formula,f.use,f.example].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
   const target=$("#formula-results");if(!target)return;
-  target.innerHTML=list.length?list.map(f=>`<article class="card"><div class="row"><span class="m">${esc(f.area)}</span></div><h3>${esc(f.title)}</h3><p><strong>${esc(f.formula)}</strong></p><p>${esc(f.use)}</p><p class="m"><b>Exemplo:</b> ${esc(f.example)}</p>${noteEditor("formula:"+f.id,"Anotações sobre esta fórmula")}</article>`).join(""):'<div class="card" role="status">Nenhuma fórmula encontrada. Experimente outro termo ou disciplina.</div>';
+  target.innerHTML=list.length?list.map(f=>`<article class="card"><div class="row"><span class="m">${esc(f.area)}</span></div><h3>${esc(f.title)}</h3><div class="row">${favoriteButton("formula",f.id)}</div><p><strong>${esc(f.formula)}</strong></p><p>${esc(f.use)}</p><p class="m"><b>Exemplo:</b> ${esc(f.example)}</p>${noteEditor("formula:"+f.id,"Anotações sobre esta fórmula")}</article>`).join(""):'<div class="card" role="status">Nenhuma fórmula encontrada. Experimente outro termo ou disciplina.</div>';
   const count=$("#formula-count");if(count)count.textContent=list.length+" fórmula(s) encontrada(s)";
 }
 function renderFormulas(){
@@ -784,6 +823,7 @@ function go(v){
   if(v==="learn")renderLearn();
   if(v==="formulas")renderFormulas();
   if(v==="glossary")renderGlossary();
+  if(v==="favorites")renderFavorites();
   if(v==="flash")renderFlashcards(); 
   if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
     <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
@@ -996,7 +1036,7 @@ function renderQ(){
   shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${esc(q.area)} · ${esc(q.topic)}${q.fonte?" · "+esc(q.fonte):""}</div>
   ${q.apoio?'<div class="card" style="background:var(--bg)"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':""}
   ${q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"><figcaption class="m">'+esc(q.imagemAlt||"Imagem de apoio")+'</figcaption></figure>':""}
-  <h3>${esc(q.q)}</h3>${noteEditor("question:"+q.id,"Anotações sobre esta questão")}<div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCD"[k]}) ${esc(o)}</button>`).join("")}</div>
+  <h3>${esc(q.q)}</h3><div class="row">${favoriteButton("question",q.id)}</div>${noteEditor("question:"+q.id,"Anotações sobre esta questão")}<div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCD"[k]}) ${esc(o)}</button>`).join("")}</div>
   <div id="fb"></div></div>`);
 }
 async function answer(k){
