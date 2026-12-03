@@ -241,3 +241,13 @@ test("IDs de cartões pessoais são validados antes de entrar no HTML interativo
   assert.match(app, /editFlashcard\('"\+esc\(c\.id\)\+"'\)/);
   assert.match(app, /deleteFlashcard\('"\+esc\(c\.id\)\+"'\)/);
 });
+
+
+test("dados locais dos flashcards são validados e limitados antes do uso", () => {
+  assert.match(app, /function readFlashData\(\)[\s\S]{0,900}customCards\.filter/);
+  assert.match(app, /c\.front\.length<=500/);
+  assert.match(app, /c\.back\.length<=1500/);
+  assert.match(app, /Object\.entries\(raw\.progress\)\.slice\(0,5000\)/);
+  assert.match(app, /p\.interval>=0&&p\.interval<=36500/);
+  assert.match(app, /\["again","hard","good","easy"\]\.includes\(p\.lastGrade\)/);
+});
