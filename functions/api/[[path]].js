@@ -530,7 +530,13 @@ export async function onRequest({ request, env }) {
 
     return json({ error: "Rota não encontrada." }, 404);
   } catch (error) {
-    // Não expõe SQL, stack trace ou detalhes internos ao navegador.
-    return json({ error: "Erro interno. Tente novamente." }, 500);
+    // Diagnóstico restrito aos logs do Cloudflare; nunca envia detalhes ao navegador.
+    console.error("[Rota UNEB] Falha na API", {
+      route,
+      method,
+      name: error && error.name ? String(error.name) : "Error",
+      message: error && error.message ? String(error.message) : "Erro sem mensagem"
+    });
+    return json({ error: "Erro interno. Consulte os registros da Function para identificar a causa." }, 500);
   }
 }
