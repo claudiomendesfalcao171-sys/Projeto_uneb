@@ -36,8 +36,8 @@
       "ano": 2024,
       "edicao": "Vestibular UNEB 2024",
       "dia": "2",
-      "url": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/DIA-2-MT-CN-1-MATRIZ-1.pdf",
-      "observacoes": "Caderno matriz de Matemática e Ciências da Natureza."
+      "url": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+      "observacoes": "Caderno oficial pós-recursos de Matemática e Ciências da Natureza; versão retificada publicada em janeiro de 2024."
     },
     {
       "ano": 2025,
@@ -459,9 +459,9 @@
         },
         "cadernos": {
           "dia1": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
-          "dia2": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/DIA-2-MT-CN-1-MATRIZ-1.pdf"
+          "dia2": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
         },
-        "confianca": "links oficiais confirmados; gabarito individual pode exigir autenticação"
+        "confianca": "cadernos oficiais pós-recursos confirmados; o PDF do 2º dia corresponde à versão retificada publicada em janeiro de 2024; gabarito individual pode exigir autenticação"
       },
       {
         "ano": 2025,
