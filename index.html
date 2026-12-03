@@ -120,9 +120,13 @@ function updateSyncStatus(){
   const el=$("#sync-status");
   if(!el)return;
   const count=readQueue().length;
-  el.textContent=count?`${count} pendente(s)`:"Sincronizado";
-  el.setAttribute("aria-label",count?`${count} respostas aguardando sincronização`:"Todas as respostas sincronizadas");
+  const offline=!navigator.onLine;
+  const failed=!!S.syncError;
+  el.textContent=count?`${count} pendente(s)`:offline?"Sem conexão":failed?"Falha ao sincronizar":"Sincronizado";
+  el.setAttribute("aria-label",count?`${count} respostas aguardando sincronização`:offline?"Sem conexão com a internet":failed?"A última tentativa de sincronização falhou":"Todas as respostas sincronizadas");
   el.dataset.pending=count?"true":"false";
+  el.dataset.offline=String(offline);
+  el.dataset.error=String(failed);
 }
 function removeQueued(attemptId){
   const list=readQueue().filter(item=>item.attemptId!==attemptId);
@@ -130,36 +134,58 @@ function removeQueued(attemptId){
 }
 async function flushPending(){
   if(S.syncing||!S.user||!navigator.onLine)return;
-  S.syncing=true;
-  updateSyncStatus();
+  S.syncing=true;S.syncError=false;updateSyncStatus();
   try{
-    let queue=readQueue();
+    const queue=readQueue();
     for(const item of queue){
       const result=await API("answer",{
-        qid:item.qid,
-        selected:item.selected,
-        elapsedMs:item.elapsedMs,
-        attemptId:item.attemptId,
-        mode:item.mode||"study"
+        qid:item.qid,selected:item.selected,elapsedMs:item.elapsedMs,
+        attemptId:item.attemptId,mode:item.mode||"study"
       });
-      if(!result.ok)break;
-      S.d=result.d;
-      removeQueued(item.attemptId);
+      if(!result.ok){S.syncError=true;break}
+      S.d=result.d;removeQueued(item.attemptId);
     }
     if(readQueue().length===0){
       const latest=await API("me");
-      if(latest.ok)S.d=latest.d;
+      if(latest.ok){S.d=latest.d;S.syncError=false}
+      else S.syncError=true;
     }
+  }catch{
+    S.syncError=true;
   }finally{
-    S.syncing=false;
-    updateSyncStatus();
+    S.syncing=false;updateSyncStatus();
   }
 }
 window.addEventListener("online",()=>flushPending());
 document.addEventListener("visibilitychange",()=>{
   if(document.visibilityState==="visible")flushPending();
 });
-const API=async(path,body)=>{try{const r=await fetch("/api/"+path,{method:body!==undefined?"POST":"GET",headers:body!==undefined?{"Content-Type":"application/json"}:{},body:body!==undefined?JSON.stringify(body):undefined,credentials:"same-origin",cache:"no-store"});const j=await r.json().catch(()=>({}));return{...j,ok:r.ok,status:r.status}}catch{return{ok:false,status:0,error:"Sem conexão. A resposta ficará na fila deste dispositivo."}}};
+const API=async(path,body)=>{
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),15000);
+  try{
+    const r=await fetch("/api/"+path,{
+      method:body!==undefined?"POST":"GET",
+      headers:body!==undefined?{"Content-Type":"application/json"}:{},
+      body:body!==undefined?JSON.stringify(body):undefined,
+      credentials:"same-origin",cache:"no-store",signal:controller.signal
+    });
+    const type=r.headers.get("content-type")||"";
+    const data=type.includes("application/json")?await r.json().catch(()=>({})):({});
+    let error=typeof data.error==="string"?data.error:"";
+    if(!r.ok&&!error){
+      error=r.status===401?"Sua sessão expirou. Entre novamente.":
+        r.status===429?"Muitas tentativas. Aguarde um pouco e tente novamente.":
+        r.status>=500?"O servidor está temporariamente indisponível. Tente novamente.":
+        "Não foi possível concluir a operação.";
+    }
+    return{...data,ok:r.ok,status:r.status,error};
+  }catch(error){
+    return{ok:false,status:0,error:error?.name==="AbortError"?
+      "A operação demorou demais. Verifique sua conexão e tente novamente.":
+      "Sem conexão com o servidor. Seus dados locais foram preservados."};
+  }finally{clearTimeout(timeout)}
+};
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function today(){const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Bahia",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());const v=Object.fromEntries(parts.map(p=>[p.type,p.value]));return v.year+"-"+v.month+"-"+v.day}
@@ -233,9 +259,16 @@ function login(msg){
 async function auth(isLogin){
   const u=$("#u").value.trim().toLowerCase(),p=$("#p").value;
   if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<1||p.length>128)return login("Informe um usuário válido e uma senha de até 128 caracteres.");
-  const r=await API(isLogin?"login":"register",{u,p});
-  if(!r.ok)return login(r.error||"Erro. Tente de novo.");
-  S.user=r.user;S.d=r.d;boot();
+  const buttons=$("#app").querySelectorAll("button");
+  buttons.forEach(button=>button.disabled=true);
+  const message=$("#msg");if(message)message.textContent="Conectando ao servidor…";
+  try{
+    const r=await API(isLogin?"login":"register",{u,p});
+    if(!r.ok){login(r.error||"Não foi possível entrar. Tente novamente.");return}
+    S.user=r.user;S.d=r.d;await boot();
+  }finally{
+    buttons.forEach(button=>button.disabled=false);
+  }
 }
 async function start(){const r=await API("me");if(r.ok){S.user=r.user;S.d=r.d;boot()}else login()}
 async function boot(){
