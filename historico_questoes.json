@@ -913,6 +913,426 @@
         "Página oficial da UNEB com publicação dos espelhos pós-recursos e indicação do acesso individual ao gabarito definitivo.",
         "Indexação temática complementar: Quanta Aulas (UNEB 2025, 2º dia) e Estuda.com (questões UNEB Dia 2 2025)."
       ]
+    },
+    {
+      "year": 2026,
+      "day": 2,
+      "edition": "UNEB 2026 — 2º dia",
+      "sourceType": "caderno oficial matriz, com classificação temática cruzada",
+      "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+      "totalQuestions": 40,
+      "classifiedQuestions": 40,
+      "coverageStatus": "completa",
+      "note": "As 40 posições do caderno foram classificadas tematicamente. A questão 4 consta como anulada e foi identificada separadamente. As letras do gabarito não foram preenchidas: o espelho definitivo é individualizado no portal da banca. A classificação foi conferida com o caderno oficial e índices secundários de questões; por isso, a confiança temática é média quando não há descrição textual suficiente no espelho.",
+      "sourceNotes": [
+        "Caderno oficial UNEB 2026, 2º dia: https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+        "Índice temático secundário Quanta Aulas: https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2026-dia2-prova/",
+        "Índices secundários Estuda.com para questões UNEB 2026, 2º dia; usados para conferência temática, não como gabarito oficial."
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "discipline": "Matemática",
+          "topic": "Geometria plana e porcentagem",
+          "subtopic": "Área de trapézio e margem de acréscimo",
+          "skill": "Calcular a área de um trapézio e aplicar percentual adicional para estimar a compra de material.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 2,
+          "discipline": "Matemática",
+          "topic": "Aritmética e teoria dos números",
+          "subtopic": "Mínimo múltiplo comum",
+          "skill": "Determinar a coincidência de intervalos periódicos por meio do MMC.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 3,
+          "discipline": "Matemática",
+          "topic": "Matemática financeira",
+          "subtopic": "Cálculos financeiros básicos",
+          "skill": "Interpretar uma situação financeira e selecionar operações aritméticas adequadas.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 4,
+          "discipline": "Matemática",
+          "topic": "Geometria plana",
+          "subtopic": "Área de trapézio e porcentagem",
+          "skill": "Questão anulada no caderno oficial; não contabilizar como cobrança válida de conteúdo.",
+          "officialAnswer": null,
+          "status": "anulada",
+          "answerEvidence": "questão indicada como anulada no caderno oficial",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 5,
+          "discipline": "Matemática",
+          "topic": "Geometria analítica",
+          "subtopic": "Pontos, retas e coordenadas cartesianas",
+          "skill": "Resolver uma situação geométrica por meio de relações entre pontos e retas no plano cartesiano.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 6,
+          "discipline": "Matemática",
+          "topic": "Sequências e progressões",
+          "subtopic": "Progressões",
+          "skill": "Identificar regularidades e determinar termos de uma sequência.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 7,
+          "discipline": "Matemática",
+          "topic": "Álgebra e grandezas",
+          "subtopic": "Equação do primeiro grau aplicada a volume",
+          "skill": "Modelar dimensões e volume de recipientes por uma equação algébrica.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 8,
+          "discipline": "Matemática",
+          "topic": "Conjuntos e lógica",
+          "subtopic": "Operações e relações entre conjuntos",
+          "skill": "Interpretar relações lógicas e operações entre conjuntos.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 9,
+          "discipline": "Matemática",
+          "topic": "Razões, proporções e sistemas",
+          "subtopic": "Sistema de equações com quantidades",
+          "skill": "Representar quantidades desconhecidas por equações e resolver um sistema.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 10,
+          "discipline": "Matemática",
+          "topic": "Geometria analítica",
+          "subtopic": "Área de triângulo no plano cartesiano",
+          "skill": "Determinar interseções de retas com eixos e calcular área no plano cartesiano.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 11,
+          "discipline": "Matemática",
+          "topic": "Álgebra e funções",
+          "subtopic": "Modelagem por função linear",
+          "skill": "Interpretar dados de processamento e estimar uma variável por um modelo funcional.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 12,
+          "discipline": "Matemática",
+          "topic": "Probabilidade",
+          "subtopic": "Probabilidade condicional e transferência entre conjuntos",
+          "skill": "Calcular probabilidade considerando uma transferência aleatória e atualização das quantidades.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 13,
+          "discipline": "Matemática",
+          "topic": "Geometria plana",
+          "subtopic": "Relações métricas no triângulo retângulo",
+          "skill": "Relacionar catetos, hipotenusa e áreas para determinar uma medida geométrica.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 14,
+          "discipline": "Matemática",
+          "topic": "Geometria plana e otimização",
+          "subtopic": "Área máxima de retângulo",
+          "skill": "Maximizar a área de uma região retangular sob restrição de perímetro.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 15,
+          "discipline": "Matemática",
+          "topic": "Análise combinatória",
+          "subtopic": "Princípio fundamental da contagem e binômio",
+          "skill": "Contar configurações possíveis em uma situação combinatória.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 16,
+          "discipline": "Física",
+          "topic": "Ondulatória",
+          "subtopic": "Acústica e propriedades das ondas",
+          "skill": "Interpretar fenômenos sonoros a partir das propriedades das ondas.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 17,
+          "discipline": "Física",
+          "topic": "Termologia",
+          "subtopic": "Calorimetria e mudanças de fase",
+          "skill": "Relacionar troca de calor e mudança de estado físico.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 18,
+          "discipline": "Física",
+          "topic": "Mecânica",
+          "subtopic": "Dinâmica e leis de Newton",
+          "skill": "Aplicar as leis de Newton à análise de forças e movimento.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 19,
+          "discipline": "Física",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Circuitos e grandezas elétricas",
+          "skill": "Relacionar tensão, corrente e resistência em uma situação de circuito elétrico.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 20,
+          "discipline": "Física",
+          "topic": "Mecânica",
+          "subtopic": "Cinemática",
+          "skill": "Interpretar grandezas do movimento e relações entre posição, tempo e velocidade.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 21,
+          "discipline": "Física",
+          "topic": "Óptica",
+          "subtopic": "Óptica geométrica",
+          "skill": "Aplicar conceitos de formação de imagens e comportamento da luz.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 22,
+          "discipline": "Física",
+          "topic": "Termologia",
+          "subtopic": "Termometria e dilatação térmica",
+          "skill": "Relacionar variação de temperatura e dilatação dos materiais.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 23,
+          "discipline": "Física",
+          "topic": "Mecânica dos fluidos e estática",
+          "subtopic": "Equilíbrio, pressão e hidrostática",
+          "skill": "Analisar equilíbrio de corpos e/ou pressão em fluidos.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 24,
+          "discipline": "Química",
+          "topic": "Química orgânica e polímeros",
+          "subtopic": "Polimerização por adição do eteno",
+          "skill": "Reconhecer a abertura da ligação pi e a formação de uma cadeia polimérica.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 25,
+          "discipline": "Física",
+          "topic": "Física moderna",
+          "subtopic": "Modelo atômico de Bohr e espectros de emissão",
+          "skill": "Relacionar linhas espectrais discretas à quantização dos níveis de energia eletrônica.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 26,
+          "discipline": "Química",
+          "topic": "Química orgânica",
+          "subtopic": "Funções orgânicas: ácido carboxílico e éster",
+          "skill": "Identificar funções orgânicas a partir da estrutura do ácido acetilsalicílico.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 27,
+          "discipline": "Química",
+          "topic": "Química geral",
+          "subtopic": "Estados físicos e mudanças de estado",
+          "skill": "Identificar transformações físicas representadas em um diagrama de mudanças de estado.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 28,
+          "discipline": "Química",
+          "topic": "Tabela periódica",
+          "subtopic": "Períodos e grupos dos elementos",
+          "skill": "Localizar o cálcio na tabela periódica a partir de seu número atômico.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 29,
+          "discipline": "Química",
+          "topic": "Eletroquímica e oxirredução",
+          "subtopic": "Número de oxidação do carbono",
+          "skill": "Determinar a variação do número de oxidação durante a oxidação do metanol.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 30,
+          "discipline": "Química",
+          "topic": "Físico-química",
+          "subtopic": "pH e equilíbrio ácido-base",
+          "skill": "Relacionar pH básico à concentração relativa de íons H+ e OH−.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 31,
+          "discipline": "Química",
+          "topic": "Termoquímica e química ambiental",
+          "subtopic": "Poder calorífico de combustíveis",
+          "skill": "Comparar combustíveis por energia liberada por unidade de massa.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 32,
+          "discipline": "Biologia",
+          "topic": "Fisiologia vegetal",
+          "subtopic": "Fitormônios: etileno",
+          "skill": "Relacionar a ação do etileno ao amadurecimento de frutos e à abscisão foliar.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 33,
+          "discipline": "Biologia",
+          "topic": "Evolução",
+          "subtopic": "Darwinismo e seleção natural",
+          "skill": "Explicar a evolução pela seleção natural atuando sobre a variabilidade existente.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 34,
+          "discipline": "Biologia",
+          "topic": "Citologia e metabolismo energético",
+          "subtopic": "Fotossíntese",
+          "skill": "Reconhecer a conversão de energia luminosa em energia química.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 35,
+          "discipline": "Biologia",
+          "topic": "Citologia e biologia molecular",
+          "subtopic": "Ribossomos e síntese proteica",
+          "skill": "Relacionar a estrutura ribossômica à produção de proteínas.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 36,
+          "discipline": "Biologia",
+          "topic": "Genética",
+          "subtopic": "Herança e cromossomos sexuais",
+          "skill": "Relacionar a identificação de cromossomos sexuais à determinação genética do sexo.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 37,
+          "discipline": "Biologia",
+          "topic": "Fisiologia humana",
+          "subtopic": "Sistema digestório e bile",
+          "skill": "Reconhecer a origem hepática da bile e sua função na emulsificação de gorduras.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 38,
+          "discipline": "Biologia",
+          "topic": "Ecologia",
+          "subtopic": "Relações ecológicas harmônicas: mutualismo",
+          "skill": "Identificar uma relação ecológica em que ambas as espécies se beneficiam.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 39,
+          "discipline": "Biologia",
+          "topic": "Ecologia e impactos ambientais",
+          "subtopic": "Aquecimento global e gases de efeito estufa",
+          "skill": "Relacionar emissões antropogênicas de gases-estufa ao aquecimento global.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 40,
+          "discipline": "Biologia",
+          "topic": "Citologia e classificação celular",
+          "subtopic": "Células procarióticas e eucarióticas",
+          "skill": "Distinguir células procarióticas pela ausência de núcleo delimitado e dispersão do material genético no citoplasma.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        }
+      ]
     }
   ]
 }
