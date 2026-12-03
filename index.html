@@ -210,7 +210,8 @@ async function auth(isLogin){
 }
 async function start(){const r=await API("me");if(r.ok){S.user=r.user;S.d=r.d;boot()}else login()}
 async function boot(){
-  const loaded=await loadQ();if(!loaded)return;\n  const lessonsLoaded=await loadLessons();if(!lessonsLoaded)return;
+  const loaded=await loadQ();if(!loaded)return; 
+  const lessonsLoaded=await loadLessons();if(!lessonsLoaded)return;
   $("#who").innerHTML=`${esc(S.user)} <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sair</button>`;
   updateSyncStatus();
   go("home");
@@ -253,7 +254,8 @@ function go(v){
     <div class="card"><div class="n">${S.d.xp}</div><div class="m">pontos</div></div>
     <div class="card"><div class="n">${hoje}</div><div class="m">questões hoje</div></div></div>`);
   }
-  if(v==="learn")renderLearn();\n  if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
+  if(v==="learn")renderLearn(); 
+  if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
     <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
     <div class="row">
       <select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
