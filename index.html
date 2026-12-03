@@ -78,7 +78,7 @@ async function loadQ(){if(Q.length)return true;try{
   if(!Array.isArray(data)||!data.length)throw new Error();
   const ids=new Set();
   for(const q of data){
-    if(!q||typeof q.id!=="string"||ids.has(q.id)||typeof q.area!=="string"||typeof q.disciplina!=="string"||typeof q.topic!=="string"||!["Fácil","Intermediária","Difícil"].includes(q.dificuldade)||typeof q.fonte!=="string"||typeof q.q!=="string"||!Array.isArray(q.o)||q.o.length!==4||q.o.some(o=>typeof o!=="string")||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||typeof q.e!=="string")throw new Error();
+    if(!q||typeof q.id!=="string"||ids.has(q.id)||typeof q.area!=="string"||typeof q.disciplina!=="string"||typeof q.topic!=="string"||!["Fácil","Intermediária","Difícil"].includes(q.dificuldade)||typeof q.fonte!=="string"||typeof q.q!=="string"||!Array.isArray(q.o)||![4,5].includes(q.o.length)||q.o.some(o=>typeof o!=="string")||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||typeof q.e!=="string")throw new Error();
     if(q.apoio!=null&&typeof q.apoio!=="string")throw new Error();
     if(q.imagemUrl!=null&&typeof q.imagemUrl!=="string")throw new Error();
     if(q.imagemAlt!=null&&typeof q.imagemAlt!=="string")throw new Error();
