@@ -261,6 +261,40 @@ function openLesson(id){
 }
 function toggleLessonCompleted(id){const next=!isLessonCompleted(id);if(!setLessonCompleted(id,next)){alert("Não foi possível salvar o progresso neste dispositivo. Verifique o espaço de armazenamento do navegador.");return}openLesson(id)}
 function dueList(){return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.due<=Date.now()})}
+function errorList(){
+  return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.n>r.c})
+    .sort((a,b)=>{
+      const ra=S.d.s[a.id],rb=S.d.s[b.id];
+      const aa=ra.c/ra.n,ab=rb.c/rb.n;
+      return aa-ab||(rb.n-rb.c)-(ra.n-ra.c);
+    });
+}
+function renderReview(){
+  const due=dueList(),errors=errorList();
+  const errorHtml=errors.length
+    ? `<div class="card"><h3>Caderno de erros · ${errors.length} questão(ões)</h3>
+      <p class="m">Questões com pelo menos uma resposta incorreta no seu histórico. A taxa considera todas as tentativas registradas.</p>
+      ${errors.slice(0,12).map(q=>{const r=S.d.s[q.id],wrong=r.n-r.c,rate=Math.round(r.c/r.n*100);return `<div style="padding:10px 0;border-bottom:1px solid var(--bd)">
+        <b>${esc(q.topic)}</b><div class="m">${esc(q.area)} · ${esc(q.disciplina)} · ${wrong} erro(s) em ${r.n} tentativa(s) · ${rate}% de acertos</div>
+        <p>${esc(q.q)}</p><div class="exp">${esc(q.e)}</div>
+      </div>`}).join("")}
+      ${errors.length>12?`<p class="m">Exibindo 12 de ${errors.length} questões. O treino inclui todas.</p>`:""}
+      <button class="p" onclick="startErrorQuiz()">Treinar questões erradas (${Math.min(10,errors.length)})</button>
+    </div>`
+    : `<div class="card"><h3>Caderno de erros vazio</h3><p>Quando você errar uma questão, ela aparecerá aqui para ajudar na retomada.</p></div>`;
+  shell(`<div class="card"><h2>Revisão inteligente</h2>
+    <p>As questões vencidas seguem os intervalos de repetição espaçada. O caderno de erros reúne questões em que houve pelo menos uma resposta incorreta.</p>
+    <p><b>${due.length}</b> questão(ões) com revisão vencida · <b>${errors.length}</b> questão(ões) com erros registrados</p>
+    ${due.length?`<button class="p" onclick="startQuiz('review')">Revisar agora (${Math.min(10,due.length)} no treino)</button>`:`<p class="m">Nenhuma revisão está vencida neste momento.</p>`}
+  </div>${errorHtml}`);
+}
+function startErrorQuiz(){
+  const pool=errorList();
+  if(!pool.length){renderReview();return}
+  const items=pick(pool,Math.min(10,pool.length));
+  S.quiz={mode:"review",items,i:0,ok:0,ans:[],t0:Date.now(),done:false};
+  S.view="quiz";renderQ();
+}
 function go(v){
   S.view=v;S.quiz=null;
   if(v==="home"){
@@ -295,9 +329,7 @@ function go(v){
     <button class="p" onclick="startQuiz('area')">Começar treino</button>
     <p class="m">O treino inteligente prioriza questões ainda não respondidas, assuntos com menor aproveitamento e revisões vencidas.</p></div>`); 
     fillTopics();updatePoolCount();
-  if(v==="review"){const d=dueList();
-    if(!d.length)shell(`<div class="card"><h2>Revisão em dia</h2><p>Quando você errar uma questão, ela volta aqui em 10 minutos. Acertos voltam em intervalos cada vez maiores.</p></div>`);
-    else startQuiz("review")}
+  if(v==="review")renderReview();
   if(v==="sim")shell(`<div class="card"><h2>Simulado</h2><p>10 questões de todas as áreas, com cronômetro e sem feedback até o final.</p><button class="p" onclick="startQuiz('sim')">Iniciar simulado</button></div>`);
   if(v==="prog")prog();
 }
