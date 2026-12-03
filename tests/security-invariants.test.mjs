@@ -123,7 +123,6 @@ function makeQueueHarness({user="alice",cryptoImpl}={}) {
     crypto:cryptoImpl||{randomUUID:()=>"123e4567-e89b-42d3-a456-426614174000"},
     $:()=>null,
     API:async()=>({ok:true,d:{owner:user}}),
-    console,
     Date,Math,JSON,Number,String,Array,Object,Set,Error,Promise,encodeURIComponent
   };
   runInNewContext(script.slice(start,end)+"\nglobalThis.__queueApi={createAttemptId,readQueue,writeQueue,flushPending,queueKey};",context);
