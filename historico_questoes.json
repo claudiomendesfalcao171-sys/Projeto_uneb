@@ -1806,13 +1806,13 @@
     {
       "year": 2024,
       "day": 1,
-      "edition": "UNEB 2024 — 1º dia (44/45 questões catalogadas; uma pendente e duas anuladas)",
+      "edition": "UNEB 2024 — 1º dia (45/45 questões catalogadas)",
       "sourceType": "caderno oficial matriz pós-recursos, versão de Inglês",
       "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
       "totalQuestions": 45,
-      "classifiedQuestions": 44,
-      "coverageStatus": "parcial",
-      "note": "44 das 45 questões objetivas estão catalogadas. Permanecem pendentes a Q25, cuja numeração/conteúdo ainda precisa de conferência na versão inglesa do caderno. As Q3 e Q32 estão registradas como anuladas conforme o caderno consultado. As questões de Língua Inglesa e Ciências Humanas foram classificadas a partir dos espelhos oficiais indexados; algumas questões de Geografia com extração incompleta foram marcadas com confiança média. Nenhuma letra de gabarito foi registrada.",
+      "classifiedQuestions": 45,
+      "coverageStatus": "completa",
+      "note": "As 45 questões objetivas estão catalogadas. Q3 e Q32 aparecem anuladas no caderno consultado. As questões de Língua Inglesa e Ciências Humanas foram classificadas a partir do espelho oficial em Inglês. Nenhuma letra de gabarito foi registrada no banco.",
       "sourceNotes": [
         "Caderno oficial matriz pós-recursos, versão de Inglês: https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
         "Espelhos oficiais pós-recursos e versão de Inglês publicados pela UNEB: https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",
@@ -2057,6 +2057,16 @@
           "topic": "Gramática contextualizada",
           "subtopic": "Modo imperativo em instruções",
           "skill": "Reconhecer a função do imperativo em texto instrucional.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 25,
+          "discipline": "Inglês",
+          "topic": "Compreensão textual e relações de trabalho",
+          "subtopic": "Emprego e organização sindical",
+          "skill": "Inferir, a partir de entrevista, a relação percebida entre emprego, condições de vida e fortalecimento dos sindicatos.",
           "officialAnswer": null,
           "confidence": "alta",
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
