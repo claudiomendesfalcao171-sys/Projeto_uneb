@@ -25,7 +25,7 @@ button.p,nav button.on{background:var(--az);color:#fff;border-color:var(--az)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
 .n{font-size:30px;font-weight:800;color:var(--az)}.m{color:var(--mut);font-size:14px}
 .opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px}
-.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--no);color:#fff;border-color:var(--no)}.opt.selected{border:2px solid var(--az);background:var(--bg);font-weight:800}.sim-palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px}.sim-nav{padding:7px 5px;min-width:0}.sim-nav.current{background:var(--az);color:#fff;border-color:var(--az)}.sim-nav.answered{border-color:var(--ok)}.sim-nav.flagged{box-shadow:inset 0 -3px 0 var(--de)}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:10px}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--no);color:#fff;border-color:var(--no)}.opt.selected{border:2px solid var(--az);background:var(--bg);font-weight:800}.sim-palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px}.sim-nav{padding:7px 5px;min-width:0}.sim-nav.current{background:var(--az);color:#fff;border-color:var(--az)}.sim-nav.answered{border-color:var(--ok)}.sim-nav.flagged{box-shadow:inset 0 -3px 0 var(--de)}.planner-days{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}.planner-day{display:flex;align-items:center;gap:4px;border:1px solid var(--bd);border-radius:8px;padding:7px 10px}.planner-day input,.planner-task input{width:auto;margin:0}.planner-settings select{max-width:240px}.planner-task{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-top:1px solid var(--bd)}.planner-task label{display:flex;align-items:flex-start;gap:8px;flex:1}.planner-task label span span{display:block}.planner-done{text-decoration:line-through;opacity:.65}.planner-date h3{text-transform:capitalize}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:10px}
 .bar{height:10px;background:var(--bd);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--az)}
 input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card)}
 textarea{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:inherit;font:inherit;resize:vertical}
@@ -233,7 +233,7 @@ async function logout(){
 }
 
 function shell(inner){
-  const tabs=[["home","Início"],["learn","Aprender"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
+  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
   $("#app").innerHTML=`<nav aria-label="Seções">${tabs.map(t=>`<button class="${S.view===t[0]?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>${inner}`;
 }
 function renderLearn(){
@@ -457,6 +457,113 @@ function gradeFlashcard(grade){
   renderFlashcard();
 }
 
+
+/* ===== PLANEJAMENTO SEMANAL ===== */
+const PLAN_DAYS=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
+function plannerKey(){return "rota-uneb-planner-v1:"+encodeURIComponent(S.user||"anon")}
+function defaultPlanner(){return {days:[1,2,3,4,5],minutes:90,plan:null}}
+function readPlanner(){
+  try{
+    const raw=JSON.parse(localStorage.getItem(plannerKey())||"null");
+    if(!raw||typeof raw!=="object")return defaultPlanner();
+    const days=Array.isArray(raw.days)?raw.days.filter(d=>Number.isInteger(d)&&d>=0&&d<=6):[1,2,3,4,5];
+    const minutes=Number.isInteger(raw.minutes)?Math.max(30,Math.min(240,raw.minutes)):90;
+    const plan=raw.plan&&typeof raw.plan==="object"&&Array.isArray(raw.plan.days)?raw.plan:null;
+    return {days:[...new Set(days)],minutes,plan};
+  }catch{return defaultPlanner()}
+}
+function writePlanner(data){
+  try{localStorage.setItem(plannerKey(),JSON.stringify(data));return true}
+  catch{return false}
+}
+function plannerDateLabel(date){
+  const [y,m,d]=date.split("-").map(Number);
+  return new Intl.DateTimeFormat("pt-BR",{weekday:"long",day:"2-digit",month:"2-digit"}).format(new Date(y,m-1,d,12));
+}
+function plannerTaskId(day,type,ref){return day+"|"+type+"|"+(ref||"")}
+function plannerTasksForDay(date,minutes,lessonIndex){
+  const due=dueList().length;
+  const candidates=L.filter(l=>!isLessonCompleted(l.id));
+  const weak=AREAS.map(area=>({area,acc:areaAcc(area)})).sort((a,b)=>(a.acc==null?-1:a.acc)-(b.acc==null?-1:b.acc));
+  const lesson=candidates.length?candidates[lessonIndex%candidates.length]:L[lessonIndex%Math.max(1,L.length)];
+  const area=weak[lessonIndex%Math.max(1,weak.length)]?.area||AREAS[lessonIndex%AREAS.length];
+  const tasks=[];
+  let remaining=minutes;
+  if(due>0){
+    const duration=Math.min(15,Math.max(10,Math.round(minutes*.2)));
+    tasks.push({type:"review",ref:"due",title:"Revisar questões pendentes",detail:due+" questão(ões) vencida(s) no sistema de revisão",minutes:duration,done:false});
+    remaining-=duration;
+  }
+  const lessonMinutes=Math.min(30,Math.max(15,Math.round(minutes*.35)));
+  if(lesson){
+    tasks.push({type:"lesson",ref:lesson.id,title:"Estudar: "+lesson.title,detail:lesson.disciplina+" · "+lesson.area,minutes:lessonMinutes,done:false});
+    remaining-=lessonMinutes;
+  }
+  tasks.push({type:"practice",ref:area,title:"Praticar: "+area,detail:"Treino inteligente priorizando assuntos com menor aproveitamento",minutes:Math.max(10,remaining),done:false});
+  const total=tasks.reduce((sum,t)=>sum+t.minutes,0);
+  if(total>minutes)tasks[tasks.length-1].minutes=Math.max(5,tasks[tasks.length-1].minutes-(total-minutes));
+  return tasks;
+}
+function generatePlanner(){
+  const settings=readPlanner();
+  if(!settings.days.length){alert("Selecione pelo menos um dia de estudo.");return}
+  const old=settings.plan,oldDone=new Set();
+  if(old)old.days.forEach(day=>day.tasks.forEach(task=>{if(task.done)oldDone.add(plannerTaskId(day.date,task.type,task.ref))}));
+  const days=[];
+  let lessonIndex=0;
+  for(let offset=0;offset<7;offset++){
+    const date=dateOffset(offset),weekday=new Date(date+"T12:00:00").getDay();
+    if(!settings.days.includes(weekday))continue;
+    const tasks=plannerTasksForDay(date,settings.minutes,lessonIndex++);
+    tasks.forEach(task=>{task.done=oldDone.has(plannerTaskId(date,task.type,task.ref))});
+    days.push({date,tasks});
+  }
+  settings.plan={weekStart:today(),generatedAt:Date.now(),days};
+  if(!writePlanner(settings)){alert("Não foi possível salvar o planejamento neste navegador.");return}
+  renderPlanner();
+}
+function plannerToggleDay(day){
+  const settings=readPlanner(),index=settings.days.indexOf(day);
+  if(index>=0)settings.days.splice(index,1);else settings.days.push(day);
+  settings.days.sort((a,b)=>a-b);
+  writePlanner(settings);
+}
+function plannerSetMinutes(value){
+  const settings=readPlanner(),minutes=Number(value);
+  if(Number.isInteger(minutes)&&minutes>=30&&minutes<=240){settings.minutes=minutes;writePlanner(settings)}
+}
+function plannerToggleTask(date,index){
+  const settings=readPlanner();
+  if(!settings.plan)return;
+  const day=settings.plan.days.find(item=>item.date===date),task=day?.tasks[index];
+  if(!task)return;
+  task.done=!task.done;
+  if(!writePlanner(settings)){alert("Não foi possível salvar o progresso da tarefa.");return}
+  renderPlanner();
+}
+function plannerOpenTask(date,index){
+  const settings=readPlanner(),day=settings.plan?.days.find(item=>item.date===date),task=day?.tasks[index];
+  if(!task)return;
+  if(task.type==="review"){go("review");return}
+  if(task.type==="lesson"){openLesson(task.ref);return}
+  if(task.type==="practice"){go("study");return}
+}
+function renderPlanner(){
+  const settings=readPlanner(),plan=settings.plan;
+  const selectedDays=PLAN_DAYS.map((name,index)=>'<label class="planner-day"><input type="checkbox" '+(settings.days.includes(index)?"checked":"")+' onchange="plannerToggleDay('+index+');renderPlanner()">'+name+'</label>').join("");
+  const progress=plan?plan.days.reduce((sum,day)=>sum+day.tasks.filter(task=>task.done).length,0):0;
+  const total=plan?plan.days.reduce((sum,day)=>sum+day.tasks.length,0):0;
+  const pct=total?Math.round(progress/total*100):0;
+  const daysHtml=plan?plan.days.map(day=>{
+    const completed=day.tasks.filter(task=>task.done).length;
+    return '<section class="card planner-date"><div class="row" style="justify-content:space-between"><h3>'+esc(plannerDateLabel(day.date))+'</h3><span class="m">'+completed+'/'+day.tasks.length+' concluída(s)</span></div>'+day.tasks.map((task,index)=>{
+      const action=task.type==="lesson"?"Abrir aula":task.type==="review"?"Abrir revisão":"Abrir treino";
+      return '<div class="planner-task"><label><input type="checkbox" '+(task.done?"checked":"")+' onchange="plannerToggleTask(\''+day.date+'\','+index+')"> <span class="'+(task.done?"planner-done":"")+'"><b>'+esc(task.title)+'</b><span class="m">'+esc(task.detail)+' · '+task.minutes+' min</span></span></label><button onclick="plannerOpenTask(\''+day.date+'\','+index+')">'+action+'</button></div>';
+    }).join("")+'</section>';
+  }).join(""):'<div class="card"><p>Seu calendário ainda não foi gerado. Configure seus dias e gere a primeira semana.</p></div>';
+  shell('<div class="card"><h2>Planejamento de estudos</h2><p>Organize sua semana com metas realistas, aulas, prática de questões e revisões pendentes. O plano é uma sugestão editável: você pode marcar tarefas concluídas e reorganizar sua disponibilidade.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutos</option>').join("")+'</select><button class="p" onclick="generatePlanner()">Gerar / atualizar minha semana</button></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta semanal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutos previstos</p><p class="m">Semana iniciada em '+esc(plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. As tarefas e a configuração ficam salvas neste navegador e separadas por conta.</p><p class="m">A conclusão de uma tarefa do calendário não substitui o registro de respostas ou a marcação de uma aula como concluída. Abra a atividade e registre seu estudo normalmente.</p></div>');
+}
+
 function go(v){
   if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
   S.view=v;S.quiz=null;
@@ -465,12 +572,13 @@ function go(v){
     const weak=accs[0],due=dueList().length,hoje=S.d.log[today()]||0;
     shell(`<div class="card"><h2>Seu plano de hoje</h2>
     <p>${due?`Você tem <b>${due}</b> questão(ões) para revisar agora.`:"Nenhuma revisão pendente."} ${weak?`Seu ponto mais fraco é <b>${weak[0]}</b> (${Math.round(weak[1]*100)}% de acertos).`:"Responda algumas questões para eu descobrir seus pontos fracos."}</p>
-    <div class="row"><button class="p" onclick="startQuiz('adapt')">Treino inteligente (10)</button>
+    <div class="row"><button class="p" onclick="go('plan')">Ver planejamento</button><button onclick="startQuiz('adapt')">Treino inteligente (10)</button>
     ${due?`<button onclick="go('review')">Revisar agora</button>`:""}</div></div>
     <div class="grid"><div class="card"><div class="n">${S.d.streak}</div><div class="m">dias seguidos</div></div>
     <div class="card"><div class="n">${S.d.xp}</div><div class="m">pontos</div></div>
     <div class="card"><div class="n">${hoje}</div><div class="m">questões hoje</div></div></div>`);
   }
+  if(v==="plan")renderPlanner();
   if(v==="learn")renderLearn();
   if(v==="flash")renderFlashcards(); 
   if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
