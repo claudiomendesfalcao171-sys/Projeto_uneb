@@ -233,12 +233,15 @@
       "items": [
         {
           "label": "Lógica matemática",
-          "topics": [],
+          "topics": [
+            "Lógica matemática"
+          ],
           "pattern": "Proposições, operações lógicas e sentenças; ainda sem questão específica associada no banco."
         },
         {
           "label": "Conjuntos numéricos, operações e sequências",
           "topics": [
+            "Conjuntos numéricos",
             "Progressões",
             "Razão e proporção"
           ],
@@ -329,7 +332,9 @@
         },
         {
           "label": "Física moderna e nuclear",
-          "topics": [],
+          "topics": [
+            "Física moderna e nuclear"
+          ],
           "pattern": "Radioatividade, meia-vida, fissão, fusão e natureza da luz."
         }
       ]
@@ -363,7 +368,10 @@
         },
         {
           "label": "Estequiometria, termoquímica e equilíbrio",
-          "topics": [],
+          "topics": [
+            "Estequiometria e termoquímica",
+            "Equilíbrio químico"
+          ],
           "pattern": "Relacionar quantidades, energia, velocidade e deslocamento do equilíbrio."
         },
         {
