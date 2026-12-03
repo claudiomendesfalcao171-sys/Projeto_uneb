@@ -65,3 +65,29 @@ test("respostas são associadas à identidade autenticada, não a um user_id env
   assert.match(api, /if \(route === "answer" && method === "POST"\) \{\s*return await handleAnswer\(env, user, body\)/);
   assert.match(api, /async function handleAnswer\(env, user, body\)/);
 });
+
+test("identificadores alternativos de respostas usam UUID v4 aceito pela API", () => {
+  assert.match(app, /const UUID_PATTERN=\/\^\[a-f0-9\]\{8\}-\[a-f0-9\]\{4\}-4\[a-f0-9\]\{3\}-\[89ab\]\[a-f0-9\]\{3\}-\[a-f0-9\]\{12\}\$\/i/);
+  assert.match(app, /function createAttemptId\(\)[\s\S]{0,500}bytes\[6\]=\(bytes\[6\]&0x0f\)\|0x40[\s\S]{0,120}bytes\[8\]=\(bytes\[8\]&0x3f\)\|0x80/);
+  assert.match(api, /\^\[a-f0-9-\]\{36\}\$/i);
+});
+
+test("fila offline normaliza respostas antigas e valida os campos enviados", () => {
+  assert.match(app, /function normalizeQueueItem\(item\)/);
+  assert.match(app, /attemptId:typeof item\.attemptId==="string"&&UUID_PATTERN\.test\(item\.attemptId\)\?item\.attemptId:createAttemptId\(\)/);
+  assert.match(app, /selected:item\.selected,elapsedMs:item\.elapsedMs/);
+});
+
+test("fila e remoção de respostas usam a identidade da conta capturada", () => {
+  assert.match(app, /function queueKey\(user=S\.user\)/);
+  assert.match(app, /function readQueue\(user=S\.user\)/);
+  assert.match(app, /function writeQueue\(list,user=S\.user\)/);
+  assert.match(app, /const syncUser=S\.user[\s\S]{0,100}while\(S\.user===syncUser&&navigator\.onLine\)/);
+  assert.match(app, /removeQueued\(item\.attemptId,syncUser\)/);
+  assert.match(app, /if\(S\.user===syncUser\)S\.d=result\.d/);
+});
+
+test("sincronização drena a fila atual sem ignorar respostas adicionadas durante o envio", () => {
+  assert.match(app, /while\(S\.user===syncUser&&navigator\.onLine\)[\s\S]{0,180}const queue=readQueue\(syncUser\)/);
+  assert.match(app, /if\(S\.user&&S\.user!==syncUser&&navigator\.onLine\)void flushPending\(\)/);
+});
