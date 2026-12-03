@@ -1806,17 +1806,18 @@
     {
       "year": 2024,
       "day": 1,
-      "edition": "UNEB 2024 — 1º dia (Português/Literatura classificado; demais áreas pendentes)",
+      "edition": "UNEB 2024 — 1º dia (44/45 questões catalogadas; uma pendente e duas anuladas)",
       "sourceType": "caderno oficial matriz pós-recursos, versão de Inglês",
       "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf",
       "totalQuestions": 45,
-      "classifiedQuestions": 15,
+      "classifiedQuestions": 44,
       "coverageStatus": "parcial",
-      "note": "15/45 questões classificadas: Português/Literatura Q1–15. A Q3 está anulada. Inglês Q16–25 e Ciências Humanas Q26–45 permanecem pendentes; a edição não será considerada completa até a conferência dessas áreas.",
+      "note": "44 das 45 questões objetivas estão catalogadas. Permanecem pendentes a Q25, cuja numeração/conteúdo ainda precisa de conferência na versão inglesa do caderno. As Q3 e Q32 estão registradas como anuladas conforme o caderno consultado. As questões de Língua Inglesa e Ciências Humanas foram classificadas a partir dos espelhos oficiais indexados; algumas questões de Geografia com extração incompleta foram marcadas com confiança média. Nenhuma letra de gabarito foi registrada.",
       "sourceNotes": [
-        "Caderno oficial matriz pós-recursos, versão de Inglês: https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf",
-        "Questão 3 identificada como anulada no próprio caderno.",
-        "A classificação é temática; gabaritos não foram incluídos."
+        "Caderno oficial matriz pós-recursos, versão de Inglês: https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+        "Espelhos oficiais pós-recursos e versão de Inglês publicados pela UNEB: https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",
+        "Trechos indexados do PDF oficial consultados para confirmar temas das questões 16–24 e 26–45; Q25 mantida pendente por divergência de extração/numeração entre espelhos.",
+        "Q3 e Q32 aparecem anuladas no caderno consultado; gabaritos não foram inferidos."
       ],
       "questions": [
         {
@@ -1969,6 +1970,297 @@
           "officialAnswer": null,
           "confidence": "alta",
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-MATRIZ.pdf"
+        },
+        {
+          "number": 16,
+          "discipline": "Inglês",
+          "topic": "Compreensão textual",
+          "subtopic": "Reciprocidade e comportamento infantil",
+          "skill": "Inferir, a partir de texto de divulgação científica, como a reciprocidade se manifesta no desenvolvimento infantil.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 17,
+          "discipline": "Inglês",
+          "topic": "Compreensão textual",
+          "subtopic": "Gratidão e coesão social",
+          "skill": "Identificar o papel da gratidão nas relações humanas e na cooperação social.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 18,
+          "discipline": "Inglês",
+          "topic": "Semântica",
+          "subtopic": "Sentido contextual de comparativo",
+          "skill": "Inferir o significado de expressão comparativa a partir do contexto.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 19,
+          "discipline": "Inglês",
+          "topic": "Compreensão de notícia",
+          "subtopic": "Transplante ocular e resultado de procedimento médico",
+          "skill": "Localizar e interpretar informação explícita sobre resultado de procedimento médico.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 20,
+          "discipline": "Inglês",
+          "topic": "Gêneros jornalísticos",
+          "subtopic": "Discurso direto e citação de entrevistado",
+          "skill": "Reconhecer a função do discurso direto em notícia.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 21,
+          "discipline": "Inglês",
+          "topic": "Compreensão textual",
+          "subtopic": "Geração Z e organização sindical",
+          "skill": "Relacionar contexto socioeconômico de jovens à participação em movimentos trabalhistas.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 22,
+          "discipline": "Inglês",
+          "topic": "Leitura de dados e argumentação",
+          "subtopic": "Apoio público a sindicatos",
+          "skill": "Verificar afirmações com base em dados e informações apresentados em texto jornalístico.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 23,
+          "discipline": "Inglês",
+          "topic": "Leitura funcional",
+          "subtopic": "Receita culinária e alimentação",
+          "skill": "Identificar alterações em receita apresentadas como alternativas para torná-la mais saudável.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 24,
+          "discipline": "Inglês",
+          "topic": "Gramática contextualizada",
+          "subtopic": "Modo imperativo em instruções",
+          "skill": "Reconhecer a função do imperativo em texto instrucional.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 26,
+          "discipline": "Geografia",
+          "topic": "Demografia",
+          "subtopic": "Transição demográfica brasileira",
+          "skill": "Interpretar gráfico sobre transformações demográficas e tendências da população brasileira.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 27,
+          "discipline": "Geografia",
+          "topic": "Geografia econômica",
+          "subtopic": "Características geoeconômicas da Bahia",
+          "skill": "Analisar a posição econômica da Bahia no contexto nacional e regional.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 28,
+          "discipline": "Geografia",
+          "topic": "Climatologia",
+          "subtopic": "Latitude e altitude na diferenciação climática",
+          "skill": "Relacionar padrões de temperatura de localidades distintas a fatores geográficos.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 29,
+          "discipline": "Geografia",
+          "topic": "Geografia urbana e ambiental",
+          "subtopic": "Ilhas de calor e cobertura vegetal",
+          "skill": "Relacionar uso e cobertura do solo à formação de ilhas de calor urbanas.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 30,
+          "discipline": "Geografia",
+          "topic": "Geografia física",
+          "subtopic": "Dinâmica ambiental e interpretação de fenômenos geográficos",
+          "skill": "Interpretar fenômeno geográfico a partir de dados e representação temática.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 31,
+          "discipline": "Geografia",
+          "topic": "Geografia da população e desigualdade",
+          "subtopic": "Pobreza extrema e distribuição regional",
+          "skill": "Interpretar dados sobre pobreza extrema e relacioná-los a fatores demográficos e ambientais.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 32,
+          "discipline": "Geografia",
+          "topic": "Geografia agrária",
+          "subtopic": "Distribuição do valor da produção agrícola",
+          "skill": "Interpretar representação estatística sobre a participação de produtos na produção agrícola brasileira.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "status": "anulada"
+        },
+        {
+          "number": 33,
+          "discipline": "Geografia",
+          "topic": "Geografia agrária e ambiental",
+          "subtopic": "Produtividade da soja e expansão territorial",
+          "skill": "Interpretar dados sobre variação regional da produtividade da soja.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 34,
+          "discipline": "Geografia",
+          "topic": "Mudanças climáticas",
+          "subtopic": "Degelo do permafrost e gases de efeito estufa",
+          "skill": "Relacionar o descongelamento do permafrost à liberação de gases de efeito estufa.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 35,
+          "discipline": "História",
+          "topic": "Iluminismo",
+          "subtopic": "Tolerância religiosa",
+          "skill": "Identificar a defesa da tolerância religiosa no pensamento iluminista.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 36,
+          "discipline": "Geografia",
+          "topic": "Geografia cultural e memória",
+          "subtopic": "Necrópoles, memória e significados culturais",
+          "skill": "Comparar significados simbólicos e sociais atribuídos a espaços funerários.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 37,
+          "discipline": "História",
+          "topic": "Expansão marítima europeia",
+          "subtopic": "Deslocamento dos circuitos comerciais no século XVI",
+          "skill": "Relacionar a expansão marítima europeia às transformações dos circuitos comerciais.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 38,
+          "discipline": "História",
+          "topic": "História do Brasil",
+          "subtopic": "Tráfico transatlântico de pessoas escravizadas",
+          "skill": "Interpretar dados históricos sobre a dinâmica do tráfico de pessoas escravizadas no Brasil.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 39,
+          "discipline": "História",
+          "topic": "História contemporânea",
+          "subtopic": "Neonazismo e neofascismo",
+          "skill": "Identificar elementos comuns e contextos de emergência de movimentos neofascistas.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 40,
+          "discipline": "Geografia",
+          "topic": "Geografia da informação",
+          "subtopic": "Desinformação e senso crítico",
+          "skill": "Relacionar educação midiática e capacidade crítica ao enfrentamento da desinformação.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 41,
+          "discipline": "História",
+          "topic": "História contemporânea",
+          "subtopic": "Apartheid e luta por igualdade de direitos",
+          "skill": "Interpretar documento político de resistência ao regime de segregação racial sul-africano.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 42,
+          "discipline": "História",
+          "topic": "História do Brasil republicano",
+          "subtopic": "Canudos e desigualdade social no sertão",
+          "skill": "Relacionar a Guerra de Canudos às condições sociais e econômicas da população sertaneja.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 43,
+          "discipline": "História",
+          "topic": "Política externa e cultura",
+          "subtopic": "Política da Boa Vizinhança entre Estados Unidos e Brasil",
+          "skill": "Relacionar produção cultural à aproximação diplomática entre os Estados Unidos e países latino-americanos.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 44,
+          "discipline": "Geografia",
+          "topic": "Migrações internas",
+          "subtopic": "Migração do sertão baiano para centros urbanos",
+          "skill": "Interpretar fatores socioeconômicos e ambientais associados à migração interna.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
+        },
+        {
+          "number": 45,
+          "discipline": "História",
+          "topic": "História econômica",
+          "subtopic": "Expansão marítima e transformação dos mercados europeus",
+          "skill": "Relacionar a chegada de notícias sobre rotas marítimas e especiarias às mudanças nos circuitos comerciais europeus.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf"
         }
       ]
     }
