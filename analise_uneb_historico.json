@@ -327,7 +327,7 @@
     "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral.",
     "UNEB 2026, 1º dia: classificação temática parcial de 41/45 questões; Q7–10 de Língua Portuguesa/Literatura permanecem pendentes. A Q42 de Geografia está anulada. Não tratar os temas desta edição isolada como incidência histórica.",
     "UNEB 2026, 1º dia: 45/45 questões catalogadas, mas a Q42 está anulada. Q7–15 possuem confiança média por terem sido conferidas em transcrição indexada de espelho, já que o PDF oficial não pôde ser aberto diretamente nesta consulta.",
-    "UNEB 2024, 1º dia: 44/45 questões catalogadas; Q25 permanece pendente por divergência na extração do caderno em Inglês. Q3 e Q32 aparecem anuladas no caderno consultado. Não tratar os dados de uma única edição como incidência histórica."
+    "UNEB 2025, 1º dia: o portal oficial de espelhos pós-recursos está indexado, mas o arquivo PDF não foi recuperado nesta etapa. Não iniciar classificação por fonte secundária ou por tentativa de adivinhar o arquivo."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -545,12 +545,11 @@
     "observacao": "45 questões catalogadas; Q42 anulada, totalizando 44 questões válidas. Q7–15 estão com confiança média porque foram verificadas em transcrição indexada de espelho do caderno matriz, cotejada com o endereço do PDF oficial. Gabaritos oficiais não foram inferidos."
   },
   "progressoPrimeiroDia2024": {
-    "status": "parcial",
-    "questoesClassificadas": 44,
+    "status": "completa",
+    "questoesClassificadas": 45,
     "questoesObjetivas": 45,
     "questoesAnuladas": 2,
-    "faixaConcluida": "Português/Literatura: Q1–15; Inglês: Q16–24; Ciências Humanas: Q26–45",
-    "pendente": "Inglês: Q25",
-    "observacao": "44/45 questões catalogadas. Q3 e Q32 estão registradas como anuladas. Q25 permanece pendente devido a divergência de extração/numeração entre espelhos; não foi preenchida por suposição."
+    "faixaConcluida": "Português/Literatura: Q1–15; Inglês: Q16–25; Ciências Humanas: Q26–45",
+    "observacao": "45/45 questões catalogadas a partir do espelho oficial matriz pós-recursos em Inglês. Q3 e Q32 aparecem anuladas no caderno consultado. A classificação temática não registra letras de gabarito."
   }
 }
