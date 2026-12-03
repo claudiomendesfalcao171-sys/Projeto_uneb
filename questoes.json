@@ -13,7 +13,8 @@
     ],
     "a": 0,
     "e": "15% de 200 = 30; 200 − 30 = 170.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q1",
@@ -29,7 +30,8 @@
     ],
     "a": 1,
     "e": "1,2 × 0,8 = 0,96, ou seja, 4% menor.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q2",
@@ -45,7 +47,8 @@
     ],
     "a": 1,
     "e": "3·4 − 5 = 7.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q3",
@@ -61,7 +64,8 @@
     ],
     "a": 1,
     "e": "A = π r² = 3 · 9 = 27.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q4",
@@ -77,7 +81,8 @@
     ],
     "a": 2,
     "e": "Pares: 2, 4, 6 → 3 de 6 = 1/2.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q5",
@@ -93,7 +98,8 @@
     ],
     "a": 2,
     "e": "80 km/h × 5 h = 400 km.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q6",
@@ -109,7 +115,8 @@
     ],
     "a": 1,
     "e": "28 ÷ 4 = 7.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q7",
@@ -125,7 +132,8 @@
     ],
     "a": 1,
     "e": "Há transformação impossível no plano real: linguagem figurada.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q8",
@@ -141,7 +149,8 @@
     ],
     "a": 2,
     "e": "Quem pratica a ação: 'Os alunos'.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q9",
@@ -157,7 +166,8 @@
     ],
     "a": 1,
     "e": "'Fazer' indicando tempo é impessoal; fica no singular.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q10",
@@ -173,7 +183,8 @@
     ],
     "a": 1,
     "e": "A Semana de 22 rompeu com a tradição e buscou uma arte brasileira.",
-    "disciplina": "Literatura"
+    "disciplina": "Literatura",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q11",
@@ -189,7 +200,8 @@
     ],
     "a": 1,
     "e": "Charge é humor crítico sobre fatos da atualidade.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q12",
@@ -205,7 +217,8 @@
     ],
     "a": 2,
     "e": "Autótrofos sintetizam matéria orgânica a partir de luz, água e CO₂.",
-    "disciplina": "Biologia"
+    "disciplina": "Biologia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q13",
@@ -221,7 +234,8 @@
     ],
     "a": 2,
     "e": "Força: newton (N).",
-    "disciplina": "Física"
+    "disciplina": "Física",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q14",
@@ -237,7 +251,8 @@
     ],
     "a": 1,
     "e": "Neutro: pH 7.",
-    "disciplina": "Química"
+    "disciplina": "Química",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q15",
@@ -253,7 +268,8 @@
     ],
     "a": 0,
     "e": "A emissão de CO₂ reforça o efeito estufa.",
-    "disciplina": "Biologia"
+    "disciplina": "Biologia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q16",
@@ -269,7 +285,8 @@
     ],
     "a": 2,
     "e": "F = m·a = 2·3 = 6 N.",
-    "disciplina": "Física"
+    "disciplina": "Física",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q17",
@@ -285,7 +302,8 @@
     ],
     "a": 2,
     "e": "A economia açucareira dominou o litoral nordestino, inclusive o Recôncavo baiano.",
-    "disciplina": "História"
+    "disciplina": "História",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q18",
@@ -301,7 +319,8 @@
     ],
     "a": 1,
     "e": "Salvador foi a primeira capital, de 1549 a 1763.",
-    "disciplina": "História"
+    "disciplina": "História",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q19",
@@ -317,7 +336,8 @@
     ],
     "a": 0,
     "e": "A Caatinga é exclusivamente brasileira e típica do semiárido.",
-    "disciplina": "Geografia"
+    "disciplina": "Geografia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q20",
@@ -333,7 +353,8 @@
     ],
     "a": 1,
     "e": "Exterioridade, coercitividade e generalidade.",
-    "disciplina": "Sociologia"
+    "disciplina": "Sociologia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q21",
@@ -349,7 +370,8 @@
     ],
     "a": 1,
     "e": "O cogito é de René Descartes.",
-    "disciplina": "Filosofia"
+    "disciplina": "Filosofia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q22",
@@ -365,7 +387,8 @@
     ],
     "a": 1,
     "e": "2 de Julho de 1823, data da vitória sobre as tropas portuguesas em Salvador.",
-    "disciplina": "História"
+    "disciplina": "História",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q23",
@@ -381,7 +404,8 @@
     ],
     "a": 3,
     "e": "2x = 12, logo x = 6.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q24",
@@ -397,7 +421,8 @@
     ],
     "a": 1,
     "e": "20 + 21 = 41; o maior é 21.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q25",
@@ -413,7 +438,8 @@
     ],
     "a": 3,
     "e": "4 · 4 · 4 = 64.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q26",
@@ -429,7 +455,8 @@
     ],
     "a": 3,
     "e": "Pitágoras: 36 + 64 = 100; raiz = 10.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q27",
@@ -445,7 +472,8 @@
     ],
     "a": 2,
     "e": "4 · 3 = 12.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q28",
@@ -461,7 +489,8 @@
     ],
     "a": 3,
     "e": "a5 = 3 + 4·4 = 19.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q29",
@@ -477,7 +506,8 @@
     ],
     "a": 0,
     "e": "J = 1000 · 0,02 · 5 = 100.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q30",
@@ -493,7 +523,8 @@
     ],
     "a": 3,
     "e": "Soma 5 e produto 6: 2 e 3.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q31",
@@ -509,7 +540,8 @@
     ],
     "a": 0,
     "e": "Ordenando: 1, 3, 5, 7, 9. Valor central: 5.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q32",
@@ -525,7 +557,8 @@
     ],
     "a": 0,
     "e": "Grandezas inversamente proporcionais: 12 ÷ 2 = 6.",
-    "disciplina": "Matemática"
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q33",
@@ -541,7 +574,8 @@
     ],
     "a": 2,
     "e": "A conativa foca no receptor, buscando persuadir.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q34",
@@ -557,7 +591,8 @@
     ],
     "a": 1,
     "e": "'Mas' liga ideias contrárias: oposição.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q35",
@@ -573,7 +608,8 @@
     ],
     "a": 3,
     "e": "Fui (a) + a escola: há crase. Não se usa antes de verbo, pronome pessoal ou palavra masculina.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q36",
@@ -589,7 +625,8 @@
     ],
     "a": 2,
     "e": "Comparação implícita entre tempo e rio.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q37",
@@ -605,7 +642,8 @@
     ],
     "a": 3,
     "e": "O Romantismo valoriza emoção, subjetividade e identidade nacional.",
-    "disciplina": "Literatura"
+    "disciplina": "Literatura",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q38",
@@ -621,7 +659,8 @@
     ],
     "a": 1,
     "e": "Capitães da Areia (1937) se passa em Salvador.",
-    "disciplina": "Literatura"
+    "disciplina": "Literatura",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q39",
@@ -637,7 +676,8 @@
     ],
     "a": 3,
     "e": "É a estrutura exigida também na redação.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q40",
@@ -653,7 +693,8 @@
     ],
     "a": 2,
     "e": "Têm grafia e som parecidos, mas sentidos diferentes.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q41",
@@ -669,7 +710,8 @@
     ],
     "a": 3,
     "e": "Toda língua varia por região, época e contexto.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q42",
@@ -685,7 +727,8 @@
     ],
     "a": 1,
     "e": "Indica ação condicionada a uma hipótese.",
-    "disciplina": "Língua Portuguesa"
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q43",
@@ -701,7 +744,8 @@
     ],
     "a": 2,
     "e": "Na mitocôndria ocorre a produção de ATP.",
-    "disciplina": "Biologia"
+    "disciplina": "Biologia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q44",
@@ -717,7 +761,8 @@
     ],
     "a": 0,
     "e": "AA, Aa, Aa, aa: 1 em 4.",
-    "disciplina": "Biologia"
+    "disciplina": "Biologia",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q45",
@@ -733,7 +778,8 @@
     ],
     "a": 1,
     "e": "Ele também transmite zika e chikungunya.",
-    "disciplina": "Biologia"
+    "disciplina": "Biologia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q46",
@@ -749,7 +795,8 @@
     ],
     "a": 0,
     "e": "Na vem do latim natrium.",
-    "disciplina": "Química"
+    "disciplina": "Química",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q47",
@@ -765,7 +812,8 @@
     ],
     "a": 2,
     "e": "O índice 2 refere-se ao hidrogênio.",
-    "disciplina": "Química"
+    "disciplina": "Química",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q48",
@@ -781,7 +829,8 @@
     ],
     "a": 1,
     "e": "150 ÷ 2 = 75.",
-    "disciplina": "Física"
+    "disciplina": "Física",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q49",
@@ -797,7 +846,8 @@
     ],
     "a": 3,
     "e": "Ec = m·v²/2.",
-    "disciplina": "Física"
+    "disciplina": "Física",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q50",
@@ -813,7 +863,8 @@
     ],
     "a": 1,
     "e": "Fungos e bactérias reciclam nutrientes.",
-    "disciplina": "Biologia"
+    "disciplina": "Biologia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q51",
@@ -829,7 +880,8 @@
     ],
     "a": 1,
     "e": "i = U/R = 20/10 = 2 A.",
-    "disciplina": "Física"
+    "disciplina": "Física",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q52",
@@ -845,7 +897,8 @@
     ],
     "a": 0,
     "e": "Apresenta duas fases visíveis.",
-    "disciplina": "Química"
+    "disciplina": "Química",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q53",
@@ -861,7 +914,8 @@
     ],
     "a": 1,
     "e": "A Inglaterra reuniu capital, carvão e mercado consumidor.",
-    "disciplina": "História"
+    "disciplina": "História",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q54",
@@ -877,7 +931,8 @@
     ],
     "a": 2,
     "e": "Assinada pela Princesa Isabel.",
-    "disciplina": "História"
+    "disciplina": "História",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q55",
@@ -893,7 +948,8 @@
     ],
     "a": 1,
     "e": "Movimento popular, inspirado em ideais iluministas.",
-    "disciplina": "História"
+    "disciplina": "História",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q56",
@@ -909,7 +965,8 @@
     ],
     "a": 0,
     "e": "A CLT reuniu a legislação trabalhista.",
-    "disciplina": "História"
+    "disciplina": "História",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q57",
@@ -925,7 +982,8 @@
     ],
     "a": 2,
     "e": "É o processo de urbanização.",
-    "disciplina": "Geografia"
+    "disciplina": "Geografia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q58",
@@ -941,7 +999,8 @@
     ],
     "a": 2,
     "e": "Liga Sudeste e Nordeste.",
-    "disciplina": "Geografia"
+    "disciplina": "Geografia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q59",
@@ -957,7 +1016,8 @@
     ],
     "a": 0,
     "e": "Burguesia e proletariado têm interesses opostos.",
-    "disciplina": "Sociologia"
+    "disciplina": "Sociologia",
+    "dificuldade": "Intermediária"
   },
   {
     "id": "q60",
@@ -973,7 +1033,8 @@
     ],
     "a": 1,
     "e": "Expressa a humildade socrática.",
-    "disciplina": "Filosofia"
+    "disciplina": "Filosofia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q61",
@@ -989,7 +1050,8 @@
     ],
     "a": 1,
     "e": "Os raios chegam mais perpendiculares.",
-    "disciplina": "Geografia"
+    "disciplina": "Geografia",
+    "dificuldade": "Fácil"
   },
   {
     "id": "q62",
@@ -1005,6 +1067,7 @@
     ],
     "a": 0,
     "e": "Ampliou direitos civis, políticos e sociais.",
-    "disciplina": "Filosofia"
+    "disciplina": "Filosofia",
+    "dificuldade": "Fácil"
   }
 ]
