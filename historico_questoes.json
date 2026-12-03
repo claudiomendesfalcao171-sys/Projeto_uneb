@@ -923,7 +923,7 @@
       "totalQuestions": 40,
       "classifiedQuestions": 40,
       "coverageStatus": "completa",
-      "note": "As 40 posições do caderno foram classificadas tematicamente. A questão 4 consta como anulada e foi identificada separadamente. As letras do gabarito não foram preenchidas: o espelho definitivo é individualizado no portal da banca. A classificação foi conferida com o caderno oficial e índices secundários de questões; por isso, a confiança temática é média quando não há descrição textual suficiente no espelho.",
+      "note": "As 40 posições do caderno foram classificadas tematicamente. A questão 4 consta como anulada e foi identificada separadamente. As letras do gabarito não foram preenchidas: o espelho definitivo é individualizado no portal da banca. A classificação foi conferida com o caderno oficial e índices secundários de questões; por isso, a confiança temática é média quando não há descrição textual suficiente no espelho. As questões 3 e 11 têm classificação provisória de baixa confiança e devem ser revalidadas contra o caderno integral antes de qualquer análise fina de recorrência.",
       "sourceNotes": [
         "Caderno oficial UNEB 2026, 2º dia: https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
         "Índice temático secundário Quanta Aulas: https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2026-dia2-prova/",
@@ -957,7 +957,7 @@
           "subtopic": "Cálculos financeiros básicos",
           "skill": "Interpretar uma situação financeira e selecionar operações aritméticas adequadas.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "baixa",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
         },
         {
@@ -1039,7 +1039,7 @@
           "subtopic": "Modelagem por função linear",
           "skill": "Interpretar dados de processamento e estimar uma variável por um modelo funcional.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "baixa",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
         },
         {
