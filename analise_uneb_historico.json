@@ -43,7 +43,7 @@
       "ano": 2025,
       "edicao": "Vestibular UNEB 2025",
       "url": "https://vestibular2025.uneb.br/?p=149",
-      "observacoes": "Página oficial que anuncia espelhos pós-recursos do 1º e 2º dias; PDFs individuais ainda precisam ser verificados e classificados na próxima rodada."
+      "observacoes": "Página oficial de publicação dos espelhos pós-recursos; o link direto do PDF matriz em Inglês do 1º dia foi identificado e confirmado no domínio oficial."
     },
     {
       "ano": 2025,
@@ -327,7 +327,7 @@
     "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral.",
     "UNEB 2026, 1º dia: classificação temática parcial de 41/45 questões; Q7–10 de Língua Portuguesa/Literatura permanecem pendentes. A Q42 de Geografia está anulada. Não tratar os temas desta edição isolada como incidência histórica.",
     "UNEB 2026, 1º dia: 45/45 questões catalogadas, mas a Q42 está anulada. Q7–15 possuem confiança média por terem sido conferidas em transcrição indexada de espelho, já que o PDF oficial não pôde ser aberto diretamente nesta consulta.",
-    "UNEB 2025, 1º dia: o portal oficial de espelhos pós-recursos está indexado, mas o arquivo PDF não foi recuperado nesta etapa. Não iniciar classificação por fonte secundária ou por tentativa de adivinhar o arquivo."
+    "UNEB 2025, 1º dia: PDF matriz oficial direto identificado e indexado; a classificação questão a questão permanece pendente porque não foi possível extrair o caderno integralmente nesta rodada. Não preencher metadados ausentes por inferência ou fonte secundária."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -450,7 +450,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
   },
-  "proximaPrioridadeTecnica": "Recuperar e validar o caderno oficial do 1º dia da UNEB 2025 (a página oficial de espelhos pós-recursos está publicada, mas o PDF ainda não foi recuperado); em seguida classificar Q1–45 e atualizar a comparação dos três primeiros dias.",
+  "proximaPrioridadeTecnica": "Extrair e validar integralmente o PDF oficial do 1º dia da UNEB 2025 (link direto já identificado); classificar Q1–45 com metadados de assunto, habilidade e anuladas; então atualizar a comparação dos três primeiros dias.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
@@ -568,5 +568,14 @@
       "A amostra contempla somente 2024 e 2026. O primeiro dia de 2025 permanece pendente porque, embora a UNEB publique a página oficial dos espelhos pós-recursos, o arquivo do caderno não foi recuperado nesta etapa.",
       "Não transformar duas edições em previsão estatística de incidência. A análise serve para orientar revisão e priorização, não para excluir conteúdos do edital."
     ]
+  },
+  "progressoPrimeiroDia2025": {
+    "status": "fonte-oficial-identificada-classificacao-pendente",
+    "questoesClassificadas": 0,
+    "totalQuestoes": 45,
+    "questoesValidas": null,
+    "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+    "sourcePage": "https://vestibular2025.uneb.br/?p=149",
+    "observacao": "O PDF oficial direto foi identificado e está indexado. Nesta rodada, a extração integral do arquivo não foi possível; os trechos indexados permitem confirmar a estrutura e partes do conteúdo, mas não sustentam classificação individual completa das 45 questões. A classificação fica pendente até validação integral do caderno."
   }
 }
