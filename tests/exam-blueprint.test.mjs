@@ -1,9 +1,18 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { runInNewContext } from "node:vm";
 
 const questions = JSON.parse(readFileSync(new URL("../questoes.json", import.meta.url), "utf8"));
 const app = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+const script = [...app.matchAll(/<script>([\\s\\S]*?)<\\/script>/gi)][0]?.[1];
+assert.ok(script, "script principal não encontrado");
+const selectionStart = script.indexOf("function pickExamGroup(");
+const selectionEnd = script.indexOf("function startUnebSim(", selectionStart);
+assert.ok(selectionStart >= 0 && selectionEnd > selectionStart, "seletor de provas UNEB não encontrado");
+const examContext = { Q: questions, shuffleList: list => [...list] };
+runInNewContext(script.slice(selectionStart, selectionEnd) + "\\nglobalThis.__unebExam=unebExamItems;", examContext);
+const unebExamItems = examContext.__unebExam;
 
 test("banco possui questões suficientes para o primeiro dia objetivo da UNEB 2027", () => {
   assert.ok(questions.filter(q => ["Língua Portuguesa", "Literatura"].includes(q.disciplina)).length >= 15);
@@ -36,4 +45,19 @@ test("questões de inglês são autorais e têm estrutura válida", () => {
     assert.ok(Number.isInteger(q.a) && q.a >= 0 && q.a < 4);
     assert.ok(q.e.length > 30);
   }
+});
+
+test("seletor executa as duas provas com quotas exatas e sem duplicatas", () => {
+  const day1 = unebExamItems(1);
+  assert.equal(day1.length, 45);
+  assert.equal(new Set(day1.map(q => q.id)).size, 45);
+  assert.equal(day1.filter(q => ["Língua Portuguesa", "Literatura"].includes(q.disciplina)).length, 15);
+  assert.equal(day1.filter(q => q.disciplina === "Inglês").length, 10);
+  assert.equal(day1.filter(q => q.area === "Humanas").length, 20);
+
+  const day2 = unebExamItems(2);
+  assert.equal(day2.length, 40);
+  assert.equal(new Set(day2.map(q => q.id)).size, 40);
+  assert.equal(day2.filter(q => q.disciplina === "Matemática").length, 15);
+  assert.equal(day2.filter(q => q.area === "Natureza").length, 25);
 });
