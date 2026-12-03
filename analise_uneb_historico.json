@@ -323,7 +323,8 @@
     "Questões novas com estilo UNEB são autorais e não devem ser apresentadas como questões oficiais.",
     "As questões q116–q146 são autorais, ainda que usem a etiqueta de padrão UNEB; não são questões oficiais da banca.",
     "A edição UNEB 2024, 2º dia, foi classificada integralmente (40/40); a amostra de uma edição ainda não permite generalizar incidência histórica para todas as provas.",
-    "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado."
+    "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado.",
+    "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -444,9 +445,9 @@
     "questoesOficiaisOutrosVestibulares": 0,
     "questoesAutorais": 157,
     "questoesAutoraisComEstiloUNEB": 42,
-    "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte."
+    "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
   },
-  "proximaPrioridadeTecnica": "Iniciar a classificação questão a questão do 2º dia da UNEB 2026, distinguindo a matriz oficial, eventuais questões anuladas e gabarito individualizado.",
+  "proximaPrioridadeTecnica": "Comparar os 2º dias de 2024, 2025 e 2026 por disciplina e tema, normalizando questões anuladas e explicitando o tamanho reduzido da amostra; depois iniciar a classificação do 1º dia de 2026.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
