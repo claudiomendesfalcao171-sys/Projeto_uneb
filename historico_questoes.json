@@ -917,17 +917,17 @@
     {
       "year": 2026,
       "day": 1,
-      "edition": "UNEB 2026 — 1º dia (classificação parcial: Português/Literatura, Inglês e Ciências Humanas)",
+      "edition": "UNEB 2026 — 1º dia (45 questões catalogadas; 44 válidas e uma anulada)",
       "sourceType": "caderno oficial matriz; classificação parcial por questões",
       "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
       "totalQuestions": 45,
-      "classifiedQuestions": 41,
-      "coverageStatus": "parcial",
-      "note": "41 das 45 questões objetivas classificadas individualmente. Permanecem pendentes as questões 7–10 de Língua Portuguesa/Literatura, pois a evidência consultada não permitiu confirmar com segurança seus conteúdos. A questão 42 de Geografia está marcada como anulada. Nenhuma letra de gabarito foi registrada nesta classificação; a classificação temática não equivale a uma análise estatística de incidência.",
+      "classifiedQuestions": 45,
+      "coverageStatus": "completa",
+      "note": "As 45 questões objetivas estão catalogadas tematicamente. A questão 42 de Geografia está anulada; portanto, há 44 questões válidas. As questões 7–15 de Língua Portuguesa/Literatura foram revistas a partir da transcrição indexada do caderno matriz em espelho, cotejada com a identificação e o endereço do caderno oficial. Por essa limitação de acesso direto ao PDF oficial nesta consulta, esses registros estão marcados com confiança média. Nenhuma letra de gabarito foi registrada.",
       "sourceNotes": [
         "Caderno oficial matriz pós-recursos, versão de Inglês: https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-        "Trechos das questões 5–6, 16–25 e 26–45 conferidos em páginas do caderno oficial indexadas pelo portal da UNEB; questões 7–10 continuam pendentes.",
-        "A questão 42 de Geografia está identificada como anulada no caderno oficial."
+        "Questões 7–15 verificadas em transcrição indexada de espelho do caderno matriz, com numeração e conteúdos conferidos: https://pt.scribd.com/document/1072194519/28265-VESTIBULAR-UNEB-2026-1-DIA-2-MATRIZ",
+        "A questão 42 de Geografia está identificada como anulada; o registro permanece no catálogo para preservar a numeração original."
       ],
       "questions": [
         {
@@ -991,53 +991,93 @@
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
         },
         {
+          "number": 7,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Coesão e relações lógico-semânticas",
+          "subtopic": "Conjunção adversativa e relação de oposição",
+          "skill": "Reconhecer a relação de contraste entre orações e selecionar conectivo que preserve o sentido.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 8,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Literatura brasileira e crítica social",
+          "subtopic": "Pobreza extrema, exclusão social e precariedade do cuidado",
+          "skill": "Relacionar um detalhe narrativo à condição de vulnerabilidade social da personagem.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 9,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Literatura africana de língua portuguesa",
+          "subtopic": "Tradição cultural como justificativa para a poligamia em Niketche",
+          "skill": "Identificar como a personagem mobiliza a tradição cultural para justificar comportamentos e relações de poder.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 10,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Literatura brasileira e conto",
+          "subtopic": "Repetição de motivo narrativo e construção do desfecho em Maria",
+          "skill": "Relacionar uma expressão recorrente ao sentido global e ao desfecho do conto.",
+          "officialAnswer": null,
+          "confidence": "média",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
           "number": 11,
           "discipline": "Língua Portuguesa e Literatura",
-          "topic": "Literatura africana e conto",
-          "subtopic": "Repetição, motivo narrativo e desfecho",
-          "skill": "Relacionar a repetição de uma frase ao sentido global e ao desfecho de um conto.",
+          "topic": "Literatura brasileira e conto",
+          "subtopic": "Construção da personagem e inferência narrativa em Maria",
+          "skill": "Inferir por que a protagonista distingue o homem que conheceu do assaltante, com base na caracterização construída na narrativa.",
           "officialAnswer": null,
-          "confidence": "alta",
+          "confidence": "média",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
         },
         {
           "number": 12,
           "discipline": "Língua Portuguesa e Literatura",
-          "topic": "Literatura africana de língua portuguesa",
-          "subtopic": "Cultura, tradição e relações de gênero em Niketche",
-          "skill": "Interpretar a representação de costumes e relações de poder a partir da fala de uma personagem.",
+          "topic": "Morfologia",
+          "subtopic": "Processos de formação de palavras: composição",
+          "skill": "Reconhecer o processo de formação de uma palavra e compará-lo a outro exemplo.",
           "officialAnswer": null,
-          "confidence": "alta",
+          "confidence": "média",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
         },
         {
           "number": 13,
           "discipline": "Língua Portuguesa e Literatura",
           "topic": "Literatura brasileira e crítica social",
-          "subtopic": "Violência estrutural e abandono estatal em Capitães da Areia",
-          "skill": "Relacionar a representação literária da infância à pobreza, à desigualdade e à ausência de proteção estatal.",
+          "subtopic": "Racismo estrutural e violência racial no conto Maria",
+          "skill": "Identificar como uma acusação racializada evidencia o racismo estrutural na narrativa.",
           "officialAnswer": null,
-          "confidence": "alta",
+          "confidence": "média",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
         },
         {
           "number": 14,
           "discipline": "Língua Portuguesa e Literatura",
-          "topic": "Morfologia",
-          "subtopic": "Processos de formação de palavras: composição",
-          "skill": "Reconhecer o processo de formação de uma palavra e compará-lo a outro exemplo.",
+          "topic": "Sintaxe",
+          "subtopic": "Função sintática: objeto direto",
+          "skill": "Reconhecer a função sintática de um termo nominal e compará-la à de outro termo em contexto.",
           "officialAnswer": null,
-          "confidence": "alta",
+          "confidence": "média",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
         },
         {
           "number": 15,
           "discipline": "Língua Portuguesa e Literatura",
-          "topic": "Sintaxe",
-          "subtopic": "Função sintática de expressão nominal",
-          "skill": "Identificar a função sintática de uma expressão nominal no contexto da oração.",
+          "topic": "Literatura brasileira e crítica social",
+          "subtopic": "Pobreza, infância vulnerabilizada e abandono estatal em Capitães da Areia",
+          "skill": "Relacionar a representação da infância marginalizada à pobreza estrutural e à ausência de proteção estatal.",
           "officialAnswer": null,
-          "confidence": "alta",
+          "confidence": "média",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
         },
         {
