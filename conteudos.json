@@ -1,0 +1,93 @@
+[
+  {
+    "id": "mat-porcentagem",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Porcentagem",
+    "title": "Porcentagem: parte, todo e variação",
+    "summary": "Porcentagem representa uma razão de denominador 100. É usada para comparar partes de um todo, calcular descontos, acréscimos e variações.",
+    "concepts": [
+      "p% equivale a p/100; por exemplo, 15% = 0,15.",
+      "Para calcular p% de um valor, multiplique o valor por p/100.",
+      "Acréscimo de p%: valor final = valor inicial × (1 + p/100).",
+      "Desconto de p%: valor final = valor inicial × (1 − p/100).",
+      "Em alterações sucessivas, cada percentual incide sobre o valor atualizado, não necessariamente sobre o inicial."
+    ],
+    "example": "Um produto custa R$ 200,00 e recebe desconto de 15%.",
+    "solution": [
+      "Transforme 15% em decimal: 0,15.",
+      "Calcule o desconto: 200 × 0,15 = R$ 30,00.",
+      "Subtraia do preço original: 200 − 30 = R$ 170,00.",
+      "O preço final é R$ 170,00."
+    ],
+    "tip": "Atenção: aumentar 20% e depois diminuir 20% não retorna ao valor inicial, pois o segundo percentual é calculado sobre uma base diferente."
+  },
+  {
+    "id": "ling-interpretação",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Interpretação",
+    "title": "Interpretação de textos: como construir sentido",
+    "summary": "Interpretar é compreender o que o texto afirma e também inferir informações sustentadas por pistas linguísticas e pelo contexto. A resposta correta precisa estar apoiada no texto.",
+    "concepts": [
+      "Tema é o assunto geral; tese é o posicionamento defendido pelo autor.",
+      "Informações explícitas aparecem diretamente no texto; inferências são deduzidas a partir de pistas.",
+      "Conectivos organizam relações como oposição, causa, consequência, condição e conclusão.",
+      "O gênero e a situação comunicativa ajudam a identificar finalidade, público e linguagem.",
+      "Evite alternativas que exageram, contradizem o texto ou acrescentam informações sem apoio."
+    ],
+    "example": "Um texto afirma: “A expansão das cidades ampliou as oportunidades de trabalho, mas também intensificou problemas de mobilidade”.",
+    "solution": [
+      "Identifique o tema: expansão urbana e seus efeitos.",
+      "Observe o conectivo “mas”, que introduz contraste.",
+      "Perceba que o texto apresenta um efeito positivo e outro negativo.",
+      "Uma interpretação adequada deve preservar essa relação, sem afirmar que a expansão trouxe apenas benefícios ou apenas prejuízos."
+    ],
+    "tip": "Na questão, volte ao trecho que sustenta sua resposta. Não escolha uma alternativa apenas porque ela parece verdadeira no mundo real."
+  },
+  {
+    "id": "nat-ecologia",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Ecologia",
+    "title": "Cadeias alimentares e fluxo de energia",
+    "summary": "As relações alimentares mostram como matéria e energia circulam nos ecossistemas. Os organismos podem atuar como produtores, consumidores ou decompositores.",
+    "concepts": [
+      "Produtores, como plantas e algas, produzem matéria orgânica, geralmente por fotossíntese.",
+      "Consumidores obtêm matéria e energia ao se alimentar de outros organismos.",
+      "Decompositores, como muitos fungos e bactérias, degradam matéria orgânica e participam da ciclagem de nutrientes.",
+      "Setas em uma cadeia alimentar indicam o sentido da transferência de matéria e energia: do organismo consumido para o consumidor.",
+      "A energia disponível tende a diminuir ao longo dos níveis tróficos, pois parte é dissipada em processos metabólicos."
+    ],
+    "example": "Considere a cadeia: capim → gafanhoto → sapo → cobra.",
+    "solution": [
+      "O capim é produtor, pois realiza fotossíntese.",
+      "O gafanhoto é consumidor primário, pois se alimenta do produtor.",
+      "O sapo é consumidor secundário, pois se alimenta do gafanhoto.",
+      "A cobra é consumidor terciário nessa cadeia simplificada."
+    ],
+    "tip": "Não confunda fluxo de energia com ciclagem da matéria: a energia flui pelo ecossistema, enquanto elementos químicos podem ser reutilizados."
+  },
+  {
+    "id": "hum-historia-ba",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "História da Bahia",
+    "title": "Conjuração Baiana de 1798",
+    "summary": "A Conjuração Baiana, também conhecida como Revolta dos Alfaiates, foi um movimento de caráter emancipacionista ocorrido em Salvador no final do século XVIII, com participação de setores populares.",
+    "concepts": [
+      "O movimento ocorreu em 1798, no contexto da crise do sistema colonial e da circulação de ideias iluministas.",
+      "Entre seus participantes estavam alfaiates, soldados, artesãos e outros trabalhadores, além de pessoas de diferentes posições sociais.",
+      "Defendeu ideias republicanas, igualdade e mudanças sociais; propostas abolicionistas também circularam entre participantes.",
+      "A repressão portuguesa foi intensa, e alguns envolvidos foram condenados à morte.",
+      "É importante não confundir a Conjuração Baiana com a Inconfidência Mineira: os movimentos tinham composições sociais e propostas distintas."
+    ],
+    "example": "Uma questão compara a Conjuração Baiana à Inconfidência Mineira e pergunta qual aspecto evidencia o caráter popular da primeira.",
+    "solution": [
+      "Observe a composição social do movimento baiano, que incluiu trabalhadores urbanos e soldados.",
+      "Identifique a presença de reivindicações de igualdade social e questionamentos à escravidão.",
+      "Relacione esses elementos à maior participação de setores populares, sem supor que todos os participantes defendiam exatamente as mesmas propostas."
+    ],
+    "tip": "Para contextualizar, relacione o movimento à Salvador colonial, à desigualdade social e à circulação de ideias iluministas."
+  }
+]
