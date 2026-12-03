@@ -1,0 +1,407 @@
+{
+  "version": 1,
+  "edital": "UNEB Vestibular 2027 — Edital 082/2026, Anexo II",
+  "sourceUrl": "https://blog.pensarcursos.com.br/wp-content/uploads/2026/10/edital-082-2026-Republicacao.pdf",
+  "note": "Matriz de cobertura curricular do banco. A quantidade de questões indica apenas quantas questões do banco foram associadas a cada eixo; não representa incidência histórica nem garante cobertura integral do conteúdo.",
+  "disciplines": [
+    {
+      "name": "Língua Portuguesa",
+      "items": [
+        {
+          "label": "Interpretação, tipologias e gêneros textuais",
+          "topics": [
+            "Interpretação",
+            "Tipologia textual",
+            "Funções da linguagem",
+            "Inferência e efeitos de sentido"
+          ],
+          "pattern": "Identificar ideia central, finalidade, gênero, inferências e efeitos de sentido."
+        },
+        {
+          "label": "Coesão, coerência e relações entre partes do texto",
+          "topics": [
+            "Conjunções",
+            "Coesão e referência pronominal"
+          ],
+          "pattern": "Reconhecer conectores, retomadas, relações lógicas e progressão textual."
+        },
+        {
+          "label": "Gramática contextualizada e recursos linguísticos",
+          "topics": [
+            "Gramática",
+            "Crase",
+            "Figuras de linguagem",
+            "Verbos",
+            "Semântica"
+          ],
+          "pattern": "Interpretar o efeito da escolha linguística no contexto, não apenas decorar regras."
+        },
+        {
+          "label": "Variação linguística e adequação",
+          "topics": [
+            "Variação linguística"
+          ],
+          "pattern": "Relacionar variedade, situação comunicativa, identidade e adequação."
+        }
+      ]
+    },
+    {
+      "name": "Literatura Brasileira",
+      "items": [
+        {
+          "label": "Produção literária no Brasil colonial",
+          "topics": [
+            "Literatura"
+          ],
+          "pattern": "Relacionar produção, contexto colonial e características estéticas."
+        },
+        {
+          "label": "Século XIX: Romantismo e Realismo",
+          "topics": [
+            "Romantismo brasileiro",
+            "Realismo brasileiro"
+          ],
+          "pattern": "Comparar escolas, projetos estéticos e contextos históricos."
+        },
+        {
+          "label": "Século XX e tendências contemporâneas",
+          "topics": [
+            "Modernismo brasileiro",
+            "Literatura e contexto social"
+          ],
+          "pattern": "Relacionar ruptura estética, contexto social e vozes literárias."
+        }
+      ]
+    },
+    {
+      "name": "Inglês",
+      "items": [
+        {
+          "label": "Compreensão de textos verbais e não verbais",
+          "topics": [
+            "Reading comprehension",
+            "Main idea",
+            "Reading comprehension — main idea",
+            "Text genre and purpose",
+            "Multimodal text and communicative purpose"
+          ],
+          "pattern": "Identificar tema, propósito, ideia principal, informação específica e relação entre texto e imagem."
+        },
+        {
+          "label": "Inferência lexical, sinonímia e vocabulário em contexto",
+          "topics": [
+            "Vocabulary in context",
+            "Inference",
+            "False cognates",
+            "Phrasal verbs",
+            "Synonyms and antonyms"
+          ],
+          "pattern": "Inferir significado pelo contexto, reconhecer falsos cognatos e evitar tradução isolada."
+        },
+        {
+          "label": "Coesão, conectores e referência pronominal",
+          "topics": [
+            "Pronoun reference",
+            "Connectors",
+            "Reference and inference"
+          ],
+          "pattern": "Identificar referentes e relações de contraste, causa, consequência e sequência."
+        },
+        {
+          "label": "Conhecimentos linguísticos funcionais",
+          "topics": [
+            "Verb tenses",
+            "Passive voice",
+            "Second conditional",
+            "Prepositions of time and place"
+          ],
+          "pattern": "Reconhecer a função de estruturas gramaticais dentro do texto."
+        }
+      ]
+    },
+    {
+      "name": "História / Atualidades",
+      "items": [
+        {
+          "label": "Antiguidade e mundo medieval",
+          "topics": [
+            "História geral"
+          ],
+          "pattern": "Relacionar organização política, poder, economia e estruturas sociais."
+        },
+        {
+          "label": "Modernidade, expansão e colonização",
+          "topics": [
+            "Conquista das Américas e alianças indígenas",
+            "Colonização portuguesa e Governo-Geral",
+            "Independência da Bahia"
+          ],
+          "pattern": "Analisar agentes, interesses, alianças e consequências da conquista e colonização."
+        },
+        {
+          "label": "Revoluções e capitalismo industrial",
+          "topics": [
+            "Revolução Industrial"
+          ],
+          "pattern": "Relacionar transformações produtivas, trabalho, ideias políticas e conflitos sociais."
+        },
+        {
+          "label": "Brasil Império, escravidão e Primeira República",
+          "topics": [
+            "Brasil Império",
+            "Abolição e interesses econômicos",
+            "Movimentos sociais da Primeira República"
+          ],
+          "pattern": "Interpretar disputas de poder, mudanças institucionais e participação de grupos sociais."
+        },
+        {
+          "label": "Século XX, guerras, Guerra Fria e mundo contemporâneo",
+          "topics": [
+            "Era Vargas",
+            "Democracia antiga e moderna"
+          ],
+          "pattern": "Situar processos, ideologias, conflitos e transformações políticas."
+        },
+        {
+          "label": "Atualidades e questões socioambientais",
+          "topics": [
+            "Mudanças climáticas e vulnerabilidade socioambiental",
+            "Mudanças climáticas e eventos extremos",
+            "Risco ambiental e urbanização"
+          ],
+          "pattern": "Relacionar acontecimentos e problemas atuais a processos históricos, sociais e ambientais."
+        }
+      ]
+    },
+    {
+      "name": "Geografia",
+      "items": [
+        {
+          "label": "Cartografia, escalas e leitura espacial",
+          "topics": [
+            "Cartografia e escala",
+            "Geopolítica e leitura de mapas"
+          ],
+          "pattern": "Ler título, legenda, escala, orientação, projeção e distribuição espacial."
+        },
+        {
+          "label": "Natureza, clima e questões ambientais",
+          "topics": [
+            "Climatologia",
+            "Ecologia",
+            "Mudanças climáticas e vulnerabilidade socioambiental",
+            "Mudanças climáticas e eventos extremos"
+          ],
+          "pattern": "Relacionar dinâmica natural, ação humana, riscos e impactos ambientais."
+        },
+        {
+          "label": "População, urbanização e desigualdades",
+          "topics": [
+            "Geografia urbana",
+            "Risco ambiental e urbanização"
+          ],
+          "pattern": "Interpretar distribuição populacional, redes urbanas e desigualdades socioespaciais."
+        },
+        {
+          "label": "Economia, globalização e geopolítica",
+          "topics": [
+            "Globalização e geopolítica",
+            "Globalização e cultura",
+            "Geografia do Brasil"
+          ],
+          "pattern": "Relacionar território, economia, fluxos, escalas e relações de poder."
+        },
+        {
+          "label": "Nordeste e Bahia",
+          "topics": [
+            "Geografia do Brasil",
+            "Geopolítica e leitura de mapas"
+          ],
+          "pattern": "Contextualizar contrastes regionais, características socioeconômicas e organização territorial."
+        }
+      ]
+    },
+    {
+      "name": "Matemática",
+      "items": [
+        {
+          "label": "Lógica, conjuntos numéricos e operações",
+          "topics": [
+            "Equações"
+          ],
+          "pattern": "Traduzir condições do enunciado em relações e operações."
+        },
+        {
+          "label": "Sequências, combinatória e probabilidade",
+          "topics": [
+            "Progressões",
+            "Análise combinatória",
+            "Probabilidade"
+          ],
+          "pattern": "Contar possibilidades, identificar padrões e calcular probabilidades."
+        },
+        {
+          "label": "Álgebra, equações e funções",
+          "topics": [
+            "Funções",
+            "Equações"
+          ],
+          "pattern": "Modelar situações, interpretar gráficos e analisar variação."
+        },
+        {
+          "label": "Geometria plana, espacial e analítica; trigonometria",
+          "topics": [
+            "Geometria",
+            "Plano cartesiano e distância"
+          ],
+          "pattern": "Relacionar propriedades geométricas, medidas, coordenadas e representações."
+        },
+        {
+          "label": "Porcentagem, juros e proporcionalidade",
+          "topics": [
+            "Porcentagem",
+            "Razão e proporção",
+            "Juros",
+            "Porcentagem sucessiva e crescimento"
+          ],
+          "pattern": "Comparar grandezas e interpretar acréscimos, descontos e capitalização."
+        },
+        {
+          "label": "Estatística, tabelas e gráficos",
+          "topics": [
+            "Estatística"
+          ],
+          "pattern": "Ler dados, comparar distribuições e interpretar medidas."
+        }
+      ]
+    },
+    {
+      "name": "Física",
+      "items": [
+        {
+          "label": "Grandezas, unidades, vetores e gráficos",
+          "topics": [
+            "Física"
+          ],
+          "pattern": "Interpretar unidades, relações entre grandezas e gráficos."
+        },
+        {
+          "label": "Mecânica, forças, movimento e energia",
+          "topics": [
+            "Cinemática",
+            "Energia"
+          ],
+          "pattern": "Modelar fenômenos mecânicos e aplicar conservação e leis do movimento."
+        },
+        {
+          "label": "Termodinâmica e calor",
+          "topics": [
+            "Termologia"
+          ],
+          "pattern": "Analisar trocas de calor, mudanças de estado e eficiência."
+        },
+        {
+          "label": "Oscilações, ondas e óptica",
+          "topics": [
+            "Óptica geométrica e lentes"
+          ],
+          "pattern": "Interpretar propagação, frequência, reflexão, refração e formação de imagens."
+        },
+        {
+          "label": "Eletromagnetismo",
+          "topics": [
+            "Eletricidade"
+          ],
+          "pattern": "Relacionar corrente, tensão, resistência, circuitos e fenômenos magnéticos."
+        },
+        {
+          "label": "Física moderna e nuclear",
+          "topics": [],
+          "pattern": "Radioatividade, meia-vida, fissão, fusão e natureza da luz."
+        }
+      ]
+    },
+    {
+      "name": "Química",
+      "items": [
+        {
+          "label": "Matéria, estrutura atômica e tabela periódica",
+          "topics": [
+            "Tabela periódica",
+            "Misturas"
+          ],
+          "pattern": "Relacionar propriedades, composição e organização da matéria."
+        },
+        {
+          "label": "Ligações, interações e funções químicas",
+          "topics": [
+            "Ligações e fórmulas",
+            "pH e caráter ácido-base"
+          ],
+          "pattern": "Explicar propriedades a partir de ligações, polaridade e funções."
+        },
+        {
+          "label": "Soluções e transformações químicas",
+          "topics": [
+            "Misturas",
+            "pH e caráter ácido-base"
+          ],
+          "pattern": "Interpretar concentração, diluição, reações e propriedades."
+        },
+        {
+          "label": "Estequiometria, termoquímica e equilíbrio",
+          "topics": [],
+          "pattern": "Relacionar quantidades, energia, velocidade e deslocamento do equilíbrio."
+        },
+        {
+          "label": "Eletroquímica, radioatividade e processos industriais",
+          "topics": [
+            "Polímeros e materiais"
+          ],
+          "pattern": "Aplicar conceitos a pilhas, eletrólise, materiais e impactos socioambientais."
+        }
+      ]
+    },
+    {
+      "name": "Biologia",
+      "items": [
+        {
+          "label": "Célula, organização e metabolismo energético",
+          "topics": [
+            "Citologia",
+            "Biologia"
+          ],
+          "pattern": "Relacionar estrutura celular, processos e obtenção de energia."
+        },
+        {
+          "label": "Divisão celular, genética e hereditariedade",
+          "topics": [
+            "Genética"
+          ],
+          "pattern": "Interpretar transmissão de características e variabilidade."
+        },
+        {
+          "label": "Evolução e diversidade dos seres vivos",
+          "topics": [
+            "Evolução"
+          ],
+          "pattern": "Explicar seleção, adaptação e relações evolutivas."
+        },
+        {
+          "label": "Ecologia, biosfera e impactos ambientais",
+          "topics": [
+            "Ecologia"
+          ],
+          "pattern": "Analisar fluxo de energia, ciclos, relações ecológicas e desequilíbrios."
+        },
+        {
+          "label": "Saúde, doenças e origem da vida",
+          "topics": [
+            "Saúde"
+          ],
+          "pattern": "Relacionar processos biológicos a fatores sociais, ambientais e históricos."
+        }
+      ]
+    }
+  ]
+}
