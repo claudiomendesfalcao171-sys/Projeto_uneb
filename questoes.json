@@ -3735,24 +3735,24 @@
   {
     "id": "q130",
     "area": "Matemática",
-    "topic": "Geometria e otimização de área",
+    "topic": "Função quadrática e valor máximo",
     "fonte": "Autoral",
-    "q": "Um terreno retangular será cercado em três lados, pois o quarto lado ficará junto a um muro. Há 20 metros de cerca disponíveis. Qual é a maior área possível para esse terreno?",
+    "q": "Uma equipe analisa a altura de um jato de água em uma fonte. Em determinado modelo, a altura h, em metros, após t segundos é dada por h(t) = −5t² + 20t + 1. Em que instante o jato atinge a altura máxima e qual é essa altura?",
     "o": [
-      "25 m²",
-      "40 m²",
-      "50 m²",
-      "80 m²",
-      "100 m²"
+      "1 s e 16 m",
+      "2 s e 21 m",
+      "2 s e 20 m",
+      "4 s e 1 m",
+      "5 s e 21 m"
     ],
-    "a": 2,
-    "e": "Se x é a largura perpendicular ao muro e y o lado paralelo, então 2x+y=20, logo y=20−2x. A área é A=x(20−2x)=−2x²+20x, uma parábola cujo máximo ocorre em x=5. Assim y=10 e A=50 m².",
+    "a": 1,
+    "e": "A função é quadrática, com a = −5 e b = 20. O instante do vértice é t = −b/(2a) = −20/(−10) = 2 s. Substituindo: h(2) = −5·4 + 20·2 + 1 = 21 m. Como a parábola tem concavidade para baixo, esse é o valor máximo.",
     "disciplina": "Matemática",
     "dificuldade": "Difícil",
     "ano": null,
     "instituicao": null,
     "referencia": null,
-    "apoio": "Problema autoral de otimização geométrica com restrição de perímetro, no formato contextualizado.",
+    "apoio": "Modelo matemático simplificado de uma trajetória vertical: h(t) = −5t² + 20t + 1.",
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
@@ -3762,7 +3762,7 @@
     ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2026",
-    "notaProveniencia": "Questão inédita, autoral, inspirada em habilidades e formatos observados em provas oficiais da UNEB; não reproduz item oficial."
+    "notaProveniencia": "Questão inédita, autoral e contextualizada; treina função quadrática e interpretação do vértice, sem reproduzir item oficial."
   },
   {
     "id": "q131",
@@ -4044,7 +4044,11 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Fácil",
+    "perfilCobranca": [
+      "inferência de vocabulário pelo contexto",
+      "reconhecimento de falsos cognatos em texto",
+      "distinção entre semelhança formal e significado"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
     "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
@@ -4073,7 +4077,11 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Intermediária",
+    "perfilCobranca": [
+      "relação entre estrutura gramatical e sentido",
+      "uso de conditional para hipótese",
+      "interpretação de situação hipotética"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
     "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
@@ -4102,7 +4110,10 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Fácil",
+    "perfilCobranca": [
+      "interpretação de phrasal verb pelo contexto",
+      "vocabulário em contexto narrativo"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
     "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
@@ -4131,7 +4142,10 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Fácil",
+    "perfilCobranca": [
+      "uso contextualizado de preposições",
+      "análise de relações de tempo e lugar"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
     "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
@@ -4160,7 +4174,11 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Intermediária",
+    "perfilCobranca": [
+      "leitura de texto multimodal",
+      "inferência de humor e crítica",
+      "relação entre linguagem verbal e visual"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
     "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
@@ -4189,7 +4207,11 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Intermediária",
+    "perfilCobranca": [
+      "interpretação de fonte histórica",
+      "identificação de agentes e interesses",
+      "superação de explicações históricas simplificadoras"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
     "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
@@ -4218,7 +4240,11 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Intermediária",
+    "perfilCobranca": [
+      "análise de documento e processo colonial",
+      "relação entre centralização política e administração",
+      "contextualização histórica"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
     "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
@@ -4247,7 +4273,11 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Intermediária",
+    "perfilCobranca": [
+      "interpretação de conceito filosófico",
+      "relação entre propriedade, poder e desigualdade",
+      "leitura contextualizada de argumento"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2025",
     "notaProveniencia": "Questão inédita e autoral, inspirada em habilidade/formato observado no caderno oficial UNEB 2025; não reproduz item oficial."
