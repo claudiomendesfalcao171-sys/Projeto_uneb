@@ -37,31 +37,8 @@ input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-rad
 <script>
 /* ===== BANCO DE QUESTÕES (Parte 1: amostra autoral; Parte 3 importa provas oficiais) ===== */
 const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
-const Q=[
-["Matemática","Porcentagem","Um produto de R$ 200 recebe desconto de 15%. Qual o preço final?",["R$ 170","R$ 175","R$ 180","R$ 185"],0,"15% de 200 = 30; 200 − 30 = 170."],
-["Matemática","Porcentagem","Um valor sobe 20% e depois cai 20%. O resultado em relação ao valor inicial é:",["igual","4% menor","4% maior","20% menor"],1,"1,2 × 0,8 = 0,96, ou seja, 4% menor."],
-["Matemática","Funções","Se f(x) = 3x − 5, quanto vale f(4)?",["5","7","12","17"],1,"3·4 − 5 = 7."],
-["Matemática","Geometria","A área de um círculo de raio 3 cm é (use π = 3):",["18 cm²","27 cm²","9 cm²","36 cm²"],1,"A = π r² = 3 · 9 = 27."],
-["Matemática","Probabilidade","Ao lançar um dado comum, a probabilidade de sair número par é:",["1/6","1/3","1/2","2/3"],2,"Pares: 2, 4, 6 → 3 de 6 = 1/2."],
-["Matemática","Razão e proporção","Um carro percorre 240 km em 3 h. Mantendo a velocidade, quanto percorre em 5 h?",["300 km","360 km","400 km","420 km"],2,"80 km/h × 5 h = 400 km."],
-["Matemática","Estatística","A média de 4, 6, 8 e 10 é:",["6","7","8","9"],1,"28 ÷ 4 = 7."],
-["Linguagens","Interpretação","Em 'O sertão vai virar mar', a expressão tem sentido predominantemente:",["denotativo","figurado","técnico","literal"],1,"Há transformação impossível no plano real: linguagem figurada."],
-["Linguagens","Gramática","Em 'Os alunos estudaram muito', o sujeito é:",["muito","estudaram","Os alunos","alunos muito"],2,"Quem pratica a ação: 'Os alunos'."],
-["Linguagens","Gramática","Qual frase está correta quanto à concordância?",["Fazem dois anos que cheguei.","Faz dois anos que cheguei.","Houveram muitos problemas.","Haviam muitas pessoas."],1,"'Fazer' indicando tempo é impessoal; fica no singular."],
-["Linguagens","Literatura","O Modernismo brasileiro de 1922 tem como marca central:",["culto à forma perfeita","ruptura com padrões e valorização da identidade nacional","idealização do amor","retorno ao Arcadismo"],1,"A Semana de 22 rompeu com a tradição e buscou uma arte brasileira."],
-["Linguagens","Interpretação","Uma charge se caracteriza principalmente por:",["narrar fatos neutros","criticar fatos atuais com humor","descrever paisagens","dar instruções"],1,"Charge é humor crítico sobre fatos da atualidade."],
-["Natureza","Biologia","O organismo que produz o próprio alimento por fotossíntese é chamado de:",["heterótrofo","decompositor","autótrofo","parasita"],2,"Autótrofos sintetizam matéria orgânica a partir de luz, água e CO₂."],
-["Natureza","Física","A unidade de força no Sistema Internacional é:",["joule","watt","newton","pascal"],2,"Força: newton (N)."],
-["Natureza","Química","O pH de uma solução neutra a 25 °C é:",["0","7","10","14"],1,"Neutro: pH 7."],
-["Natureza","Ecologia","A queima de combustíveis fósseis intensifica principalmente:",["o efeito estufa","a camada de ozônio","a maré vermelha","a erosão costeira"],0,"A emissão de CO₂ reforça o efeito estufa."],
-["Natureza","Física","Um corpo de 2 kg sob aceleração de 3 m/s² sofre força resultante de:",["1,5 N","5 N","6 N","9 N"],2,"F = m·a = 2·3 = 6 N."],
-["Humanas","História","O ciclo econômico que marcou o Nordeste colonial, baseado no engenho, foi o do:",["ouro","café","açúcar","borracha"],2,"A economia açucareira dominou o litoral nordestino, inclusive o Recôncavo baiano."],
-["Humanas","História","A capital do Brasil colonial até 1763 foi:",["Rio de Janeiro","Salvador","Recife","São Paulo"],1,"Salvador foi a primeira capital, de 1549 a 1763."],
-["Humanas","Geografia","O bioma predominante no semiárido nordestino é a:",["Caatinga","Amazônia","Mata Atlântica","Pampa"],0,"A Caatinga é exclusivamente brasileira e típica do semiárido."],
-["Humanas","Sociologia","Para Durkheim, os fatos sociais são caracterizados por serem:",["individuais e privados","exteriores, coercitivos e gerais","apenas biológicos","aleatórios"],1,"Exterioridade, coercitividade e generalidade."],
-["Humanas","Filosofia","'Penso, logo existo' é uma formulação de:",["Platão","Descartes","Marx","Kant"],1,"O cogito é de René Descartes."],
-["Humanas","História","A Independência da Bahia é comemorada em:",["7 de setembro","2 de julho","15 de novembro","21 de abril"],1,"2 de Julho de 1823, data da vitória sobre as tropas portuguesas em Salvador."]
-].map((r,i)=>({id:"q"+i,area:r[0],topic:r[1],q:r[2],o:r[3],a:r[4],e:r[5]}));
+let Q=[];
+async function loadQ(){if(Q.length)return;try{Q=await (await fetch("/questoes.json")).json()}catch{$("#app").innerHTML='<div class="card">Não foi possível carregar as questões. Recarregue a página.</div>'}}
 
 /* ===== ARMAZENAMENTO (Parte 2 troca por API Cloudflare D1, mantendo estas funções) ===== */
 const API=async(path,body)=>{try{const r=await fetch("/api/"+path,{method:body?"POST":"GET",headers:body?{"Content-Type":"application/json"}:{},body:body?JSON.stringify(body):undefined,credentials:"same-origin"});const j=await r.json().catch(()=>({}));return{...j,ok:r.ok}}catch{return{ok:false,error:"Sem conexão. Tente de novo."}}};
@@ -74,10 +51,12 @@ const DAY=864e5;
 
 /* ===== INTELIGÊNCIA: repetição espaçada + seleção adaptativa ===== */
 function areaAcc(a){let s=0,c=0;Q.filter(q=>q.area===a).forEach(q=>{const r=S.d.s[q.id];if(r){s+=r.n;c+=r.c}});return s?c/s:null}
+function topicAcc(q){let s=0,c=0;Q.forEach(x=>{if(x.topic===q.topic&&x.area===q.area){const r=S.d.s[x.id];if(r){s+=r.n;c+=r.c}}});return s?c/s:null}
+function fillTopics(){const a=$("#area").value,t=[...new Set(Q.filter(q=>!a||q.area===a).map(q=>q.topic))].sort();$("#topic").innerHTML='<option value="">Todos os assuntos</option>'+t.map(x=>`<option>${esc(x)}</option>`).join("")}
 function weight(q){
   const r=S.d.s[q.id],acc=areaAcc(q.area);
   let w=!r?2:(r.due<=Date.now()?4:0.3);
-  w*=1+(acc==null?0.5:1-acc);
+  const ta=topicAcc(q);w*=(1+(acc==null?0.5:1-acc))*(1+(ta==null?0.3:1-ta));
   return w;
 }
 function pick(pool,n){
@@ -120,7 +99,7 @@ async function auth(isLogin){
   S.user=r.user;S.d=r.d;boot();
 }
 async function start(){const r=await API("me");if(r.ok){S.user=r.user;S.d=r.d;boot()}else login()}
-function boot(){$("#who").innerHTML=`${esc(S.user)} <button onclick="logout()">Sair</button>`;go("home")}
+async function boot(){await loadQ();$("#who").innerHTML=`${esc(S.user)} <button onclick="logout()">Sair</button>`;go("home")}
 async function logout(){await API("logout",{});S.d=null;login()}
 
 function shell(inner){
@@ -142,7 +121,7 @@ function go(v){
     <div class="card"><div class="n">${hoje}</div><div class="m">questões hoje</div></div></div>`);
   }
   if(v==="study")shell(`<div class="card"><h2>Estudar por área</h2><div class="row">
-    <select id="area" aria-label="Área"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
+    <select id="area" aria-label="Área" onchange="fillTopics()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select><select id="topic" aria-label="Assunto"><option value="">Todos os assuntos</option></select>
     <button class="p" onclick="startQuiz('area')">Começar</button></div>
     <p class="m">As questões são escolhidas pelo sistema: mais peso para o que você erra e para o que está na hora de rever.</p></div>`);
   if(v==="review"){const d=dueList();
@@ -153,7 +132,7 @@ function go(v){
 }
 function startQuiz(mode){
   let pool=Q,n=10;
-  if(mode==="area"){const a=$("#area").value;if(a)pool=Q.filter(q=>q.area===a)}
+  if(mode==="area"){const a=$("#area").value,t=$("#topic").value;if(a)pool=Q.filter(q=>q.area===a&&(!t||q.topic===t));n=20}
   if(mode==="review")pool=dueList();
   S.quiz={mode,items:mode==="sim"?pick(Q,10):pick(pool,n),i:0,ok:0,ans:[],t0:Date.now(),done:false};
   S.view="quiz";renderQ();
@@ -162,7 +141,7 @@ function renderQ(){
   const z=S.quiz;
   if(z.i>=z.items.length)return finish();
   const q=z.items[z.i];
-  shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${q.area} · ${q.topic}</div>
+  shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${q.area} · ${q.topic}${q.fonte?" · "+esc(q.fonte):""}</div>
   <h3>${esc(q.q)}</h3><div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCD"[k]}) ${esc(o)}</button>`).join("")}</div>
   <div id="fb"></div></div>`);
 }
@@ -189,7 +168,10 @@ function prog(){
     return `<div class="card"><div class="row" style="justify-content:space-between"><b>${a}</b><span class="m">${x==null?"sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`}).join("");
   const dias=[...Array(7)].map((_,i)=>{const d=new Date(Date.now()-(6-i)*DAY).toISOString().slice(0,10);return[d.slice(5),S.d.log[d]||0]});
   const mx=Math.max(1,...dias.map(d=>d[1]));
-  shell(`<h2>Seu progresso</h2>${rows}<div class="card"><b>Últimos 7 dias</b>
+  const T={};Q.forEach(q=>{const r=S.d.s[q.id];if(r){const k=q.area+" · "+q.topic;T[k]=T[k]||[0,0];T[k][0]+=r.c;T[k][1]+=r.n}});
+  const tl=Object.entries(T).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]).slice(0,8);
+  const tp=tl.length?`<div class="card"><b>Assuntos para reforçar</b>${tl.map(([k,v])=>`<p style="margin:.4em 0">${esc(k)} <span class="m">${Math.round(v[0]/v[1]*100)}% (${v[1]} resp.)</span></p>`).join("")}</div>`:"";
+  shell(`<h2>Seu progresso</h2>${rows}${tp}<div class="card"><b>Últimos 7 dias</b>
   <div class="row" style="align-items:flex-end;height:90px;margin-top:8px">${dias.map(d=>`<div style="flex:1;text-align:center"><div style="background:var(--de);height:${d[1]/mx*60}px;border-radius:4px 4px 0 0"></div><span class="m">${d[0]}</span></div>`).join("")}</div></div>`);
 }
 start();
