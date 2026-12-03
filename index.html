@@ -1025,7 +1025,7 @@ function readSimDraft(){
 }
 function saveSimDraft(){
   const z=S.quiz;if(!z||z.mode!=="sim")return true;
-  const data={version:1,items:z.items.map(q=>q.id),answers:z.answers,marked:z.marked,currentIndex:z.i,startedAt:z.startedAt,durationMinutes:z.durationMinutes,deadlineAt:z.deadlineAt,timeSpent:z.timeSpent};
+  const data={version:1,items:z.items.map(q=>q.id),answers:z.answers,marked:z.marked,currentIndex:z.i,startedAt:z.startedAt,durationMinutes:z.durationMinutes,deadlineAt:z.deadlineAt,timeSpent:z.timeSpent,examLabel:z.examLabel||"",examDay:z.examDay||null};
   try{localStorage.setItem(simStorageKey(),JSON.stringify(data));return true}catch{return false}
 }
 function clearSimDraft(){try{localStorage.removeItem(simStorageKey())}catch{}}
@@ -1056,7 +1056,38 @@ function renderSimSetup(){
     const remaining=draft.deadlineAt?Math.max(0,draft.deadlineAt-Date.now()):0;
     saved='<div class="card"><h3>Há um simulado salvo</h3><p>'+draft.items.length+' questões · '+answered+' respondidas · '+draft.marked.length+' marcadas para revisão</p><p class="m">'+(draft.deadlineAt?'Tempo restante salvo: '+formatSimTime(remaining):'Sem limite de tempo')+'</p><div class="row"><button class="p" onclick="resumeSim()">Retomar simulado</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
   }
-  shell('<div class="card"><h2>Simulados</h2><p>Monte uma prova de treino com questões distribuídas entre as quatro áreas, cronômetro opcional e navegação livre.</p><p class="m">O banco atual contém '+Q.length+' questões autorais. Estes simulados são exercícios de preparação, não reproduções de provas oficiais nem uma confirmação da estrutura oficial da UNEB.</p><label for="sim-quantity">Quantidade de questões</label><select id="sim-quantity"><option value="10">10 questões</option><option value="20">20 questões</option><option value="40">40 questões</option><option value="60">60 questões</option><option value="'+Q.length+'">Banco completo ('+Q.length+')</option></select><label for="sim-duration">Tempo disponível</label><select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutos</option><option value="60" selected>60 minutos</option><option value="90">90 minutos</option><option value="120">120 minutos</option></select><p class="m">Nas provas com menos de '+Q.length+' questões, a seleção é equilibrada entre Matemática, Linguagens, Natureza e Humanas, sem repetir questões.</p><button class="p" onclick="startSim()">Começar simulado</button></div>'+saved+'<div class="card"><h3>Como funciona</h3><p>Você pode mudar respostas, voltar a questões anteriores, marcar dúvidas e finalizar quando estiver pronto. As respostas são contabilizadas no seu progresso ao entregar a prova ou quando o tempo acabar.</p><p class="m">A tentativa em andamento é salva neste navegador e pode ser retomada pela sua conta neste mesmo dispositivo.</p></div>');
+  shell('<div class="card"><h2>Simulados</h2><p>Monte uma prova de treino com questões distribuídas entre as quatro áreas, cronômetro opcional e navegação livre.</p><p class="m">O banco atual contém '+Q.length+' questões autorais. Os simulados personalizados são exercícios de preparação. Abaixo também há provas objetivas organizadas conforme a estrutura do Vestibular UNEB 2027.</p><div class="card"><h3>Treino no formato UNEB 2027</h3><p><b>Dia 1 · 13/12/2026</b> — 15 questões de Português e Literatura, 10 de Inglês e 20 de Humanas. Tempo: 4h30.</p><p><b>Dia 2 · 14/12/2026</b> — 15 questões de Matemática e 25 de Natureza. Tempo: 4h.</p><p class="m">São simulados objetivos com questões autorais, não provas oficiais. A redação não está incluída nesta plataforma.</p><div class="row"><button class="p" onclick="startUnebSim(1)">Iniciar Dia 1 · 45 questões</button><button class="p" onclick="startUnebSim(2)">Iniciar Dia 2 · 40 questões</button></div></div><label for="sim-quantity">Quantidade de questões</label><select id="sim-quantity"><option value="10">10 questões</option><option value="20">20 questões</option><option value="40">40 questões</option><option value="60">60 questões</option><option value="'+Q.length+'">Banco completo ('+Q.length+')</option></select><label for="sim-duration">Tempo disponível</label><select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutos</option><option value="60" selected>60 minutos</option><option value="90">90 minutos</option><option value="120">120 minutos</option></select><p class="m">Nas provas com menos de '+Q.length+' questões, a seleção é equilibrada entre Matemática, Linguagens, Natureza e Humanas, sem repetir questões.</p><button class="p" onclick="startSim()">Começar simulado</button></div>'+saved+'<div class="card"><h3>Como funciona</h3><p>Você pode mudar respostas, voltar a questões anteriores, marcar dúvidas e finalizar quando estiver pronto. As respostas são contabilizadas no seu progresso ao entregar a prova ou quando o tempo acabar.</p><p class="m">A tentativa em andamento é salva neste navegador e pode ser retomada pela sua conta neste mesmo dispositivo.</p></div>');
+}
+function pickExamGroup(pool,count,label){
+  if(pool.length<count)throw new Error("Banco insuficiente para "+label+": são necessárias "+count+" questões, mas há "+pool.length+".");
+  return shuffleList(pool).slice(0,count);
+}
+function unebExamItems(day){
+  if(day===1){
+    return shuffleList([
+      ...pickExamGroup(Q.filter(q=>["Língua Portuguesa","Literatura"].includes(q.disciplina)),15,"Português e Literatura"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Inglês"),10,"Língua Estrangeira (Inglês)"),
+      ...pickExamGroup(Q.filter(q=>q.area==="Humanas"),20,"Ciências Humanas")
+    ]);
+  }
+  if(day===2){
+    return shuffleList([
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Matemática"),15,"Matemática"),
+      ...pickExamGroup(Q.filter(q=>q.area==="Natureza"),25,"Ciências da Natureza")
+    ]);
+  }
+  throw new Error("Dia de prova inválido.");
+}
+function startUnebSim(day){
+  const saved=readSimDraft();
+  if(saved&&!confirm("Já existe uma tentativa salva. Deseja descartá-la e começar esta prova?"))return;
+  if(saved)clearSimDraft();
+  let items;
+  try{items=unebExamItems(day)}catch(error){alert(error.message);renderSimSetup();return}
+  const now=Date.now(),duration=day===1?270:240;
+  S.quiz={mode:"sim",examLabel:"Vestibular UNEB 2027 · Dia "+day,examDay:day,items,answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:now+duration*60000,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
+  if(!saveSimDraft()){S.quiz=null;alert("Não foi possível salvar esta tentativa neste navegador. Verifique o espaço disponível e tente novamente.");renderSimSetup();return}
+  S.view="quiz";renderSimQuestion();startSimClock();
 }
 function startSim(){
   const saved=readSimDraft();
@@ -1071,7 +1102,7 @@ function startSim(){
 function resumeSim(){
   const d=readSimDraft();if(!d){clearSimDraft();renderSimSetup();return}
   const byId=new Map(Q.map(q=>[q.id,q])),now=Date.now();
-  S.quiz={mode:"sim",items:d.items.map(id=>byId.get(id)),answers:d.answers,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,currentEnteredAt:now,done:false,finalizing:false};
+  S.quiz={mode:"sim",items:d.items.map(id=>byId.get(id)),answers:d.answers,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,examLabel:d.examLabel||"",examDay:d.examDay||null,currentEnteredAt:now,done:false,finalizing:false};
   S.view="quiz";
   if(S.quiz.deadlineAt&&S.quiz.deadlineAt<=now){finalizeSim(true);return}
   renderSimQuestion();startSimClock();
@@ -1171,7 +1202,7 @@ async function finalizeSim(timeExpired){
     return '<details class="card"><summary>Questão '+(index+1)+' · '+status+(z.marked.includes(q.id)?' · Marcada para revisão':'')+' · '+esc(q.topic)+'</summary><p>'+esc(q.q)+'</p><p><b>Sua resposta:</b> '+selectedText+'</p><p><b>Gabarito:</b> '+("ABCD"[q.a])+') '+esc(q.o[q.a])+'</p><div class="exp">'+esc(q.e)+'</div></details>';
   }).join("");
   S.view="sim";
-  shell('<div class="card"><h2>Resultado do simulado</h2><div class="grid"><div><div class="n">'+correct+'/'+answered+'</div><div class="m">acertos entre respondidas</div></div><div><div class="n">'+(answered?Math.round(correct/answered*100):0)+'%</div><div class="m">aproveitamento</div></div><div><div class="n">'+formatSimTime(elapsed)+'</div><div class="m">tempo total</div></div></div><p>'+answered+' respondida(s) · '+(z.items.length-answered)+' em branco · '+marked+' marcada(s) para revisão</p>'+(timeExpired?'<p class="m">O tempo encerrou e a prova foi entregue automaticamente.</p>':'')+(pending?'<p class="m" role="status">'+pending+' resposta(s) aguardando sincronização neste dispositivo.</p>':'')+'<h3>Desempenho por área</h3>'+areaRows+'<h3>Gabarito comentado</h3><p class="m">Abra cada questão para conferir sua resposta, o gabarito e a explicação.</p>'+answerReview+'<div class="row"><button class="p" onclick="go(\'sim\')">Novo simulado</button><button onclick="go(\'prog\')">Ver meu progresso</button><button onclick="go(\'home\')">Início</button></div></div>');
+  shell('<div class="card"><h2>Resultado '+(z.examLabel?esc(z.examLabel):"do simulado")+'</h2><div class="grid"><div><div class="n">'+correct+'/'+answered+'</div><div class="m">acertos entre respondidas</div></div><div><div class="n">'+(answered?Math.round(correct/answered*100):0)+'%</div><div class="m">aproveitamento</div></div><div><div class="n">'+formatSimTime(elapsed)+'</div><div class="m">tempo total</div></div></div><p>'+answered+' respondida(s) · '+(z.items.length-answered)+' em branco · '+marked+' marcada(s) para revisão</p>'+(timeExpired?'<p class="m">O tempo encerrou e a prova foi entregue automaticamente.</p>':'')+(pending?'<p class="m" role="status">'+pending+' resposta(s) aguardando sincronização neste dispositivo.</p>':'')+'<h3>Desempenho por área</h3>'+areaRows+'<h3>Gabarito comentado</h3><p class="m">Abra cada questão para conferir sua resposta, o gabarito e a explicação.</p>'+answerReview+'<div class="row"><button class="p" onclick="go(\'sim\')">Novo simulado</button><button onclick="go(\'prog\')">Ver meu progresso</button><button onclick="go(\'home\')">Início</button></div></div>');
   S.quiz=null;
 }
 
