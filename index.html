@@ -676,14 +676,13 @@ function toggleFavorite(type,id){
  const next=exists?list.filter(x=>!(x.type===type&&x.id===id)):[...list,{type,id}];
  try{localStorage.setItem(favoritesStorageKey(),JSON.stringify(next))}
  catch{alert("Não foi possível salvar o favorito. Verifique o espaço disponível no navegador.");return}
- if(S.view==="favorites")renderFavorites();
- else if(type==="question"&&S.quiz)renderQ();
- else if(type==="lesson"&&currentLesson)openLesson(currentLesson);
- else if(type==="formula")renderFormulaResults();
+ if(S.view==="favorites"){renderFavorites();return}
+ const button=document.getElementById("favorite-"+type+"-"+id);
+ if(button){button.textContent=exists?"☆ Adicionar aos favoritos":"★ Remover dos favoritos";button.setAttribute("aria-pressed",String(!exists))}
 }
 function favoriteButton(type,id){
  const safeId=esc(id),active=isFavorite(type,id);
- return `<button type="button" onclick="toggleFavorite('${type}','${safeId}')">${active?"★ Remover dos favoritos":"☆ Adicionar aos favoritos"}</button>`;
+ return `<button type="button" id="favorite-${type}-${safeId}" aria-pressed="${String(active)}" onclick="toggleFavorite('${type}','${safeId}')">${active?"★ Remover dos favoritos":"☆ Adicionar aos favoritos"}</button>`;
 }
 function openFavorite(type,id){
  if(type==="lesson"){if(L.some(x=>x.id===id))openLesson(id);return}
