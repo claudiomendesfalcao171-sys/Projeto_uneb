@@ -117,10 +117,17 @@ const DAY=864e5;
 /* ===== INTELIGÊNCIA: repetição espaçada + seleção adaptativa ===== */
 function areaAcc(a){let s=0,c=0;Q.filter(q=>q.area===a).forEach(q=>{const r=S.d.s[q.id];if(r){s+=r.n;c+=r.c}});return s?c/s:null}
 function topicAcc(q){let s=0,c=0;Q.forEach(x=>{if(x.topic===q.topic&&x.area===q.area){const r=S.d.s[x.id];if(r){s+=r.n;c+=r.c}}});return s?c/s:null}
-function fillTopics(){const a=$("#area").value,t=[...new Set(Q.filter(q=>!a||q.area===a).map(q=>q.topic))].sort();$("#topic").innerHTML='<option value="">Todos os assuntos</option>'+t.map(x=>`<option>${esc(x)}</option>`).join("")}
+function fillTopics(){
+  const a=$("#area").value,d=$("#discipline").value;
+  const filtered=Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d));
+  const topics=[...new Set(filtered.map(q=>q.topic))].sort((x,y)=>x.localeCompare(y,"pt-BR"));
+  const current=$("#topic").value;
+  $("#topic").innerHTML='<option value="">Todos os assuntos</option>'+topics.map(x=>`<option>${esc(x)}</option>`).join("");
+  if(topics.includes(current))$("#topic").value=current;
+}
 function studyPool(){
-  const a=$("#area")?.value||"",t=$("#topic")?.value||"",term=($("#qsearch")?.value||"").trim().toLocaleLowerCase("pt-BR");
-  return Q.filter(q=>(!a||q.area===a)&&(!t||q.topic===t)&&(!term||`${q.q} ${q.topic} ${q.area} ${q.fonte||""}`.toLocaleLowerCase("pt-BR").includes(term)));
+  const a=$("#area")?.value||"",d=$("#discipline")?.value||"",t=$("#topic")?.value||"",term=($("#qsearch")?.value||"").trim().toLocaleLowerCase("pt-BR");
+  return Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d)&&(!t||q.topic===t)&&(!term||`${q.q} ${q.topic} ${q.disciplina||""} ${q.area} ${q.fonte||""}`.toLocaleLowerCase("pt-BR").includes(term)));
 }
 function updatePoolCount(){
   const el=$("#pool-count");if(!el)return;
@@ -214,6 +221,7 @@ function go(v){
     <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
     <div class="row">
       <select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
+      <select id="discipline" aria-label="Disciplina" onchange="fillTopics();updatePoolCount()"><option value="">Todas as disciplinas</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select>
       <select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select>
     </div>
     <div class="row">
