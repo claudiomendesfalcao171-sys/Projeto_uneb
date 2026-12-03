@@ -321,6 +321,120 @@
     "O número de questões por disciplina no edital não é frequência de assuntos dentro da disciplina.",
     "A plataforma mantém Inglês como única língua estrangeira por escolha do estudante.",
     "Questões novas com estilo UNEB são autorais e não devem ser apresentadas como questões oficiais.",
-    "A análise de 2025 cobre os exemplos identificados nos blocos de Inglês e História; a classificação completa de todas as questões da edição ainda está pendente."
-  ]
+    "A análise de 2025 cobre os exemplos identificados nos blocos de Inglês e História; a classificação completa de todas as questões da edição ainda está pendente.",
+    "A matriz não é ainda uma contagem exaustiva de todas as questões das edições UNEB 2024, 2025 e 2026.",
+    "As questões q116–q146 são autorais, ainda que usem a etiqueta de padrão UNEB; não são questões oficiais da banca."
+  ],
+  "principiosSelecaoBanco": [
+    "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
+    "Prioridade 2: questões oficiais de vestibulares tradicionais (especialmente UNESP/VUNESP, FUVEST e UERJ) somente quando compatíveis com o conteúdo programático e a dificuldade esperada na UNEB.",
+    "Prioridade 3: questões autorais da plataforma que reproduzem habilidades e padrões de cobrança identificados nos cadernos, sem copiar enunciados, textos ou alternativas.",
+    "Não misturar a origem da questão com seu estilo: uma questão autoral inspirada na UNEB continua sendo autoral.",
+    "Não calcular incidência estatística sem classificar um conjunto completo e verificável de provas; enquanto a amostra for parcial, apresentar padrões qualitativos e nível de confiança."
+  ],
+  "padroesCobranca": {
+    "transversais": [
+      {
+        "habilidade": "Interpretação de texto-base e inferência",
+        "prioridade": "muito alta",
+        "sinal": "questões vinculadas a textos, documentos, notícias e fragmentos literários",
+        "treino": "responder com evidência textual e evitar extrapolações"
+      },
+      {
+        "habilidade": "Leitura de mapas, gráficos, tabelas e imagens",
+        "prioridade": "muito alta",
+        "sinal": "representações visuais funcionam como parte dos dados do problema",
+        "treino": "ler título, legenda, escala, unidade, fonte e tendência antes de concluir"
+      },
+      {
+        "habilidade": "Contextualização e relação entre causas, agentes e consequências",
+        "prioridade": "alta",
+        "sinal": "História e Humanas articulam fonte, contexto e interesses sociais",
+        "treino": "identificar quem age, em qual contexto, com quais interesses e efeitos"
+      },
+      {
+        "habilidade": "Aplicação de conceitos a situações concretas",
+        "prioridade": "alta",
+        "sinal": "Matemática e Natureza partem de situações cotidianas, tecnológicas ou socioambientais",
+        "treino": "traduzir o enunciado em modelo/conceito antes de calcular"
+      },
+      {
+        "habilidade": "Interdisciplinaridade contextualizada",
+        "prioridade": "alta",
+        "sinal": "temas sociais, ambientais, científicos e culturais conectam mais de uma área",
+        "treino": "distinguir o contexto narrativo do conceito central cobrado"
+      }
+    ],
+    "porDisciplina": [
+      {
+        "disciplina": "Inglês",
+        "padrões": [
+          "compreensão global e intenção comunicativa",
+          "inferência lexical pelo contexto",
+          "referência pronominal e coesão",
+          "falsos cognatos e phrasal verbs",
+          "gramática contextualizada (como conditionals e preposições)",
+          "leitura multimodal de charges e imagens"
+        ],
+        "armadilhas": [
+          "traduzir palavra isolada sem considerar contexto",
+          "confundir cognato aparente com significado real",
+          "escolher alternativa verdadeira em geral, mas não sustentada pelo texto"
+        ]
+      },
+      {
+        "disciplina": "História",
+        "padrões": [
+          "interpretação de fonte primária ou relato",
+          "identificação de agentes, interesses e relações de poder",
+          "comparação entre processos históricos",
+          "história do Brasil e da Bahia em contexto"
+        ],
+        "armadilhas": [
+          "decorar data sem compreender processo",
+          "tratar grupos sociais como blocos homogêneos",
+          "ignorar o ponto de vista e o contexto da fonte"
+        ]
+      },
+      {
+        "disciplina": "Geografia",
+        "padrões": [
+          "cartografia temática e leitura de dados",
+          "território, economia e geopolítica",
+          "urbanização e desigualdade socioespacial",
+          "relações sociedade-natureza e vulnerabilidade"
+        ],
+        "armadilhas": [
+          "ignorar legenda, escala ou unidade",
+          "confundir correlação espacial com causalidade"
+        ]
+      },
+      {
+        "disciplina": "Matemática",
+        "padrões": [
+          "modelagem de situações cotidianas",
+          "geometria e relações métricas",
+          "funções e interpretação de gráficos",
+          "porcentagem, probabilidade e análise de dados"
+        ],
+        "armadilhas": [
+          "aplicar fórmula sem identificar o que é pedido",
+          "perder unidades e condições do enunciado"
+        ]
+      },
+      {
+        "disciplina": "Física, Química e Biologia",
+        "padrões": [
+          "conceito científico aplicado a fenômeno",
+          "leitura de tabelas, rótulos, esquemas e modelos",
+          "relação entre estrutura, propriedade e função",
+          "interpretação de variáveis e mecanismos"
+        ],
+        "armadilhas": [
+          "memorizar definição sem saber aplicar",
+          "confundir fenômeno observado com explicação científica"
+        ]
+      }
+    ]
+  }
 }
