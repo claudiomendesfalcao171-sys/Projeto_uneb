@@ -376,5 +376,270 @@
       "Compare os critérios usados, em vez de presumir que as teorias chegam à mesma conclusão."
     ],
     "tip": "Associe cada corrente ao seu critério central: virtude e caráter; dever; ou consequências."
+  },
+  {
+    "id": "mat-equacoes",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Equações",
+    "title": "Equações: encontrar valores desconhecidos",
+    "summary": "Uma equação é uma igualdade que contém uma ou mais incógnitas. Resolver significa encontrar os valores que tornam a igualdade verdadeira.",
+    "concepts": [
+      "Em uma equação, os dois membros devem permanecer equivalentes durante as transformações.",
+      "Em equações do 1º grau, reúna os termos com incógnita em um membro e os termos constantes no outro.",
+      "O princípio da igualdade permite somar, subtrair, multiplicar ou dividir os dois membros pelo mesmo número não nulo.",
+      "Equações do 2º grau podem ser resolvidas por fatoração ou pela fórmula de Bhaskara.",
+      "Ao final, substitua a solução na equação original para verificar."
+    ],
+    "example": "Resolva 3x − 5 = 16.",
+    "solution": [
+      "Some 5 aos dois membros: 3x = 21.",
+      "Divida os dois membros por 3: x = 7.",
+      "Verifique: 3 · 7 − 5 = 16."
+    ],
+    "tip": "Leia o enunciado e defina o que a incógnita representa antes de montar a equação."
+  },
+  {
+    "id": "mat-juros",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Juros",
+    "title": "Juros simples e compostos",
+    "summary": "Juros representam o custo de um empréstimo ou o rendimento de uma aplicação. Nos juros simples, a taxa incide sobre o capital inicial; nos compostos, incide sobre o montante acumulado.",
+    "concepts": [
+      "Juros simples: J = C · i · t.",
+      "Montante nos juros simples: M = C + J.",
+      "Juros compostos: M = C(1 + i)^t.",
+      "C é o capital inicial, i é a taxa por período e t é o número de períodos.",
+      "Taxa e tempo precisam estar expressos na mesma unidade temporal."
+    ],
+    "example": "Um capital de R$ 1.000,00 é aplicado a juros simples de 2% ao mês durante 3 meses.",
+    "solution": [
+      "Identifique C = 1.000, i = 0,02 e t = 3.",
+      "Calcule J = 1.000 · 0,02 · 3 = 60.",
+      "Some os juros ao capital: M = 1.000 + 60 = R$ 1.060,00."
+    ],
+    "tip": "Não use a fórmula de juros simples em situações de capitalização composta; observe como o enunciado descreve o crescimento."
+  },
+  {
+    "id": "mat-razao-proporcao",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Razão e proporção",
+    "title": "Razão, proporção e regra de três",
+    "summary": "Razão compara duas grandezas por meio de uma divisão. Proporção é a igualdade entre duas razões e pode ajudar a resolver problemas de proporcionalidade.",
+    "concepts": [
+      "A razão entre a e b, com b diferente de zero, é a/b.",
+      "Em uma proporção a/b = c/d, vale a propriedade a · d = b · c.",
+      "Grandezas diretamente proporcionais aumentam ou diminuem na mesma razão.",
+      "Grandezas inversamente proporcionais variam em sentidos opostos, mantendo o produto constante no modelo simples.",
+      "Antes de aplicar regra de três, identifique se a relação é direta ou inversa."
+    ],
+    "example": "Se 3 cadernos custam R$ 24,00, quanto custam 5 cadernos pelo mesmo preço unitário?",
+    "solution": [
+      "As grandezas são diretamente proporcionais: mais cadernos custam mais.",
+      "Monte 3/5 = 24/x.",
+      "Multiplique em cruz: 3x = 120; portanto x = 40.",
+      "Cinco cadernos custam R$ 40,00."
+    ],
+    "tip": "A regra de três é uma ferramenta, não um atalho automático: confira primeiro a relação entre as grandezas."
+  },
+  {
+    "id": "ling-conjuncoes",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Conjunções",
+    "title": "Conjunções e relações de sentido",
+    "summary": "Conjunções ligam orações ou termos e estabelecem relações lógico-semânticas importantes para a interpretação do texto.",
+    "concepts": [
+      "Conjunções aditivas expressam soma de ideias, como “e” e “nem”.",
+      "Adversativas indicam oposição, como “mas”, “porém” e “contudo”.",
+      "Causais apresentam motivo, como “porque” e “ visto que”.",
+      "Consecutivas indicam consequência, como “tanto que” e “de modo que”.",
+      "Concessivas apresentam uma ideia que não impede a realização da principal, como “embora” e “ainda que”."
+    ],
+    "example": "Observe: “Embora estivesse cansada, a estudante concluiu a atividade”.",
+    "solution": [
+      "Identifique a conjunção: “embora”.",
+      "Reconheça que ela introduz uma concessão.",
+      "A oração principal informa que a atividade foi concluída, apesar da condição apresentada."
+    ],
+    "tip": "Em interpretação, substituir mentalmente a conjunção por outra pode alterar a relação entre as ideias e o sentido do texto."
+  },
+  {
+    "id": "ling-figuras",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Figuras de linguagem",
+    "title": "Figuras de linguagem e efeitos expressivos",
+    "summary": "Figuras de linguagem são recursos que ampliam ou modificam os sentidos das expressões, produzindo efeitos como comparação, exagero, oposição e personificação.",
+    "concepts": [
+      "Metáfora estabelece uma relação de sentido sem conectivo comparativo explícito.",
+      "Comparação aproxima elementos por meio de marcas como “como” ou “tal qual”.",
+      "Personificação atribui características ou ações humanas a seres não humanos.",
+      "Hipérbole é o exagero intencional para intensificar uma ideia.",
+      "Antítese aproxima ideias de sentidos opostos."
+    ],
+    "example": "Na frase “O vento sussurrava entre as árvores”, há atribuição de uma ação humana ao vento.",
+    "solution": [
+      "Observe o verbo “sussurrava”.",
+      "Perceba que o vento é apresentado como se pudesse realizar uma ação humana.",
+      "O recurso é a personificação, também chamada prosopopeia."
+    ],
+    "tip": "Não classifique uma figura apenas por uma palavra isolada; considere o efeito produzido no contexto."
+  },
+  {
+    "id": "ling-variacao",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Variação linguística",
+    "title": "Variação linguística e diversidade do português",
+    "summary": "A língua varia conforme região, grupo social, situação comunicativa e época. Essas diferenças fazem parte do funcionamento natural das línguas.",
+    "concepts": [
+      "Variação regional ou diatópica relaciona-se à localização geográfica.",
+      "Variação social ou diastrática relaciona-se a grupos e contextos sociais.",
+      "Variação situacional ou diafásica depende do contexto e do grau de formalidade.",
+      "Variação histórica ou diacrônica ocorre ao longo do tempo.",
+      "Preconceito linguístico ocorre quando variedades são desvalorizadas por julgamentos sociais."
+    ],
+    "example": "Uma pessoa utiliza expressões regionais em uma conversa familiar e adapta a linguagem em uma apresentação acadêmica.",
+    "solution": [
+      "Identifique diferenças relacionadas à região e à situação comunicativa.",
+      "Reconheça que a adequação depende do contexto, do interlocutor e da finalidade.",
+      "Conclua que a mudança de registro não significa que uma variedade seja inferior à outra."
+    ],
+    "tip": "Norma-padrão é uma variedade de referência em determinados contextos formais; não é a única forma legítima de uso da língua."
+  },
+  {
+    "id": "nat-citologia",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Citologia",
+    "title": "Citologia: estrutura e funcionamento celular",
+    "summary": "A citologia estuda as células, unidades estruturais e funcionais dos seres vivos. Células podem apresentar diferentes estruturas e níveis de organização.",
+    "concepts": [
+      "A membrana plasmática delimita a célula e controla a entrada e a saída de substâncias.",
+      "O citoplasma abriga estruturas celulares e diversas reações metabólicas.",
+      "O núcleo das células eucarióticas contém a maior parte do material genético.",
+      "Mitocôndrias participam da respiração celular e da produção de ATP.",
+      "Ribossomos realizam a síntese de proteínas e estão presentes em células procarióticas e eucarióticas."
+    ],
+    "example": "Uma célula apresenta núcleo delimitado por membrana e diversas organelas membranosas.",
+    "solution": [
+      "A presença de núcleo organizado indica que a célula é eucariótica.",
+      "Organelas membranosas também são características desse tipo celular.",
+      "Células animais, vegetais, de fungos e de muitos protistas são eucarióticas."
+    ],
+    "tip": "Compare células procarióticas e eucarióticas pela organização do material genético e pela presença de organelas membranosas."
+  },
+  {
+    "id": "nat-eletricidade",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Eletricidade",
+    "title": "Eletricidade: corrente, tensão e resistência",
+    "summary": "Circuitos elétricos envolvem cargas em movimento e transformações de energia. Corrente, tensão e resistência são grandezas fundamentais para analisar circuitos simples.",
+    "concepts": [
+      "Corrente elétrica é a taxa de passagem de carga por uma seção do condutor: i = ΔQ/Δt.",
+      "Tensão elétrica corresponde à diferença de potencial entre dois pontos.",
+      "A resistência elétrica relaciona tensão e corrente em um resistor ôhmico.",
+      "Lei de Ohm: U = R · i.",
+      "Potência elétrica pode ser calculada por P = U · i."
+    ],
+    "example": "Um resistor de 6 Ω é ligado a uma fonte de 12 V. Determine a corrente elétrica.",
+    "solution": [
+      "Use a Lei de Ohm: U = R · i.",
+      "Isole a corrente: i = U/R.",
+      "Substitua: i = 12/6 = 2 A."
+    ],
+    "tip": "Confira as unidades: tensão em volts (V), corrente em ampères (A) e resistência em ohms (Ω)."
+  },
+  {
+    "id": "nat-misturas",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Misturas",
+    "title": "Misturas e métodos de separação",
+    "summary": "Misturas são formadas por duas ou mais substâncias. A quantidade de fases e as propriedades dos componentes ajudam a escolher métodos de separação.",
+    "concepts": [
+      "Mistura homogênea apresenta uma única fase visível; mistura heterogênea apresenta duas ou mais fases.",
+      "Filtração separa um sólido não dissolvido de um fluido.",
+      "Decantação utiliza diferenças de densidade e a ação da gravidade.",
+      "Destilação simples pode separar um líquido de um sólido dissolvido ou líquidos com pontos de ebulição suficientemente diferentes em situações adequadas.",
+      "Evaporação permite recuperar um soluto não volátil, mas não recupera necessariamente o solvente."
+    ],
+    "example": "Uma mistura contém areia e água.",
+    "solution": [
+      "Identifique que a areia não está dissolvida na água.",
+      "Escolha a filtração, pois o filtro retém o sólido e permite a passagem do líquido.",
+      "A areia fica retida e a água atravessa o filtro."
+    ],
+    "tip": "Escolha o método considerando propriedades físicas como tamanho das partículas, densidade, solubilidade e ponto de ebulição."
+  },
+  {
+    "id": "hum-era-vargas",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "Era Vargas",
+    "title": "Era Vargas: centralização e transformações sociais",
+    "summary": "A Era Vargas compreende o período de 1930 a 1945 e o retorno de Getúlio Vargas à presidência entre 1951 e 1954. O primeiro ciclo foi marcado por centralização política, industrialização e mudanças nas relações de trabalho.",
+    "concepts": [
+      "A Revolução de 1930 encerrou a Primeira República e levou Vargas ao poder.",
+      "O Estado Novo (1937–1945) foi uma ditadura com censura, repressão política e forte centralização.",
+      "A industrialização e a intervenção estatal na economia ganharam impulso.",
+      "A legislação trabalhista foi ampliada, com a Consolidação das Leis do Trabalho em 1943.",
+      "A propaganda oficial construiu uma imagem de Vargas como liderança próxima aos trabalhadores."
+    ],
+    "example": "Uma questão relaciona a criação da CLT ao projeto político de Vargas.",
+    "solution": [
+      "Localize a CLT em 1943, durante o Estado Novo.",
+      "Reconheça a ampliação da regulamentação das relações de trabalho.",
+      "Considere também o controle estatal sobre sindicatos e a construção de apoio político ao governo."
+    ],
+    "tip": "Evite interpretar a política trabalhista apenas como concessão: analise simultaneamente direitos, controle sindical e propaganda."
+  },
+  {
+    "id": "hum-geografia-brasil",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Geografia do Brasil",
+    "title": "Geografia do Brasil: território e regionalização",
+    "summary": "O território brasileiro apresenta grande diversidade natural, econômica e cultural. Regionalizações organizam o espaço segundo critérios específicos.",
+    "concepts": [
+      "A divisão oficial do IBGE reúne o Brasil em cinco grandes regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul.",
+      "Região é uma área definida por critérios naturais, econômicos, sociais ou políticos.",
+      "O território brasileiro apresenta desigualdades na distribuição da população, infraestrutura e atividades econômicas.",
+      "Biomas, clima, relevo e hidrografia ajudam a compreender a diversidade ambiental.",
+      "A regionalização geoeconômica em Amazônia, Nordeste e Centro-Sul utiliza critérios históricos e econômicos e não coincide com os limites estaduais."
+    ],
+    "example": "Uma análise compara a divisão regional oficial do IBGE com a divisão geoeconômica do Brasil.",
+    "solution": [
+      "Identifique o critério de cada regionalização.",
+      "A divisão do IBGE respeita os limites estaduais e organiza cinco regiões.",
+      "A divisão geoeconômica destaca processos históricos e econômicos e apresenta três grandes complexos."
+    ],
+    "tip": "Em mapas, confira título, legenda, escala e critério utilizado antes de comparar regiões."
+  },
+  {
+    "id": "hum-climatologia",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Climatologia",
+    "title": "Climatologia: elementos e fatores do clima",
+    "summary": "O clima corresponde ao comportamento médio das condições atmosféricas ao longo de períodos extensos. Sua compreensão exige distinguir elementos e fatores climáticos.",
+    "concepts": [
+      "Temperatura, umidade, pressão atmosférica e precipitação são elementos do clima.",
+      "Latitude influencia a incidência de radiação solar e, em geral, a temperatura média.",
+      "Altitude costuma reduzir a temperatura à medida que aumenta, em condições comparáveis.",
+      "Maritimidade e continentalidade influenciam a amplitude térmica e a umidade.",
+      "Massas de ar transportam características de temperatura e umidade e afetam o tempo e o clima."
+    ],
+    "example": "Uma cidade litorânea costuma apresentar menor amplitude térmica diária que uma cidade continental em condições semelhantes.",
+    "solution": [
+      "Reconheça a influência da proximidade do oceano.",
+      "A água aquece e esfria mais lentamente que a superfície terrestre.",
+      "Essa característica tende a moderar as variações de temperatura nas áreas litorâneas."
+    ],
+    "tip": "Tempo atmosférico descreve condições de curto prazo; clima é caracterizado por padrões observados durante períodos longos."
   }
 ]
