@@ -546,7 +546,7 @@ function plannerOpenTask(date,index){
   if(!task)return;
   if(task.type==="review"){go("review");return}
   if(task.type==="lesson"){openLesson(task.ref);return}
-  if(task.type==="practice"){go("study");return}
+  if(task.type==="practice"){go("study");const area=$("#area");if(area){area.value=task.ref;fillTopics();updatePoolCount()}return}
 }
 function renderPlanner(){
   const settings=readPlanner(),plan=settings.plan;
