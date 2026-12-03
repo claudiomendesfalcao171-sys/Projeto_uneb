@@ -13,7 +13,7 @@ const selectionStart = script.indexOf("function pickExamGroup(");
 const selectionEnd = script.indexOf("function startUnebSim(", selectionStart);
 assert.ok(selectionStart >= 0 && selectionEnd > selectionStart, "seletor de provas UNEB não encontrado");
 const examContext = { Q: questions, shuffleList: list => [...list] };
-runInNewContext(script.slice(selectionStart, selectionEnd) + "\nglobalThis.__unebExam=unebExamItems;", examContext);
+runInNewContext(script.slice(selectionStart, selectionEnd) + ";globalThis.__unebExam=unebExamItems;", examContext);
 const unebExamItems = examContext.__unebExam;
 
 test("banco possui questões suficientes para o primeiro dia objetivo da UNEB 2027", () => {
