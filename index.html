@@ -268,11 +268,17 @@ function applyUiPrefs(){
 }
 function cycleTheme(){
   const order=["system","light","dark"],next=order[(order.indexOf(UI_PREFS.theme)+1)%order.length];
-  UI_PREFS.theme=next;saveUiPrefs();applyUiPrefs();shell($("#app").innerHTML.replace(/^<nav[\\s\\S]*?<\\/nav>/,"").replace(/^<div class="settings-toolbar"[\\s\\S]*?<\\/div>/,""));
+  UI_PREFS.theme=next;saveUiPrefs();applyUiPrefs();
+  const button=document.querySelector(".settings-toolbar button[aria-label='Alternar tema']");
+  if(button)button.textContent="Tema: "+(next==="system"?"Sistema":next==="light"?"Claro":"Escuro");
 }
 function changeFont(delta){
   UI_PREFS.fontScale=Math.max(.9,Math.min(1.2,Math.round((UI_PREFS.fontScale+delta)*100)/100));
   saveUiPrefs();applyUiPrefs();
+  const smaller=document.querySelector("[aria-label='Diminuir tamanho da fonte']");
+  const larger=document.querySelector("[aria-label='Aumentar tamanho da fonte']");
+  if(smaller)smaller.disabled=UI_PREFS.fontScale<=.9;
+  if(larger)larger.disabled=UI_PREFS.fontScale>=1.2;
 }
 function toggleFocus(){
   UI_PREFS.focus=!UI_PREFS.focus;saveUiPrefs();applyUiPrefs();
