@@ -14,7 +14,13 @@
     "a": 0,
     "e": "15% de 200 = 30; 200 − 30 = 170.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q1",
@@ -31,7 +37,13 @@
     "a": 1,
     "e": "1,2 × 0,8 = 0,96, ou seja, 4% menor.",
     "disciplina": "Matemática",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q2",
@@ -48,7 +60,13 @@
     "a": 1,
     "e": "3·4 − 5 = 7.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q3",
@@ -65,7 +83,13 @@
     "a": 1,
     "e": "A = π r² = 3 · 9 = 27.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q4",
@@ -82,7 +106,13 @@
     "a": 2,
     "e": "Pares: 2, 4, 6 → 3 de 6 = 1/2.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q5",
@@ -99,7 +129,13 @@
     "a": 2,
     "e": "80 km/h × 5 h = 400 km.",
     "disciplina": "Matemática",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q6",
@@ -116,7 +152,13 @@
     "a": 1,
     "e": "28 ÷ 4 = 7.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q7",
@@ -133,7 +175,13 @@
     "a": 1,
     "e": "Há transformação impossível no plano real: linguagem figurada.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q8",
@@ -150,7 +198,13 @@
     "a": 2,
     "e": "Quem pratica a ação: 'Os alunos'.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q9",
@@ -167,7 +221,13 @@
     "a": 1,
     "e": "'Fazer' indicando tempo é impessoal; fica no singular.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q10",
@@ -184,7 +244,13 @@
     "a": 1,
     "e": "A Semana de 22 rompeu com a tradição e buscou uma arte brasileira.",
     "disciplina": "Literatura",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q11",
@@ -201,7 +267,13 @@
     "a": 1,
     "e": "Charge é humor crítico sobre fatos da atualidade.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q12",
@@ -218,7 +290,13 @@
     "a": 2,
     "e": "Autótrofos sintetizam matéria orgânica a partir de luz, água e CO₂.",
     "disciplina": "Biologia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q13",
@@ -235,7 +313,13 @@
     "a": 2,
     "e": "Força: newton (N).",
     "disciplina": "Física",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q14",
@@ -252,7 +336,13 @@
     "a": 1,
     "e": "Neutro: pH 7.",
     "disciplina": "Química",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q15",
@@ -269,7 +359,13 @@
     "a": 0,
     "e": "A emissão de CO₂ reforça o efeito estufa.",
     "disciplina": "Biologia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q16",
@@ -286,7 +382,13 @@
     "a": 2,
     "e": "F = m·a = 2·3 = 6 N.",
     "disciplina": "Física",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q17",
@@ -303,7 +405,13 @@
     "a": 2,
     "e": "A economia açucareira dominou o litoral nordestino, inclusive o Recôncavo baiano.",
     "disciplina": "História",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q18",
@@ -320,7 +428,13 @@
     "a": 1,
     "e": "Salvador foi a primeira capital, de 1549 a 1763.",
     "disciplina": "História",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q19",
@@ -337,7 +451,13 @@
     "a": 0,
     "e": "A Caatinga é exclusivamente brasileira e típica do semiárido.",
     "disciplina": "Geografia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q20",
@@ -354,7 +474,13 @@
     "a": 1,
     "e": "Exterioridade, coercitividade e generalidade.",
     "disciplina": "Sociologia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q21",
@@ -371,7 +497,13 @@
     "a": 1,
     "e": "O cogito é de René Descartes.",
     "disciplina": "Filosofia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q22",
@@ -388,7 +520,13 @@
     "a": 1,
     "e": "2 de Julho de 1823, data da vitória sobre as tropas portuguesas em Salvador.",
     "disciplina": "História",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q23",
@@ -405,7 +543,13 @@
     "a": 3,
     "e": "2x = 12, logo x = 6.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q24",
@@ -422,7 +566,13 @@
     "a": 1,
     "e": "20 + 21 = 41; o maior é 21.",
     "disciplina": "Matemática",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q25",
@@ -439,7 +589,13 @@
     "a": 3,
     "e": "4 · 4 · 4 = 64.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q26",
@@ -456,7 +612,13 @@
     "a": 3,
     "e": "Pitágoras: 36 + 64 = 100; raiz = 10.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q27",
@@ -473,7 +635,13 @@
     "a": 2,
     "e": "4 · 3 = 12.",
     "disciplina": "Matemática",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q28",
@@ -490,7 +658,13 @@
     "a": 3,
     "e": "a5 = 3 + 4·4 = 19.",
     "disciplina": "Matemática",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q29",
@@ -507,7 +681,13 @@
     "a": 0,
     "e": "J = 1000 · 0,02 · 5 = 100.",
     "disciplina": "Matemática",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q30",
@@ -524,7 +704,13 @@
     "a": 3,
     "e": "Soma 5 e produto 6: 2 e 3.",
     "disciplina": "Matemática",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q31",
@@ -541,7 +727,13 @@
     "a": 0,
     "e": "Ordenando: 1, 3, 5, 7, 9. Valor central: 5.",
     "disciplina": "Matemática",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q32",
@@ -558,7 +750,13 @@
     "a": 0,
     "e": "Grandezas inversamente proporcionais: 12 ÷ 2 = 6.",
     "disciplina": "Matemática",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q33",
@@ -575,7 +773,13 @@
     "a": 2,
     "e": "A conativa foca no receptor, buscando persuadir.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q34",
@@ -592,7 +796,13 @@
     "a": 1,
     "e": "'Mas' liga ideias contrárias: oposição.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q35",
@@ -609,7 +819,13 @@
     "a": 3,
     "e": "Fui (a) + a escola: há crase. Não se usa antes de verbo, pronome pessoal ou palavra masculina.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q36",
@@ -626,7 +842,13 @@
     "a": 2,
     "e": "Comparação implícita entre tempo e rio.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q37",
@@ -643,7 +865,13 @@
     "a": 3,
     "e": "O Romantismo valoriza emoção, subjetividade e identidade nacional.",
     "disciplina": "Literatura",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q38",
@@ -660,7 +888,13 @@
     "a": 1,
     "e": "Capitães da Areia (1937) se passa em Salvador.",
     "disciplina": "Literatura",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q39",
@@ -677,7 +911,13 @@
     "a": 3,
     "e": "É a estrutura exigida também na redação.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q40",
@@ -694,7 +934,13 @@
     "a": 2,
     "e": "Têm grafia e som parecidos, mas sentidos diferentes.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q41",
@@ -711,7 +957,13 @@
     "a": 3,
     "e": "Toda língua varia por região, época e contexto.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q42",
@@ -728,7 +980,13 @@
     "a": 1,
     "e": "Indica ação condicionada a uma hipótese.",
     "disciplina": "Língua Portuguesa",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q43",
@@ -745,7 +1003,13 @@
     "a": 2,
     "e": "Na mitocôndria ocorre a produção de ATP.",
     "disciplina": "Biologia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q44",
@@ -762,7 +1026,13 @@
     "a": 0,
     "e": "AA, Aa, Aa, aa: 1 em 4.",
     "disciplina": "Biologia",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q45",
@@ -779,7 +1049,13 @@
     "a": 1,
     "e": "Ele também transmite zika e chikungunya.",
     "disciplina": "Biologia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q46",
@@ -796,7 +1072,13 @@
     "a": 0,
     "e": "Na vem do latim natrium.",
     "disciplina": "Química",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q47",
@@ -813,7 +1095,13 @@
     "a": 2,
     "e": "O índice 2 refere-se ao hidrogênio.",
     "disciplina": "Química",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q48",
@@ -830,7 +1118,13 @@
     "a": 1,
     "e": "150 ÷ 2 = 75.",
     "disciplina": "Física",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q49",
@@ -847,7 +1141,13 @@
     "a": 3,
     "e": "Ec = m·v²/2.",
     "disciplina": "Física",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q50",
@@ -864,7 +1164,13 @@
     "a": 1,
     "e": "Fungos e bactérias reciclam nutrientes.",
     "disciplina": "Biologia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q51",
@@ -881,7 +1187,13 @@
     "a": 1,
     "e": "i = U/R = 20/10 = 2 A.",
     "disciplina": "Física",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q52",
@@ -898,7 +1210,13 @@
     "a": 0,
     "e": "Apresenta duas fases visíveis.",
     "disciplina": "Química",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q53",
@@ -915,7 +1233,13 @@
     "a": 1,
     "e": "A Inglaterra reuniu capital, carvão e mercado consumidor.",
     "disciplina": "História",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q54",
@@ -932,7 +1256,13 @@
     "a": 2,
     "e": "Assinada pela Princesa Isabel.",
     "disciplina": "História",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q55",
@@ -949,7 +1279,13 @@
     "a": 1,
     "e": "Movimento popular, inspirado em ideais iluministas.",
     "disciplina": "História",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q56",
@@ -966,7 +1302,13 @@
     "a": 0,
     "e": "A CLT reuniu a legislação trabalhista.",
     "disciplina": "História",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q57",
@@ -983,7 +1325,13 @@
     "a": 2,
     "e": "É o processo de urbanização.",
     "disciplina": "Geografia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q58",
@@ -1000,7 +1348,13 @@
     "a": 2,
     "e": "Liga Sudeste e Nordeste.",
     "disciplina": "Geografia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q59",
@@ -1017,7 +1371,13 @@
     "a": 0,
     "e": "Burguesia e proletariado têm interesses opostos.",
     "disciplina": "Sociologia",
-    "dificuldade": "Intermediária"
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q60",
@@ -1034,7 +1394,13 @@
     "a": 1,
     "e": "Expressa a humildade socrática.",
     "disciplina": "Filosofia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q61",
@@ -1051,7 +1417,13 @@
     "a": 1,
     "e": "Os raios chegam mais perpendiculares.",
     "disciplina": "Geografia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   },
   {
     "id": "q62",
@@ -1068,6 +1440,12 @@
     "a": 0,
     "e": "Ampliou direitos civis, políticos e sociais.",
     "disciplina": "Filosofia",
-    "dificuldade": "Fácil"
+    "dificuldade": "Fácil",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null
   }
 ]
