@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-03",
+  "methodology": "Classificação manual de metadados das questões a partir do caderno oficial pós-recursos. Não armazena enunciados, textos-base, imagens ou alternativas. A letra de resposta só é registrada quando aparece expressamente no espelho oficial consultado.",
+  "editions": [
+    {
+      "year": 2024,
+      "day": 2,
+      "edition": "UNEB 2024 — 2º dia",
+      "sourceType": "caderno oficial pós-recursos",
+      "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+      "totalQuestions": 40,
+      "classifiedQuestions": 31,
+      "coverageStatus": "parcial",
+      "note": "Foram classificadas as questões cujo conteúdo e identificação puderam ser conferidos nas páginas indexadas do caderno oficial. As questões não listadas permanecem sem classificação; não foram inferidas.",
+      "questions": [
+        {
+          "number": 1,
+          "discipline": "Matemática",
+          "topic": "Aritmética e porcentagem",
+          "subtopic": "Variação percentual",
+          "skill": "Calcular a redução percentual a partir de dados de uma série temporal.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 2,
+          "discipline": "Matemática",
+          "topic": "Álgebra e funções",
+          "subtopic": "Equação do 1º grau e custo linear",
+          "skill": "Modelar custo fixo e custo variável por uma equação linear.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 3,
+          "discipline": "Matemática",
+          "topic": "Álgebra e funções",
+          "subtopic": "Progressão aritmética",
+          "skill": "Reconhecer a razão de uma sequência e calcular termos distantes.",
+          "officialAnswer": "B",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 4,
+          "discipline": "Matemática",
+          "topic": "Geometria",
+          "subtopic": "Planos e pontos no espaço",
+          "skill": "Contar planos distintos determinados por conjuntos de pontos.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 5,
+          "discipline": "Matemática",
+          "topic": "Combinatória e probabilidade",
+          "subtopic": "Probabilidade sem reposição",
+          "skill": "Calcular a probabilidade de dois eventos sucessivos sem reposição.",
+          "officialAnswer": "C",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 6,
+          "discipline": "Matemática",
+          "topic": "Combinatória e probabilidade",
+          "subtopic": "Permutação com agrupamento",
+          "skill": "Contar ordenações com um grupo de elementos que deve permanecer junto.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 7,
+          "discipline": "Matemática",
+          "topic": "Geometria",
+          "subtopic": "Volume de prisma",
+          "skill": "Determinar volume de prisma a partir da geometria da base.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 8,
+          "discipline": "Matemática",
+          "topic": "Aritmética e proporcionalidade",
+          "subtopic": "Proporcionalidade inversa",
+          "skill": "Modelar divisão de custo entre participantes após mudança no grupo.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 9,
+          "discipline": "Matemática",
+          "topic": "Geometria",
+          "subtopic": "Distância entre pontos de interseção",
+          "skill": "Combinar equação de reta, circunferência e distância no plano cartesiano.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 10,
+          "discipline": "Matemática",
+          "topic": "Estatística e funções",
+          "subtopic": "Leitura de gráfico e razão",
+          "skill": "Extrair valores de um gráfico e comparar intervalos por meio de razão.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 11,
+          "discipline": "Matemática",
+          "topic": "Geometria",
+          "subtopic": "Semelhança e relações métricas",
+          "skill": "Usar relações geométricas em triângulo para determinar percurso e distância.",
+          "officialAnswer": "B",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 12,
+          "discipline": "Matemática",
+          "topic": "Geometria",
+          "subtopic": "Volume de tronco de pirâmide",
+          "skill": "Relacionar volumes de sólidos semelhantes após secção de uma pirâmide.",
+          "officialAnswer": "C",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 13,
+          "discipline": "Matemática",
+          "topic": "Geometria",
+          "subtopic": "Trigonometria no ciclo",
+          "skill": "Interpretar arcos e aplicar razões trigonométricas no círculo.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 14,
+          "discipline": "Matemática",
+          "topic": "Geometria",
+          "subtopic": "Circunferência e área do círculo",
+          "skill": "Aplicar relações métricas para obter raio e área de um círculo.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 15,
+          "discipline": "Matemática",
+          "topic": "Álgebra e funções",
+          "subtopic": "Equação polinomial e raízes",
+          "skill": "Usar relações entre raízes para determinar parâmetro de polinômio.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 16,
+          "discipline": "Biologia",
+          "topic": "Ecologia",
+          "subtopic": "Espécies bioindicadoras",
+          "skill": "Relacionar tolerância ambiental e uso de organismos como indicadores de poluição.",
+          "officialAnswer": "C",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 17,
+          "discipline": "Biologia",
+          "topic": "Citologia",
+          "subtopic": "Difusão simples e membrana",
+          "skill": "Identificar transporte passivo a favor do gradiente de concentração.",
+          "officialAnswer": "B",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 18,
+          "discipline": "Biologia",
+          "topic": "Fisiologia humana",
+          "subtopic": "Eritropoietina e transporte de oxigênio",
+          "skill": "Relacionar hormônio renal, produção de hemácias e oxigenação dos tecidos.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 19,
+          "discipline": "Biologia",
+          "topic": "Genética",
+          "subtopic": "Herança autossômica recessiva",
+          "skill": "Calcular probabilidade de descendência com base em histórico familiar.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 20,
+          "discipline": "Biologia",
+          "topic": "Imunologia",
+          "subtopic": "Fagocitose por macrófagos",
+          "skill": "Reconhecer mecanismo de defesa celular contra agentes patogênicos.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 21,
+          "discipline": "Biologia",
+          "topic": "Citologia",
+          "subtopic": "Meiose e permuta gênica",
+          "skill": "Relacionar pareamento de cromossomos homólogos à variabilidade genética.",
+          "officialAnswer": "C",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 22,
+          "discipline": "Biologia",
+          "topic": "Botânica",
+          "subtopic": "Estômatos e fotossíntese",
+          "skill": "Relacionar abertura estomática, trocas gasosas e controle da perda de água.",
+          "officialAnswer": "C",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 23,
+          "discipline": "Biologia",
+          "topic": "Ecologia",
+          "subtopic": "Habitat e classificação de organismos marinhos",
+          "skill": "Classificar organismos considerando habitat e grupo biológico.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 25,
+          "discipline": "Química",
+          "topic": "Radioatividade e química nuclear",
+          "subtopic": "Datação por carbono-14",
+          "skill": "Relacionar meia-vida radioativa à estimativa de tempo decorrido.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 26,
+          "discipline": "Química",
+          "topic": "Reações químicas e cálculos",
+          "subtopic": "Estequiometria e neutralização",
+          "skill": "Calcular quantidade de solução necessária em uma reação ácido-base.",
+          "officialAnswer": "A",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 27,
+          "discipline": "Química",
+          "topic": "Química orgânica",
+          "subtopic": "Análise estrutural de composto orgânico",
+          "skill": "Interpretar estrutura molecular, tipos de carbono e ligações químicas.",
+          "officialAnswer": "C",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 28,
+          "discipline": "Química",
+          "topic": "Reações químicas e eletroquímica",
+          "subtopic": "Oxidação e corrosão",
+          "skill": "Identificar transferência de elétrons em reação de corrosão.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 29,
+          "discipline": "Química",
+          "topic": "Estrutura atômica",
+          "subtopic": "Isótopos, isóbaros e isótonos",
+          "skill": "Relacionar números atômico e de massa para determinar elétrons de íon.",
+          "officialAnswer": "E",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 30,
+          "discipline": "Química",
+          "topic": "Química orgânica",
+          "subtopic": "Polímeros e estrutura do polietileno",
+          "skill": "Relacionar unidade estrutural e formação de polímero.",
+          "officialAnswer": "D",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 32,
+          "discipline": "Química",
+          "topic": "Propriedades da matéria",
+          "subtopic": "Temperaturas de fusão e ebulição",
+          "skill": "Interpretar propriedades físicas e mudança de estado de amostras líquidas.",
+          "officialAnswer": "B",
+          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        },
+        {
+          "number": 33,
+          "discipline": "Física",
+          "topic": "Mecânica",
+          "subtopic": "Referencial e movimento relativo",
+          "skill": "Interpretar repouso e movimento a partir da escolha do referencial.",
+          "officialAnswer": null,
+          "answerEvidence": "não registrada nesta extração",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
+        }
+      ]
+    }
+  ]
+}
