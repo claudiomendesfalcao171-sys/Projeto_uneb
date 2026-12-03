@@ -322,8 +322,8 @@
     "A plataforma mantém Inglês como única língua estrangeira por escolha do estudante.",
     "Questões novas com estilo UNEB são autorais e não devem ser apresentadas como questões oficiais.",
     "A análise de 2025 cobre os exemplos identificados nos blocos de Inglês e História; a classificação completa de todas as questões da edição ainda está pendente.",
-    "A matriz não é ainda uma contagem exaustiva de todas as questões das edições UNEB 2024, 2025 e 2026.",
-    "As questões q116–q146 são autorais, ainda que usem a etiqueta de padrão UNEB; não são questões oficiais da banca."
+    "As questões q116–q146 são autorais, ainda que usem a etiqueta de padrão UNEB; não são questões oficiais da banca.",
+    "A edição UNEB 2024, 2º dia, foi classificada integralmente (40/40); a amostra de uma edição ainda não permite generalizar incidência histórica para todas as provas."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -446,7 +446,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte."
   },
-  "proximaPrioridadeTecnica": "Classificar questão a questão os cadernos integrais UNEB 2024, 2025 e 2026; publicar incidência apenas para provas e itens efetivamente conferidos. A edição 2025 ainda requer confirmação do link direto do PDF do 2º dia.",
+  "proximaPrioridadeTecnica": "Concluir a classificação questão a questão das provas UNEB 2025 e 2026, começando pelo 2º dia de 2025 após confirmar o PDF oficial direto; publicar frequências somente para amostras integrais verificadas.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
