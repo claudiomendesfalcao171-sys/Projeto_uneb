@@ -127,7 +127,8 @@ function fillTopics(){
 }
 function studyPool(){
   const a=$("#area")?.value||"",d=$("#discipline")?.value||"",t=$("#topic")?.value||"",term=($("#qsearch")?.value||"").trim().toLocaleLowerCase("pt-BR");
-  return Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d)&&(!t||q.topic===t)&&(!term||`${q.q} ${q.topic} ${q.disciplina||""} ${q.area} ${q.fonte||""}`.toLocaleLowerCase("pt-BR").includes(term)));
+  const level=$("#difficulty")?.value||"";
+  return Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d)&&(!t||q.topic===t)&&(!level||q.dificuldade===level)&&(!term||`${q.q} ${q.topic} ${q.disciplina||""} ${q.area} ${q.fonte||""}`.toLocaleLowerCase("pt-BR").includes(term)));
 }
 function updatePoolCount(){
   const el=$("#pool-count");if(!el)return;
@@ -225,6 +226,9 @@ function go(v){
       <select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select>
     </div>
     <div class="row">
+      <select id="difficulty" aria-label="Dificuldade" onchange="updatePoolCount()">
+        <option value="">Todas as dificuldades</option><option>Fácil</option><option>Intermediária</option>
+      </select>
       <input id="qsearch" type="search" placeholder="Buscar palavra no enunciado ou assunto" aria-label="Buscar questão" oninput="updatePoolCount()">
       <select id="quantity" aria-label="Quantidade de questões" onchange="updatePoolCount()">
         <option value="5">5 questões</option><option value="10" selected>10 questões</option><option value="20">20 questões</option><option value="all">Todas as disponíveis</option>
