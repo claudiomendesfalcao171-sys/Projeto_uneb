@@ -98,19 +98,41 @@ async function loadLessons(){if(L.length)return true;try{const r=await fetch("/c
 // Parte 2: fila local de respostas pendentes, separada por conta.
 const S={d:null,view:"home",quiz:null,user:null,syncing:false};
 const QUEUE_PREFIX="rota-uneb-outbox-v2:";
-function queueKey(){return QUEUE_PREFIX+encodeURIComponent(S.user||"anon")}
-function readQueue(){
+const UUID_PATTERN=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
+function createAttemptId(){
+  if(typeof crypto.randomUUID==="function")return crypto.randomUUID();
+  const bytes=crypto.getRandomValues(new Uint8Array(16));
+  bytes[6]=(bytes[6]&0x0f)|0x40;
+  bytes[8]=(bytes[8]&0x3f)|0x80;
+  const h=[...bytes].map(value=>value.toString(16).padStart(2,"0")).join("");
+  return h.slice(0,8)+"-"+h.slice(8,12)+"-"+h.slice(12,16)+"-"+h.slice(16,20)+"-"+h.slice(20);
+}
+function queueKey(user=S.user){return QUEUE_PREFIX+encodeURIComponent(user||"anon")}
+function normalizeQueueItem(item){
+  if(!item||typeof item.qid!=="string"||!item.qid||!Number.isInteger(item.selected)||item.selected<0||item.selected>3||!Number.isInteger(item.elapsedMs)||item.elapsedMs<0||item.elapsedMs>3600000)return null;
+  return {
+    qid:item.qid,
+    selected:item.selected,
+    elapsedMs:item.elapsedMs,
+    attemptId:typeof item.attemptId==="string"&&UUID_PATTERN.test(item.attemptId)?item.attemptId:createAttemptId(),
+    mode:["study","review","sim"].includes(item.mode)?item.mode:"study",
+    createdAt:Number.isFinite(item.createdAt)?item.createdAt:Date.now()
+  };
+}
+function readQueue(user=S.user){
   try{
-    const raw=localStorage.getItem(queueKey());
-    const list=raw?JSON.parse(raw):[];
-    return Array.isArray(list)?list.filter(x=>x&&typeof x.attemptId==="string"&&typeof x.qid==="string"): [];
+    const key=queueKey(user),raw=localStorage.getItem(key),list=raw?JSON.parse(raw):[];
+    if(!Array.isArray(list))return [];
+    const normalized=list.map(normalizeQueueItem).filter(Boolean);
+    if(JSON.stringify(normalized)!==JSON.stringify(list))localStorage.setItem(key,JSON.stringify(normalized));
+    return normalized;
   }catch{return []}
 }
-function writeQueue(list){
+function writeQueue(list,user=S.user){
   try{
     if(list.length>1000)throw new Error("A fila local atingiu o limite de segurança. Conecte-se para sincronizar antes de continuar.");
-    localStorage.setItem(queueKey(),JSON.stringify(list));
-    updateSyncStatus();
+    localStorage.setItem(queueKey(user),JSON.stringify(list));
+    if(user===S.user)updateSyncStatus();
     return true;
   }catch(error){
     throw new Error(error.message||"Não foi possível guardar a resposta neste dispositivo.");
@@ -128,32 +150,41 @@ function updateSyncStatus(){
   el.dataset.offline=String(offline);
   el.dataset.error=String(failed);
 }
-function removeQueued(attemptId){
-  const list=readQueue().filter(item=>item.attemptId!==attemptId);
-  writeQueue(list);
+function removeQueued(attemptId,user=S.user){
+  const list=readQueue(user).filter(item=>item.attemptId!==attemptId);
+  writeQueue(list,user);
 }
 async function flushPending(){
   if(S.syncing||!S.user||!navigator.onLine)return;
+  const syncUser=S.user;
   S.syncing=true;S.syncError=false;updateSyncStatus();
   try{
-    const queue=readQueue();
-    for(const item of queue){
+    while(S.user===syncUser&&navigator.onLine){
+      const queue=readQueue(syncUser);
+      if(!queue.length)break;
+      const item=queue[0];
       const result=await API("answer",{
         qid:item.qid,selected:item.selected,elapsedMs:item.elapsedMs,
-        attemptId:item.attemptId,mode:item.mode||"study"
+        attemptId:item.attemptId,mode:item.mode
       });
-      if(!result.ok){S.syncError=true;break}
-      S.d=result.d;removeQueued(item.attemptId);
+      if(!result.ok){
+        if(S.user===syncUser)S.syncError=true;
+        break;
+      }
+      removeQueued(item.attemptId,syncUser);
+      if(S.user===syncUser)S.d=result.d;
     }
-    if(readQueue().length===0){
+    if(S.user===syncUser&&readQueue(syncUser).length===0){
       const latest=await API("me");
-      if(latest.ok){S.d=latest.d;S.syncError=false}
-      else S.syncError=true;
+      if(latest.ok){if(S.user===syncUser)S.d=latest.d}
+      else if(S.user===syncUser)S.syncError=true;
     }
   }catch{
-    S.syncError=true;
+    if(S.user===syncUser)S.syncError=true;
   }finally{
-    S.syncing=false;updateSyncStatus();
+    S.syncing=false;
+    updateSyncStatus();
+    if(S.user&&S.user!==syncUser&&navigator.onLine)void flushPending();
   }
 }
 window.addEventListener("online",()=>flushPending());
@@ -230,7 +261,8 @@ function pick(pool,n){
   return out;
 }
 async function record(q,selected,elapsedMs,mode="study"){
-  const attemptId=crypto.randomUUID?crypto.randomUUID():`${Date.now()}-${Math.random().toString(16).slice(2)}-${Math.random().toString(16).slice(2)}`;
+  const owner=S.user;
+  const attemptId=createAttemptId();
   const item={
     qid:q.id,
     selected,
@@ -239,11 +271,12 @@ async function record(q,selected,elapsedMs,mode="study"){
     mode,
     createdAt:Date.now()
   };
-  const queue=readQueue();
+  const queue=readQueue(owner);
   queue.push(item);
-  writeQueue(queue); // Persistência local acontece antes de qualquer chamada de rede.
+  writeQueue(queue,owner); // Persistência local acontece antes de qualquer chamada de rede.
   await flushPending();
-  return {synced:!readQueue().some(x=>x.attemptId===attemptId),pending:readQueue().length};
+  const remaining=readQueue(owner);
+  return {synced:!remaining.some(x=>x.attemptId===attemptId),pending:remaining.length};
 }
 
 /* ===== TELAS ===== */
@@ -1048,10 +1081,7 @@ function renderSimQuestion(){
   const options=q.o.map((option,index)=>'<button class="opt '+(selected===index?'selected':'')+'" aria-pressed="'+(selected===index)+'" onclick="simSelect('+index+')">'+("ABCD"[index])+') '+esc(option)+'</button>').join("");
   shell('<div class="card"><div class="row" style="justify-content:space-between"><b>Simulado · questão '+(z.i+1)+' de '+z.items.length+'</b><b id="sim-clock" aria-live="off"></b></div><div class="bar"><i style="width:'+Math.round(Object.keys(z.answers).length/z.items.length*100)+'%"></i></div><p class="m">'+esc(q.area)+' · '+esc(q.disciplina)+' · '+esc(q.topic)+'</p>'+(q.apoio?'<div class="card"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':'')+(q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"></figure>':'')+'<h3>'+esc(q.q)+'</h3><div id="opts">'+options+'</div><div class="row"><button onclick="simGo(Math.max(0,S.quiz.i-1))" '+(z.i===0?'disabled':'')+'>Anterior</button><button onclick="simToggleFlag()">'+(flagged?'Desmarcar dúvida':'Marcar para revisar')+'</button>'+(selected!==undefined?'<button onclick="simClearAnswer()">Limpar resposta</button>':'')+'<button class="p" onclick="simGo(Math.min(S.quiz.items.length-1,S.quiz.i+1))" '+(z.i===z.items.length-1?'disabled':'')+'>Próxima</button></div></div><div class="card"><h3>Navegação da prova</h3><div class="sim-palette">'+palette+'</div><p class="m">Borda verde: respondida · detalhe amarelo: marcada para revisão · azul: questão atual</p><div class="row"><button class="p" onclick="confirmFinishSim()">Entregar simulado</button></div></div>');
 }
-function makeSimAttemptId(){
-  if(crypto.randomUUID)return crypto.randomUUID();
-  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==="x"?r:(r&3|8)).toString(16)});
-}
+function makeSimAttemptId(){return createAttemptId()}
 async function confirmFinishSim(){
   const z=S.quiz;if(!z||z.mode!=="sim"||z.finalizing)return;
   trackSimTime();
