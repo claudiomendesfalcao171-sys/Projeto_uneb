@@ -323,7 +323,7 @@
     "Questões novas com estilo UNEB são autorais e não devem ser apresentadas como questões oficiais.",
     "As questões q116–q146 são autorais, ainda que usem a etiqueta de padrão UNEB; não são questões oficiais da banca.",
     "A edição UNEB 2024, 2º dia, foi classificada integralmente (40/40); a amostra de uma edição ainda não permite generalizar incidência histórica para todas as provas.",
-    "UNEB 2025, 2º dia: classificação temática parcial de 37/40 questões; questões 1, 3 e 14 ainda sem classificação. A questão 26 foi anulada. Gabarito definitivo individualizado; nenhuma letra foi inferida."
+    "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -446,7 +446,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte."
   },
-  "proximaPrioridadeTecnica": "Completar as três questões ainda não classificadas do 2º dia de 2025 (1, 3 e 14) e depois iniciar a classificação questão a questão do 2º dia de 2026.",
+  "proximaPrioridadeTecnica": "Iniciar a classificação questão a questão do 2º dia da UNEB 2026, distinguindo a matriz oficial, eventuais questões anuladas e gabarito individualizado.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
