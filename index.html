@@ -326,7 +326,7 @@ function toggleFocus(){
   }
 }
 function shell(inner){
-  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
+  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
   applyUiPrefs();
   $("#app").innerHTML=`<nav aria-label="Navegação principal">${tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>
   <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
@@ -664,6 +664,44 @@ function renderPlanner(){
   shell('<div class="card"><h2>Planejamento de estudos</h2><p>Organize sua semana com metas realistas, aulas, prática de questões e revisões pendentes. O plano é uma sugestão editável: você pode marcar tarefas concluídas e reorganizar sua disponibilidade.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutos</option>').join("")+'</select><button class="p" onclick="generatePlanner()">Gerar / atualizar minha semana</button></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta semanal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutos previstos</p><p class="m">Semana iniciada em '+esc(plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. As tarefas e a configuração ficam salvas neste navegador e separadas por conta.</p><p class="m">A conclusão de uma tarefa do calendário não substitui o registro de respostas ou a marcação de uma aula como concluída. Abra a atividade e registre seu estudo normalmente.</p></div>');
 }
 
+/* ===== CADERNO DE FÓRMULAS ===== */
+const FORMULAS=[
+{id:"m-porcentagem",area:"Matemática",title:"Porcentagem",formula:"p% = p/100",use:"Transformar uma porcentagem em fração ou número decimal.",example:"15% = 15/100 = 0,15."},
+{id:"m-media",area:"Matemática",title:"Média aritmética",formula:"\u1e8b = (x1 + x2 + ... + xn)/n",use:"Calcular o valor médio de um conjunto de dados.",example:"Para 6, 8 e 10: média = (6 + 8 + 10)/3 = 8."},
+{id:"m-velocidade",area:"Matemática",title:"Velocidade média",formula:"v_m = Δs/Δt",use:"Relacionar deslocamento e intervalo de tempo.",example:"120 km em 2 h: v_m = 60 km/h."},
+{id:"m-juros",area:"Matemática",title:"Juros simples",formula:"J = C · i · t",use:"Calcular juros quando a taxa incide sempre sobre o capital inicial.",example:"R$ 1.000 a 2% ao mês por 3 meses: J = 1.000 · 0,02 · 3 = R$ 60."},
+{id:"m-montante",area:"Matemática",title:"Montante em juros simples",formula:"M = C + J = C(1 + i·t)",use:"Encontrar o total acumulado em juros simples.",example:"Com capital de R$ 1.000 e juros de R$ 60, M = R$ 1.060."},
+{id:"m-pitagoras",area:"Matemática",title:"Teorema de Pitágoras",formula:"a² = b² + c²",use:"Relacionar a hipotenusa (a) e os catetos (b e c) em triângulo retângulo.",example:"Catetos 3 e 4: a² = 9 + 16; a = 5."},
+{id:"m-area-circulo",area:"Matemática",title:"Área do círculo",formula:"A = πr²",use:"Calcular a área de um círculo de raio r.",example:"Para r = 2 cm: A = 4π cm²."},
+{id:"m-prob",area:"Matemática",title:"Probabilidade clássica",formula:"P(A) = casos favoráveis / casos possíveis",use:"Situações com resultados equiprováveis.",example:"Em um dado honesto, P(sair 6) = 1/6."},
+{id:"f-velocidade",area:"Física",title:"Movimento uniforme",formula:"s = s₀ + v·t",use:"Determinar a posição em movimento com velocidade constante.",example:"s₀ = 10 m, v = 2 m/s e t = 5 s: s = 20 m."},
+{id:"f-aceleracao",area:"Física",title:"Aceleração média",formula:"a_m = Δv/Δt",use:"Calcular a variação da velocidade por intervalo de tempo.",example:"De 4 m/s para 16 m/s em 3 s: a_m = 4 m/s²."},
+{id:"f-newton",area:"Física",title:"Segunda lei de Newton",formula:"F_resultante = m·a",use:"Relacionar força resultante, massa e aceleração.",example:"m = 2 kg e a = 3 m/s²: F = 6 N."},
+{id:"f-peso",area:"Física",title:"Peso",formula:"P = m·g",use:"Calcular a força gravitacional sobre um corpo próximo à superfície de um astro.",example:"m = 5 kg e g = 10 m/s²: P = 50 N."},
+{id:"f-trabalho",area:"Física",title:"Trabalho de força constante",formula:"W = F·d·cos(θ)",use:"Calcular o trabalho quando força e deslocamento formam ângulo θ.",example:"Força de 10 N na direção do deslocamento por 2 m: W = 20 J."},
+{id:"f-energia-cinetica",area:"Física",title:"Energia cinética",formula:"E_c = (m·v²)/2",use:"Calcular a energia associada ao movimento.",example:"m = 2 kg e v = 3 m/s: E_c = 9 J."},
+{id:"f-potencia",area:"Física",title:"Potência média",formula:"P = W/Δt",use:"Relacionar trabalho realizado e tempo gasto.",example:"600 J em 10 s: P = 60 W."},
+{id:"f-ohm",area:"Física",title:"Primeira lei de Ohm",formula:"U = R·i",use:"Relacionar tensão, resistência e corrente em um resistor ôhmico.",example:"R = 4 Ω e i = 2 A: U = 8 V."},
+{id:"f-pot-eletrica",area:"Física",title:"Potência elétrica",formula:"P = U·i",use:"Calcular a potência elétrica em um circuito.",example:"U = 12 V e i = 2 A: P = 24 W."},
+{id:"q-densidade",area:"Química",title:"Densidade",formula:"d = m/V",use:"Relacionar massa e volume de uma amostra.",example:"Massa de 20 g em 5 mL: d = 4 g/mL."},
+{id:"q-mol",area:"Química",title:"Quantidade de matéria",formula:"n = m/M",use:"Converter massa em quantidade de matéria; M é a massa molar.",example:"18 g de água (M = 18 g/mol): n = 1 mol."},
+{id:"q-concentracao",area:"Química",title:"Concentração comum",formula:"C = m_soluto/V_solução",use:"Expressar a massa de soluto por volume de solução.",example:"10 g em 2 L: C = 5 g/L."},
+{id:"q-ph",area:"Química",title:"pH",formula:"pH = −log[H⁺]",use:"Relacionar o pH à concentração molar de íons H⁺ em solução aquosa diluída.",example:"Se [H⁺] = 10⁻³ mol/L, pH = 3."},
+{id:"q-gases",area:"Química",title:"Equação geral dos gases",formula:"P₁V₁/T₁ = P₂V₂/T₂",use:"Comparar dois estados de uma quantidade fixa de gás ideal; temperatura em kelvin.",example:"Use as temperaturas em K e mantenha as unidades de pressão e volume consistentes."}
+];
+let formulaArea="Todas",formulaSearch="";
+function renderFormulaResults(){
+  const term=formulaSearch.trim().toLocaleLowerCase("pt-BR");
+  const list=FORMULAS.filter(f=>(formulaArea==="Todas"||f.area===formulaArea)&&(!term||[f.title,f.area,f.formula,f.use,f.example].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
+  const target=$("#formula-results");if(!target)return;
+  target.innerHTML=list.length?list.map(f=>`<article class="card"><div class="row"><span class="m">${esc(f.area)}</span></div><h3>${esc(f.title)}</h3><p><strong>${esc(f.formula)}</strong></p><p>${esc(f.use)}</p><p class="m"><b>Exemplo:</b> ${esc(f.example)}</p></article>`).join(""):'<div class="card" role="status">Nenhuma fórmula encontrada. Experimente outro termo ou disciplina.</div>';
+  const count=$("#formula-count");if(count)count.textContent=list.length+" fórmula(s) encontrada(s)";
+}
+function renderFormulas(){
+  shell(`<section class="card"><h2>Caderno de fórmulas</h2><p>Consulte relações importantes de Matemática, Física e Química, com indicação de uso e exemplos resolvidos.</p><label for="formula-area">Disciplina</label><select id="formula-area" onchange="formulaArea=this.value;renderFormulaResults()"><option>Todas</option><option>Matemática</option><option>Física</option><option>Química</option></select><label for="formula-search">Pesquisar</label><input id="formula-search" type="search" placeholder="Ex.: velocidade, juros, concentração" oninput="formulaSearch=this.value;renderFormulaResults()"><p id="formula-count" class="m" aria-live="polite"></p></section><div id="formula-results"></div>`);
+  $("#formula-area").value=formulaArea;$("#formula-search").value=formulaSearch;renderFormulaResults();
+}
+
 function go(v){
   if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
   S.view=v;S.quiz=null;
@@ -680,6 +718,7 @@ function go(v){
   }
   if(v==="plan")renderPlanner();
   if(v==="learn")renderLearn();
+  if(v==="formulas")renderFormulas();
   if(v==="flash")renderFlashcards(); 
   if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
     <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
