@@ -434,13 +434,14 @@ function startErrorQuiz(){
 let FC={session:null,flipped:false};
 let flashArea="Todas";
 let flashSearch="";
+let editingFlashcardId=null;
 function flashStorageKey(){return "rota-uneb-flashcards-v1:"+encodeURIComponent(S.user||"anon")}
 function readFlashData(){
   try{
     const raw=JSON.parse(localStorage.getItem(flashStorageKey())||"{}");
     return {
       version:1,
-      customCards:Array.isArray(raw.customCards)?raw.customCards.filter(c=>c&&typeof c.id==="string"&&typeof c.front==="string"&&typeof c.back==="string").slice(0,500):[],
+      customCards:Array.isArray(raw.customCards)?raw.customCards.filter(c=>c&&typeof c.id==="string"&&/^custom:[a-zA-Z0-9-]{1,80}$/.test(c.id)&&typeof c.front==="string"&&typeof c.back==="string").slice(0,500):[],
       progress:raw.progress&&typeof raw.progress==="object"&&!Array.isArray(raw.progress)?raw.progress:{}
     };
   }catch{return {version:1,customCards:[],progress:{}}}
@@ -492,25 +493,27 @@ function renderFlashcards(){
   const visible=all.filter(c=>(flashArea==="Todas"||c.area===flashArea)&&(!term||(c.front+" "+c.back+" "+c.topic+" "+c.discipline).toLocaleLowerCase("pt-BR").includes(term)));
   const areas=["Todas",...AREAS,"Geral"];
   const custom=data.customCards;
+  const editing=custom.find(card=>card.id===editingFlashcardId)||null;
+  const selectedArea=editing?.area||"Geral";
   shell("<div class=\"card\"><h2>Flashcards</h2><p>Treine a lembrança ativa: tente responder antes de revelar o verso. A avaliação define quando cada cartão voltará para revisão.</p>"
-    +"<div class=\"grid\"><div><div class=\"n\">"+all.length+"</div><div class=\"m\">cartões disponíveis</div></div>"
-    +"<div><div class=\"n\">"+due+"</div><div class=\"m\">novos ou vencidos</div></div>"
-    +"<div><div class=\"n\">"+completed+"</div><div class=\"m\">já revisados</div></div></div>"
-    +"<div class=\"row\"><button class=\"p\" onclick=\"startFlashcardSession('due')\">Estudar vencidos e novos ("+Math.min(20,due)+")</button>"
-    +"<button onclick=\"startFlashcardSession('all')\">Treinar coleção</button></div>"
-    +"<p class=\"m\">Os intervalos e cartões pessoais são salvos neste navegador e separados por conta. Não são sincronizados entre dispositivos.</p></div>"
-    +"<div class=\"card\"><h3>Criar meu flashcard</h3><label for=\"fc-topic\">Assunto</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"Ex.: Leis de Newton\">"
-    +"<label for=\"fc-area\">Área</label><select id=\"fc-area\"><option>Geral</option>"+AREAS.map(a=>"<option>"+esc(a)+"</option>").join("")+"</select>"
-    +"<label for=\"fc-front\">Frente · pergunta</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Escreva uma pergunta ou conceito para lembrar\"></textarea>"
-    +"<label for=\"fc-back\">Verso · resposta</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Escreva a resposta ou explicação\"></textarea>"
-    +"<button class=\"p\" onclick=\"createFlashcard()\">Salvar flashcard</button></div>"
-    +"<div class=\"card\"><h3>Biblioteca de cartões</h3><div class=\"row\"><select id=\"fc-filter\" onchange=\"flashArea=this.value;renderFlashcards()\">"
-    +areas.map(a=>"<option value=\""+esc(a)+"\" "+(a===flashArea?"selected":"")+">"+esc(a)+"</option>").join("")
-    +"</select></div><input id=\"fc-search\" type=\"search\" maxlength=\"100\" placeholder=\"Buscar nos cartões\" value=\""+esc(flashSearch)+"\" oninput=\"updateFlashSearch(this.value)\">"
-    +"<p class=\"m\">"+visible.length+" cartão(ões) encontrados · "+custom.length+" criado(s) por você.</p>"
-    +visible.slice(0,30).map(c=>"<div style=\"padding:9px 0;border-bottom:1px solid var(--bd)\"><b>"+esc(c.topic)+"</b><div class=\"m\">"+esc(c.area)+" · "+(c.builtIn?"Da aula":"Pessoal")+"</div><p>"+esc(c.front)+"</p>"+(!c.builtIn?"<button onclick=\"deleteFlashcard('"+esc(c.id)+"')\">Excluir cartão</button>":"")+"</div>").join("")
-    +(visible.length>30?"<p class=\"m\">Exibindo os primeiros 30 resultados. Use a busca para localizar outros cartões.</p>":"")
-    +"</div>");
+     +"<div class=\"grid\"><div><div class=\"n\">"+all.length+"</div><div class=\"m\">cartões disponíveis</div></div>"
+     +"<div><div class=\"n\">"+due+"</div><div class=\"m\">novos ou vencidos</div></div>"
+     +"<div><div class=\"n\">"+completed+"</div><div class=\"m\">já revisados</div></div></div>"
+     +"<div class=\"row\"><button class=\"p\" onclick=\"startFlashcardSession('due')\">Estudar vencidos e novos ("+Math.min(20,due)+")</button>"
+     +"<button onclick=\"startFlashcardSession('all')\">Treinar coleção</button></div>"
+     +"<p class=\"m\">Os intervalos e cartões pessoais são salvos neste navegador e separados por conta. Não são sincronizados entre dispositivos.</p></div>"
+     +"<div class=\"card\"><h3>"+(editing?"Editar meu flashcard":"Criar meu flashcard")+"</h3><label for=\"fc-topic\">Assunto</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"Ex.: Leis de Newton\" value=\""+esc(editing?.topic||"")+"\">"
+     +"<label for=\"fc-area\">Área</label><select id=\"fc-area\"><option "+(selectedArea==="Geral"?"selected":"")+">Geral</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
+     +"<label for=\"fc-front\">Frente · pergunta</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Escreva uma pergunta ou conceito para lembrar\">"+esc(editing?.front||"")+"</textarea>"
+     +"<label for=\"fc-back\">Verso · resposta</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Escreva a resposta ou explicação\">"+esc(editing?.back||"")+"</textarea>"
+     +"<button class=\"p\" onclick=\"createFlashcard()\">"+(editing?"Salvar alterações":"Salvar flashcard")+"</button>"+(editing?" <button onclick=\"cancelFlashcardEdit()\">Cancelar edição</button>":"")+"</div>"
+     +"<div class=\"card\"><h3>Biblioteca de cartões</h3><div class=\"row\"><select id=\"fc-filter\" onchange=\"flashArea=this.value;renderFlashcards()\">"
+     +areas.map(a=>"<option value=\""+esc(a)+"\" "+(a===flashArea?"selected":"")+">"+esc(a)+"</option>").join("")
+     +"</select></div><input id=\"fc-search\" type=\"search\" maxlength=\"100\" placeholder=\"Buscar nos cartões\" value=\""+esc(flashSearch)+"\" oninput=\"updateFlashSearch(this.value)\">"
+     +"<p class=\"m\">"+visible.length+" cartão(ões) encontrados · "+custom.length+" criado(s) por você.</p>"
+     +visible.slice(0,30).map(c=>"<div style=\"padding:9px 0;border-bottom:1px solid var(--bd)\"><b>"+esc(c.topic)+"</b><div class=\"m\">"+esc(c.area)+" · "+(c.builtIn?"Da aula":"Pessoal")+"</div><p>"+esc(c.front)+"</p>"+(!c.builtIn?"<div class=\"row\"><button onclick=\"editFlashcard('"+esc(c.id)+"')\">Editar</button><button onclick=\"deleteFlashcard('"+esc(c.id)+"')\">Excluir</button></div>":"")+"</div>").join("")
+     +(visible.length>30?"<p class=\"m\">Exibindo os primeiros 30 resultados. Use a busca para localizar outros cartões.</p>":"")
+     +"</div>");
 }
 function updateFlashSearch(value){
   flashSearch=value;
@@ -524,17 +527,32 @@ function createFlashcard(){
   const front=$("#fc-front").value.trim(),back=$("#fc-back").value.trim();
   if(!front||!back){alert("Preencha a frente e o verso do cartão.");return}
   const data=readFlashData();
-  if(data.customCards.length>=500){alert("Você atingiu o limite de 500 cartões pessoais.");return}
-  const id="custom:"+((crypto.randomUUID&&crypto.randomUUID())||Date.now()+"-"+Math.random().toString(16).slice(2));
-  data.customCards.push({id,topic,area,front,back,created:Date.now()});
+  const existing=editingFlashcardId?data.customCards.find(card=>card.id===editingFlashcardId):null;
+  if(editingFlashcardId&&!existing){editingFlashcardId=null;alert("Este cartão não está mais disponível. Atualize a biblioteca.");renderFlashcards();return}
+  if(existing){
+    Object.assign(existing,{topic,area,front,back,updated:Date.now()});
+    delete data.progress[existing.id];
+  }else{
+    if(data.customCards.length>=500){alert("Você atingiu o limite de 500 cartões pessoais.");return}
+    const id="custom:"+((crypto.randomUUID&&crypto.randomUUID())||Date.now()+"-"+Math.random().toString(16).slice(2));
+    data.customCards.push({id,topic,area,front,back,created:Date.now()});
+  }
   if(!writeFlashData(data)){alert("Não foi possível salvar. Verifique o espaço disponível no navegador.");return}
-  flashSearch="";flashArea="Todas";renderFlashcards();
+  editingFlashcardId=null;flashSearch="";flashArea="Todas";renderFlashcards();
 }
+function editFlashcard(id){
+  const card=readFlashData().customCards.find(item=>item.id===id);
+  if(!card)return;
+  editingFlashcardId=id;flashSearch="";flashArea="Todas";renderFlashcards();
+  $("#fc-topic")?.focus();
+}
+function cancelFlashcardEdit(){editingFlashcardId=null;renderFlashcards()}
 function deleteFlashcard(id){
   if(!confirm("Excluir este flashcard pessoal? Esta ação também remove o agendamento dele."))return;
   const data=readFlashData();
   data.customCards=data.customCards.filter(c=>c.id!==id);
   delete data.progress[id];
+  if(editingFlashcardId===id)editingFlashcardId=null;
   if(!writeFlashData(data)){alert("Não foi possível excluir o cartão.");return}
   renderFlashcards();
 }
