@@ -436,5 +436,20 @@
         ]
       }
     ]
-  }
+  },
+  "statusBancoAtual": {
+    "atualizadoEm": "2026-12-03",
+    "totalQuestoes": 157,
+    "questoesOficiaisUNEB": 0,
+    "questoesOficiaisOutrosVestibulares": 0,
+    "questoesAutorais": 157,
+    "questoesAutoraisComEstiloUNEB": 42,
+    "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte."
+  },
+  "proximaPrioridadeTecnica": [
+    "Ampliar questões autorais em lacunas curriculares do Anexo II, mantendo cinco alternativas e explicação completa.",
+    "Catalogar metadados de questões oficiais antigas (edição, ano, disciplina, número e URL), sem atribuir autoria ou origem sem validação.",
+    "Somente após conferência de origem e gabarito, integrar questões oficiais ao banco e aumentar seu peso de seleção.",
+    "Auditar padrões por amostra completa de provas antigas antes de publicar qualquer ranking numérico de incidência."
+  ]
 }
