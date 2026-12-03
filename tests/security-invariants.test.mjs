@@ -226,3 +226,18 @@ test("troca para outra conta durante envio não aplica o retorno à nova sessão
   assert.equal(queue.readQueue("bob").length,1);
   assert.equal(queue.readQueue("alice").length,0);
 });
+
+
+test("flashcards pessoais podem ser editados e a agenda antiga é reiniciada", () => {
+  assert.match(app, /let editingFlashcardId=null/);
+  assert.match(app, /function editFlashcard\(id\)/);
+  assert.match(app, /function cancelFlashcardEdit\(\)/);
+  assert.match(app, /Object\.assign\(existing,\{topic,area,front,back,updated:Date\.now\(\)\}\)/);
+  assert.match(app, /delete data\.progress\[existing\.id\]/);
+});
+
+test("IDs de cartões pessoais são validados antes de entrar no HTML interativo", () => {
+  assert.match(app, /\/\^custom:\[a-zA-Z0-9-\]\{1,80\}\$\/\.test\(c\.id\)/);
+  assert.match(app, /editFlashcard\('"\+esc\(c\.id\)\+"'\)/);
+  assert.match(app, /deleteFlashcard\('"\+esc\(c\.id\)\+"'\)/);
+});
