@@ -168,3 +168,61 @@ test("resposta em andamento não altera a sessão local após logout", async () 
   assert.equal(queue.readQueue("alice").length,0);
   assert.equal(queue.readQueue("bob").length,1);
 });
+
+
+test("falha de rede preserva a resposta pendente para nova tentativa", async () => {
+  const {context,storage,queue}=makeQueueHarness();
+  const item={qid:"q-net",selected:2,elapsedMs:800,attemptId:"123e4567-e89b-42d3-a456-426614174002",mode:"study",createdAt:1};
+  storage.set("rota-uneb-outbox-v2:alice",JSON.stringify([item]));
+  context.API=async()=>({ok:false,error:"offline"});
+  await queue.flushPending();
+  assert.equal(queue.readQueue("alice").length,1);
+  assert.equal(context.S.syncError,true);
+});
+
+test("resposta adicionada durante envio também é drenada na mesma sincronização", async () => {
+  const {context,storage,queue}=makeQueueHarness();
+  const first={qid:"q-first",selected:1,elapsedMs:500,attemptId:"123e4567-e89b-42d3-a456-426614174003",mode:"study",createdAt:1};
+  const second={qid:"q-second",selected:3,elapsedMs:700,attemptId:"123e4567-e89b-42d3-a456-426614174004",mode:"review",createdAt:2};
+  storage.set("rota-uneb-outbox-v2:alice",JSON.stringify([first]));
+  let release;
+  const calls=[];
+  context.API=(path,body)=>{
+    if(path==="answer"){
+      calls.push(body.qid);
+      if(calls.length===1)return new Promise(resolve=>{release=()=>resolve({ok:true,d:{owner:"alice"}})});
+      return Promise.resolve({ok:true,d:{owner:"alice"}});
+    }
+    return Promise.resolve({ok:true,d:{owner:"alice"}});
+  };
+  const pending=queue.flushPending();
+  await Promise.resolve();
+  await Promise.resolve();
+  assert.equal(typeof release,"function");
+  queue.writeQueue([first,second],"alice");
+  release();
+  await pending;
+  assert.deepEqual(calls,["q-first","q-second"]);
+  assert.equal(queue.readQueue("alice").length,0);
+});
+
+test("troca para outra conta durante envio não aplica o retorno à nova sessão", async () => {
+  const {context,storage,queue}=makeQueueHarness();
+  const aliceItem={qid:"q-alice",selected:1,elapsedMs:500,attemptId:"123e4567-e89b-42d3-a456-426614174005",mode:"study",createdAt:1};
+  const bobItem={qid:"q-bob",selected:2,elapsedMs:600,attemptId:"123e4567-e89b-42d3-a456-426614174006",mode:"study",createdAt:1};
+  storage.set("rota-uneb-outbox-v2:alice",JSON.stringify([aliceItem]));
+  storage.set("rota-uneb-outbox-v2:bob",JSON.stringify([bobItem]));
+  let release;
+  context.API=()=>new Promise(resolve=>{release=()=>resolve({ok:true,d:{owner:"alice"}})});
+  context.S.d={owner:"alice"};
+  const pending=queue.flushPending();
+  await Promise.resolve();
+  await Promise.resolve();
+  context.S.user="bob";
+  context.S.d={owner:"bob"};
+  release();
+  await pending;
+  assert.equal(context.S.d.owner,"bob");
+  assert.equal(queue.readQueue("bob").length,1);
+  assert.equal(queue.readQueue("alice").length,0);
+});
