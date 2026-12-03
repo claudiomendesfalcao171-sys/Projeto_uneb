@@ -42,7 +42,13 @@ const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
 let Q=[];
 let L=[];
 let learnArea="Todas";
+let learnDiscipline="Todas";
+let learnSearch="";
 let currentLesson=null;
+function learnProgressKey(){return "rota-uneb-lessons-v1:"+encodeURIComponent(S.user||"anon")}
+function readLearnProgress(){try{const data=JSON.parse(localStorage.getItem(learnProgressKey())||"{}");return data&&typeof data==="object"&&!Array.isArray(data)?data:{}}catch{return {}}}
+function isLessonCompleted(id){return readLearnProgress()[id]===true}
+function setLessonCompleted(id,completed){try{const data=readLearnProgress();if(completed)data[id]=true;else delete data[id];localStorage.setItem(learnProgressKey(),JSON.stringify(data));return true}catch{return false}}
 async function loadQ(){if(Q.length)return true;try{
   const r=await fetch("/questoes.json",{cache:"no-store"});
   if(!r.ok)throw new Error();
@@ -134,7 +140,8 @@ document.addEventListener("visibilitychange",()=>{
 const API=async(path,body)=>{try{const r=await fetch("/api/"+path,{method:body!==undefined?"POST":"GET",headers:body!==undefined?{"Content-Type":"application/json"}:{},body:body!==undefined?JSON.stringify(body):undefined,credentials:"same-origin",cache:"no-store"});const j=await r.json().catch(()=>({}));return{...j,ok:r.ok,status:r.status}}catch{return{ok:false,status:0,error:"Sem conexão. A resposta ficará na fila deste dispositivo."}}};
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const today=()=>new Date().toISOString().slice(0,10);
+function today(){const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Bahia",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());const v=Object.fromEntries(parts.map(p=>[p.type,p.value]));return v.year+"-"+v.month+"-"+v.day}
+function dateOffset(days){const [y,m,d]=today().split("-").map(Number);return new Date(Date.UTC(y,m-1,d+days)).toISOString().slice(0,10)}
 const DAY=864e5;
 
 /* ===== INTELIGÊNCIA: repetição espaçada + seleção adaptativa ===== */
@@ -230,16 +237,28 @@ function shell(inner){
 }
 function renderLearn(){
   const areas=["Todas",...AREAS];
-  const list=L.filter(l=>learnArea==="Todas"||l.area===learnArea);
-  shell(`<div class="card"><h2>Aprender</h2><p>Conteúdos organizados por área, com conceitos essenciais, exemplos resolvidos e acesso às questões relacionadas.</p><label for="learn-area">Filtrar por área</label><select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a)}</option>`).join("")}</select></div>
-  <div class="grid">${list.map(l=>`<div class="card"><div class="m">${esc(l.area)} · ${esc(l.disciplina)}</div><h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p><button class="p" onclick="openLesson('${esc(l.id)}')">Estudar conteúdo</button></div>`).join("")}</div>
-  ${list.length?"":'<div class="card">Ainda não há conteúdos cadastrados para esta área.</div>'}
-  <p class="m">Biblioteca inicial: ${L.length} conteúdos. Novos assuntos serão acrescentados gradualmente.</p>`);
+  const disciplines=["Todas",...[...new Set(L.map(l=>l.disciplina))].sort((a,b)=>a.localeCompare(b,"pt-BR"))];
+  const completed=L.filter(l=>isLessonCompleted(l.id)).length;
+  const term=learnSearch.trim().toLocaleLowerCase("pt-BR");
+  const list=L.filter(l=>(learnArea==="Todas"||l.area===learnArea)&&(learnDiscipline==="Todas"||l.disciplina===learnDiscipline)&&(!term||[l.title,l.topic,l.summary,l.disciplina,...l.concepts].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
+  shell(`<div class="card"><h2>Aprender</h2><p>Estude a teoria, acompanhe suas aulas concluídas e pratique questões relacionadas.</p>
+  <div class="row"><div style="flex:1;min-width:150px"><label for="learn-area">Área</label><select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a)}</option>`).join("")}</select></div>
+  <div style="flex:1;min-width:150px"><label for="learn-discipline">Disciplina</label><select id="learn-discipline" onchange="learnDiscipline=this.value;renderLearn()">${disciplines.map(d=>`<option value="${esc(d)}" ${d===learnDiscipline?"selected":""}>${esc(d)}</option>`).join("")}</select></div></div>
+  <label for="learn-search">Buscar conteúdo</label><input id="learn-search" type="search" placeholder="Digite um assunto, conceito ou título" value="${esc(learnSearch)}" oninput="learnSearch=this.value;renderLearn()">
+  <p class="m" aria-live="polite">${completed} de ${L.length} aulas concluídas · ${Math.round(completed/Math.max(1,L.length)*100)}% da biblioteca</p><div class="bar"><i style="width:${Math.round(completed/Math.max(1,L.length)*100)}%"></i></div>
+  <p class="m">${list.length} conteúdo(s) encontrado(s).</p></div>
+  <div class="grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<div class="card"><div class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${related} questão(ões)</div><h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p><p class="m">${done?"✓ Aula concluída":"Ainda não concluída"}</p><button class="p" onclick="openLesson('${esc(l.id)}')"> ${done?"Revisar conteúdo":"Estudar conteúdo"}</button></div>`}).join("")}</div>
+  ${list.length?"":'<div class="card">Nenhum conteúdo corresponde à sua busca e aos filtros selecionados.</div>'}
+  <p class="m">O progresso das aulas fica salvo neste dispositivo e separado por conta. As respostas das questões continuam sincronizadas pela conta.</p>`);
 }
 function openLesson(id){
   const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
-  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos conteúdos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)}</p><h2>${esc(l.title)}</h2><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button></div>`);
+  const done=isLessonCompleted(id);
+  const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;
+  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos conteúdos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questão(ões) relacionadas</p><h2>${esc(l.title)}</h2><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
+  <div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Desmarcar conclusão":"Marcar como concluída"}</button></div><p class="m" role="status">${done?"Esta aula está marcada como concluída.":"Marque a aula como concluída quando terminar o estudo."}</p></div>`);
 }
+function toggleLessonCompleted(id){const next=!isLessonCompleted(id);if(!setLessonCompleted(id,next)){alert("Não foi possível salvar o progresso neste dispositivo. Verifique o espaço de armazenamento do navegador.");return}openLesson(id)}
 function dueList(){return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.due<=Date.now()})}
 function go(v){
   S.view=v;S.quiz=null;
@@ -264,7 +283,7 @@ function go(v){
     </div>
     <div class="row">
       <select id="difficulty" aria-label="Dificuldade" onchange="updatePoolCount()">
-        <option value="">Todas as dificuldades</option><option>Fácil</option><option>Intermediária</option>
+        <option value="">Todas as dificuldades</option><option>Fácil</option><option>Intermediária</option><option>Difícil</option>
       </select>
       <input id="qsearch" type="search" placeholder="Buscar palavra no enunciado ou assunto" aria-label="Buscar questão" oninput="updatePoolCount()">
       <select id="quantity" aria-label="Quantidade de questões" onchange="updatePoolCount()">
@@ -350,7 +369,7 @@ function prog(){
     const x=areaAcc(a),tot=Q.filter(q=>q.area===a),vis=tot.filter(q=>S.d.s[q.id]).length;
     return `<div class="card"><div class="row" style="justify-content:space-between"><b>${a}</b><span class="m">${x==null?"sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`;
   }).join("");
-  const dias=[...Array(7)].map((_,i)=>{const d=new Date(Date.now()-(6-i)*DAY).toISOString().slice(0,10);return[d.slice(5),S.d.log[d]||0]});
+  const dias=[...Array(7)].map((_,i)=>{const d=dateOffset(i-6);return[d.slice(5),S.d.log[d]||0]});
   const mx=Math.max(1,...dias.map(d=>d[1]));
   const T={};
   Q.forEach(q=>{
