@@ -122,8 +122,13 @@ function makeQueueHarness({user="alice",cryptoImpl}={}) {
     document:{addEventListener(){},visibilityState:"visible",querySelector(){return null}},
     crypto:cryptoImpl||{randomUUID:()=>"123e4567-e89b-42d3-a456-426614174000"},
     $:()=>null,
-    API:async()=>({ok:true,d:{owner:user}}),
+    API:null,
+    simulateLogout:false,
     Date,Math,JSON,Number,String,Array,Object,Set,Error,Promise,encodeURIComponent
+  };
+  context.API=async(path)=>{
+    if(path==="answer"&&context.simulateLogout){context.S.user=null;return{ok:true,d:{owner:"alice"}}}
+    return{ok:true,d:{owner:user}};
   };
   runInNewContext(script.slice(start,end)+"\nglobalThis.__queueApi={createAttemptId,readQueue,writeQueue,flushPending,queueKey};",context);
   return {context,storage,queue:context.__queueApi};
@@ -157,10 +162,7 @@ test("resposta em andamento não altera a sessão local após logout", async () 
   storage.set("rota-uneb-outbox-v2:alice",JSON.stringify([item]));
   storage.set("rota-uneb-outbox-v2:bob",JSON.stringify([{...item,attemptId:"123e4567-e89b-42d3-a456-426614174001"}]));
   context.S.d={owner:"before"};
-  context.API=async(path)=>{
-    if(path==="answer"){context.S.user=null;return{ok:true,d:{owner:"alice"}}}
-    return{ok:true,d:{owner:"alice"}};
-  };
+  context.simulateLogout=true;
   await queue.flushPending();
   assert.equal(context.S.d.owner,"before");
   assert.equal(queue.readQueue("alice").length,0);
