@@ -2298,5 +2298,185 @@
     "apoio": null,
     "imagemUrl": null,
     "imagemAlt": null
+  },
+  {
+    "id": "q101",
+    "area": "Linguagens",
+    "topic": "Reading comprehension",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Intermediária",
+    "q": "According to the text, what is the main purpose of the community garden?",
+    "o": [
+      "To replace all local supermarkets.",
+      "To bring residents together while producing food.",
+      "To create a private business for tourists.",
+      "To prevent children from attending school."
+    ],
+    "a": 1,
+    "e": "The text explains that residents work together, grow vegetables and share knowledge. The central purpose is community cooperation and local food production.",
+    "apoio": "In a small neighborhood, an empty lot was transformed into a community garden. Residents meet twice a week to plant vegetables, exchange seeds and teach children where food comes from. The harvest is shared among volunteers and families in need."
+  },
+  {
+    "id": "q102",
+    "area": "Linguagens",
+    "topic": "Vocabulary in context",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Intermediária",
+    "q": "In the text, the word “reliable” is closest in meaning to:",
+    "o": [
+      "Expensive.",
+      "Trustworthy.",
+      "Temporary.",
+      "Unusual."
+    ],
+    "a": 1,
+    "e": "Reliable means dependable or trustworthy. The context refers to information that can be trusted.",
+    "apoio": "Before sharing a news story, readers should check whether the source is reliable. A careful reader looks for the author, the date and evidence that supports the information."
+  },
+  {
+    "id": "q103",
+    "area": "Linguagens",
+    "topic": "Main idea",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Fácil",
+    "q": "What is the main idea of the text?",
+    "o": [
+      "Public transportation can reduce some environmental problems.",
+      "Cars are always faster than buses.",
+      "Cities should close all streets to pedestrians.",
+      "Bicycles are not useful in urban areas."
+    ],
+    "a": 0,
+    "e": "The passage presents public transportation as a way to reduce traffic and pollution, while acknowledging that it needs planning and investment.",
+    "apoio": "Public transportation is an important part of sustainable cities. When buses and trains are frequent, safe and accessible, more people may choose them instead of using private cars. This can reduce traffic and air pollution."
+  },
+  {
+    "id": "q104",
+    "area": "Linguagens",
+    "topic": "Pronoun reference",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Intermediária",
+    "q": "In the sentence “They also help protect local species”, the pronoun “They” refers to:",
+    "o": [
+      "The researchers.",
+      "The urban trees.",
+      "The roads.",
+      "The buildings."
+    ],
+    "a": 1,
+    "e": "The previous sentence identifies urban trees as the subject. Therefore, “They” refers to the trees.",
+    "apoio": "Urban trees provide shade and make streets more comfortable. They also help protect local species by offering food and shelter to birds and insects."
+  },
+  {
+    "id": "q105",
+    "area": "Linguagens",
+    "topic": "Connectors",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Intermediária",
+    "q": "The connector “although” expresses an idea of:",
+    "o": [
+      "Addition.",
+      "Cause.",
+      "Contrast or concession.",
+      "Conclusion."
+    ],
+    "a": 2,
+    "e": "Although introduces a concession: the second statement contrasts with the expectation created by the first.",
+    "apoio": "Although the project was expensive at first, the school decided to install solar panels because it expects to reduce electricity costs in the long term."
+  },
+  {
+    "id": "q106",
+    "area": "Linguagens",
+    "topic": "Verb tenses",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Fácil",
+    "q": "In “The students have studied the topic for two weeks”, the verb phrase indicates:",
+    "o": [
+      "An action that began in the past and continues to the present.",
+      "An action that will certainly happen tomorrow.",
+      "A completed action with no relation to the present.",
+      "A habitual action in the distant past."
+    ],
+    "a": 0,
+    "e": "The present perfect with “for” indicates a situation that started in the past and continues up to now.",
+    "apoio": "The students have studied the topic for two weeks, and they are preparing a presentation for their classmates."
+  },
+  {
+    "id": "q107",
+    "area": "Linguagens",
+    "topic": "Inference",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Difícil",
+    "q": "What can be inferred about the speaker's attitude toward technology?",
+    "o": [
+      "The speaker rejects every digital tool.",
+      "The speaker believes technology is useful when used critically.",
+      "The speaker thinks printed books should disappear.",
+      "The speaker considers online information always accurate."
+    ],
+    "a": 1,
+    "e": "The text recognizes the benefits of digital tools but warns that users should evaluate sources and protect their privacy. This indicates a balanced, critical attitude.",
+    "apoio": "Digital tools make it easier to communicate and find information. However, convenience does not guarantee accuracy. Users still need to compare sources, protect personal data and think carefully before sharing content."
+  },
+  {
+    "id": "q108",
+    "area": "Linguagens",
+    "topic": "Passive voice",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Intermediária",
+    "q": "Choose the sentence that is in the passive voice:",
+    "o": [
+      "Researchers collected the samples.",
+      "The team will analyze the results.",
+      "The samples were collected by researchers.",
+      "The students are discussing the results."
+    ],
+    "a": 2,
+    "e": "“Were collected” is a passive construction: the subject receives the action, and the agent is introduced by “by”.",
+    "apoio": "The samples were collected by researchers during the field study. After that, they were stored in a laboratory for analysis."
+  },
+  {
+    "id": "q109",
+    "area": "Linguagens",
+    "topic": "Text genre and purpose",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Fácil",
+    "q": "The main purpose of the message is to:",
+    "o": [
+      "Invite people to participate in a local event.",
+      "Report the result of a scientific experiment.",
+      "Advertise a new electronic device.",
+      "Give instructions for preparing a meal."
+    ],
+    "a": 0,
+    "e": "The message gives the date, place and activity and directly invites residents to attend the event.",
+    "apoio": "COMMUNITY CLEAN-UP DAY! Join us this Saturday at 8 a.m. in Central Square. Bring a reusable water bottle and comfortable clothes. Everyone is welcome!"
+  },
+  {
+    "id": "q110",
+    "area": "Linguagens",
+    "topic": "Synonyms and antonyms",
+    "fonte": "Autoral",
+    "disciplina": "Inglês",
+    "dificuldade": "Intermediária",
+    "q": "In the sentence “The initiative aims to reduce waste”, the word “reduce” means:",
+    "o": [
+      "Increase.",
+      "Decrease.",
+      "Collect.",
+      "Replace."
+    ],
+    "a": 1,
+    "e": "Reduce means to make something smaller or lower; its closest option is decrease.",
+    "apoio": "The initiative aims to reduce waste by encouraging people to repair objects, reuse materials and recycle products whenever possible."
   }
 ]
