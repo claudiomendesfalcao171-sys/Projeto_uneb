@@ -14,6 +14,8 @@ main{max-width:760px;margin:0 auto;padding:16px}
 h1,h2,h3{line-height:1.2;margin:.2em 0 .5em}
 header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:3px solid var(--az);background:var(--card)}
 header b{font-size:20px;font-weight:800}
+.sync-pill{font-size:12px;color:var(--mut);padding:3px 7px;border:1px solid var(--bd);border-radius:999px}
+.sync-pill[data-pending="true"]{color:var(--de);border-color:var(--de)}
 nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
 button,select,input{font:inherit;color:inherit}
 button{cursor:pointer;border:1px solid var(--bd);background:var(--card);padding:9px 14px;border-radius:8px}
@@ -40,10 +42,73 @@ const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
 let Q=[];
 async function loadQ(){if(Q.length)return true;try{const r=await fetch("/questoes.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data)||!data.length)throw new Error();const ids=new Set();for(const q of data){if(!q||typeof q.id!=="string"||ids.has(q.id)||!Array.isArray(q.o)||q.o.length<2||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||typeof q.q!=="string"||typeof q.e!=="string")throw new Error();ids.add(q.id)}Q=data;return true}catch{$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar um banco de questões válido. Recarregue a página ou contate o administrador.</div>';return false}}
 
-/* ===== ARMAZENAMENTO (Parte 2 troca por API Cloudflare D1, mantendo estas funções) ===== */
-const API=async(path,body)=>{try{const r=await fetch("/api/"+path,{method:body!==undefined?"POST":"GET",headers:body!==undefined?{"Content-Type":"application/json"}:{},body:body!==undefined?JSON.stringify(body):undefined,credentials:"same-origin",cache:"no-store"});const j=await r.json().catch(()=>({}));return{...j,ok:r.ok,status:r.status}}catch{return{ok:false,error:"Sem conexão. Verifique sua internet e tente novamente."}}};
-// O servidor registra cada resposta e calcula XP, sequência e revisão.
-const S={d:null,view:"home",quiz:null};
+/* ===== ARMAZENAMENTO E FILA OFFLINE (Parte 2) ===== */
+// A função API é declarada após as rotinas da fila local.
+// Parte 2: fila local de respostas pendentes, separada por conta.
+const S={d:null,view:"home",quiz:null,user:null,syncing:false};
+const QUEUE_PREFIX="rota-uneb-outbox-v2:";
+function queueKey(){return QUEUE_PREFIX+encodeURIComponent(S.user||"anon")}
+function readQueue(){
+  try{
+    const raw=localStorage.getItem(queueKey());
+    const list=raw?JSON.parse(raw):[];
+    return Array.isArray(list)?list.filter(x=>x&&typeof x.attemptId==="string"&&typeof x.qid==="string"): [];
+  }catch{return []}
+}
+function writeQueue(list){
+  try{
+    if(list.length>1000)throw new Error("A fila local atingiu o limite de segurança. Conecte-se para sincronizar antes de continuar.");
+    localStorage.setItem(queueKey(),JSON.stringify(list));
+    updateSyncStatus();
+    return true;
+  }catch(error){
+    throw new Error(error.message||"Não foi possível guardar a resposta neste dispositivo.");
+  }
+}
+function updateSyncStatus(){
+  const el=$("#sync-status");
+  if(!el)return;
+  const count=readQueue().length;
+  el.textContent=count?`${count} pendente(s)`:"Sincronizado";
+  el.setAttribute("aria-label",count?`${count} respostas aguardando sincronização`:"Todas as respostas sincronizadas");
+  el.dataset.pending=count?"true":"false";
+}
+function removeQueued(attemptId){
+  const list=readQueue().filter(item=>item.attemptId!==attemptId);
+  writeQueue(list);
+}
+async function flushPending(){
+  if(S.syncing||!S.user||!navigator.onLine)return;
+  S.syncing=true;
+  updateSyncStatus();
+  try{
+    let queue=readQueue();
+    for(const item of queue){
+      const result=await API("answer",{
+        qid:item.qid,
+        selected:item.selected,
+        elapsedMs:item.elapsedMs,
+        attemptId:item.attemptId,
+        mode:item.mode||"study"
+      });
+      if(!result.ok)break;
+      S.d=result.d;
+      removeQueued(item.attemptId);
+    }
+    if(readQueue().length===0){
+      const latest=await API("me");
+      if(latest.ok)S.d=latest.d;
+    }
+  }finally{
+    S.syncing=false;
+    updateSyncStatus();
+  }
+}
+window.addEventListener("online",()=>flushPending());
+document.addEventListener("visibilitychange",()=>{
+  if(document.visibilityState==="visible")flushPending();
+});
+const API=async(path,body)=>{try{const r=await fetch("/api/"+path,{method:body!==undefined?"POST":"GET",headers:body!==undefined?{"Content-Type":"application/json"}:{},body:body!==undefined?JSON.stringify(body):undefined,credentials:"same-origin",cache:"no-store"});const j=await r.json().catch(()=>({}));return{...j,ok:r.ok,status:r.status}}catch{return{ok:false,status:0,error:"Sem conexão. A resposta ficará na fila deste dispositivo."}}};
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const today=()=>new Date().toISOString().slice(0,10);
@@ -68,17 +133,21 @@ function pick(pool,n){
   }
   return out;
 }
-async function record(q,selected,elapsedMs){
-  const attemptId=crypto.randomUUID();
-  const result=await API("answer",{
+async function record(q,selected,elapsedMs,mode="study"){
+  const attemptId=crypto.randomUUID?crypto.randomUUID():`${Date.now()}-${Math.random().toString(16).slice(2)}-${Math.random().toString(16).slice(2)}`;
+  const item={
     qid:q.id,
     selected,
     elapsedMs:Math.max(0,Math.min(3600000,Math.round(elapsedMs))),
-    attemptId
-  });
-  if(!result.ok)throw new Error(result.error||"Não foi possível salvar sua resposta.");
-  S.d=result.d;
-  return result;
+    attemptId,
+    mode,
+    createdAt:Date.now()
+  };
+  const queue=readQueue();
+  queue.push(item);
+  writeQueue(queue); // Persistência local acontece antes de qualquer chamada de rede.
+  await flushPending();
+  return {synced:!readQueue().some(x=>x.attemptId===attemptId),pending:readQueue().length};
 }
 
 /* ===== TELAS ===== */
@@ -99,8 +168,19 @@ async function auth(isLogin){
   S.user=r.user;S.d=r.d;boot();
 }
 async function start(){const r=await API("me");if(r.ok){S.user=r.user;S.d=r.d;boot()}else login()}
-async function boot(){const loaded=await loadQ();if(!loaded)return;$("#who").innerHTML=`${esc(S.user)} <button onclick="logout()">Sair</button>`;go("home")}
-async function logout(){await API("logout",{});S.d=null;login()}
+async function boot(){
+  const loaded=await loadQ();if(!loaded)return;
+  $("#who").innerHTML=`${esc(S.user)} <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sair</button>`;
+  updateSyncStatus();
+  go("home");
+  await flushPending();
+}
+async function logout(){
+  const pending=readQueue().length;
+  if(pending&&!confirm(`Há ${pending} resposta(s) ainda não sincronizada(s). Elas ficarão guardadas neste dispositivo e serão enviadas quando você entrar novamente nesta conta. Deseja sair?`))return;
+  await API("logout",{});
+  S.d=null;S.user=null;login();
+}
 
 function shell(inner){
   const tabs=[["home","Início"],["study","Estudar"],["review","Revisão"],["sim","Simulado"],["prog","Progresso"]];
@@ -152,12 +232,12 @@ async function answer(k){
   z.locked=true;
   document.querySelectorAll(".opt").forEach(b=>b.disabled=true);
   try{
-    await record(q,k,Date.now()-(z.qStart||Date.now()));
+    const sync=await record(q,k,Date.now()-(z.qStart||Date.now()),z.mode==="sim"?"sim":(z.mode==="review"?"review":"study"));
     if(ok)z.ok++;
     z.ans.push(ok);
     if(z.mode==="sim"){z.locked=false;z.i++;return renderQ()}
     document.querySelectorAll(".opt").forEach((b,i)=>{if(i===q.a)b.classList.add("ok");else if(i===k)b.classList.add("no")});
-    $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correto! +10":"Quase. +2 pela tentativa"}</b><br>${esc(q.e)}</div>
+    $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correto! +10":"Quase. +2 pela tentativa"}</b><br>${esc(q.e)}${sync.synced?"":`<p class="m">Resposta guardada neste dispositivo; aguardando sincronização (${sync.pending} pendente(s)).</p>`}</div>
     <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Próxima":"Ver resultado"}</button></p>`;
   }catch(error){
     z.locked=false;
@@ -169,7 +249,8 @@ function next(){S.quiz.locked=false;S.quiz.i++;renderQ()}
 function finish(){
   const z=S.quiz,m=Math.round((Date.now()-z.t0)/60000);
   const por={};z.items.forEach((q,i)=>{por[q.area]=por[q.area]||[0,0];por[q.area][1]++;if(z.ans[i])por[q.area][0]++});
-  shell(`<div class="card"><h2>Resultado: ${z.ok} de ${z.items.length}</h2><p class="m">Tempo: ${m||"<1"} min</p>
+  const pending=readQueue().length;
+  shell(`<div class="card"><h2>Resultado: ${z.ok} de ${z.items.length}</h2><p class="m">Tempo: ${m||"<1"} min</p>${pending?`<p class="m" role="status">${pending} resposta(s) aguardando sincronização. Elas estão guardadas neste dispositivo.</p>`:""}
   ${Object.entries(por).map(([a,v])=>`<p>${a}: ${v[0]}/${v[1]}</p>`).join("")}
   <div class="row"><button class="p" onclick="startQuiz('${z.mode==="sim"?"sim":"adapt"}')">Mais um</button><button onclick="go('home')">Início</button></div></div>`);
   S.view="done";

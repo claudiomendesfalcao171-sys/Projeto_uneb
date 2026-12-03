@@ -69,4 +69,5 @@ CREATE INDEX IF NOT EXISTS idx_progress_user ON progress(user_id);
 CREATE INDEX IF NOT EXISTS idx_daily_user_day ON daily_log(user_id, day);
 CREATE INDEX IF NOT EXISTS idx_answers_user_created ON answer_history(user_id, created);
 CREATE INDEX IF NOT EXISTS idx_answers_user_qid ON answer_history(user_id, qid);
+CREATE INDEX IF NOT EXISTS idx_answers_user_mode_created ON answer_history(user_id, mode, created);
 CREATE INDEX IF NOT EXISTS idx_rate_window ON auth_rate_limits(window_start);
