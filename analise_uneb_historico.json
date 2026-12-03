@@ -446,10 +446,55 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte."
   },
-  "proximaPrioridadeTecnica": [
-    "Ampliar questões autorais em lacunas curriculares do Anexo II, mantendo cinco alternativas e explicação completa.",
-    "Catalogar metadados de questões oficiais antigas (edição, ano, disciplina, número e URL), sem atribuir autoria ou origem sem validação.",
-    "Somente após conferência de origem e gabarito, integrar questões oficiais ao banco e aumentar seu peso de seleção.",
-    "Auditar padrões por amostra completa de provas antigas antes de publicar qualquer ranking numérico de incidência."
-  ]
+  "proximaPrioridadeTecnica": "Classificar questão a questão os cadernos integrais UNEB 2024, 2025 e 2026; publicar incidência apenas para provas e itens efetivamente conferidos. A edição 2025 ainda requer confirmação do link direto do PDF do 2º dia.",
+  "acervoVerificado": {
+    "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
+    "edicoes": [
+      {
+        "ano": 2024,
+        "fonte": "https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",
+        "gabaritos": {
+          "dia1": "https://uneb.selecao.net.br/painel/provas/objetiva/html/1/0",
+          "dia2": "https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0"
+        },
+        "cadernos": {
+          "dia1": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "dia2": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/DIA-2-MT-CN-1-MATRIZ-1.pdf"
+        },
+        "confianca": "links oficiais confirmados; gabarito individual pode exigir autenticação"
+      },
+      {
+        "ano": 2025,
+        "fonte": "https://vestibular2025.uneb.br/?p=149",
+        "gabaritos": {
+          "dia1": "https://uneb.selecao.net.br/painel/provas/objetiva/html/14/0",
+          "dia2": "https://uneb.selecao.net.br/painel/provas/objetiva/html/15/0"
+        },
+        "cadernos": {
+          "dia1": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "dia2": "https://vestibular2025.uneb.br/?p=149"
+        },
+        "confianca": "publicação oficial dos espelhos e rotas individuais de gabarito confirmadas; link direto do PDF do 2º dia ainda não confirmado"
+      },
+      {
+        "ano": 2026,
+        "fonte": "https://vestibular2026.uneb.br/?p=608",
+        "gabaritos": {
+          "dia1": "https://uneb.selecao.net.br/painel/provas/objetiva/html/61/0",
+          "dia2": "https://uneb.selecao.net.br/painel/provas/objetiva/html/62/0"
+        },
+        "cadernos": {
+          "dia1": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "dia2": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+        },
+        "confianca": "links oficiais confirmados; gabarito individual pode exigir autenticação"
+      }
+    ],
+    "ressalvas": [
+      "Os gabaritos são individualizados por candidato e podem exigir login no portal oficial.",
+      "O caderno de Inglês é a variante de língua estrangeira selecionada para este projeto; não incluir espanhol ou francês no fluxo do usuário.",
+      "Um link para a página oficial não deve ser apresentado como PDF direto.",
+      "Não extrair incidência de assuntos sem classificação questão a questão do caderno integral."
+    ]
+  }
 }
