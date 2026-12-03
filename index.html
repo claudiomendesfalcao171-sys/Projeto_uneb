@@ -236,8 +236,8 @@ function fillTopics(){
 }
 function studyPool(){
   const a=$("#area")?.value||"",d=$("#discipline")?.value||"",t=$("#topic")?.value||"",term=($("#qsearch")?.value||"").trim().toLocaleLowerCase("pt-BR");
-  const level=$("#difficulty")?.value||"",source=$("#source-type")?.value||"";
-  return Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d)&&(!t||q.topic===t)&&(!level||q.dificuldade===level)&&(!source||(q.origemTipo||"autoral")===source)&&(!term||`${q.q} ${q.topic} ${q.disciplina||""} ${q.area} ${q.fonte||""} ${(q.perfilCobranca||[]).join(" ")}`.toLocaleLowerCase("pt-BR").includes(term)));
+  const level=$("#difficulty")?.value||"",source=$("#source-type")?.value||"",priority=$("#priority-type")?.value||"";
+  return Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d)&&(!t||q.topic===t)&&(!level||q.dificuldade===level)&&(!source||(q.origemTipo||"autoral")===source)&&(!priority||(q.prioridadeTreino||"nucleo")===priority)&&(!term||`${q.q} ${q.topic} ${q.disciplina||""} ${q.area} ${q.fonte||""} ${(q.perfilCobranca||[]).join(" ")}`.toLocaleLowerCase("pt-BR").includes(term)));
 }
 function updatePoolCount(){
   const el=$("#pool-count");if(!el)return;
@@ -252,7 +252,8 @@ function weight(q){
   const origin=q.origemTipo||"autoral";
   const sourceBoost=origin==="uneb"?3.2:origin==="vestibular"?2.0:(q.estiloBanca&&q.estiloBanca.startsWith("uneb-")?1.65:1);
   const syllabusBoost=q.prioridadeEdital==="alinhada"?1.08:0.9;
-  return w*sourceBoost*syllabusBoost;
+  const examPriority=q.prioridadeTreino==="nucleo"?1.2:0.8;
+  return w*sourceBoost*syllabusBoost*examPriority;
 }
 function pick(pool,n){
   const out=[],p=[...pool];
@@ -988,7 +989,7 @@ function go(v){
   if(v==="favorites")renderFavorites();
   if(v==="flash")renderFlashcards(); 
   if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
-    <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
+    <p class="m">O banco atual tem <b>${Q.length}</b> questões: <b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b> oficiais da UNEB, <b>${Q.filter(q=>(q.origemTipo||"autoral")==="vestibular").length}</b> de outros vestibulares e <b>${Q.filter(q=>(q.origemTipo||"autoral")==="autoral").length}</b> autorais. Destas, <b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b> treinam padrões UNEB. Filtre o conteúdo e monte seu treino.</p>
     <div class="row">
       <select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
       <select id="discipline" aria-label="Disciplina" onchange="fillTopics();updatePoolCount()"><option value="">Todas as disciplinas</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select>
@@ -1000,13 +1001,14 @@ function go(v){
       </select>
       <input id="qsearch" type="search" placeholder="Buscar palavra no enunciado ou assunto" aria-label="Buscar questão" oninput="updatePoolCount()">
       <select id="source-type" aria-label="Origem da questão" onchange="updatePoolCount()"><option value="">Todas as origens</option><option value="uneb">Provas anteriores da UNEB</option><option value="vestibular">Outros vestibulares</option><option value="autoral">Autoria da plataforma</option></select>
+      <select id="priority-type" aria-label="Prioridade para a UNEB" onchange="updatePoolCount()"><option value="">Todas as prioridades</option><option value="nucleo">Núcleo da prova UNEB 2027</option><option value="complementar">Conteúdo complementar</option></select>
       <select id="quantity" aria-label="Quantidade de questões" onchange="updatePoolCount()">
         <option value="5">5 questões</option><option value="10" selected>10 questões</option><option value="20">20 questões</option><option value="all">Todas as disponíveis</option>
       </select>
     </div>
     <p class="m" id="pool-count" aria-live="polite"></p>
     <button class="p" onclick="startQuiz('area')">Começar treino</button>
-    <p class="m">O treino inteligente prioriza questões ainda não respondidas, assuntos com menor aproveitamento e revisões vencidas.</p></div>`); 
+    <p class="m">O treino inteligente prioriza questões ainda não respondidas, assuntos com menor aproveitamento e revisões vencidas. Questões do núcleo explícito da prova UNEB 2027 recebem maior peso; conteúdos complementares continuam disponíveis, mas não ocupam o mesmo espaço do treino principal.</p></div>`); 
     fillTopics();updatePoolCount();
   if(v==="review")renderReview();
   if(v==="sim")renderSimSetup();
@@ -1229,7 +1231,7 @@ function renderQ(){
   shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${esc(q.area)} · ${esc(q.topic)} · ${q.origemTipo==="uneb"?"Prova oficial da UNEB":q.origemTipo==="vestibular"?"Questão oficial de outro vestibular":q.estiloBanca&&q.estiloBanca.startsWith("uneb-")?"Questão autoral · padrão UNEB "+q.estiloBanca.slice(5):"Questão autoral"}${q.instituicao?" · "+esc(q.instituicao):""}${q.ano?" · "+q.ano:""}</div>
   ${q.apoio?'<div class="card" style="background:var(--bg)"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':""}
   ${q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"><figcaption class="m">'+esc(q.imagemAlt||"Imagem de apoio")+'</figcaption></figure>':""}
-  <p class="m">Habilidade treinada: ${esc((q.perfilCobranca||[]).join(" · "))}</p><h3>${esc(q.q)}</h3><div class="row">${favoriteButton("question",q.id)}</div>${noteEditor("question:"+q.id,"Anotações sobre esta questão")}<div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCDE"[k]}) ${esc(o)}</button>`).join("")}</div>
+  <p class="m">Habilidade treinada: ${esc((q.perfilCobranca||[]).join(" · "))}</p><p class="m"><b>${q.prioridadeTreino==="nucleo"?"Núcleo da prova UNEB 2027":"Conteúdo complementar"}</b> · ${esc(q.justificativaPrioridade||"")}</p><h3>${esc(q.q)}</h3><div class="row">${favoriteButton("question",q.id)}</div>${noteEditor("question:"+q.id,"Anotações sobre esta questão")}<div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCDE"[k]}) ${esc(o)}</button>`).join("")}</div>
   <div id="fb"></div></div>`);
 }
 async function answer(k){
