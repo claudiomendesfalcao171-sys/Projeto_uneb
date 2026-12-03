@@ -49,11 +49,11 @@
       "name": "Literatura Brasileira",
       "items": [
         {
-          "label": "Produção literária no Brasil colonial",
+          "label": "Leitura literária e contextualização histórico-cultural",
           "topics": [
             "Literatura"
           ],
-          "pattern": "Relacionar produção, contexto colonial e características estéticas."
+          "pattern": "Relacionar recursos estéticos, linguagem e contexto de produção; a etiqueta ampla do banco ainda não separa com precisão cada período literário."
         },
         {
           "label": "Século XIX: Romantismo e Realismo",
@@ -232,11 +232,17 @@
       "name": "Matemática",
       "items": [
         {
-          "label": "Lógica, conjuntos numéricos e operações",
+          "label": "Lógica matemática",
+          "topics": [],
+          "pattern": "Proposições, operações lógicas e sentenças; ainda sem questão específica associada no banco."
+        },
+        {
+          "label": "Conjuntos numéricos, operações e sequências",
           "topics": [
-            "Equações"
+            "Progressões",
+            "Razão e proporção"
           ],
-          "pattern": "Traduzir condições do enunciado em relações e operações."
+          "pattern": "Reconhecer conjuntos, propriedades operatórias e padrões numéricos."
         },
         {
           "label": "Sequências, combinatória e probabilidade",
@@ -390,7 +396,7 @@
         {
           "label": "Evolução e diversidade dos seres vivos",
           "topics": [
-            "Evolução"
+            "Evolução e seleção natural"
           ],
           "pattern": "Explicar seleção, adaptação e relações evolutivas."
         },
