@@ -672,21 +672,26 @@ function plannerTasksForDay(date,minutes,lessonIndex){
   if(total>minutes)tasks[tasks.length-1].minutes=Math.max(5,tasks[tasks.length-1].minutes-(total-minutes));
   return tasks;
 }
-function generatePlanner(){
+function plannerAddDays(date,offset){
+  const [year,month,day]=date.split("-").map(Number);
+  return new Date(Date.UTC(year,month-1,day+offset)).toISOString().slice(0,10);
+}
+function generatePlanner(startDate=today()){
+  if(typeof startDate!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(startDate)){alert("Data inicial inválida.");return}
   const settings=readPlanner();
   if(!settings.days.length){alert("Selecione pelo menos um dia de estudo.");return}
   const old=settings.plan,oldDone=new Set();
   if(old)old.days.forEach(day=>day.tasks.forEach(task=>{if(task.done)oldDone.add(plannerTaskId(day.date,task.type,task.ref))}));
   const days=[];
   let lessonIndex=0;
-  for(let offset=0;offset<7;offset++){
-    const date=dateOffset(offset),weekday=new Date(date+"T12:00:00").getDay();
+  for(let offset=0;offset<28;offset++){
+    const date=plannerAddDays(startDate,offset),weekday=new Date(date+"T12:00:00Z").getUTCDay();
     if(!settings.days.includes(weekday))continue;
     const tasks=plannerTasksForDay(date,settings.minutes,lessonIndex++);
     tasks.forEach(task=>{task.done=oldDone.has(plannerTaskId(date,task.type,task.ref))});
     days.push({date,tasks});
   }
-  settings.plan={weekStart:today(),generatedAt:Date.now(),days};
+  settings.plan={weekStart:startDate,startDate,periodDays:28,generatedAt:Date.now(),days};
   if(!writePlanner(settings)){alert("Não foi possível salvar o planejamento neste navegador.");return}
   renderPlanner();
 }
@@ -722,14 +727,20 @@ function renderPlanner(){
   const progress=plan?plan.days.reduce((sum,day)=>sum+day.tasks.filter(task=>task.done).length,0):0;
   const total=plan?plan.days.reduce((sum,day)=>sum+day.tasks.length,0):0;
   const pct=total?Math.round(progress/total*100):0;
-  const daysHtml=plan?plan.days.map(day=>{
-    const completed=day.tasks.filter(task=>task.done).length;
-    return '<section class="card planner-date"><div class="row" style="justify-content:space-between"><h3>'+esc(plannerDateLabel(day.date))+'</h3><span class="m">'+completed+'/'+day.tasks.length+' concluída(s)</span></div>'+day.tasks.map((task,index)=>{
-      const action=task.type==="lesson"?"Abrir aula":task.type==="review"?"Abrir revisão":"Abrir treino";
-      return '<div class="planner-task"><label><input type="checkbox" '+(task.done?"checked":"")+' onchange="plannerToggleTask(\''+day.date+'\','+index+')"> <span class="'+(task.done?"planner-done":"")+'"><b>'+esc(task.title)+'</b><span class="m">'+esc(task.detail)+' · '+task.minutes+' min</span></span></label><button onclick="plannerOpenTask(\''+day.date+'\','+index+')">'+action+'</button></div>';
-    }).join("")+'</section>';
-  }).join(""):'<div class="card"><p>Seu calendário ainda não foi gerado. Configure seus dias e gere a primeira semana.</p></div>';
-  shell('<div class="card"><h2>Planejamento de estudos</h2><p>Organize sua semana com metas realistas, aulas, prática de questões e revisões pendentes. O plano é uma sugestão editável: você pode marcar tarefas concluídas e reorganizar sua disponibilidade.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutos</option>').join("")+'</select><button class="p" onclick="generatePlanner()">Gerar / atualizar minha semana</button></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta semanal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutos previstos</p><p class="m">Semana iniciada em '+esc(plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. As tarefas e a configuração ficam salvas neste navegador e separadas por conta.</p><p class="m">A conclusão de uma tarefa do calendário não substitui o registro de respostas ou a marcação de uma aula como concluída. Abra a atividade e registre seu estudo normalmente.</p></div>');
+  const periodStart=plan?(plan.startDate||plan.weekStart||today()):today();
+  const daysHtml=plan?Array.from({length:Math.ceil((plan.periodDays||7)/7)},(_,weekIndex)=>{
+    const weekStart=plannerAddDays(periodStart,weekIndex*7),weekEnd=plannerAddDays(weekStart,6);
+    const weekDays=plan.days.filter(day=>day.date>=weekStart&&day.date<=weekEnd);
+    const content=weekDays.map(day=>{
+      const completed=day.tasks.filter(task=>task.done).length;
+      return '<section class="card planner-date"><div class="row" style="justify-content:space-between"><h3>'+esc(plannerDateLabel(day.date))+'</h3><span class="m">'+completed+'/'+day.tasks.length+' concluída(s)</span></div>'+day.tasks.map((task,index)=>{
+        const action=task.type==="lesson"?"Abrir aula":task.type==="review"?"Abrir revisão":"Abrir treino";
+        return '<div class="planner-task"><label><input type="checkbox" '+(task.done?"checked":"")+' onchange="plannerToggleTask(\''+day.date+'\','+index+')"> <span class="'+(task.done?"planner-done":"")+'"><b>'+esc(task.title)+'</b><span class="m">'+esc(task.detail)+' · '+task.minutes+' min</span></span></label><button onclick="plannerOpenTask(\''+day.date+'\','+index+')">'+action+'</button></div>';
+      }).join("")+'</section>';
+    }).join("");
+    return '<section class="card"><h3>Semana '+(weekIndex+1)+' · '+esc(weekStart)+' a '+esc(weekEnd)+'</h3>'+ (content||'<p class="m">Nenhum dia de estudo selecionado nesta semana.</p>')+'</section>';
+  }).join(""):'<div class="card"><p>Seu calendário ainda não foi gerado. Configure seus dias e gere as próximas quatro semanas.</p></div>';
+  shell('<div class="card"><h2>Planejamento de estudos</h2><p>Organize suas próximas quatro semanas com metas realistas, aulas, prática de questões e revisões pendentes. O plano é uma sugestão editável: você pode marcar tarefas concluídas e reorganizar sua disponibilidade.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutos</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Gerar / atualizar 4 semanas</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Período anterior</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Próximas 4 semanas</button></div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta semanal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutos previstos</p><p class="m">Período iniciado em '+esc(plan.startDate||plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. As tarefas e a configuração ficam salvas neste navegador e separadas por conta.</p><p class="m">A conclusão de uma tarefa do calendário não substitui o registro de respostas ou a marcação de uma aula como concluída. Abra a atividade e registre seu estudo normalmente.</p></div>');
 }
 
 /* ===== FAVORITOS ===== */
