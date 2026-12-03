@@ -24,7 +24,7 @@ function makeFlashcardHarness(initial = {}) {
       setItem: (key, value) => storage.set(key, String(value))
     },
     alert() {},
-    renderFlashcard() {},
+    shell() {},
     Date, Math, JSON, Number, String, Array, Object, Set, encodeURIComponent
   };
   runInNewContext(
@@ -53,14 +53,14 @@ test("avaliação 'again' agenda revisão curta e registra lapso", () => {
 
 test("primeira avaliação 'good' agenda um dia e 'easy' agenda três dias", () => {
   const { context, flash } = makeFlashcardHarness();
-  context.FC = { flipped: true, session: { cards: [{ id: "custom:good" }], index: 0, reviewed: 0 } };
+  flash.setSession({ flipped: true, session: { cards: [{ id: "custom:good" }], index: 0, reviewed: 0 } });
   flash.gradeFlashcard("good");
   const good = flash.readFlashData().progress["custom:good"];
   assert.equal(good.reps, 1);
   assert.equal(good.interval, 1);
   assert.equal(good.lastGrade, "good");
 
-  context.FC = { flipped: true, session: { cards: [{ id: "custom:easy" }], index: 0, reviewed: 0 } };
+  flash.setSession({ flipped: true, session: { cards: [{ id: "custom:easy" }], index: 0, reviewed: 0 } });
   flash.gradeFlashcard("easy");
   const easy = flash.readFlashData().progress["custom:easy"];
   assert.equal(easy.reps, 1);
