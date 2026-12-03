@@ -18,7 +18,8 @@ test("banco possui questões suficientes para o segundo dia objetivo da UNEB 202
 
 test("simulados UNEB usam quantidades e tempos previstos no edital", () => {
   assert.match(app, /duration=day===1\?270:240/);
-  assert.match(app, /"Português e Literatura"\),10,"Língua Estrangeira/);
+  assert.match(app, /15,"Português e Literatura"/);
+  assert.match(app, /disciplina==="Inglês"\),10,"Língua Estrangeira/);
   assert.match(app, /"Ciências Humanas"\),20/);
   assert.match(app, /"Matemática"\),15/);
   assert.match(app, /"Ciências da Natureza"\),25/);
