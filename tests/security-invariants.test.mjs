@@ -67,9 +67,9 @@ test("respostas são associadas à identidade autenticada, não a um user_id env
 });
 
 test("identificadores alternativos de respostas usam UUID v4 aceito pela API", () => {
-  assert.match(app, /const UUID_PATTERN=\/\^\[a-f0-9\]\{8\}-\[a-f0-9\]\{4\}-4\[a-f0-9\]\{3\}-\[89ab\]\[a-f0-9\]\{3\}-\[a-f0-9\]\{12\}\$\/i/);
+  assert.ok(app.includes("const UUID_PATTERN=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;"));
   assert.match(app, /function createAttemptId\(\)[\s\S]{0,500}bytes\[6\]=\(bytes\[6\]&0x0f\)\|0x40[\s\S]{0,120}bytes\[8\]=\(bytes\[8\]&0x3f\)\|0x80/);
-  assert.match(api, /\^\[a-f0-9-\]\{36\}\$/i);
+  assert.match(api, /\/\^\[a-f0-9-\]\{36\}\$\/i\.test\(attemptId\)/);
 });
 
 test("fila offline normaliza respostas antigas e valida os campos enviados", () => {
@@ -93,11 +93,11 @@ test("sincronização drena a fila atual sem ignorar respostas adicionadas duran
 });
 
 test("JavaScript do aplicativo e da API permanece sintaticamente válido", () => {
-  const scripts = [...app.matchAll(/<script>([\\s\\S]*?)<\\/script>/gi)];
+  const scripts = [...app.matchAll(/<script>([\s\S]*?)<\/script>/gi)];
   assert.equal(scripts.length, 1);
   assert.doesNotThrow(() => new Function(scripts[0][1]));
   const apiSource = api
-    .replace(/^import QUESTIONS from .*;\\s*/m, "")
+    .replace(/^import QUESTIONS from .*;\s*/m, "")
     .replace("export async function onRequest", "async function onRequest");
   assert.doesNotThrow(() => new Function(apiSource));
 });
