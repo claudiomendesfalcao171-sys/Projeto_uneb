@@ -52,6 +52,8 @@ function json(data, status = 200, extraHeaders = {}) {
       "X-Content-Type-Options": "nosniff",
       "Referrer-Policy": "same-origin",
       "X-Frame-Options": "DENY",
+      "Cross-Origin-Resource-Policy": "same-origin",
+      "X-DNS-Prefetch-Control": "off",
       "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
       ...extraHeaders
     }
