@@ -279,16 +279,60 @@ function finish(){
   <div class="row"><button class="p" onclick="startQuiz('${z.mode==="sim"?"sim":"adapt"}')">Mais um</button><button onclick="go('home')">Início</button></div></div>`);
   S.view="done";
 }
+
+function startTopicQuiz(area,topic){
+  const pool=Q.filter(q=>q.area===area&&q.topic===topic);
+  const done=pool.filter(q=>S.d.s[q.id]).length;
+  const n=Math.min(10,pool.length);
+  const items=pick(pool,n);
+  if(!items.length)return;
+  S.quiz={mode:"study",items,i:0,ok:0,ans:[],t0:Date.now(),done:false,topicLabel:`${area} · ${topic}`};
+  S.view="quiz";renderQ();
+}
 function prog(){
-  const rows=AREAS.map(a=>{const x=areaAcc(a),tot=Q.filter(q=>q.area===a),vis=tot.filter(q=>S.d.s[q.id]).length;
-    return `<div class="card"><div class="row" style="justify-content:space-between"><b>${a}</b><span class="m">${x==null?"sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`}).join("");
+  const answered=Q.filter(q=>S.d.s[q.id]);
+  const attempts=answered.reduce((n,q)=>n+S.d.s[q.id].n,0);
+  const correct=answered.reduce((n,q)=>n+S.d.s[q.id].c,0);
+  const accuracy=attempts?Math.round(correct/attempts*100):null;
+  const coverage=Math.round(answered.length/Math.max(1,Q.length)*100);
+  const rows=AREAS.map(a=>{
+    const x=areaAcc(a),tot=Q.filter(q=>q.area===a),vis=tot.filter(q=>S.d.s[q.id]).length;
+    return `<div class="card"><div class="row" style="justify-content:space-between"><b>${a}</b><span class="m">${x==null?"sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`;
+  }).join("");
   const dias=[...Array(7)].map((_,i)=>{const d=new Date(Date.now()-(6-i)*DAY).toISOString().slice(0,10);return[d.slice(5),S.d.log[d]||0]});
   const mx=Math.max(1,...dias.map(d=>d[1]));
-  const T={};Q.forEach(q=>{const r=S.d.s[q.id];if(r){const k=q.area+" · "+q.topic;T[k]=T[k]||[0,0];T[k][0]+=r.c;T[k][1]+=r.n}});
-  const tl=Object.entries(T).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]).slice(0,8);
-  const tp=tl.length?`<div class="card"><b>Assuntos para reforçar</b>${tl.map(([k,v])=>`<p style="margin:.4em 0">${esc(k)} <span class="m">${Math.round(v[0]/v[1]*100)}% (${v[1]} resp.)</span></p>`).join("")}</div>`:"";
-  shell(`<h2>Seu progresso</h2>${rows}${tp}<div class="card"><b>Últimos 7 dias</b>
-  <div class="row" style="align-items:flex-end;height:90px;margin-top:8px">${dias.map(d=>`<div style="flex:1;text-align:center"><div style="background:var(--de);height:${d[1]/mx*60}px;border-radius:4px 4px 0 0"></div><span class="m">${d[0]}</span></div>`).join("")}</div></div>`);
+  const T={};
+  Q.forEach(q=>{
+    const r=S.d.s[q.id];
+    if(r){
+      const k=q.area+" · "+q.topic;
+      T[k]=T[k]||{c:0,n:0,area:q.area,topic:q.topic,questions:0};
+      T[k].c+=r.c;T[k].n+=r.n;T[k].questions++;
+    }
+  });
+  const topicRows=Object.entries(T).map(([k,v])=>({key:k,...v,acc:v.n?v.c/v.n:0}))
+    .sort((a,b)=>a.acc-b.acc||a.n-b.n);
+  const weak=topicRows.slice(0,5);
+  const weakHtml=weak.length?`<div class="card"><h3>Assuntos que merecem atenção</h3>
+    <p class="m">Ordenados pelo menor aproveitamento entre os assuntos que você já praticou.</p>
+    ${weak.map(v=>`<div style="padding:9px 0;border-bottom:1px solid var(--bd)">
+      <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${Math.round(v.acc*100)}% · ${v.n} tentativa(s)</span></div>
+      <div class="bar"><i style="width:${Math.round(v.acc*100)}%"></i></div>
+      <button style="margin-top:7px" onclick='startTopicQuiz(${JSON.stringify(v.area)},${JSON.stringify(v.topic)})'>Treinar este assunto</button>
+    </div>`).join("")}</div>`:`<div class="card"><h3>Seu diagnóstico está começando</h3><p>Responda algumas questões para identificar quais assuntos precisam de reforço.</p><button class="p" onclick="go('study')">Escolher questões</button></div>`;
+  const untouched=Q.length-answered.length;
+  const next=topicRows.length?`Continue pelo assunto <b>${esc(topicRows[0].key)}</b>, que está com o menor aproveitamento registrado.`:"Faça um primeiro treino para gerar seu diagnóstico.";
+  shell(`<h2>Seu progresso</h2>
+  <div class="grid">
+    <div class="card"><div class="n">${attempts}</div><div class="m">tentativas registradas</div></div>
+    <div class="card"><div class="n">${accuracy==null?"—":accuracy+"%"}</div><div class="m">aproveitamento geral</div></div>
+    <div class="card"><div class="n">${coverage}%</div><div class="m">banco explorado</div></div>
+  </div>
+  <div class="card"><h3>Próximo passo recomendado</h3><p>${next}</p><p class="m">${untouched} questão(ões) ainda não respondidas.</p><button class="p" onclick="startQuiz('adapt')">Começar treino inteligente</button></div>
+  ${rows}${weakHtml}
+  <div class="card"><b>Últimos 7 dias</b>
+  <div class="row" style="align-items:flex-end;height:90px;margin-top:8px">${dias.map(d=>`<div style="flex:1;text-align:center"><div style="background:var(--de);height:${d[1]/mx*60}px;border-radius:4px 4px 0 0"></div><span class="m">${d[0]}</span></div>`).join("")}</div>
+  <p class="m">As barras representam questões registradas por dia.</p></div>`);
 }
 start();
 </script>

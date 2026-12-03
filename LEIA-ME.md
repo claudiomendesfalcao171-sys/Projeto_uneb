@@ -1,27 +1,26 @@
-# Rota UNEB — Parte 3
+# Rota UNEB — Parte 4
 
 ## O que esta entrega acrescenta
-- Filtro por área do conhecimento.
-- Filtro por assunto, atualizado conforme a área.
-- Busca textual no enunciado, assunto, área e fonte.
-- Escolha de 5, 10, 20 ou todas as questões encontradas.
-- Contagem dinâmica dos resultados antes de iniciar o treino.
-- Preserva treino adaptativo, revisão espaçada, simulado e sincronização offline das partes anteriores.
+- Painel de desempenho com tentativas registradas, aproveitamento geral e cobertura do banco.
+- Diagnóstico dos assuntos praticados, ordenados pelo menor aproveitamento.
+- Botão para iniciar um treino focado diretamente em cada assunto.
+- Recomendação do próximo passo com base no histórico disponível.
+- Mantém autenticação, correção no servidor, filtros, revisão espaçada, simulado e fila offline.
 
-## Arquivos
-- `index.html`: substitua o arquivo atual da raiz.
-- `functions/api/[[path]].js`: mantenha/substitua pela versão incluída (compatível com as partes 1 e 2).
-- `schema.sql`: referência completa do esquema.
-- `migration_part2.sql`: incluído apenas para referência; não execute novamente se já aplicado.
-- `questoes.json`: mantenha o arquivo atual, sem alterações.
+## Arquivos e caminhos no GitHub
+- `index.html`: substituir na raiz do repositório.
+- `functions/api/[[path]].js`: colocar neste caminho (crie as pastas `functions/api`).
+- `schema.sql`: referência do esquema completo; não é necessário executá-lo nesta parte.
+- `questoes.json`: manter na raiz, sem alterações.
 
-## Instalação
-1. Extraia o ZIP.
-2. Substitua `index.html` na raiz do projeto.
-3. Mantenha `questoes.json` na raiz.
-4. Mantenha `functions/api/[[path]].js` no caminho indicado.
-5. Não recrie nem apague o banco D1. Esta parte não exige nova migração.
-6. Faça commit e deploy no Cloudflare Pages.
+## Atenção ao arquivo de API que aparece atualmente na raiz
+Na captura do repositório, `[[path]].js` aparece na raiz. Para Cloudflare Pages Functions, o endpoint `/api/...` deve ficar em `functions/api/[[path]].js`.
+1. Crie as pastas `functions/api` na raiz.
+2. Adicione nelas o arquivo `[[path]].js` fornecido neste pacote.
+3. Depois de confirmar que o deploy está funcionando, remova o antigo `[[path]].js` da raiz para evitar confusão. O arquivo na raiz não é o caminho convencional de Pages Functions.
 
-## Testes desta entrega
-Validação sintática do JavaScript embutido no HTML e do arquivo da API; teste local da filtragem com o banco atual. Não foi feito deploy nem teste de integração ao vivo no Cloudflare Pages/D1.
+## Banco D1
+Esta parte não altera tabelas e não exige migração. Não apague nem recrie o banco. Se as migrações das partes anteriores ainda não foram aplicadas, siga a ordem indicada nas instruções dessas partes antes de testar respostas sincronizadas.
+
+## Testes
+Validação sintática do JavaScript embutido no HTML e da API. Não foi realizado teste de ponta a ponta em uma implantação Cloudflare Pages/D1 real.
