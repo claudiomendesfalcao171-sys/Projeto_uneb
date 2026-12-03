@@ -542,5 +542,14 @@
     "faixaConcluida": "Língua Portuguesa/Literatura: Q1–15; Inglês: Q16–25; Ciências Humanas: Q26–45",
     "pendente": "Nenhuma questão pendente de classificação temática",
     "observacao": "45 questões catalogadas; Q42 anulada, totalizando 44 questões válidas. Q7–15 estão com confiança média porque foram verificadas em transcrição indexada de espelho do caderno matriz, cotejada com o endereço do PDF oficial. Gabaritos oficiais não foram inferidos."
+  },
+  "progressoPrimeiroDia2024": {
+    "status": "parcial",
+    "questoesClassificadas": 15,
+    "questoesObjetivas": 45,
+    "questoesAnuladas": 1,
+    "faixaConcluida": "Língua Portuguesa/Literatura: Q1–15",
+    "pendente": "Inglês Q16–25 e Ciências Humanas Q26–45",
+    "observacao": "A Q3 está anulada. A classificação de Inglês e Ciências Humanas ainda não foi realizada."
   }
 }
