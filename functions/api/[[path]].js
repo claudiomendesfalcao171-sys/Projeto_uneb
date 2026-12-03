@@ -175,7 +175,7 @@ async function loadData(env, userId) {
   const sinceDate = new Date(Date.now() - 30 * DAY);
   const since = localDay(sinceDate);
 
-  const [progress, stats, daily] = await env.DB.batch([
+  const [progress, stats, daily, timing] = await env.DB.batch([
     env.DB.prepare(
       "SELECT qid,n,c,ease,iv,due FROM progress WHERE user_id=?"
     ).bind(userId),
@@ -184,7 +184,10 @@ async function loadData(env, userId) {
     ).bind(userId),
     env.DB.prepare(
       "SELECT day,count FROM daily_log WHERE user_id=? AND day>=? ORDER BY day"
-    ).bind(userId, since)
+    ).bind(userId, since),
+    env.DB.prepare(
+      "SELECT qid,COUNT(*) AS attempts,SUM(elapsed_ms) AS total_ms FROM answer_history WHERE user_id=? GROUP BY qid"
+    ).bind(userId)
   ]);
 
   const s = {};
@@ -201,9 +204,18 @@ async function loadData(env, userId) {
   const log = {};
   for (const row of daily.results || []) log[row.day] = row.count;
 
+  const timeByQuestion = {};
+  for (const row of timing.results || []) {
+    timeByQuestion[row.qid] = {
+      attempts: Number(row.attempts) || 0,
+      totalMs: Number(row.total_ms) || 0
+    };
+  }
+
   const summary = (stats.results || [])[0] || { xp: 0, streak: 0, last: "" };
   return {
     s,
+    timing: timeByQuestion,
     xp: summary.xp,
     streak: summary.streak,
     last: summary.last,
