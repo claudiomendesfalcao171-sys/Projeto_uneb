@@ -12,7 +12,7 @@
       "totalQuestions": 40,
       "classifiedQuestions": 40,
       "coverageStatus": "completa",
-      "note": "As 40 questões objetivas foram classificadas individualmente. A categorização registra disciplina, assunto, habilidade e, quando a indicação de correção está explícita no espelho consultado, a letra correspondente. Não armazena enunciados, textos-base, imagens ou alternativas.",
+      "note": "As 40 questões objetivas foram classificadas individualmente. A categorização registra disciplina, assunto, habilidade e, quando a indicação de correção está explícita no espelho consultado, a letra correspondente. Não armazena enunciados, textos-base, imagens ou alternativas. A distribuição disciplinar foi revisada contra o índice temático: a questão 32 pertence a Química; as questões de Física são 33–40.",
       "questions": [
         {
           "number": 1,
@@ -357,13 +357,13 @@
         },
         {
           "number": 32,
-          "discipline": "Física",
-          "topic": "Termologia",
-          "subtopic": "Comportamento térmico de gases e pressão",
-          "skill": "Relacionar propriedades térmicas de amostras e variação de pressão em recipiente fechado.",
+          "discipline": "Química",
+          "topic": "Soluções e propriedades coligativas",
+          "subtopic": "Soluções e propriedades físico-químicas",
+          "skill": "Interpretar propriedades de uma solução e relacioná-las à composição e ao comportamento físico-químico.",
           "officialAnswer": "B",
           "answerEvidence": "letra indicada como correta no espelho do caderno consultado",
-          "confidence": "alta",
+          "confidence": "média",
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf"
         },
         {
@@ -923,7 +923,7 @@
       "totalQuestions": 40,
       "classifiedQuestions": 40,
       "coverageStatus": "completa",
-      "note": "As 40 posições do caderno foram classificadas tematicamente. A questão 4 consta como anulada e foi identificada separadamente. As letras do gabarito não foram preenchidas: o espelho definitivo é individualizado no portal da banca. A classificação foi conferida com o caderno oficial e índices secundários de questões; por isso, a confiança temática é média quando não há descrição textual suficiente no espelho. As questões 3 e 11 têm classificação provisória de baixa confiança e devem ser revalidadas contra o caderno integral antes de qualquer análise fina de recorrência.",
+      "note": "As 40 posições do caderno foram classificadas tematicamente. A questão 4 consta como anulada e foi identificada separadamente. As letras do gabarito não foram preenchidas: o espelho definitivo é individualizado no portal da banca. A classificação foi conferida com o caderno oficial e índices secundários de questões; por isso, a confiança temática é média quando não há descrição textual suficiente no espelho. As questões 3 e 11 têm classificação provisória de baixa confiança e devem ser revalidadas contra o caderno integral antes de qualquer análise fina de recorrência. A distribuição disciplinar foi revisada: Física corresponde às questões 16–23 e Química às questões 24–31; a questão 25 é de Química.",
       "sourceNotes": [
         "Caderno oficial UNEB 2026, 2º dia: https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
         "Índice temático secundário Quanta Aulas: https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2026-dia2-prova/",
@@ -1174,10 +1174,10 @@
         },
         {
           "number": 25,
-          "discipline": "Física",
-          "topic": "Física moderna",
+          "discipline": "Química",
+          "topic": "Matéria, átomo e tabela periódica",
           "subtopic": "Modelo atômico de Bohr e espectros de emissão",
-          "skill": "Relacionar linhas espectrais discretas à quantização dos níveis de energia eletrônica.",
+          "skill": "Relacionar espectros de emissão descontínuos à quantização dos níveis de energia eletrônica.",
           "officialAnswer": null,
           "confidence": "média",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
@@ -1334,5 +1334,183 @@
         }
       ]
     }
-  ]
+  ],
+  "comparativeAnalysis": {
+    "title": "Comparação dos segundos dias — 2024 a 2026",
+    "sampleYears": [
+      2024,
+      2025,
+      2026
+    ],
+    "method": "Comparação descritiva de três cadernos, agrupando assuntos próximos em famílias amplas. Não representa ranking estatístico de toda a história da UNEB nem previsão de prova futura.",
+    "disciplineDistribution": [
+      {
+        "discipline": "Matemática",
+        "counts": [
+          15,
+          15,
+          15
+        ]
+      },
+      {
+        "discipline": "Física",
+        "counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "discipline": "Química",
+        "counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "discipline": "Biologia",
+        "counts": [
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "recurringThemes": [
+      {
+        "discipline": "Matemática",
+        "theme": "Geometria plana, espacial e analítica",
+        "years": 3,
+        "evidence": "2024: Q4, Q7, Q9, Q11–14; 2025: Q2, Q9; 2026: Q5, Q10, Q13–14",
+        "pattern": "Relações métricas, áreas, volumes e representação no plano."
+      },
+      {
+        "discipline": "Matemática",
+        "theme": "Sequências e progressões",
+        "years": 3,
+        "evidence": "2024: Q3; 2025: Q3; 2026: Q6",
+        "pattern": "Identificação de regularidades e generalização de termos."
+      },
+      {
+        "discipline": "Matemática",
+        "theme": "Análise combinatória e probabilidade",
+        "years": 3,
+        "evidence": "2024: Q5–6; 2025: Q1, Q12; 2026: Q12, Q15",
+        "pattern": "Contagem de possibilidades e probabilidades contextualizadas."
+      },
+      {
+        "discipline": "Matemática",
+        "theme": "Matemática financeira, porcentagem e proporcionalidade",
+        "years": 3,
+        "evidence": "2024: Q1–2, Q8; 2025: Q6, Q10, Q14; 2026: Q1, Q3, Q9",
+        "pattern": "Custos, variações percentuais, juros e repartição proporcional."
+      },
+      {
+        "discipline": "Física",
+        "theme": "Cinemática",
+        "years": 3,
+        "evidence": "2024: Q33; 2025: Q19–20; 2026: Q20",
+        "pattern": "Movimento, velocidade e referenciais."
+      },
+      {
+        "discipline": "Física",
+        "theme": "Dinâmica e leis de Newton",
+        "years": 3,
+        "evidence": "2024: Q35; 2025: Q23; 2026: Q18",
+        "pattern": "Análise de forças e movimento em sistemas."
+      },
+      {
+        "discipline": "Física",
+        "theme": "Ondulatória e acústica",
+        "years": 3,
+        "evidence": "2024: Q38; 2025: Q21; 2026: Q16",
+        "pattern": "Propriedades e aplicações de fenômenos ondulatórios."
+      },
+      {
+        "discipline": "Física",
+        "theme": "Óptica geométrica",
+        "years": 3,
+        "evidence": "2024: Q39; 2025: Q17; 2026: Q21",
+        "pattern": "Luz, imagens e dispositivos ópticos."
+      },
+      {
+        "discipline": "Física",
+        "theme": "Eletrodinâmica",
+        "years": 3,
+        "evidence": "2024: Q40; 2025: Q18; 2026: Q19",
+        "pattern": "Circuitos e grandezas elétricas em contextos aplicados."
+      },
+      {
+        "discipline": "Química",
+        "theme": "Matéria, estrutura atômica e tabela periódica",
+        "years": 3,
+        "evidence": "2024: Q25, Q29; 2025: Q27; 2026: Q25, Q27–28",
+        "pattern": "Modelos, partículas, propriedades e organização periódica."
+      },
+      {
+        "discipline": "Química",
+        "theme": "Química orgânica",
+        "years": 3,
+        "evidence": "2024: Q27, Q30; 2025: Q29; 2026: Q24, Q26",
+        "pattern": "Estruturas, funções orgânicas e polímeros."
+      },
+      {
+        "discipline": "Química",
+        "theme": "Soluções, equilíbrio e propriedades físico-químicas",
+        "years": 3,
+        "evidence": "2024: Q32; 2025: Q24–25, Q30; 2026: Q30",
+        "pattern": "Concentração, solubilidade, pH e equilíbrio."
+      },
+      {
+        "discipline": "Biologia",
+        "theme": "Ecologia",
+        "years": 3,
+        "evidence": "2024: Q16, Q23–24; 2025: Q38; 2026: Q38–39",
+        "pattern": "Relações ecológicas, organismos e impactos ambientais."
+      },
+      {
+        "discipline": "Biologia",
+        "theme": "Genética",
+        "years": 3,
+        "evidence": "2024: Q19; 2025: Q33, Q37; 2026: Q36",
+        "pattern": "Herança e interpretação de mecanismos genéticos."
+      },
+      {
+        "discipline": "Biologia",
+        "theme": "Fisiologia humana",
+        "years": 3,
+        "evidence": "2024: Q18; 2025: Q32, Q35; 2026: Q37",
+        "pattern": "Regulação e funcionamento do organismo."
+      },
+      {
+        "discipline": "Biologia",
+        "theme": "Citologia e processos celulares",
+        "years": 3,
+        "evidence": "2024: Q17, Q21; 2025: Q40; 2026: Q34–35, Q40",
+        "pattern": "Estruturas celulares, transporte e metabolismo."
+      },
+      {
+        "discipline": "Biologia",
+        "theme": "Botânica e fisiologia vegetal",
+        "years": 3,
+        "evidence": "2024: Q22; 2025: Q39; 2026: Q32",
+        "pattern": "Estruturas vegetais, regulação e respostas fisiológicas."
+      }
+    ],
+    "caveats": [
+      "A amostra contém somente três edições do 2º dia.",
+      "Questões anuladas são identificadas, mas não contam como cobrança válida.",
+      "Famílias temáticas agrupam habilidades próximas; não significam que os enunciados exigiam o mesmo procedimento.",
+      "Índices de terceiros são fontes secundárias; o caderno oficial é a referência principal."
+    ],
+    "sources": [
+      "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+      "https://vestibular2025.uneb.br/?p=149",
+      "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+      "https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2024-dia2-prova/",
+      "https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2025-dia2-prova/",
+      "https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2026-dia2-prova/"
+    ]
+  }
 }
