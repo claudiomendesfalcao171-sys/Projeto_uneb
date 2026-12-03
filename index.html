@@ -97,12 +97,14 @@ async function loadHistoricalQuestionAnalysis(){
   for(const q of questions){byDiscipline[q.discipline]=(byDiscipline[q.discipline]||0)+1;const key=q.discipline+" — "+q.topic;byTopic[key]=(byTopic[key]||0)+1;}
   const disciplineRows=Object.entries(byDiscipline).sort((a,b)=>b[1]-a[1]).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
   const topicRows=Object.entries(byTopic).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"pt-BR")).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
-  const pct=Math.round(questions.length/edition.totalQuestions*100);
+  const questionRows=questions.map(q=>'<li><b>Q'+q.number+' · '+esc(q.discipline)+'</b> — '+esc(q.topic)+' <span class="m">('+esc(q.subtopic)+')</span></li>').join("");
+  const pct=Math.round(questions.length/edition.totalQuestions*100),complete=edition.coverageStatus==="completa";
   el.innerHTML='<h3>Análise questão por questão — UNEB 2024, 2º dia</h3>'+
-   '<p><b>'+questions.length+' de '+edition.totalQuestions+' questões classificadas ('+pct+'%).</b> A análise é parcial: as questões não listadas continuam sem classificação, não foram presumidas.</p>'+
+   '<p><b>'+questions.length+' de '+edition.totalQuestions+' questões classificadas ('+pct+'%).</b> '+(complete?'Cobertura integral deste caderno objetivo.':'A análise é parcial: as questões não listadas continuam sem classificação, não foram presumidas.')+'</p>'+
    '<div class="grid"><article class="card" style="padding:10px;margin:0"><b>Questões por disciplina</b><ul>'+disciplineRows+'</ul></article>'+
    '<article class="card" style="padding:10px;margin:0"><b>Assuntos identificados</b><ul>'+topicRows+'</ul></article></div>'+
-   '<p class="m">A frequência exibida corresponde somente à amostra classificada deste caderno; não representa incidência histórica geral nem previsão para próximas provas.</p>'+
+   '<details><summary>Ver classificação das '+questions.length+' questões</summary><ol>'+questionRows+'</ol></details>'+
+   '<p class="m">As frequências descrevem somente este caderno de 2024; não representam incidência histórica geral nem previsão para próximas provas.</p>'+
    '<p><a href="'+esc(edition.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Conferir caderno oficial pós-recursos</a></p>';
  }catch{el.innerHTML='<h3>Análise questão por questão</h3><p class="m" role="status">Não foi possível carregar a classificação agora. O acervo oficial continua disponível acima.</p>';}
 }
