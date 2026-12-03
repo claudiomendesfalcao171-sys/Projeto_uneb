@@ -324,7 +324,8 @@
     "As questões q116–q146 são autorais, ainda que usem a etiqueta de padrão UNEB; não são questões oficiais da banca.",
     "A edição UNEB 2024, 2º dia, foi classificada integralmente (40/40); a amostra de uma edição ainda não permite generalizar incidência histórica para todas as provas.",
     "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado.",
-    "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral."
+    "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral.",
+    "UNEB 2026, 1º dia: classificação temática parcial de 41/45 questões; Q7–10 de Língua Portuguesa/Literatura permanecem pendentes. A Q42 de Geografia está anulada. Não tratar os temas desta edição isolada como incidência histórica."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -533,10 +534,10 @@
   },
   "progressoPrimeiroDia2026": {
     "status": "parcial",
-    "questoesClassificadas": 9,
+    "questoesClassificadas": 41,
     "questoesObjetivas": 45,
-    "faixaConcluida": "Língua Portuguesa/Literatura: Q1–4 e Q11–15",
-    "pendente": "Q5–10, Inglês Q16–25 e Ciências Humanas Q26–45",
-    "observacao": "Apenas questões com evidência suficiente no caderno oficial foram incluídas; não completar lacunas por suposição."
+    "faixaConcluida": "Língua Portuguesa/Literatura: Q1–6 e Q11–15; Inglês: Q16–25; Ciências Humanas: Q26–45",
+    "pendente": "Língua Portuguesa/Literatura: Q7–10",
+    "observacao": "41 questões classificadas com evidência suficiente no caderno oficial; Q7–10 não foram preenchidas por inferência. A Q42 de Geografia está anulada."
   }
 }
