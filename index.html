@@ -28,6 +28,7 @@ button.p,nav button.on{background:var(--az);color:#fff;border-color:var(--az)}
 .opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.opt.no{background:var(--no);color:#fff;border-color:var(--no)}
 .bar{height:10px;background:var(--bd);border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--az)}
 input{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card)}
+textarea{width:100%;padding:10px;margin:6px 0;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:inherit;font:inherit;resize:vertical}
 .exp{border-left:4px solid var(--de);padding:6px 12px;margin-top:10px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .5s}}
@@ -232,7 +233,7 @@ async function logout(){
 }
 
 function shell(inner){
-  const tabs=[["home","Início"],["learn","Aprender"],["study","Estudar"],["review","Revisão"],["sim","Simulado"],["prog","Progresso"]];
+  const tabs=[["home","Início"],["learn","Aprender"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
   $("#app").innerHTML=`<nav aria-label="Seções">${tabs.map(t=>`<button class="${S.view===t[0]?"on":""}" onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>${inner}`;
 }
 function renderLearn(){
@@ -295,6 +296,167 @@ function startErrorQuiz(){
   S.quiz={mode:"review",items,i:0,ok:0,ans:[],t0:Date.now(),done:false};
   S.view="quiz";renderQ();
 }
+
+/* ===== FLASHCARDS: cartões de aula + cartões pessoais ===== */
+let FC={session:null,flipped:false};
+let flashArea="Todas";
+let flashSearch="";
+function flashStorageKey(){return "rota-uneb-flashcards-v1:"+encodeURIComponent(S.user||"anon")}
+function readFlashData(){
+  try{
+    const raw=JSON.parse(localStorage.getItem(flashStorageKey())||"{}");
+    return {
+      version:1,
+      customCards:Array.isArray(raw.customCards)?raw.customCards.filter(c=>c&&typeof c.id==="string"&&typeof c.front==="string"&&typeof c.back==="string").slice(0,500):[],
+      progress:raw.progress&&typeof raw.progress==="object"&&!Array.isArray(raw.progress)?raw.progress:{}
+    };
+  }catch{return {version:1,customCards:[],progress:{}}}
+}
+function writeFlashData(data){
+  try{localStorage.setItem(flashStorageKey(),JSON.stringify(data));return true}
+  catch{return false}
+}
+function clozeConcept(text){
+  const marks=[",",";",":","."].map(mark=>({mark,index:text.indexOf(mark)})).filter(x=>x.index>3&&x.index<=55).sort((a,b)=>a.index-b.index);
+  if(marks.length){
+    const cut=marks[0].index;
+    return text.slice(0,cut).trim()+" _____ "+text.slice(cut+1).trim();
+  }
+  const words=text.trim().split(/\s+/),count=Math.min(2,Math.max(1,words.length-1));
+  return "_____ "+words.slice(count).join(" ");
+}
+function flashcardLibrary(){
+  const cards=[];
+  L.forEach(lesson=>{
+    cards.push({
+      id:"lesson:"+lesson.id+":summary",area:lesson.area,discipline:lesson.disciplina,
+      topic:lesson.topic,front:"Qual é a ideia central de "+lesson.title+"?",
+      back:lesson.summary,builtIn:true
+    });
+    lesson.concepts.forEach((concept,index)=>cards.push({
+      id:"lesson:"+lesson.id+":concept:"+index,area:lesson.area,discipline:lesson.disciplina,
+      topic:lesson.topic,front:"Complete a ideia: "+clozeConcept(concept),
+      back:concept,builtIn:true
+    }));
+  });
+  const data=readFlashData();
+  data.customCards.forEach(card=>cards.push({
+    id:card.id,area:card.area||"Geral",discipline:"Cartão pessoal",
+    topic:card.topic||"Meus cartões",front:card.front,back:card.back,builtIn:false
+  }));
+  return cards;
+}
+function flashDue(card,data){
+  const p=data.progress[card.id];
+  return !p||!Number.isFinite(p.due)||p.due<=Date.now();
+}
+function renderFlashcards(){
+  const data=readFlashData(),all=flashcardLibrary();
+  const due=all.filter(c=>flashDue(c,data)).length;
+  const fresh=all.filter(c=>!data.progress[c.id]).length;
+  const completed=all.filter(c=>data.progress[c.id]&&data.progress[c.id].reps>0).length;
+  const term=flashSearch.trim().toLocaleLowerCase("pt-BR");
+  const visible=all.filter(c=>(flashArea==="Todas"||c.area===flashArea)&&(!term||(c.front+" "+c.back+" "+c.topic+" "+c.discipline).toLocaleLowerCase("pt-BR").includes(term)));
+  const areas=["Todas",...AREAS,"Geral"];
+  const custom=data.customCards;
+  shell("<div class=\"card\"><h2>Flashcards</h2><p>Treine a lembrança ativa: tente responder antes de revelar o verso. A avaliação define quando cada cartão voltará para revisão.</p>"
+    +"<div class=\"grid\"><div><div class=\"n\">"+all.length+"</div><div class=\"m\">cartões disponíveis</div></div>"
+    +"<div><div class=\"n\">"+due+"</div><div class=\"m\">novos ou vencidos</div></div>"
+    +"<div><div class=\"n\">"+completed+"</div><div class=\"m\">já revisados</div></div></div>"
+    +"<div class=\"row\"><button class=\"p\" onclick=\"startFlashcardSession('due')\">Estudar vencidos e novos ("+Math.min(20,due)+")</button>"
+    +"<button onclick=\"startFlashcardSession('all')\">Treinar coleção</button></div>"
+    +"<p class=\"m\">Os intervalos e cartões pessoais são salvos neste navegador e separados por conta. Não são sincronizados entre dispositivos.</p></div>"
+    +"<div class=\"card\"><h3>Criar meu flashcard</h3><label for=\"fc-topic\">Assunto</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"Ex.: Leis de Newton\">"
+    +"<label for=\"fc-area\">Área</label><select id=\"fc-area\"><option>Geral</option>"+AREAS.map(a=>"<option>"+esc(a)+"</option>").join("")+"</select>"
+    +"<label for=\"fc-front\">Frente · pergunta</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Escreva uma pergunta ou conceito para lembrar\"></textarea>"
+    +"<label for=\"fc-back\">Verso · resposta</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Escreva a resposta ou explicação\"></textarea>"
+    +"<button class=\"p\" onclick=\"createFlashcard()\">Salvar flashcard</button></div>"
+    +"<div class=\"card\"><h3>Biblioteca de cartões</h3><div class=\"row\"><select id=\"fc-filter\" onchange=\"flashArea=this.value;renderFlashcards()\">"
+    +areas.map(a=>"<option value=\""+esc(a)+"\" "+(a===flashArea?"selected":"")+">"+esc(a)+"</option>").join("")
+    +"</select></div><input id=\"fc-search\" type=\"search\" maxlength=\"100\" placeholder=\"Buscar nos cartões\" value=\""+esc(flashSearch)+"\" oninput=\"updateFlashSearch(this.value)\">"
+    +"<p class=\"m\">"+visible.length+" cartão(ões) encontrados · "+custom.length+" criado(s) por você.</p>"
+    +visible.slice(0,30).map(c=>"<div style=\"padding:9px 0;border-bottom:1px solid var(--bd)\"><b>"+esc(c.topic)+"</b><div class=\"m\">"+esc(c.area)+" · "+(c.builtIn?"Da aula":"Pessoal")+"</div><p>"+esc(c.front)+"</p>"+(!c.builtIn?"<button onclick=\"deleteFlashcard('"+esc(c.id)+"')\">Excluir cartão</button>":"")+"</div>").join("")
+    +(visible.length>30?"<p class=\"m\">Exibindo os primeiros 30 resultados. Use a busca para localizar outros cartões.</p>":"")
+    +"</div>");
+}
+function updateFlashSearch(value){
+  flashSearch=value;
+  renderFlashcards();
+  const input=$("#fc-search");
+  if(input){input.focus();input.setSelectionRange(flashSearch.length,flashSearch.length)}
+}
+function createFlashcard(){
+  const topic=$("#fc-topic").value.trim()||"Meus cartões";
+  const area=$("#fc-area").value;
+  const front=$("#fc-front").value.trim(),back=$("#fc-back").value.trim();
+  if(!front||!back){alert("Preencha a frente e o verso do cartão.");return}
+  const data=readFlashData();
+  if(data.customCards.length>=500){alert("Você atingiu o limite de 500 cartões pessoais.");return}
+  const id="custom:"+((crypto.randomUUID&&crypto.randomUUID())||Date.now()+"-"+Math.random().toString(16).slice(2));
+  data.customCards.push({id,topic,area,front,back,created:Date.now()});
+  if(!writeFlashData(data)){alert("Não foi possível salvar. Verifique o espaço disponível no navegador.");return}
+  flashSearch="";flashArea="Todas";renderFlashcards();
+}
+function deleteFlashcard(id){
+  if(!confirm("Excluir este flashcard pessoal? Esta ação também remove o agendamento dele."))return;
+  const data=readFlashData();
+  data.customCards=data.customCards.filter(c=>c.id!==id);
+  delete data.progress[id];
+  if(!writeFlashData(data)){alert("Não foi possível excluir o cartão.");return}
+  renderFlashcards();
+}
+function startFlashcardSession(mode){
+  const data=readFlashData(),all=flashcardLibrary();
+  let pool=mode==="all"?all:all.filter(c=>flashDue(c,data));
+  if(!pool.length){alert("Não há cartões vencidos ou novos. Volte mais tarde para revisar.");return}
+  pool=[...pool];
+  for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+  FC={session:{cards:pool.slice(0,20),index:0,reviewed:0},flipped:false};
+  renderFlashcard();
+}
+function renderFlashcard(){
+  const session=FC.session;
+  if(!session)return renderFlashcards();
+  if(session.index>=session.cards.length){
+    FC.session=null;
+    shell("<div class=\"card\"><h2>Sessão concluída!</h2><p>Você avaliou "+session.reviewed+" cartão(ões). As próximas revisões foram agendadas de acordo com suas respostas.</p><button class=\"p\" onclick=\"renderFlashcards()\">Voltar aos flashcards</button></div>");
+    return;
+  }
+  const card=session.cards[session.index],progress=readFlashData().progress[card.id];
+  const side=FC.flipped?"Verso · resposta":"Frente · tente lembrar";
+  const body=FC.flipped?card.back:card.front;
+  shell("<div class=\"card\"><div class=\"row\" style=\"justify-content:space-between\"><span class=\"m\">Flashcard "+(session.index+1)+" de "+session.cards.length+"</span><span class=\"m\">"+esc(card.topic)+" · "+esc(card.area)+"</span></div>"
+    +"<div class=\"bar\"><i style=\"width:"+Math.round(session.index/session.cards.length*100)+"%\"></i></div>"
+    +"<div class=\"card\" style=\"min-height:190px;display:flex;flex-direction:column;justify-content:center;text-align:center\"><div class=\"m\">"+side+"</div><h2>"+esc(body)+"</h2></div>"
+    +(FC.flipped
+      ?"<p>Como foi lembrar?</p><div class=\"row\"><button onclick=\"gradeFlashcard('again')\">Errei</button><button onclick=\"gradeFlashcard('hard')\">Difícil</button><button class=\"p\" onclick=\"gradeFlashcard('good')\">Bom</button><button onclick=\"gradeFlashcard('easy')\">Fácil</button></div>"
+      :"<button class=\"p\" onclick=\"FC.flipped=true;renderFlashcard()\">Revelar resposta</button>")
+    +"<p class=\"m\">"+(progress&&progress.reps?"Revisões anteriores: "+progress.reps:"Primeira revisão deste cartão")+"</p>"
+    +"<button onclick=\"FC.session=null;renderFlashcards()\">Encerrar sessão</button></div>");
+}
+function gradeFlashcard(grade){
+  const session=FC.session;
+  if(!session||!FC.flipped)return;
+  const card=session.cards[session.index],data=readFlashData(),old=data.progress[card.id]||{reps:0,interval:0,ease:2.3,lapses:0};
+  let reps=old.reps||0,interval=old.interval||0,ease=old.ease||2.3,lapses=old.lapses||0;
+  const now=Date.now();
+  if(grade==="again"){
+    reps=0;interval=0;ease=Math.max(1.3,ease-0.2);lapses++; 
+    data.progress[card.id]={reps,interval,ease,lapses,due:now+10*60*1000,last:now,lastGrade:grade};
+  }else{
+    if(grade==="hard"){interval=Math.max(1,Math.round((interval||1)*1.2));ease=Math.max(1.3,ease-0.15)}
+    if(grade==="good"){interval=reps===0?1:(reps===1?3:Math.max(1,Math.round(interval*ease)))}
+    if(grade==="easy"){interval=reps===0?3:Math.max(2,Math.round(interval*(ease+0.3)));ease=Math.min(3.0,ease+0.15)}
+    reps++;
+    data.progress[card.id]={reps,interval,ease,lapses,due:now+interval*86400000,last:now,lastGrade:grade};
+  }
+  if(!writeFlashData(data)){alert("Não foi possível salvar esta avaliação. Tente novamente.");return}
+  session.reviewed++;
+  session.index++;
+  FC.flipped=false;
+  renderFlashcard();
+}
+
 function go(v){
   S.view=v;S.quiz=null;
   if(v==="home"){
@@ -308,7 +470,8 @@ function go(v){
     <div class="card"><div class="n">${S.d.xp}</div><div class="m">pontos</div></div>
     <div class="card"><div class="n">${hoje}</div><div class="m">questões hoje</div></div></div>`);
   }
-  if(v==="learn")renderLearn(); 
+  if(v==="learn")renderLearn();
+  if(v==="flash")renderFlashcards(); 
   if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
     <p class="m">O banco atual tem <b>${Q.length}</b> questões distribuídas em ${AREAS.length} áreas. Filtre o conteúdo e monte seu treino.</p>
     <div class="row">
