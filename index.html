@@ -282,7 +282,15 @@ function changeFont(delta){
 }
 function toggleFocus(){
   UI_PREFS.focus=!UI_PREFS.focus;saveUiPrefs();applyUiPrefs();
-  const btn=$("#focus-toggle");if(btn)btn.textContent=UI_PREFS.focus?"Ativar navegação":"Modo concentração";
+  const btn=$("#focus-toggle");
+  if(btn){btn.textContent=UI_PREFS.focus?"Ativar navegação":"Modo concentração";btn.setAttribute("aria-pressed",String(UI_PREFS.focus))}
+  if(UI_PREFS.focus){
+    const target=$("#app h1, #app h2, #app h3");
+    if(target){target.setAttribute("tabindex","-1");target.focus()}
+  }else{
+    const navButton=document.querySelector("nav[aria-label='Navegação principal'] button");
+    if(navButton)navButton.focus()
+  }
 }
 function shell(inner){
   const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"]];
@@ -291,7 +299,7 @@ function shell(inner){
   <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
     <span class="setting-label">Aparência:</span><button type="button" onclick="cycleTheme()" aria-label="Alternar tema">Tema: ${UI_PREFS.theme==="system"?"Sistema":UI_PREFS.theme==="light"?"Claro":"Escuro"}</button>
     <span class="setting-label">Fonte:</span><button type="button" onclick="changeFont(-.1)" aria-label="Diminuir tamanho da fonte" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button><button type="button" onclick="changeFont(.1)" aria-label="Aumentar tamanho da fonte" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
-    <button id="focus-toggle" type="button" onclick="toggleFocus()">${UI_PREFS.focus?"Ativar navegação":"Modo concentração"}</button>
+    <button id="focus-toggle" type="button" onclick="toggleFocus()" aria-pressed="${String(UI_PREFS.focus)}">${UI_PREFS.focus?"Ativar navegação":"Modo concentração"}</button>
   </div>
   <div class="focus-exit"><button type="button" onclick="toggleFocus()">Sair do modo concentração</button></div>${inner}`;
 }
