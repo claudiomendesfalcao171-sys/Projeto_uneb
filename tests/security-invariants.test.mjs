@@ -91,3 +91,13 @@ test("sincronização drena a fila atual sem ignorar respostas adicionadas duran
   assert.match(app, /while\(S\.user===syncUser&&navigator\.onLine\)[\s\S]{0,180}const queue=readQueue\(syncUser\)/);
   assert.match(app, /if\(S\.user&&S\.user!==syncUser&&navigator\.onLine\)void flushPending\(\)/);
 });
+
+test("JavaScript do aplicativo e da API permanece sintaticamente válido", () => {
+  const scripts = [...app.matchAll(/<script>([\\s\\S]*?)<\\/script>/gi)];
+  assert.equal(scripts.length, 1);
+  assert.doesNotThrow(() => new Function(scripts[0][1]));
+  const apiSource = api
+    .replace(/^import QUESTIONS from .*;\\s*/m, "")
+    .replace("export async function onRequest", "async function onRequest");
+  assert.doesNotThrow(() => new Function(apiSource));
+});
