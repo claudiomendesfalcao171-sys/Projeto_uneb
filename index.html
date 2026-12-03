@@ -671,7 +671,7 @@ function startQuiz(mode){
   let pool=Q,n=10;
   if(mode==="area"){pool=studyPool();const qty=$("#quantity")?.value||"10";n=qty==="all"?pool.length:(Number(qty)||10)}
   if(mode==="review")pool=dueList();
-  const items=mode==="sim"?pick(Q,10):pick(pool,n);
+  const items=pick(pool,n);
   if(!items.length){if(mode==="area"){updatePoolCount();$("#pool-count").textContent="Não há questões para os filtros selecionados.";}return;}
   S.quiz={mode,items,i:0,ok:0,ans:[],t0:Date.now(),done:false};
   S.view="quiz";renderQ();
@@ -696,7 +696,6 @@ async function answer(k){
     const sync=await record(q,k,Date.now()-(z.qStart||Date.now()),z.mode==="sim"?"sim":(z.mode==="review"?"review":"study"));
     if(ok)z.ok++;
     z.ans.push(ok);
-    if(z.mode==="sim"){z.locked=false;z.i++;return renderQ()}
     document.querySelectorAll(".opt").forEach((b,i)=>{if(i===q.a)b.classList.add("ok");else if(i===k)b.classList.add("no")});
     $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correto! +10":"Quase. +2 pela tentativa"}</b><br>${esc(q.e)}${sync.synced?"":`<p class="m">Resposta guardada neste dispositivo; aguardando sincronização (${sync.pending} pendente(s)).</p>`}</div>
     <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Próxima":"Ver resultado"}</button></p>`;
