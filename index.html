@@ -71,6 +71,19 @@ const EXAM_ARCHIVE=[
 {id:"day1",label:"1º dia — Linguagens e Humanas",questions:45,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",answerInfo:"Gabarito definitivo individual do 1º dia (a área oficial pode exigir autenticação).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/1/0"},
 {id:"day2",label:"2º dia — Matemática e Natureza",questions:40,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2023/12/DIA-2-MT-CN-1-MATRIZ-1.pdf",answerInfo:"Gabarito definitivo individual do 2º dia (a área oficial pode exigir autenticação).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0"}]}
 ];
+const HISTORICAL_COVERAGE_2026=[
+ {discipline:"Língua Portuguesa e Literatura",range:"Questões 1–15",pattern:"Leitura de textos literários, efeitos de sentido, recursos linguísticos e análise contextualizada.",skills:"Inferência textual e análise linguística em contexto."},
+ {discipline:"Inglês",range:"Questões 16–25",pattern:"Textos-base em inglês, compreensão global, inferência, coesão e vocabulário contextual.",skills:"Ideia central, referente pronominal e intenção comunicativa."},
+ {discipline:"História",range:"Questões 26–37",pattern:"Fontes históricas, processos sociais, relações de poder e contextualização de acontecimentos.",skills:"Relacionar agentes, interesses, causas e consequências."},
+ {discipline:"Geografia e Atualidades",range:"Questões 38–45",pattern:"Mapas, dados, geopolítica, globalização e circulação cultural.",skills:"Leitura espacial e articulação entre escalas."},
+ {discipline:"Matemática",range:"Questões 1–15",pattern:"Problemas contextualizados envolvendo proporcionalidade, periodicidade, geometria, coordenadas e modelagem.",skills:"Traduzir situações em modelos matemáticos."},
+ {discipline:"Física",range:"Questões 16–23",pattern:"Fenômenos cotidianos, óptica, calor e equilíbrio/torque.",skills:"Selecionar princípios físicos e relacionar grandezas."},
+ {discipline:"Química",range:"Questões 24–31",pattern:"Química orgânica, combustíveis, propriedades físico-químicas e pH.",skills:"Relacionar estrutura, propriedade e aplicação."},
+ {discipline:"Biologia",range:"Questões 32–40",pattern:"Fisiologia vegetal, hormônios e evolução/seleção natural.",skills:"Aplicar conceitos a fenômenos biológicos."}
+];
+function renderHistoricalPatterns(){
+ return '<details class="card"><summary><b>Padrões observados nas provas anteriores</b></summary><p class="m">Amostra qualitativa identificada nos cadernos UNEB 2024, 2025 e 2026. As faixas abaixo descrevem a distribuição por disciplina no caderno de 2026; não são contagens de assuntos recorrentes.</p><div class="grid">'+HISTORICAL_COVERAGE_2026.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+'</b><p class="m">'+esc(x.range)+'</p><p>'+esc(x.pattern)+'</p><p class="m">Habilidade: '+esc(x.skills)+'</p></article>').join('')+'</div><h3>Habilidades transversais observadas</h3><ul><li>Interpretar textos-base e inferir sem extrapolar.</li><li>Ler mapas, gráficos, tabelas e imagens considerando legenda, escala e unidade.</li><li>Relacionar agentes, interesses, causas e consequências em História e Humanas.</li><li>Modelar situações contextualizadas em Matemática e aplicar conceitos em Ciências da Natureza.</li></ul><p class="m">Ainda não há ranking estatístico por assunto: isso exigirá classificar individualmente todas as questões dos cadernos completos. Os padrões acima orientam o treino, mas não devem ser interpretados como previsão de incidência.</p></details>';
+}
 function archiveStorageKey(){return "rota-uneb-official-exams-v1:"+encodeURIComponent(S.user||"anon")}
 function readArchiveProgress(){try{const d=JSON.parse(localStorage.getItem(archiveStorageKey())||"{}");return d&&typeof d==="object"&&!Array.isArray(d)?d:{}}catch{return {}}}
 function saveArchiveField(examId,dayId,number,field,value){
@@ -104,7 +117,7 @@ function renderArchive(){
  '<p class="m">A prova oficial inclui redação, mas esta plataforma não oferece correção nem registro dessa parte. A folha abaixo cobre somente as questões objetivas.</p>'+
  '<h3>Folha de respostas</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
  Array.from({length:day.questions},(_,i)=>{const n=i+1,x=data[n]||{};return '<div class="card" style="padding:9px;margin:0"><b>Questão '+n+'</b><label class="m" for="archive-a-'+n+'">Sua resposta</label><select id="archive-a-'+n+'" aria-label="Sua resposta na questão '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'answer\',this.value)"><option value="">Em branco</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.answer===v?'selected':'')+'>'+v+'</option>').join('')+'</select><label class="m" for="archive-k-'+n+'">Gabarito oficial</label><select id="archive-k-'+n+'" aria-label="Gabarito da questão '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'key\',this.value)"><option value="">Não informado</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.key===v?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'}).join('')+
- '</div><p class="m">As respostas ficam salvas neste navegador e nesta conta local do aplicativo. Preencha o gabarito somente após conferir a versão definitiva correspondente ao seu caderno.</p></section>';
+ '</div><p class="m">As respostas ficam salvas neste navegador e nesta conta local do aplicativo. Preencha o gabarito somente após conferir a versão definitiva correspondente ao seu caderno.</p></section>'+renderHistoricalPatterns();
  shell(html);updateArchiveScore(exam.id,day.id);
 }
 
