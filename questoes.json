@@ -58,7 +58,7 @@
       "17"
     ],
     "a": 1,
-    "e": "3·4 − 5 = 7.",
+    "e": "Para calcular f(4), substituímos x por 4 na expressão: f(4) = 3·4 − 5 = 12 − 5 = 7. Portanto, a alternativa correta é 7.",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -150,7 +150,7 @@
       "9"
     ],
     "a": 1,
-    "e": "28 ÷ 4 = 7.",
+    "e": "A média aritmética é obtida somando os valores e dividindo pela quantidade de elementos. Assim: (4 + 6 + 8 + 10) ÷ 4 = 28 ÷ 4 = 7.",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -311,7 +311,7 @@
       "pascal"
     ],
     "a": 2,
-    "e": "Força: newton (N).",
+    "e": "No Sistema Internacional de Unidades (SI), a força é medida em newtons, cujo símbolo é N. O joule mede energia, o watt mede potência e o pascal mede pressão.",
     "disciplina": "Física",
     "dificuldade": "Fácil",
     "ano": null,
@@ -334,7 +334,7 @@
       "14"
     ],
     "a": 1,
-    "e": "Neutro: pH 7.",
+    "e": "Na escala usual de pH, a 25 °C, uma solução neutra apresenta pH igual a 7. Valores menores que 7 indicam acidez, enquanto valores maiores que 7 indicam basicidade, nas condições usuais.",
     "disciplina": "Química",
     "dificuldade": "Fácil",
     "ano": null,
@@ -587,7 +587,7 @@
       "64 cm³"
     ],
     "a": 3,
-    "e": "4 · 4 · 4 = 64.",
+    "e": "O volume de um cubo é calculado elevando a medida da aresta ao cubo: V = a³. Para a = 4 cm, V = 4³ = 4·4·4 = 64 cm³.",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -633,7 +633,7 @@
       "24"
     ],
     "a": 2,
-    "e": "4 · 3 = 12.",
+    "e": "Como os algarismos devem ser distintos, há 4 possibilidades para a primeira posição e 3 para a segunda. Pelo princípio multiplicativo: 4·3 = 12 senhas. A ordem importa, pois 12 e 21 são senhas diferentes.",
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -656,7 +656,7 @@
       "19"
     ],
     "a": 3,
-    "e": "a5 = 3 + 4·4 = 19.",
+    "e": "Em uma progressão aritmética, aₙ = a₁ + (n−1)r. A sequência tem primeiro termo 3 e razão 7−3 = 4. Logo, a₅ = 3 + (5−1)·4 = 3 + 16 = 19.",
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -1116,7 +1116,7 @@
       "60 km/h"
     ],
     "a": 1,
-    "e": "150 ÷ 2 = 75.",
+    "e": "A velocidade escalar média é calculada pela razão entre a distância percorrida e o tempo gasto: vₘ = Δs/Δt. Portanto, vₘ = 150 km ÷ 2 h = 75 km/h.",
     "disciplina": "Física",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1139,7 +1139,7 @@
       "cinética"
     ],
     "a": 3,
-    "e": "Ec = m·v²/2.",
+    "e": "A energia cinética é a energia associada ao movimento de um corpo. Para uma massa m com velocidade v, seu valor é Ec = m·v²/2. A energia potencial está relacionada à posição ou configuração do sistema.",
     "disciplina": "Física",
     "dificuldade": "Fácil",
     "ano": null,
