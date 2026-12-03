@@ -3748,7 +3748,7 @@
     "a": 2,
     "e": "Se x é a largura perpendicular ao muro e y o lado paralelo, então 2x+y=20, logo y=20−2x. A área é A=x(20−2x)=−2x²+20x, uma parábola cujo máximo ocorre em x=5. Assim y=10 e A=50 m².",
     "disciplina": "Matemática",
-    "dificuldade": "Avançada",
+    "dificuldade": "Difícil",
     "ano": null,
     "instituicao": null,
     "referencia": null,
