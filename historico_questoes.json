@@ -917,16 +917,17 @@
     {
       "year": 2026,
       "day": 1,
-      "edition": "UNEB 2026 — 1º dia (Língua Portuguesa/Literatura, parcial)",
+      "edition": "UNEB 2026 — 1º dia (classificação parcial: Português/Literatura, Inglês e Ciências Humanas)",
       "sourceType": "caderno oficial matriz; classificação parcial por questões",
       "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
       "totalQuestions": 45,
-      "classifiedQuestions": 9,
+      "classifiedQuestions": 41,
       "coverageStatus": "parcial",
-      "note": "Classificação inicial de nove questões da seção de Língua Portuguesa e Literatura. As questões 5–10 ainda não foram classificadas; Inglês e Ciências Humanas (questões 16–45) também permanecem pendentes. Nenhuma letra de gabarito foi registrada nesta etapa.",
+      "note": "41 das 45 questões objetivas classificadas individualmente. Permanecem pendentes as questões 7–10 de Língua Portuguesa/Literatura, pois a evidência consultada não permitiu confirmar com segurança seus conteúdos. A questão 42 de Geografia está marcada como anulada. Nenhuma letra de gabarito foi registrada nesta classificação; a classificação temática não equivale a uma análise estatística de incidência.",
       "sourceNotes": [
-        "Caderno oficial UNEB 2026, 1º dia: https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-        "As questões 1–4 e 11–15 foram classificadas a partir dos trechos indexados do caderno oficial; a classificação será ampliada após conferência das demais páginas."
+        "Caderno oficial matriz pós-recursos, versão de Inglês: https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+        "Trechos das questões 5–6, 16–25 e 26–45 conferidos em páginas do caderno oficial indexadas pelo portal da UNEB; questões 7–10 continuam pendentes.",
+        "A questão 42 de Geografia está identificada como anulada no caderno oficial."
       ],
       "questions": [
         {
@@ -965,6 +966,26 @@
           "topic": "Literatura brasileira contemporânea",
           "subtopic": "Violência de gênero em Torto arado",
           "skill": "Interpretar relações entre personagens e identificar formas de violência representadas na narrativa.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 5,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Sintaxe e morfossintaxe",
+          "subtopic": "Pronome relativo e conjunção integrante",
+          "skill": "Distinguir o pronome relativo, seu antecedente e a conjunção integrante que introduz oração subordinada substantiva.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 6,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Interpretação literária",
+          "subtopic": "Voz narrativa e discurso feminista em Niketche",
+          "skill": "Reconhecer a aproximação entre a voz da narradora e a voz autoral na construção de um discurso de crítica às relações de gênero.",
           "officialAnswer": null,
           "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
@@ -1015,6 +1036,307 @@
           "topic": "Sintaxe",
           "subtopic": "Função sintática de expressão nominal",
           "skill": "Identificar a função sintática de uma expressão nominal no contexto da oração.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 16,
+          "discipline": "Inglês",
+          "topic": "Compreensão textual",
+          "subtopic": "Inferência contextual e formas comparativas/superlativas",
+          "skill": "Interpretar uma narrativa curta, inferir informação implícita e avaliar o uso contextual de formas comparativas e superlativas.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 17,
+          "discipline": "Inglês",
+          "topic": "Coesão e intenção comunicativa",
+          "subtopic": "Pronomes pessoais e possessivos em narrativa humorística",
+          "skill": "Relacionar pronomes pessoais e possessivos aos referentes e identificar a finalidade comunicativa global do texto.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 18,
+          "discipline": "Inglês",
+          "topic": "Leitura crítica e mudanças climáticas",
+          "subtopic": "Verbos modais e responsabilidade climática",
+          "skill": "Interpretar posicionamento autoral e relações de responsabilidade internacional, considerando o sentido de verbos modais e auxiliares.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 19,
+          "discipline": "Inglês",
+          "topic": "Argumentação e leitura crítica",
+          "subtopic": "Evidências científicas e persuasão",
+          "skill": "Identificar como dados de pesquisa e referências científicas sustentam a intenção persuasiva de um texto jornalístico.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 20,
+          "discipline": "Inglês",
+          "topic": "Compreensão textual e gramática contextualizada",
+          "subtopic": "Cadeias globais de suprimento, causalidade e condicionais",
+          "skill": "Analisar relações entre ações passadas, decisões presentes e previsões futuras, observando condicionais, modais e reformulações de ideias no texto.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 21,
+          "discipline": "Inglês",
+          "topic": "Semântica e formação de palavras",
+          "subtopic": "Inferência lexical e sufixo -hood",
+          "skill": "Inferir significado pelo contexto e reconhecer como elementos morfológicos contribuem para o sentido de vocábulos em texto sobre saúde pública.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 22,
+          "discipline": "Inglês",
+          "topic": "Leitura multimodal",
+          "subtopic": "Tirinha, humor e intenção comunicativa",
+          "skill": "Interpretar a relação entre linguagem verbal, situação representada e efeito humorístico em uma tirinha.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 23,
+          "discipline": "Inglês",
+          "topic": "Leitura multimodal e linguagem publicitária",
+          "subtopic": "Descrição de produto e demonstrativos",
+          "skill": "Interpretar anúncio de produto e avaliar o emprego contextual de demonstrativos, concordância e vocabulário avaliativo.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 24,
+          "discipline": "Inglês",
+          "topic": "Intertextualidade e interpretação",
+          "subtopic": "Poema e narrativa sobre resistência",
+          "skill": "Relacionar textos literários e reconhecer sentidos de resistência, superação e afirmação pessoal.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 25,
+          "discipline": "Inglês",
+          "topic": "Leitura de gráficos e compreensão textual",
+          "subtopic": "Interpretação de dados sobre hábitos de leitura",
+          "skill": "Extrair informações de gráfico, comparar valores ao longo do tempo e verificar afirmações apoiadas nos dados.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 26,
+          "discipline": "História",
+          "topic": "História política",
+          "subtopic": "Democracia ateniense e democracia representativa",
+          "skill": "Comparar formas históricas de organização política e distinguir democracia direta de democracia representativa.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 27,
+          "discipline": "História",
+          "topic": "História do Brasil",
+          "subtopic": "Abolição da escravidão e interesses das elites agrárias",
+          "skill": "Relacionar a lentidão do processo abolicionista aos interesses econômicos e políticos das elites agrárias.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 28,
+          "discipline": "História",
+          "topic": "História do Brasil republicano",
+          "subtopic": "Canudos, Contestado, cangaço e concentração fundiária",
+          "skill": "Relacionar conflitos e movimentos sociais da Primeira República à estrutura fundiária e às desigualdades no campo.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 29,
+          "discipline": "História",
+          "topic": "História do Brasil",
+          "subtopic": "Propaganda política no Estado Novo",
+          "skill": "Identificar valores políticos e sociais difundidos pela propaganda oficial durante o Estado Novo.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 30,
+          "discipline": "História",
+          "topic": "História contemporânea",
+          "subtopic": "Memória dos ataques nucleares e risco geopolítico",
+          "skill": "Interpretar testemunhos e posicionamentos sobre memória histórica e permanência de riscos geopolíticos contemporâneos.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 31,
+          "discipline": "História",
+          "topic": "Ditadura e redemocratização no Brasil",
+          "subtopic": "Lei da Anistia de 1979 e impunidade",
+          "skill": "Analisar críticas à Lei da Anistia, especialmente a extensão do perdão a agentes estatais envolvidos em violações durante a ditadura.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 32,
+          "discipline": "História",
+          "topic": "História contemporânea",
+          "subtopic": "Guerra do Vietnã e opinião pública",
+          "skill": "Relacionar a cobertura da imprensa aos efeitos da exposição midiática de conflitos sobre a opinião pública.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 33,
+          "discipline": "História",
+          "topic": "Descolonização e Guerra Fria",
+          "subtopic": "Conferência de Bandung e libertação nacional",
+          "skill": "Identificar o papel da articulação afro-asiática nos movimentos de libertação nacional e no não alinhamento.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 34,
+          "discipline": "História",
+          "topic": "História medieval",
+          "subtopic": "Peste Negra, ciência e religiosidade",
+          "skill": "Analisar como concepções religiosas e limites do conhecimento médico influenciaram a compreensão social das doenças na Idade Média.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 35,
+          "discipline": "História",
+          "topic": "História do Brasil colonial",
+          "subtopic": "Fundação de Salvador e posição estratégica",
+          "skill": "Relacionar a fundação de Salvador à estratégia político-administrativa e territorial da colonização portuguesa.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 36,
+          "discipline": "História",
+          "topic": "Imperialismo e colonialismo",
+          "subtopic": "Conferência de Berlim e partilha da África",
+          "skill": "Relacionar acordos entre potências europeias à expansão colonial e à exploração dos territórios africanos.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 37,
+          "discipline": "História",
+          "topic": "Revolução Industrial",
+          "subtopic": "Trabalho infantil na industrialização inglesa",
+          "skill": "Reconhecer condições de trabalho e exploração da mão de obra infantil no contexto da Revolução Industrial.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 38,
+          "discipline": "Geografia",
+          "topic": "Globalização e cultura",
+          "subtopic": "Difusão mundial da cultura hip-hop",
+          "skill": "Interpretar manifestações culturais em diferentes cidades como expressão da circulação e difusão global de práticas culturais.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 39,
+          "discipline": "Geografia",
+          "topic": "Geopolítica",
+          "subtopic": "Distribuição espacial de arsenais e tensões internacionais",
+          "skill": "Interpretar representação cartográfica temática e relacionar a distribuição espacial de recursos estratégicos a tensões geopolíticas.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 40,
+          "discipline": "Geografia",
+          "topic": "Geopolítica latino-americana",
+          "subtopic": "Presença militar dos Estados Unidos e soberania regional",
+          "skill": "Relacionar a atuação geopolítica de potências à disputa por influência e interesses estratégicos na América Latina.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 41,
+          "discipline": "Geografia",
+          "topic": "Globalização e redes",
+          "subtopic": "Internacionalização de clubes esportivos e redes digitais",
+          "skill": "Relacionar a ampliação de seguidores internacionais de uma instituição esportiva à circulação global de informação e à internacionalização.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 42,
+          "discipline": "Geografia",
+          "topic": "Geografia urbana e redes geográficas",
+          "subtopic": "Fixos e fluxos no espaço urbano",
+          "skill": "Distinguir elementos fixos e fluxos na organização de redes urbanas.",
+          "officialAnswer": null,
+          "status": "anulada",
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 43,
+          "discipline": "Geografia",
+          "topic": "Geografia histórica e patrimônio",
+          "subtopic": "Espaço urbano, memória da escravidão e memorialização",
+          "skill": "Relacionar usos pretéritos de um espaço urbano à valorização da memória e à possibilidade de criação de um memorial.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 44,
+          "discipline": "Geografia",
+          "topic": "Geografia econômica",
+          "subtopic": "Setores da economia",
+          "skill": "Classificar atividades econômicas nos setores terciário e secundário a partir de um texto sobre crescimento regional.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
+        },
+        {
+          "number": 45,
+          "discipline": "Geografia",
+          "topic": "Geopolítica e informação",
+          "subtopic": "Guerra híbrida e interpretação de imagens",
+          "skill": "Relacionar uma representação visual ao conceito de disputa geopolítica que combina diferentes formas de influência.",
           "officialAnswer": null,
           "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf"
