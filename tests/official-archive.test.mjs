@@ -10,7 +10,7 @@ function setup(){
  assert.ok(a>=0&&b>a&&c>=0&&d>c);
  const store=new Map();
  const ctx={HISTORICAL_QUESTION_DATA:catalogue,S:{user:"alice"},localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)},document:{getElementById:()=>null}};
- runInNewContext(app.slice(a,b)+app.slice(c,d)+";globalThis.fn={archiveEditions,archivePaper,archiveKey,archiveScore,archiveDiagnosis,saveArchiveField,readArchiveProgress};",ctx);
+ runInNewContext(app.slice(a,b)+app.slice(c,d)+";globalThis.fn={archiveEditions,archivePaper,archiveKeyCoverage,archiveKey,archiveScore,archiveDiagnosis,saveArchiveField,readArchiveProgress};",ctx);
  return ctx.fn;
 }
 test("acervo permite resolver dez cadernos com a versão correta",()=>{
@@ -85,4 +85,13 @@ test("prioridades exigem amostra de pelo menos três questões verificadas disti
  assert.equal(d.priorities.length,1);
  assert.equal(d.priorities[0].n,3);
  assert.equal(d.priorities[0].c,0);
+});
+
+test("auditoria de gabaritos distingue letras registradas, pendências e anulações",()=>{
+ const f=setup(),papers=f.archiveEditions().flatMap(e=>e.days.map(d=>f.archivePaper(e.id,d.id)));
+ let verified=0,pending=0,annulled=0;
+ for(const p of papers){const c=f.archiveKeyCoverage(p);assert.equal(c.total,c.verified+c.pending+c.annulled);verified+=c.verified;pending+=c.pending;annulled+=c.annulled;
+  if(p.exam.year>=2024){assert.equal(p.answerKeyAudit.status,"official-publication-indexed");assert.equal(p.answerKeyAudit.individualAnswerUrl,p.day.answerUrl);assert.match(p.answerKeyAudit.publicationUrl,/^https:\/\/vestibular20/);}
+ }
+ assert.equal(verified,204);assert.equal(verified+pending+annulled,425);
 });

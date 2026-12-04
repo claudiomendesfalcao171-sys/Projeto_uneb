@@ -524,7 +524,16 @@
       ],
       "validQuestions": 43,
       "editionEn": "UNEB 2024 — Day 1 (45/45 questions catalogued)",
-      "noteEn": "All 45 objective questions are catalogued. Questions 3 and 32 are marked as annulled in the consulted paper. English-language and Humanities questions were classified using the official English-version answer sheet. No answer-key letters have been entered in the database."
+      "noteEn": "All 45 objective questions are catalogued. Questions 3 and 32 are marked as annulled in the consulted paper. English-language and Humanities questions were classified using the official English-version answer sheet. No answer-key letters have been entered in the database.",
+      "answerKeyAudit": {
+        "status": "official-publication-indexed",
+        "checkedAt": "2026-12-04",
+        "publicationUrl": "https://vestibular2024.uneb.br/2023/12/27/divulgacao-do-gabarito-definitivo-das-provas/",
+        "publishedAt": "2023-12-27",
+        "officialBookletPublicationUrl": "https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",
+        "individualAnswerUrl": "https://uneb.selecao.net.br/painel/provas/objetiva/html/1/0",
+        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida."
+      }
     },
     {
       "year": 2024,
@@ -1023,7 +1032,16 @@
       "annulledQuestions": [],
       "validQuestions": 40,
       "editionEn": "UNEB 2024 — Day 2",
-      "noteEn": "All 40 objective questions were classified individually. The records include subject, topic, skill and, when explicitly shown in the consulted answer sheet, the corresponding answer letter. Question statements, source texts, images and options are not stored. The subject distribution was checked against the topic index: question 32 belongs to Chemistry; Physics questions are 33–40."
+      "noteEn": "All 40 objective questions were classified individually. The records include subject, topic, skill and, when explicitly shown in the consulted answer sheet, the corresponding answer letter. Question statements, source texts, images and options are not stored. The subject distribution was checked against the topic index: question 32 belongs to Chemistry; Physics questions are 33–40.",
+      "answerKeyAudit": {
+        "status": "official-publication-indexed",
+        "checkedAt": "2026-12-04",
+        "publicationUrl": "https://vestibular2024.uneb.br/2023/12/27/divulgacao-do-gabarito-definitivo-das-provas/",
+        "publishedAt": "2023-12-27",
+        "officialBookletPublicationUrl": "https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",
+        "individualAnswerUrl": "https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0",
+        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida."
+      }
     },
     {
       "year": 2025,
@@ -1594,7 +1612,16 @@
       ],
       "validQuestions": 44,
       "editionEn": "UNEB 2025 — Day 1, English version",
-      "noteEn": "All 45 questions were classified by topic using indexed excerpts from the official PDF in the English version. Question 18 is annulled, leaving 44 valid questions. Full opening and download of the PDF remain unavailable; no answer keys have been recorded."
+      "noteEn": "All 45 questions were classified by topic using indexed excerpts from the official PDF in the English version. Question 18 is annulled, leaving 44 valid questions. Full opening and download of the PDF remain unavailable; no answer keys have been recorded.",
+      "answerKeyAudit": {
+        "status": "official-publication-indexed",
+        "checkedAt": "2026-12-04",
+        "publicationUrl": "https://vestibular2025.uneb.br/?p=147",
+        "publishedAt": "2025-01-24",
+        "officialBookletPublicationUrl": "https://vestibular2025.uneb.br/?p=149",
+        "individualAnswerUrl": "https://uneb.selecao.net.br/painel/provas/objetiva/html/14/0",
+        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida."
+      }
     },
     {
       "year": 2025,
@@ -2149,7 +2176,16 @@
       ],
       "validQuestions": 39,
       "editionEn": "UNEB 2025 — Day 2",
-      "noteEn": "All 40 questions from Day 2 were catalogued and checked against indexed excerpts from the official paper. Mathematics (Q1–15), Physics (Q16–23), Chemistry (Q24–31) and Biology (Q32–40) have verified topic classifications; Q26 is explicitly marked as annulled. This leaves 39 valid questions. Definitive answer letters have not been entered because the official lookup is individualized in the candidate portal."
+      "noteEn": "All 40 questions from Day 2 were catalogued and checked against indexed excerpts from the official paper. Mathematics (Q1–15), Physics (Q16–23), Chemistry (Q24–31) and Biology (Q32–40) have verified topic classifications; Q26 is explicitly marked as annulled. This leaves 39 valid questions. Definitive answer letters have not been entered because the official lookup is individualized in the candidate portal.",
+      "answerKeyAudit": {
+        "status": "official-publication-indexed",
+        "checkedAt": "2026-12-04",
+        "publicationUrl": "https://vestibular2025.uneb.br/?p=147",
+        "publishedAt": "2025-01-24",
+        "officialBookletPublicationUrl": "https://vestibular2025.uneb.br/?p=149",
+        "individualAnswerUrl": "https://uneb.selecao.net.br/painel/provas/objetiva/html/15/0",
+        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida."
+      }
     },
     {
       "year": 2026,
@@ -2682,7 +2718,16 @@
       ],
       "validQuestions": 44,
       "editionEn": "UNEB 2026 — Day 1 (45 questions catalogued; 44 valid and one annulled)",
-      "noteEn": "All 45 objective questions are catalogued by topic. Geography question 42 is annulled, leaving 44 valid questions. Portuguese Language/Literature questions 7–15 were reviewed using the indexed transcription of the mirrored master paper, checked against the identification and address of the official paper. Because direct access to the official PDF was limited during this review, these records have medium confidence. No answer-key letters have been recorded."
+      "noteEn": "All 45 objective questions are catalogued by topic. Geography question 42 is annulled, leaving 44 valid questions. Portuguese Language/Literature questions 7–15 were reviewed using the indexed transcription of the mirrored master paper, checked against the identification and address of the official paper. Because direct access to the official PDF was limited during this review, these records have medium confidence. No answer-key letters have been recorded.",
+      "answerKeyAudit": {
+        "status": "official-publication-indexed",
+        "checkedAt": "2026-12-04",
+        "publicationUrl": "https://vestibular2026.uneb.br/?p=603",
+        "publishedAt": "2026-01-23",
+        "officialBookletPublicationUrl": "https://vestibular2026.uneb.br/?p=608",
+        "individualAnswerUrl": "https://uneb.selecao.net.br/painel/provas/objetiva/html/61/0",
+        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida."
+      }
     },
     {
       "year": 2026,
@@ -3231,7 +3276,16 @@
       ],
       "validQuestions": 37,
       "editionEn": "UNEB 2026 — Day 2",
-      "noteEn": "All 40 positions in the paper have been classified by topic. Questions 4, 10 and 11 are marked as annulled in the official paper and are identified separately. Question 3 was revalidated against the official index on page 4: comparison of distances in the Cartesian plane. Answer letters have not been entered because the definitive answer sheet is individualized in the examination board portal. Topic classification for the remaining questions was checked against the official paper and secondary indexes; confidence is medium where the official index provides insufficient textual description. The subject distribution was reviewed: Physics covers questions 16–23 and Chemistry questions 24–31; question 25 is Chemistry."
+      "noteEn": "All 40 positions in the paper have been classified by topic. Questions 4, 10 and 11 are marked as annulled in the official paper and are identified separately. Question 3 was revalidated against the official index on page 4: comparison of distances in the Cartesian plane. Answer letters have not been entered because the definitive answer sheet is individualized in the examination board portal. Topic classification for the remaining questions was checked against the official paper and secondary indexes; confidence is medium where the official index provides insufficient textual description. The subject distribution was reviewed: Physics covers questions 16–23 and Chemistry questions 24–31; question 25 is Chemistry.",
+      "answerKeyAudit": {
+        "status": "official-publication-indexed",
+        "checkedAt": "2026-12-04",
+        "publicationUrl": "https://vestibular2026.uneb.br/?p=603",
+        "publishedAt": "2026-01-23",
+        "officialBookletPublicationUrl": "https://vestibular2026.uneb.br/?p=608",
+        "individualAnswerUrl": "https://uneb.selecao.net.br/painel/provas/objetiva/html/62/0",
+        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida."
+      }
     }
   ],
   "comparativeAnalysis": {

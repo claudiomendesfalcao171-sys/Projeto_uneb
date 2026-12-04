@@ -298,14 +298,14 @@ a:hover{text-decoration-thickness:2px}
 /* ===== ACERVO DE PROVAS OFICIAIS E FOLHA DE RESPOSTAS ===== */
 const EXAM_ARCHIVE=[
 {id:"uneb-2026",year:2026,title:"Vestibular UNEB 2026",source:"https://vestibular2026.uneb.br/?p=608",days:[
-{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/61/0"},
-{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/62/0"}]},
+{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",answerInfo:"Gabarito definitivo individual do primeiro dia (o portal oficial pode exigir autenticação).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/61/0"},
+{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",answerInfo:"Gabarito definitivo individual do segundo dia (o portal oficial pode exigir autenticação).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/62/0"}]},
 {id:"uneb-2025",year:2025,title:"Vestibular UNEB 2025",source:"https://vestibular2025.uneb.br/?p=149",days:[
-{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/14/0"},
-{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",pdfLabel:"Abrir caderno oficial (PDF)",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/15/0"}]},
+{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",answerInfo:"Gabarito definitivo individual do primeiro dia (o portal oficial pode exigir autenticação).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/14/0"},
+{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",pdfLabel:"Abrir caderno oficial (PDF)",answerInfo:"Gabarito definitivo individual do segundo dia (o portal oficial pode exigir autenticação).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/15/0"}]},
 {id:"uneb-2024",year:2024,title:"Vestibular UNEB 2024",source:"https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",days:[
-{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/1/0"},
-{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0"}]}
+{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",answerInfo:"Gabarito definitivo individual do primeiro dia (o portal oficial pode exigir autenticação).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/1/0"},
+{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",answerInfo:"Gabarito definitivo individual do segundo dia (o portal oficial pode exigir autenticação).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0"}]}
 ];
 const HISTORICAL_COVERAGE_2026=[
  {discipline:"Língua Portuguesa e Literatura",range:"Questions 1–15",pattern:"Leitura de textos literários, interpretação de sentidos e efeitos de linguagem e análise da língua em contexto.",skills:"Inferência textual e análise contextual da linguagem."},
@@ -360,7 +360,7 @@ function archiveEditions(){
  const older=[2023,2022].map(year=>{
   const papers=sources.filter(s=>s.year===year&&[1,2].includes(s.day)&&Array.isArray(s.questions)&&s.sourceUrl&&s.answerKeyUrl).sort((a,b)=>a.day-b.day);
   if(papers.length!==2)return null;
-  return {id:"uneb-"+(year===2022?"2022-2":year),year,title:"Vestibular UNEB "+(year===2022?"2022.2":year),source:papers[0].archiveUrl||papers[0].officialMirrorPage||papers[0].sourceUrl,days:papers.map(p=>({id:"day"+p.day,label:(p.day===1?"Dia 1 — Linguagens e Humanas":"Dia 2 — Matemática e Natureza")+" · Test "+p.sourceVersion,questions:p.totalQuestions,pdf:p.sourceUrl,answerUrl:p.answerKeyUrl,answerInfo:"Final answer key for Test "+p.sourceVersion+". Use the exact linked booklet."}))};
+  return {id:"uneb-"+(year===2022?"2022-2":year),year,title:"Vestibular UNEB "+(year===2022?"2022.2":year),source:papers[0].archiveUrl||papers[0].officialMirrorPage||papers[0].sourceUrl,days:papers.map(p=>({id:"day"+p.day,label:(p.day===1?"Dia 1 — Linguagens e Humanas":"Dia 2 — Matemática e Natureza")+" · Prova "+p.sourceVersion,questions:p.totalQuestions,pdf:p.sourceUrl,answerUrl:p.answerKeyUrl,answerInfo:"Gabarito definitivo da Prova "+p.sourceVersion+". Utilize exatamente o caderno vinculado."}))};
  }).filter(Boolean);
  return [...EXAM_ARCHIVE,...older];
 }
@@ -371,7 +371,17 @@ function archivePaper(examId,dayId){
  // Match the exact booklet, not only the year or question number.
  const catalogue=sources.find(x=>x.sourceUrl===day.pdf&&x.totalQuestions===day.questions);
  const questions=new Map((catalogue?.questions||[]).map(q=>[q.number,q]));
- return {exam,day,questions};
+ return {exam,day,questions,answerKeyAudit:catalogue?.answerKeyAudit??null};
+}
+function archiveKeyCoverage(paper){
+ const stats={total:paper.day.questions,annulled:0,verified:0,pending:0};
+ for(let n=1;n<=stats.total;n++){
+  const q=paper.questions.get(n);
+  if(q?.status==="anulada")stats.annulled++;
+  else if(/^[A-E]$/.test(q?.officialAnswer||""))stats.verified++;
+  else stats.pending++;
+ }
+ return stats;
 }
 function archiveKey(q,x){
  if(q?.status==="anulada")return {kind:"annulled",key:null};
@@ -506,6 +516,7 @@ async function renderArchive(){
  const day=exam.days.find(x=>x.id===previousDay)||exam.days[0];
  const paper=archivePaper(exam.id,day.id);
  const data=readArchiveProgress()[exam.id+":"+day.id]||{};
+ const keyCoverage=archiveKeyCoverage(paper),audit=paper.answerKeyAudit;
  const html='<section class="card"><h2>Acervo de provas oficiais</h2>'+
  '<p>Use o caderno original da UNEB e registre suas respostas aqui. Os PDFs e páginas são fontes oficiais externas; a plataforma não reproduz conteúdo protegido das provas.</p>'+
  (!HISTORICAL_QUESTION_DATA?'<p role="alert">Não foi possível carregar o catálogo. As folhas manuais continuam disponíveis; reabra esta página para tentar novamente.</p>':'')+
@@ -514,14 +525,14 @@ async function renderArchive(){
  '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Abrir caderno oficial (PDF)</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">Consultar publicação do gabarito oficial</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Site da edição</a></div>'+
  '<p class="m">'+esc(day.answerInfo)+' O portal oficial pode exigir autenticação para exibir o gabarito individual. Esta plataforma não armazena nem solicita suas credenciais.</p>'+
  '<p class="m">Somente questões objetivas. Os gabaritos verificados correspondem ao caderno vinculado. Gabaritos manuais são contabilizados separadamente. Questões anuladas não entram no aproveitamento.</p>'+
- '<h3>Folha de respostas</h3><p id="archive-video-summary" class="m" role="status">Consultando resoluções em vídeo…</p><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
+ '<section class="card"><h3>Cobertura dos gabaritos deste caderno</h3><p>'+keyCoverage.verified+' verificados · '+keyCoverage.pending+' pendentes · '+keyCoverage.annulled+' anulados</p>'+(audit?'<p class="m">Publicação definitiva identificada em '+esc(audit.publishedAt)+'. '+esc(audit.note)+'</p><a href="'+esc(audit.publicationUrl)+'" target="_blank" rel="noopener noreferrer">Ver anúncio oficial do gabarito definitivo</a>':'')+'</section><h3>Folha de respostas</h3><p id="archive-video-summary" class="m" role="status">Consultando resoluções em vídeo…</p><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
  Array.from({length:day.questions},(_,i)=>{
   const n=i+1,x=data[n]||{},q=paper.questions.get(n),k=archiveKey(q,x);
   const opts=(field)=>["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x[field]===v?'selected':'')+'>'+v+'</option>').join("");
   const handler=field=>'saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\''+field+'\',this.value)';
   return '<div class="card" style="padding:9px;margin:0"><b>Questão '+n+'</b>'+(q?'<p class="m">'+esc(q.discipline)+' · '+esc(q.topic)+'</p>':'')+
-   (k.kind==="annulled"?'<p>Anulada</p>':'<label class="m" for="archive-a-'+n+'">Sua resposta</label><select id="archive-a-'+n+'" aria-label="Your answer to question '+n+'" onchange="'+handler("answer")+'"><option value="">Em branco</option>'+opts("answer")+'</select>'+
-   (k.kind==="verified"?'<p class="m">Gabarito oficial (verificado)</p>':'<label class="m" for="archive-k-'+n+'">Gabarito manual</label><select id="archive-k-'+n+'" aria-label="Manual key for question '+n+'" onchange="'+handler("key")+'"><option value="">Não informado</option>'+opts("key")+'</select>'))+
+   (k.kind==="annulled"?'<p>Anulada</p>':'<label class="m" for="archive-a-'+n+'">Sua resposta</label><select id="archive-a-'+n+'" aria-label="Sua resposta à questão '+n+'" onchange="'+handler("answer")+'"><option value="">Em branco</option>'+opts("answer")+'</select>'+
+   (k.kind==="verified"?'<p class="m">Gabarito oficial (verificado)</p>':'<label class="m" for="archive-k-'+n+'">Gabarito manual</label><select id="archive-k-'+n+'" aria-label="Gabarito manual da questão '+n+'" onchange="'+handler("key")+'"><option value="">Não informado</option>'+opts("key")+'</select>'))+
    '<p class="m" id="archive-status-'+n+'" aria-live="polite">'+esc(archiveRowStatus(q,x))+'</p><div id="archive-video-'+n+'"></div></div>';
  }).join("")+
  '</div><p class="m">As respostas são salvas neste dispositivo para a conta conectada. Entram no backup de estudos, mas ainda não são sincronizadas na nuvem.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
