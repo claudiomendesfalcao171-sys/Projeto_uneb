@@ -2651,7 +2651,7 @@
       "totalQuestions": 40,
       "classifiedQuestions": 40,
       "coverageStatus": "completa",
-      "note": "As 40 posições do caderno foram classificadas tematicamente. A questão 4 consta como anulada e foi identificada separadamente. As letras do gabarito não foram preenchidas: o espelho definitivo é individualizado no portal da banca. A classificação foi conferida com o caderno oficial e índices secundários de questões; por isso, a confiança temática é média quando não há descrição textual suficiente no espelho. As questões 3 e 11 têm classificação provisória de baixa confiança e devem ser revalidadas contra o caderno integral antes de qualquer análise fina de recorrência. A distribuição disciplinar foi revisada: Física corresponde às questões 16–23 e Química às questões 24–31; a questão 25 é de Química.",
+      "note": "As 40 posições do caderno foram classificadas tematicamente. As questões 4, 10 e 11 constam como anuladas no caderno oficial e foram identificadas separadamente. A questão 3 foi revalidada diretamente pelo índice oficial da página 4: comparação de distâncias no plano cartesiano. As letras do gabarito não foram preenchidas: o espelho definitivo é individualizado no portal da banca. A classificação temática das demais questões foi conferida com o caderno oficial e índices secundários; por isso, a confiança é média quando não há descrição textual suficiente no espelho. A distribuição disciplinar foi revisada: Física corresponde às questões 16–23 e Química às questões 24–31; a questão 25 é de Química.",
       "sourceNotes": [
         "Caderno oficial UNEB 2026, 2º dia: https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
         "Índice temático secundário Quanta Aulas: https://quantaaulas.com/vestibulares/edicoes/uneb/uneb-2026-dia2-prova/",
@@ -2683,13 +2683,14 @@
         {
           "number": 3,
           "discipline": "Matemática",
-          "topic": "Matemática financeira",
-          "subtopic": "Cálculos financeiros básicos",
-          "skill": "Interpretar uma situação financeira e selecionar operações aritméticas adequadas.",
+          "topic": "Geometria analítica",
+          "subtopic": "Distância entre pontos no plano cartesiano",
+          "skill": "Calcular e comparar distâncias entre a origem e pontos representados no plano cartesiano para identificar o local mais próximo.",
           "officialAnswer": null,
-          "confidence": "baixa",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn990099search7"
         },
         {
           "number": 4,
@@ -2763,22 +2764,26 @@
           "discipline": "Matemática",
           "topic": "Geometria analítica",
           "subtopic": "Área de triângulo no plano cartesiano",
-          "skill": "Determinar interseções de retas com eixos e calcular área no plano cartesiano.",
+          "skill": "Questão anulada no caderno oficial; não contabilizar como cobrança válida de conteúdo.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "anulada",
+          "answerEvidence": "questão indicada expressamente como anulada no caderno oficial",
+          "sourceEvidence": "turn246851search0"
         },
         {
           "number": 11,
           "discipline": "Matemática",
           "topic": "Álgebra e funções",
           "subtopic": "Modelagem por função linear",
-          "skill": "Interpretar dados de processamento e estimar uma variável por um modelo funcional.",
+          "skill": "Questão anulada no caderno oficial; não contabilizar como cobrança válida de conteúdo.",
           "officialAnswer": null,
-          "confidence": "baixa",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "anulada",
+          "answerEvidence": "questão indicada expressamente como anulada no caderno oficial",
+          "sourceEvidence": "turn246851search0"
         },
         {
           "number": 12,
@@ -3101,9 +3106,11 @@
         }
       ],
       "annulledQuestions": [
-        4
+        4,
+        10,
+        11
       ],
-      "validQuestions": 39
+      "validQuestions": 37
     }
   ],
   "comparativeAnalysis": {
@@ -3289,7 +3296,7 @@
         "counts": [
           15,
           15,
-          14
+          12
         ]
       },
       {
@@ -3316,7 +3323,8 @@
           9
         ]
       }
-    ]
+    ],
+    "observacao": "As contagens válidas excluem Q26 (2025) e Q4, Q10 e Q11 (2026); em 2024, nenhuma questão do segundo dia foi registrada como anulada."
   },
   "comparativeFirstDay": {
     "sampleYears": [
