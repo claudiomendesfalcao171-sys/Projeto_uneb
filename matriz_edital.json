@@ -46,7 +46,8 @@
         {
           "label": "Intertextualidade e formas do discurso",
           "topics": [
-            "Intertextualidade e paródia"
+            "Intertextualidade e paródia",
+            "Word formation and affixes"
           ],
           "pattern": "Paráfrase, paródia, citação e formas direta, indireta e indireta livre ainda precisam de itens específicos."
         }
@@ -193,7 +194,9 @@
         },
         {
           "label": "Mundo feudal e formação do mundo islâmico",
-          "topics": [],
+          "topics": [
+            "Mundo feudal e formação do mundo islâmico"
+          ],
           "pattern": "Comparar estruturas políticas, sociais e culturais do período medieval."
         }
       ],
@@ -265,6 +268,7 @@
         {
           "label": "Lógica matemática",
           "topics": [
+            "Lógica matemática",
             "Lógica matemática"
           ],
           "pattern": "Proposições, operações lógicas e sentenças; ainda sem questão específica associada no banco."
@@ -331,7 +335,9 @@
         },
         {
           "label": "Trigonometria e resolução de triângulos",
-          "topics": [],
+          "topics": [
+            "Trigonometria"
+          ],
           "pattern": "Aplicar razões trigonométricas, relações métricas e resolução de triângulos."
         }
       ]
@@ -381,6 +387,7 @@
         {
           "label": "Física moderna e nuclear",
           "topics": [
+            "Física moderna e nuclear",
             "Física moderna e nuclear"
           ],
           "pattern": "Radioatividade, meia-vida, fissão, fusão e natureza da luz."
@@ -432,7 +439,8 @@
         {
           "label": "Eletroquímica, radioatividade e processos industriais",
           "topics": [
-            "Polímeros e materiais"
+            "Polímeros e materiais",
+            "Eletroquímica"
           ],
           "pattern": "Aplicar conceitos a pilhas, eletrólise, materiais e impactos socioambientais."
         },
@@ -488,7 +496,10 @@
         },
         {
           "label": "Divisão celular, reprodução e desenvolvimento",
-          "topics": [],
+          "topics": [
+            "Divisão celular e meiose",
+            "Reprodução das angiospermas"
+          ],
           "pattern": "Relacionar mitose, meiose, fecundação, reprodução e desenvolvimento dos organismos."
         },
         {
