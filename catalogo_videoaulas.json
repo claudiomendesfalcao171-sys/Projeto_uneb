@@ -1912,6 +1912,10 @@
         {
           "videoId": "A4wFJ_np1Z0",
           "stage": "study"
+        },
+        {
+          "videoId": "eAAKzZcbITI",
+          "stage": "study"
         }
       ]
     },
@@ -1981,6 +1985,10 @@
           "stage": "study"
         },
         {
+          "videoId": "o347WMyy4aE",
+          "stage": "study"
+        },
+        {
           "videoId": "8Odjs6gmMRA",
           "stage": "study"
         },
@@ -1999,6 +2007,18 @@
         {
           "videoId": "cyRn0Hla-TM",
           "stage": "study"
+        },
+        {
+          "videoId": "qXfu31IC8Q4",
+          "stage": "study"
+        },
+        {
+          "videoId": "PaAT6t99zYE",
+          "stage": "study"
+        },
+        {
+          "videoId": "F2EPLymC_h4",
+          "stage": "review"
         },
         {
           "videoId": "jQ131Wc8E1I",
@@ -5962,6 +5982,23 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=A4wFJ_np1Z0",
           "scopeNote": "Descrição pública confirma introdução à Física, SI e notação científica; complementar ordem de grandeza.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "eAAKzZcbITI",
+          "title": "Vetores — aula completa com exercícios",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": 2991,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=eAAKzZcbITI",
+          "scopeNote": "Grandezas vetoriais e escalares; operações vetoriais. Não cobre necessariamente análise dimensional.",
+          "playbackVerified": false,
+          "publishedAt": "2019-08-04",
+          "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw"
         }
       ]
     },
@@ -5998,6 +6035,23 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=a7RxDGo8Zks",
           "scopeNote": "Introdução ao movimento; requer complementação com MU, MUV e gráficos.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "o347WMyy4aE",
+          "title": "Movimento uniformemente variado — Cinemática, aula 3",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": 4146,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=o347WMyy4aE",
+          "scopeNote": "MUV, teoria e exercícios; complementar os demais tipos de movimento.",
+          "playbackVerified": false,
+          "publishedAt": "2020-07-09",
+          "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw"
         }
       ]
     },
@@ -6121,6 +6175,55 @@
           "scopeNote": "Lei de Hooke. Identificador corroborado por fonte secundária; página direta indisponível nesta consulta.",
           "playbackVerified": false,
           "publishedAt": "2015-05-11"
+        },
+        {
+          "youtubeId": "qXfu31IC8Q4",
+          "title": "Impulso e quantidade de movimento — Dinâmica, aula 10",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": 3345,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=qXfu31IC8Q4",
+          "scopeNote": "Teoria e exercícios de impulso e quantidade de movimento.",
+          "playbackVerified": false,
+          "publishedAt": "2020-08-02",
+          "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw"
+        },
+        {
+          "youtubeId": "PaAT6t99zYE",
+          "title": "Conservação da quantidade de movimento — Dinâmica, aula 11",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": 3951,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=PaAT6t99zYE",
+          "scopeNote": "Continuação da aula 10; conservação da quantidade de movimento.",
+          "playbackVerified": false,
+          "publishedAt": "2020-08-05",
+          "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw"
+        },
+        {
+          "youtubeId": "F2EPLymC_h4",
+          "title": "Leis de Newton — ENEM 2025",
+          "channel": "Professor Boaro",
+          "role": "revisao",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=F2EPLymC_h4",
+          "scopeNote": "Retomada temática das leis de Newton; escopo detalhado e reprodução ainda não conferidos.",
+          "playbackVerified": false
         }
       ]
     },
