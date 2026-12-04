@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "edital": "UNEB Vestibular 2027 — Edital 082/2026, Anexo II",
   "matrixFile": "matriz_edital.json",
-  "notice": "Estrutura inicial derivada da matriz curricular existente. Não comprova cobertura integral do Anexo II. Nenhum vídeo foi verificado ou cadastrado nesta etapa. Os temas do banco são etiquetas curriculares, não necessariamente a granularidade final de cada aula.",
+  "notice": "Estrutura inicial derivada da matriz curricular existente; não comprova cobertura integral do Anexo II. Vídeos com metadados conferidos têm escopo e duração aproximada indicados, sem garantia de revisão integral do conteúdo ou disponibilidade contínua.",
   "modules": [
     {
       "id": "mod-lingua-portuguesa-01",
@@ -2532,7 +2532,22 @@
       "id": "matematica--conjuntos-numericos",
       "discipline": "Matemática",
       "topic": "Conjuntos numéricos",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "rDEJDS5zJ3U",
+          "title": "Conjuntos numéricos — Prof. Gis #01",
+          "channel": "Gis com Giz",
+          "durationSeconds": 780,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
+          "scopeNote": "Introdução aos conjuntos numéricos; não substitui o estudo de números complexos."
+        }
+      ]
     },
     {
       "id": "matematica--progressoes",
@@ -2544,7 +2559,22 @@
       "id": "matematica--razao-e-proporcao",
       "discipline": "Matemática",
       "topic": "Razão e proporção",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "mKm-asQ7iLs",
+          "title": "Razão e proporção — Matemática básica",
+          "channel": "Professora Angela Matemática",
+          "durationSeconds": 600,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://summarizer.tube/summary/mKm-asQ7iLs",
+          "scopeNote": "Revisão de conceitos de razão e proporção com exemplos; aprofundamento será selecionado separadamente."
+        }
+      ]
     },
     {
       "id": "matematica--minimo-multiplo-comum-em-contexto",
@@ -2598,7 +2628,22 @@
       "id": "matematica--porcentagem",
       "discipline": "Matemática",
       "topic": "Porcentagem",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "azedx0uou64",
+          "title": "Aprenda porcentagem em 8 minutos | Fácil e rápido",
+          "channel": "Dicasdemat — Sandro Curió",
+          "durationSeconds": 540,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
+          "scopeNote": "Introdução ao cálculo percentual; aumentos sucessivos e juros precisam de recursos próprios."
+        }
+      ]
     },
     {
       "id": "matematica--juros",
@@ -2634,7 +2679,22 @@
       "id": "matematica--trigonometria-no-triangulo-retangulo",
       "discipline": "Matemática",
       "topic": "Trigonometria no triângulo retângulo",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "D-E_A04ReTE",
+          "title": "Seno, cosseno e tangente — Trigonometria no triângulo retângulo",
+          "channel": "Gis com Giz",
+          "durationSeconds": 1740,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://dequestoes.com.br/assuntos/matematica/trigonometria-no-triangulo-retangulo/",
+          "scopeNote": "Razões trigonométricas no triângulo retângulo; não abrange toda a trigonometria."
+        }
+      ]
     },
     {
       "id": "fisica--fisica",

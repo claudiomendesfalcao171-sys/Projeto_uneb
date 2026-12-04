@@ -78,3 +78,7 @@ Conferência visual das páginas físicas 78–84 da [cópia da republicação](
 ### Sequência pedagógica e leitura literária
 
 Todos os 55 módulos receberam pré-requisitos sugeridos (decisão pedagógica, não exigência do edital), com ordenação topológica e detecção de ciclos. As dez obras indicadas no Anexo III foram catalogadas a partir da página física 87 da republicação, sem reprodução de conteúdo das obras. A interface exibe a lista e os pré-requisitos. A confirmação do PDF primário e a curadoria de vídeos continuam pendentes. Testes de `f003498` aprovados.
+
+### Curadoria audiovisual — lote piloto de Matemática
+
+Em 04/12/2026, quatro videoaulas gratuitas tiveram páginas do YouTube identificadas e duração aproximada corroborada por páginas de referência. Foram associadas a conjuntos numéricos, razão e proporção, porcentagem e trigonometria no triângulo retângulo. Estado `verified` nesta rodada significa conferência de metadados públicos, não revisão integral do conteúdo. `verificationLevel`, `durationApproximate`, `metadataSourceUrl` e `scopeNote` explicitam essa limitação. Não contabilizar estas quatro aulas como cobertura completa dos 146 objetivos. As demais lacunas permanecem abertas. Testes do commit `cc0c271` aprovados. Próxima prioridade: ampliar a curadoria e criar acompanhamento local de progresso audiovisual.

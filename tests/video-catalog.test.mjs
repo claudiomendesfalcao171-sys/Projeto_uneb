@@ -62,3 +62,13 @@ test("resoluções oficiais possuem identificação de caderno e questão sem du
   if(entry.startSeconds!==undefined)assert.ok(Number.isInteger(entry.startSeconds)&&entry.startSeconds>=0);
  }
 });
+
+test("lote piloto registra duração aproximada, escopo e origem dos metadados",()=>{
+ const pilot=catalog.topics.flatMap(t=>t.videos.filter(v=>v.verificationLevel==="metadata"));
+ assert.ok(pilot.length>=4);
+ for(const v of pilot){
+  assert.equal(v.durationApproximate,true);
+  assert.ok(v.scopeNote.trim());
+  assert.match(v.metadataSourceUrl,/^https:\/\//);
+ }
+});

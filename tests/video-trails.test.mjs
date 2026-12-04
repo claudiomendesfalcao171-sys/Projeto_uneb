@@ -5,7 +5,8 @@ import {prepareCatalog,coverage,filterTrails,topicResources,isVerifiedVideo} fro
 const read=p=>JSON.parse(readFileSync(new URL("../"+p,import.meta.url),"utf8"));
 const raw=read("catalogo_videoaulas.json"),matrix=read("matriz_edital.json"),questions=read("questoes.json"),lessons=read("conteudos.json");
 test("catálogo vazio de vídeos mostra lacunas reais, sem cobertura fictícia",()=>{
- const c=prepareCatalog(raw),v=coverage(c);
+ const empty=structuredClone(raw);for(const t of empty.topics)t.videos=[];
+ const c=prepareCatalog(empty),v=coverage(c);
  assert.equal(v.modules,55);assert.equal(v.topics,123);
  assert.equal(v.covered,0);assert.equal(v.videos,0);
  assert.equal(filterTrails(c,{status:"covered"}).length,0);
@@ -21,7 +22,7 @@ test("só exibe vídeo gratuito verificado com identificador e metadados válido
  const v={youtubeId:"abcdefghijk",status:"verified",free:true,title:"Exemplo de teste",channel:"Canal de teste",durationSeconds:600,checkedAt:"2026-12-04",role:"principal"};
  assert.equal(isVerifiedVideo(v),true);
  for(const bad of [{status:"pending"},{free:false},{youtubeId:"https://example.com"},{durationSeconds:0}])assert.equal(isVerifiedVideo({...v,...bad}),false);
- const copy=structuredClone(raw);copy.topics[0].videos=[v,{...v,status:"pending"}];
+ const copy=structuredClone(raw);for(const t of copy.topics)t.videos=[];copy.topics[0].videos=[v,{...v,status:"pending"}];
  const c=prepareCatalog(copy);assert.equal(coverage(c).covered,1);assert.equal(coverage(c).videos,1);
  assert.ok(filterTrails(c,{status:"covered"}).length>=1);
 });
