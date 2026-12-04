@@ -1824,6 +1824,20 @@
           "url": "https://www.vestibular2013.uneb.br/wp-content/uploads/manual_candidato_vest_13..pdf",
           "evidencia": "O manual oficial informa aplicação das provas escritas em 13 e 14/01/2013 e publicação do gabarito em 15/01/2013. A informação é coerente com o PDF oficial do Caderno 1, que identifica aplicação em 13/01/2013 e contém uma tabela de gabarito no próprio arquivo.",
           "limite": "O cronograma confirma as datas previstas, mas não certifica que a tabela impressa seja o gabarito definitivo após recursos. A associação das respostas continua condicionada à identificação da marcação do caderno e à conferência visual."
+        },
+        {
+          "ano": 2013,
+          "tipo": "caderno-oficial-do-primeiro-dia-contem-tabela-de-gabarito-com-identificador-do-caderno",
+          "url": "https://vestibular2017.uneb.br/wp-content/themes/vestibular/docs/UNEB2013_cad1.pdf#page=22",
+          "evidencia": "A página 22 do PDF oficial do Caderno 1 apresenta uma tabela de gabarito e declara a marcação de rodapé à qual ela corresponde. A tabela abrange Língua Portuguesa e Literatura, Língua Estrangeira (com colunas separadas para Inglês, Francês e Espanhol) e Ciências Humanas.",
+          "limite": "A tabela é evidência do gabarito impresso no próprio arquivo, mas não comprova por si só que a versão seja definitiva após recursos. Não misturar as colunas de idiomas nem aplicar as respostas a outra variante do caderno."
+        },
+        {
+          "ano": 2013,
+          "tipo": "caderno-oficial-do-segundo-dia-contem-tabela-de-gabarito-com-identificador-do-caderno",
+          "url": "https://vestibular2017.uneb.br/wp-content/themes/vestibular/docs/UNEB2013_cad2.pdf#page=18",
+          "evidencia": "A página 18 do PDF oficial do Caderno 2 apresenta uma tabela de gabarito vinculada à marcação de rodapé identificada no próprio documento. A tabela cobre Matemática (questões 1–15) e Ciências da Natureza (questões 16–40).",
+          "limite": "A tabela é evidência do gabarito impresso no próprio arquivo, mas não comprova por si só que a versão seja definitiva após recursos. A marcação precisa ser preservada na associação das respostas."
         }
       ],
       "observacoesDeRecuperacao": [
