@@ -31,8 +31,8 @@
     "topicsWithInitialLesson": 123,
     "modules": 55,
     "objectives": 146,
-    "uniqueVerifiedVideoIds": 177,
-    "uniqueRegisteredVideoIds": 199
+    "uniqueVerifiedVideoIds": 180,
+    "uniqueRegisteredVideoIds": 204
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -1259,11 +1259,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "FRtMMJuUMGY"
+        ],
+        "note": "Novas aulas específicas associadas a parte do grupo; revisão integral pendente."
       }
     },
     {
@@ -1387,11 +1389,14 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "mV7_RK-8t0U",
+          "y8_8CCbWsYU"
+        ],
+        "note": "Novas aulas específicas associadas a parte do grupo; revisão integral pendente."
       }
     },
     {
@@ -1683,11 +1688,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "uN7ZjHVLQMs"
+        ],
+        "note": "Aula existente com escopo corroborado por transcrição indexada; não representa revisão integral."
       }
     }
   ],
@@ -1710,8 +1717,8 @@
   ],
   "resourceReviewSummary": {
     "reviewedAt": "2026-12-04",
-    "groupsWithPartialLinks": 21,
-    "groupsAwaitingTargetedReview": 49,
+    "groupsWithPartialLinks": 24,
+    "groupsAwaitingTargetedReview": 46,
     "groupsConfirmedComplete": 0,
     "scope": "Revisão incremental dos lotes recentes; não substitui auditoria completa de objetivos. Status original das lacunas preservado."
   }
