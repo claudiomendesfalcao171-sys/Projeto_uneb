@@ -131,7 +131,8 @@
         {
           "label": "Classes de palavras e formação de palavras",
           "topics": [
-            "Word formation and affixes"
+            "Word formation and affixes",
+            "Word classes and grammatical function"
           ],
           "pattern": "Substantivos, artigos, demonstrativos, adjetivos, numerais, advérbios e derivação por prefixos e sufixos ainda precisam de questões específicas."
         }
@@ -257,7 +258,8 @@
         {
           "label": "Espaço agrário, indústria, energia e redes de transporte",
           "topics": [
-            "Logística, transportes e produção agropecuária"
+            "Logística, transportes e produção agropecuária",
+            "Espaço agrário e estrutura fundiária"
           ],
           "pattern": "Analisar produção, estrutura fundiária, fontes energéticas, circulação e impactos socioambientais."
         }
@@ -337,7 +339,8 @@
         {
           "label": "Trigonometria e resolução de triângulos",
           "topics": [
-            "Trigonometria"
+            "Trigonometria",
+            "Trigonometria no triângulo retângulo"
           ],
           "pattern": "Aplicar razões trigonométricas, relações métricas e resolução de triângulos."
         }
@@ -433,7 +436,8 @@
           "label": "Estequiometria, termoquímica e equilíbrio",
           "topics": [
             "Estequiometria e termoquímica",
-            "Equilíbrio químico"
+            "Equilíbrio químico",
+            "Cinética química e fatores que alteram a velocidade"
           ],
           "pattern": "Relacionar quantidades, energia, velocidade e deslocamento do equilíbrio."
         },
