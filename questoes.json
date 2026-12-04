@@ -6994,5 +6994,39 @@
     ],
     "justificativaPrioridade": "Questão vinculada ao eixo de economia, globalização e geopolítica da matriz de Geografia, com ênfase nos fluxos culturais.",
     "notaProveniencia": "Situação, texto e questão inéditos, elaborados para a plataforma; não reproduzem enunciado ou alternativas de prova oficial."
+  },
+  {
+    "id": "q215",
+    "area": "Humanas",
+    "topic": "Ecologia",
+    "fonte": "Autoral",
+    "q": "Em uma área de Caatinga, a retirada da vegetação nativa para ampliar pastagens reduz a cobertura do solo e altera as relações entre organismos e ambiente. Uma consequência ecológica possível desse processo é:",
+    "o": [
+      "o aumento obrigatório da biodiversidade, pois áreas abertas favorecem todas as espécies.",
+      "a redução de habitats e a maior exposição do solo à erosão, com alterações nas relações ecológicas.",
+      "a interrupção completa dos ciclos da água e do carbono em toda a região.",
+      "a transformação imediata do bioma em deserto climático, independentemente das condições naturais.",
+      "a eliminação de qualquer interação entre espécies vegetais e animais."
+    ],
+    "a": 1,
+    "e": "A remoção da vegetação pode reduzir e fragmentar habitats, diminuir recursos disponíveis para diferentes espécies e deixar o solo mais exposto à ação da chuva e do vento. Os efeitos variam conforme intensidade, duração e manejo da área; não significam transformação imediata do clima regional nem interrupção completa dos ciclos naturais.",
+    "disciplina": "Geografia",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Questão autoral sobre relações sociedade-natureza e impactos do uso da terra no bioma Caatinga.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "relação sociedade-natureza e análise territorial",
+      "impactos ambientais e uso da terra"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, elaborada para cobrir conteúdo da matriz; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Amplia a cobertura de Ecologia no eixo de natureza e questões ambientais da matriz."
   }
 ]
