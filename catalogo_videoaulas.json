@@ -2362,7 +2362,8 @@
           "videoId": "yliBypW94j8",
           "stage": "study"
         }
-      ]
+      ],
+      "curriculumNote": "Fundamentos: estude matéria, modelos atômicos e tabela periódica; as aulas de soluções ao final antecipam o módulo 3 e não precisam ser repetidas."
     },
     {
       "id": "mod-quimica-02",
@@ -2415,10 +2416,23 @@
           "stage": "study"
         },
         {
+          "videoId": "d5CLSyeoJDU",
+          "stage": "study"
+        },
+        {
+          "videoId": "B-WrBSyCKE8",
+          "stage": "study"
+        },
+        {
+          "videoId": "rApxBwP_ZnA",
+          "stage": "study"
+        },
+        {
           "videoId": "ydsWBNtbDSI",
           "stage": "study"
         }
-      ]
+      ],
+      "curriculumNote": "Estude ligações e interações antes das funções inorgânicas. pH é uma introdução aos conceitos ácido-base; os cálculos serão retomados após equilíbrio químico."
     },
     {
       "id": "mod-quimica-03",
@@ -2481,10 +2495,15 @@
           "stage": "study"
         },
         {
+          "videoId": "rApxBwP_ZnA",
+          "stage": "study"
+        },
+        {
           "videoId": "ydsWBNtbDSI",
           "stage": "study"
         }
-      ]
+      ],
+      "curriculumNote": "Retome as aulas compartilhadas de misturas e funções inorgânicas se necessário. Priorize soluções, solubilidade e concentração; diluição e gases ainda requerem recursos específicos."
     },
     {
       "id": "mod-quimica-04",
@@ -2584,7 +2603,8 @@
           "videoId": "y8_8CCbWsYU",
           "stage": "study"
         }
-      ]
+      ],
+      "curriculumNote": "Sequência sugerida: mol e balanceamento, estequiometria, termoquímica, cinética e equilíbrio. Retome pH do módulo 2 após estudar as constantes de equilíbrio."
     },
     {
       "id": "mod-quimica-05",
@@ -2717,7 +2737,8 @@
           "videoId": "fxowiXQNP1E",
           "stage": "review"
         }
-      ]
+      ],
+      "curriculumNote": "Sequência de fundamentos do carbono, nomenclatura, funções orgânicas, ésteres e revisão; classificação de cadeias ainda depende de confirmação do recurso."
     },
     {
       "id": "mod-biologia-01",
@@ -6663,6 +6684,21 @@
           "scopeNote": "Isótopos, íons e configuração eletrônica; título e duração corroborados pelo canal oficial, mas página direta indisponível.",
           "playbackVerified": false,
           "durationSourceUrl": "https://www.youtube.com/channel/UCHqTiCfWd6NCeXuRrD8ODAA"
+        },
+        {
+          "youtubeId": "TGtw2reBkaU",
+          "title": "Introdução à tabela periódica — Química I, aula 7",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://videohighlight.com/v/TGtw2reBkaU?language=pt",
+          "scopeNote": "Título compatível com o canal oficial e ID encontrado em índice secundário; confirmação direta pendente. Reprodução não testada.",
+          "playbackVerified": false
         }
       ]
     },
@@ -6797,6 +6833,51 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=yzWYsZdZThA",
           "scopeNote": "Ligação covalente e representação molecular; não cobre as demais ligações."
+        },
+        {
+          "youtubeId": "d5CLSyeoJDU",
+          "title": "Interações intermoleculares — Química I, aula 15",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=d5CLSyeoJDU",
+          "scopeNote": "Ligação de hidrogênio, dipolo permanente e forças de London; descrição indexada no YouTube. Reprodução não testada.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "B-WrBSyCKE8",
+          "title": "Forças intermoleculares e propriedades físicas — Química I, aula 16",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=B-WrBSyCKE8",
+          "scopeNote": "Relação entre interações e propriedades físicas; descrição indexada no YouTube. Reprodução não testada.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "hsdWw9YbKr0",
+          "title": "Geometria molecular e polaridade — Química I, aula 14",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://videohighlight.com/v/hsdWw9YbKr0",
+          "scopeNote": "Identificação em índice secundário; confirmar página original antes da liberação. Reprodução não testada.",
+          "playbackVerified": false
         }
       ]
     },
@@ -6818,6 +6899,21 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=ydsWBNtbDSI",
           "scopeNote": "Descrição pública indica teoria, classificação de meios ácido-base e cálculos; duração total não confirmada.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "rApxBwP_ZnA",
+          "title": "Introdução às funções inorgânicas — Química I, aula 19",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=rApxBwP_ZnA",
+          "scopeNote": "Classificação de ácidos, bases, sais e óxidos; descrição indexada no YouTube. Reprodução não testada.",
           "playbackVerified": false
         }
       ]
