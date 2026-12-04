@@ -1122,6 +1122,147 @@
           "url": "https://www.ibahia.com/salvador/uneb-divulga-gabarito-do-vestibular-2016",
           "evidencia": "Notícia publicada em 09/03/2016 informa que a UNEB divulgou os gabaritos oficiais das provas do Vestibular 2016, aplicadas nos dias 06 e 07/03/2016, e orienta candidatos a consultar o portal do vestibular ou a Consultec.",
           "limite": "Fonte jornalística secundária. Confirma a divulgação, mas não substitui os arquivos oficiais nem permite transcrever respostas por si só."
+        },
+        {
+          "ano": 2016,
+          "tipo": "reproducao-secundaria-de-gabarito-definitivo",
+          "codigoCaderno": "80169",
+          "dia": 1,
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/71918/uneb-2016-uneb-vestibular-portugues-ingles-ciencias-gabarito.pdf",
+          "evidencia": "PDF de gabarito definitivo da Consultec, reproduzido em repositório de provas de terceiros. Identifica explicitamente o Processo Seletivo UNEB 2016, aplicação em 06/03/2016, código de caderno 80169. Contém respostas numéricas das questões 1–45, incluindo variantes de Inglês, Francês e Espanhol.",
+          "gabaritoDefinitivo": {
+            "portugues": [
+              "05",
+              "05",
+              "03",
+              "04",
+              "04",
+              "03",
+              "05",
+              "04",
+              "03",
+              "01",
+              "02",
+              "01",
+              "03",
+              "02",
+              "02"
+            ],
+            "ingles": [
+              "04",
+              "04",
+              "02",
+              "03",
+              "04",
+              "03",
+              "03",
+              "01",
+              "05",
+              "02"
+            ],
+            "frances": [
+              "02",
+              "03",
+              "01",
+              "04",
+              "02",
+              "03",
+              "04",
+              "05",
+              "05",
+              "04"
+            ],
+            "espanhol": [
+              "04",
+              "02",
+              "01",
+              "01",
+              "03",
+              "02",
+              "03",
+              "01",
+              "05",
+              "02"
+            ],
+            "humanas": [
+              "01",
+              "04",
+              "02",
+              "04",
+              "01",
+              "05",
+              "03",
+              "05",
+              "05",
+              "02",
+              "03",
+              "05",
+              "04",
+              "02",
+              "04",
+              "05",
+              "05",
+              "01",
+              "03",
+              "03"
+            ]
+          },
+          "limite": "Fonte hospedada fora do domínio da UNEB e da Consultec; embora o próprio documento identifique a banca, o processo e o código do caderno, deve permanecer classificada como reprodução secundária até cotejo com arquivo institucional original. Os códigos 01–05 não devem ser convertidos em letras sem consultar a ordem das alternativas do caderno correspondente."
+        },
+        {
+          "ano": 2016,
+          "tipo": "reproducao-secundaria-de-gabarito-definitivo",
+          "codigoCaderno": "49251",
+          "dia": 2,
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/71919/uneb-2016-uneb-vestibular-matematica-ciencia-da-natureza-gabarito.pdf",
+          "evidencia": "PDF de gabarito definitivo da Consultec, reproduzido em repositório de provas de terceiros. Identifica explicitamente o Processo Seletivo UNEB 2016, aplicação em 07/03/2016, código de caderno 49251. Registra Matemática 1–15 e Ciências da Natureza 16–40, questão 13 de Matemática anulada e questão 4 com gabarito alterado.",
+          "gabaritoDefinitivo": {
+            "matematica": [
+              "02",
+              "04",
+              "03",
+              "04",
+              "05",
+              "02",
+              "05",
+              "05",
+              "02",
+              "01",
+              "01",
+              "03",
+              null,
+              "03",
+              "04"
+            ],
+            "natureza": [
+              "05",
+              "02",
+              "01",
+              "03",
+              "05",
+              "03",
+              "02",
+              "04",
+              "05",
+              "02",
+              "04",
+              "05",
+              "01",
+              "04",
+              "03",
+              "04",
+              "02",
+              "04",
+              "01",
+              "04",
+              "03",
+              "02",
+              "01",
+              "04",
+              "03"
+            ]
+          },
+          "limite": "Fonte hospedada fora do domínio da UNEB e da Consultec; o cabeçalho do documento identifica expressamente o código 49251 e o gabarito definitivo. Foi possível cotejar o código com o PDF institucional do Caderno 2 localizado anteriormente. Manter a origem como reprodução secundária e os códigos 01–05 sem conversão para letras. A questão anulada deve permanecer sem resposta."
         }
       ],
       "observacoesDeRecuperacao": [
@@ -1163,8 +1304,8 @@
             "cienciasDaNatureza": "questões 16–40",
             "totalQuestoes": 40
           },
-          "status": "pdf-oficial-localizado-com-conteudo-textual-indexado-e-40-questoes-classificadas-tematicamente; gabarito-preliminar-identificado-mas-respostas-nao-transcritas",
-          "limites": "A classificação temática individual foi elaborada a partir dos enunciados indexados no PDF oficial, sem reproduzir os textos das questões. Não foi possível validar visualmente a tabela de respostas do gabarito preliminar, cuja extração textual não expõe as alternativas corretas. Não há confirmação de gabarito definitivo pós-recursos nem revisão integral das figuras e fórmulas presentes no PDF. Há uma publicação oficial do portal UNEB intitulada 'Gabaritos das provas do Vestibular UNEB 2016' e notícia contemporânea confirmando a divulgação dos gabaritos oficiais em 09/03/2016; os arquivos de respostas ainda não foram recuperados para cotejo com o código 49251.",
+          "status": "pdf-oficial-localizado-com-40-questoes-classificadas-tematicamente-e-gabarito-definitivo-identificado-por-codigo-em-reproducao-secundaria",
+          "limites": "A classificação temática individual foi elaborada a partir dos enunciados indexados no PDF oficial, sem reproduzir os textos das questões. Não foi possível validar visualmente a tabela de respostas do gabarito preliminar, cuja extração textual não expõe as alternativas corretas. O gabarito definitivo foi localizado em reprodução secundária, com identificação explícita do código 49251 e cotejo do código com o caderno institucional. O arquivo definitivo diretamente hospedado no portal institucional ainda não foi recuperado. Também não houve revisão integral das figuras e fórmulas presentes no PDF.",
           "classificacaoTematicaIndividual": [
             {
               "questao": 1,
@@ -1406,7 +1547,65 @@
               "assunto": "Fisiologia humana",
               "recorte": "fígado, metabolismo e ciclo da ureia"
             }
-          ]
+          ],
+          "gabaritoDefinitivo": {
+            "status": "localizado-em-reproducao-secundaria-com-identificacao-exata-do-caderno",
+            "codigoCaderno": "49251",
+            "url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/71919/uneb-2016-uneb-vestibular-matematica-ciencia-da-natureza-gabarito.pdf",
+            "respostas": {
+              "matematica": [
+                "02",
+                "04",
+                "03",
+                "04",
+                "05",
+                "02",
+                "05",
+                "05",
+                "02",
+                "01",
+                "01",
+                "03",
+                null,
+                "03",
+                "04"
+              ],
+              "natureza": [
+                "05",
+                "02",
+                "01",
+                "03",
+                "05",
+                "03",
+                "02",
+                "04",
+                "05",
+                "02",
+                "04",
+                "05",
+                "01",
+                "04",
+                "03",
+                "04",
+                "02",
+                "04",
+                "01",
+                "04",
+                "03",
+                "02",
+                "01",
+                "04",
+                "03"
+              ]
+            },
+            "questoesAnuladas": [
+              13
+            ],
+            "questoesComGabaritoAlterado": [
+              4
+            ],
+            "limite": "O PDF institucional do caderno confirma o código 49251; o gabarito definitivo foi localizado em reprodução secundária, cujo cabeçalho também confirma código e data. Não foi recuperado o arquivo definitivo diretamente no portal institucional."
+          }
         },
         {
           "ano": 2013,
