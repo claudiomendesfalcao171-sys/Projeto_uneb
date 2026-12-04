@@ -1474,7 +1474,8 @@
     ],
     "tip": "Globalização cultural não significa homogeneização completa: procure identificar tanto padrões globais quanto recriações locais.",
     "matrixTopics": [
-      "Globalização e cultura"
+      "Globalização e cultura",
+      "Globalização e geopolítica"
     ]
   },
   {
@@ -1503,6 +1504,62 @@
     "tip": "Não confunda agronegócio com toda a agricultura nem agricultura familiar com produção exclusivamente de subsistência.",
     "matrixTopics": [
       "Espaço agrário e estrutura fundiária"
+    ]
+  },
+  {
+    "id": "geo-logistica-transportes",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Logística, transportes e produção agropecuária",
+    "title": "Transportes e logística: circulação e organização do território",
+    "summary": "Os sistemas de transporte e logística conectam áreas produtoras, centros consumidores, portos e mercados internacionais. A escolha dos modais influencia custos, tempo, capacidade de carga, impactos ambientais e integração territorial. No Brasil, a matriz de transportes apresenta forte participação rodoviária, com diferenças regionais e desafios de infraestrutura.",
+    "concepts": [
+      "Rodovias oferecem flexibilidade e capilaridade, mas o transporte de grandes volumes por longas distâncias pode apresentar custos elevados e dependência de combustíveis.",
+      "Ferrovias são adequadas ao transporte de grandes volumes e cargas de longa distância, mas exigem infraestrutura fixa e integração entre redes.",
+      "Hidrovias podem transportar grandes volumes com eficiência energética, mas dependem de condições naturais, obras e terminais adequados.",
+      "Portos e terminais intermodais conectam diferentes modais e integram cadeias produtivas a mercados nacionais e internacionais.",
+      "Logística envolve armazenagem, distribuição, gestão de estoques e coordenação dos fluxos, não apenas deslocamento físico.",
+      "A produção agropecuária depende de redes de transporte para levar insumos às propriedades e produtos aos centros de processamento e consumo.",
+      "A concentração de infraestrutura pode reforçar desigualdades territoriais e criar gargalos de circulação."
+    ],
+    "example": "Uma região produz grande volume agrícola e depende majoritariamente de rodovias. Uma elevação do custo do diesel pode afetar diretamente o escoamento e a competitividade de sua produção.",
+    "solution": [
+      "Observe o volume produzido e a participação de cada modal na matriz de transporte.",
+      "Identifique quais regiões ou cadeias dependem mais do modal cujo custo ou disponibilidade mudou.",
+      "Considere distância, capacidade de carga, infraestrutura e integração intermodal.",
+      "Evite concluir que um modal é sempre superior: a eficiência depende do tipo de carga, percurso e condições territoriais."
+    ],
+    "tip": "Em tabelas de transporte, combine participação modal com volume movimentado; olhar apenas um percentual pode distorcer a comparação.",
+    "matrixTopics": [
+      "Logística, transportes e produção agropecuária"
+    ]
+  },
+  {
+    "id": "geo-ecologia-uso-terra",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Ecologia",
+    "title": "Ecologia e uso da terra: ecossistemas e impactos ambientais",
+    "summary": "A ecologia estuda as relações entre os organismos e o ambiente. Na Geografia, essa perspectiva ajuda a compreender como o uso do território altera habitats, fluxos de energia, ciclos naturais e a distribuição da biodiversidade. A análise deve relacionar processos ecológicos às práticas econômicas e às condições socioespaciais.",
+    "concepts": [
+      "Ecossistema reúne organismos e componentes não vivos que interagem em determinado ambiente.",
+      "Habitat é o espaço e o conjunto de condições em que uma espécie vive; nicho ecológico envolve seu modo de vida e função no ecossistema.",
+      "A retirada da vegetação pode reduzir habitats, fragmentar populações e alterar relações entre espécies.",
+      "A cobertura vegetal protege o solo, contribui para infiltração da água e participa dos ciclos de nutrientes e carbono.",
+      "A fragmentação de habitats pode isolar populações e dificultar deslocamento, reprodução e fluxo genético.",
+      "O uso sustentável do território considera limites ecológicos, conservação da biodiversidade e necessidades das populações locais.",
+      "Impactos ambientais dependem da intensidade, duração e localização da atividade, além das características do ecossistema."
+    ],
+    "example": "A conversão de vegetação nativa em pastagem pode reduzir habitats e deixar o solo mais exposto à erosão, embora os efeitos dependam do manejo e das condições locais.",
+    "solution": [
+      "Identifique a intervenção humana e o ecossistema afetado.",
+      "Relacione a mudança de cobertura da terra a habitats, solo, água e biodiversidade.",
+      "Diferencie efeitos prováveis de afirmações absolutas: impactos variam conforme escala e manejo.",
+      "Considere medidas de conservação, recuperação de áreas e uso sustentável do território."
+    ],
+    "tip": "Evite afirmar que qualquer alteração produz o mesmo efeito em todos os ecossistemas: contexto, escala e intensidade importam.",
+    "matrixTopics": [
+      "Ecologia"
     ]
   }
 ]
