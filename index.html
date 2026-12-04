@@ -118,6 +118,38 @@ body.focus-mode .focus-exit{display:block}
 .study-page>details.card{margin:0}
 @media(max-width:850px){.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.study-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.study-heading{align-items:flex-start}.study-total{min-width:82px;padding:9px}.study-total b{font-size:24px}.filter-grid{grid-template-columns:1fr}.filter-grid .filter-search{grid-column:auto}.pool-summary{align-items:stretch;flex-direction:column}.pool-summary button{width:100%}}
+
+.learn-page{display:flex;flex-direction:column;gap:16px}
+.learn-heading,.learn-results-heading{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.learn-heading h1{margin:.1em 0;font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.05em}
+.learn-progress{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:126px;padding:12px;border:1px solid var(--bd);border-radius:16px;background:var(--card);box-shadow:var(--shadow)}
+.learn-progress b{font-size:30px;line-height:1.2;color:var(--az)}
+.learn-progress span{font-size:11px;color:var(--mut)}
+.learn-controls{margin:0}
+.learn-progress-line{margin-bottom:20px;padding:0 0 17px;border-bottom:1px solid var(--bd)}
+.learn-progress-line>div:first-child{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px;font-size:13px}
+.learn-progress-line>div:first-child span{color:var(--mut)}
+.learn-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.learn-filters label{display:flex;flex-direction:column;gap:5px;color:var(--mut);font-size:12px;font-weight:750}
+.learn-filters select,.learn-filters input{width:100%;min-width:0;margin:0}
+.learn-results-heading{margin:5px 0 0}
+.learn-results-heading h2{margin:0;font-size:1.35rem}
+.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.lesson-card{display:flex;flex-direction:column;gap:10px;margin:0;min-width:0}
+.lesson-tags{display:flex;flex-wrap:wrap;gap:6px}
+.lesson-tags span{padding:4px 8px;border-radius:999px;background:var(--surface);color:var(--mut);font-size:10px;font-weight:750}
+.lesson-card-title{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.lesson-card-title h3{margin:0}
+.lesson-state{flex:0 0 auto;padding:4px 7px;border-radius:999px;font-size:10px;font-weight:800}
+.lesson-state.is-done{background:color-mix(in srgb,var(--ok) 12%,var(--card));color:var(--ok)}
+.lesson-state.is-open{background:var(--surface);color:var(--mut)}
+.lesson-card>p{margin:0;color:var(--mut);font-size:13px}
+.lesson-card-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:13px;border-top:1px solid var(--bd)}
+.lesson-card-footer button{flex:0 0 auto;padding:8px 10px;font-size:12px}
+.learn-empty{text-align:center;padding:28px}
+.learn-footnote{margin:0}
+@media(max-width:780px){.learn-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.learn-filters .learn-search{grid-column:span 2}}
+@media(max-width:560px){.learn-heading{align-items:flex-start}.learn-progress{min-width:90px;padding:9px}.learn-progress b{font-size:24px}.learn-progress-line>div:first-child{flex-direction:column;gap:2px}.learn-filters{grid-template-columns:1fr}.learn-filters .learn-search{grid-column:auto}.lesson-grid{grid-template-columns:1fr}.lesson-card-footer{align-items:flex-start;flex-direction:column}.lesson-card-footer button{width:100%}}
 /* ===== DESIGN SYSTEM / EXPERIÊNCIA DE NAVEGAÇÃO ===== */
 :root{--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff;--shadow:0 8px 24px rgba(28,48,82,.06);--radius:16px}
 :root[data-theme="light"]{color-scheme:light;--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff}
@@ -628,17 +660,25 @@ function renderLearn(){
   const areas=["Todas",...AREAS];
   const disciplines=["Todas",...[...new Set(L.map(l=>l.disciplina))].sort((a,b)=>a.localeCompare(b,"pt-BR"))];
   const completed=L.filter(l=>isLessonCompleted(l.id)).length;
+  const percent=Math.round(completed/Math.max(1,L.length)*100);
   const term=learnSearch.trim().toLocaleLowerCase("pt-BR");
   const list=L.filter(l=>(learnArea==="Todas"||l.area===learnArea)&&(learnDiscipline==="Todas"||l.disciplina===learnDiscipline)&&(!term||[l.title,l.topic,l.summary,l.disciplina,...l.concepts].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
-  shell(`<div class="card"><h2>Aprender</h2><p>Estude a teoria, acompanhe suas aulas concluídas e pratique questões relacionadas.</p>
-  <div class="row"><div style="flex:1;min-width:150px"><label for="learn-area">Área</label><select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a)}</option>`).join("")}</select></div>
-  <div style="flex:1;min-width:150px"><label for="learn-discipline">Disciplina</label><select id="learn-discipline" onchange="learnDiscipline=this.value;renderLearn()">${disciplines.map(d=>`<option value="${esc(d)}" ${d===learnDiscipline?"selected":""}>${esc(d)}</option>`).join("")}</select></div></div>
-  <label for="learn-search">Buscar conteúdo</label><input id="learn-search" type="search" placeholder="Digite um assunto, conceito ou título" value="${esc(learnSearch)}" oninput="updateLearnSearch(this.value)">
-  <p class="m" aria-live="polite">${completed} de ${L.length} aulas concluídas · ${Math.round(completed/Math.max(1,L.length)*100)}% da biblioteca</p><div class="bar"><i style="width:${Math.round(completed/Math.max(1,L.length)*100)}%"></i></div>
-  <p class="m">${list.length} conteúdo(s) encontrado(s).</p></div>
-  <div class="grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<div class="card"><div class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${related} questão(ões)</div><h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p><p class="m">${done?"✓ Aula concluída":"Ainda não concluída"}</p><button class="p" onclick="openLesson('${esc(l.id)}')"> ${done?"Revisar conteúdo":"Estudar conteúdo"}</button></div>`}).join("")}</div>
-  ${list.length?"":'<div class="card">Nenhum conteúdo corresponde à sua busca e aos filtros selecionados.</div>'}
-  <p class="m">O progresso das aulas fica salvo neste dispositivo e separado por conta. As respostas das questões continuam sincronizadas pela conta.</p>`);
+  shell(`<div class="learn-page">
+    <div class="learn-heading"><div><p class="eyebrow">BIBLIOTECA DE APRENDIZAGEM</p><h1>Aprender por etapas</h1><p class="m">Estude a teoria, compreenda os exemplos e transforme cada conteúdo em prática.</p></div><div class="learn-progress"><b>${percent}%</b><span>da biblioteca concluída</span></div></div>
+    <section class="card learn-controls">
+      <div class="learn-progress-line"><div><b>Seu progresso</b><span>${completed} de ${L.length} aulas concluídas</span></div><div class="bar"><i style="width:${percent}%"></i></div></div>
+      <div class="section-heading"><div><p class="eyebrow">ENCONTRE UM CONTEÚDO</p><h2>Filtrar biblioteca</h2></div><span class="filter-tag">${list.length} resultado(s)</span></div>
+      <div class="learn-filters">
+        <label>Área<select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a)}</option>`).join("")}</select></label>
+        <label>Disciplina<select id="learn-discipline" onchange="learnDiscipline=this.value;renderLearn()">${disciplines.map(d=>`<option value="${esc(d)}" ${d===learnDiscipline?"selected":""}>${esc(d)}</option>`).join("")}</select></label>
+        <label class="learn-search">Buscar assunto<input id="learn-search" type="search" placeholder="Digite um assunto, conceito ou título" value="${esc(learnSearch)}" oninput="updateLearnSearch(this.value)"></label>
+      </div>
+    </section>
+    <div class="learn-results-heading"><div><p class="eyebrow">TRILHAS DE ESTUDO</p><h2>Conteúdos disponíveis</h2></div><span class="m">${list.length} de ${L.length} conteúdos</span></div>
+    <div class="grid lesson-grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} questão(ões) relacionadas</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Estudar conteúdo"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
+    ${list.length?"":'<div class="card learn-empty"><h3>Nenhum conteúdo encontrado</h3><p class="m">Tente alterar a área, a disciplina ou o termo de busca.</p><button onclick="learnArea=\"Todas\";learnDiscipline=\"Todas\";learnSearch=\"\";renderLearn()">Limpar filtros</button></div>'}
+    <p class="m learn-footnote">O progresso das aulas fica salvo neste dispositivo e separado por conta. As respostas das questões continuam sincronizadas pela conta.</p>
+  </div>`);
 }
 function updateLearnSearch(value){learnSearch=value;renderLearn();const input=$("#learn-search");if(input){input.focus();input.setSelectionRange(learnSearch.length,learnSearch.length)}}
 function openLesson(id){
