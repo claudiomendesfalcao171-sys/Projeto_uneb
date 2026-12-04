@@ -2681,7 +2681,8 @@
       "consumidor primário",
       "consumidor secundário",
       "produtor",
-      "decompositor"
+      "decompositor",
+      "consumidor terciário"
     ],
     "a": 2,
     "e": "O capim realiza fotossíntese e produz matéria orgânica a partir de substâncias inorgânicas. Por isso, é produtor e ocupa o primeiro nível trófico.",
@@ -2699,7 +2700,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Natureza",
@@ -2712,7 +2714,8 @@
       "armazenar informação genética no núcleo.",
       "produzir energia por meio da respiração celular.",
       "realizar a síntese de lipídios no complexo golgiense.",
-      "controlar a entrada de luz para a fotossíntese."
+      "controlar a entrada de luz para a fotossíntese.",
+      "armazenar água no vacúolo central"
     ],
     "a": 1,
     "e": "As mitocôndrias são organelas associadas à respiração celular aeróbia e à produção de ATP, molécula utilizada em diversos processos celulares.",
@@ -2730,7 +2733,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Natureza",
@@ -2743,7 +2747,8 @@
       "0%",
       "25%",
       "50%",
-      "75%"
+      "75%",
+      "100%"
     ],
     "a": 1,
     "e": "O cruzamento Aa × Aa produz as combinações AA, Aa, Aa e aa, em proporções iguais. Portanto, a probabilidade de aa é 1/4, ou 25%.",
@@ -2761,7 +2766,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Natureza",
@@ -2774,7 +2780,8 @@
       "eliminam imediatamente todos os microrganismos do ambiente.",
       "estimulam o sistema imunológico a desenvolver memória contra determinados agentes infecciosos.",
       "substituem permanentemente todas as medidas de higiene.",
-      "impedem qualquer tipo de infecção em todas as pessoas."
+      "impedem qualquer tipo de infecção em todas as pessoas.",
+      "fornecem anticorpos prontos e permanentes ao organismo."
     ],
     "a": 1,
     "e": "As vacinas apresentam antígenos ou instruções para produzi-los, estimulando uma resposta imune e a formação de memória imunológica. Isso reduz o risco de adoecimento e de transmissão, embora a proteção não seja absoluta.",
@@ -2792,7 +2799,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Natureza",
@@ -2805,7 +2813,8 @@
       "50 km/h",
       "60 km/h",
       "75 km/h",
-      "90 km/h"
+      "90 km/h",
+      "100 km/h"
     ],
     "a": 1,
     "e": "A velocidade escalar média é calculada pela razão entre a distância percorrida e o intervalo de tempo: vₘ = Δs/Δt. Substituindo os dados, vₘ = 150 km ÷ 2,5 h = 60 km/h. A unidade confirma a relação entre quilômetros e horas; não se deve multiplicar a distância pelo tempo.",
@@ -2823,7 +2832,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Natureza",
@@ -2836,7 +2846,8 @@
       "10 J",
       "25 J",
       "50 J",
-      "100 J"
+      "100 J",
+      "75 J"
     ],
     "a": 3,
     "e": "A energia potencial gravitacional, tomando o solo como referência, é Epg = m·g·h. Com massa de 2 kg, gravidade de 10 m/s² e altura de 5 m, temos Epg = 2×10×5 = 100 J. A unidade é o joule, pois kg·m²/s² corresponde a uma unidade de energia.",
@@ -2854,7 +2865,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Natureza",
@@ -2867,7 +2879,8 @@
       "5 V",
       "10 V",
       "20 V",
-      "40 V"
+      "40 V",
+      "15 V"
     ],
     "a": 1,
     "e": "Pela primeira lei de Ohm, a tensão nos terminais de um resistor ôhmico é U = R·i. Substituindo a resistência de 20 Ω e a corrente de 0,5 A, obtemos U = 20×0,5 = 10 V. A tensão é medida em volts; multiplicar resistência por corrente produz essa unidade.",
@@ -2885,7 +2898,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Natureza",
@@ -2898,7 +2912,8 @@
       "o mesmo número de nêutrons.",
       "o mesmo número de camadas eletrônicas.",
       "configurações semelhantes na camada de valência.",
-      "a mesma massa atômica."
+      "a mesma massa atômica.",
+      "o mesmo número de prótons"
     ],
     "a": 2,
     "e": "Elementos de um mesmo grupo apresentam, em geral, configurações semelhantes de elétrons na camada de valência, o que explica várias semelhanças em seu comportamento químico.",
@@ -2916,7 +2931,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Natureza",
@@ -2963,7 +2979,8 @@
       "substância pura simples",
       "mistura homogênea",
       "mistura heterogênea",
-      "solução aquosa"
+      "solução aquosa",
+      "mistura coloidal necessariamente homogênea"
     ],
     "a": 2,
     "e": "Água e óleo não formam uma única fase uniforme nas condições usuais. A presença de duas fases visíveis caracteriza uma mistura heterogênea.",
@@ -2981,7 +2998,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Humanas",
@@ -2994,7 +3012,8 @@
       "a manutenção do pacto colonial e dos privilégios da elite.",
       "a independência, a igualdade social e o fim da escravidão.",
       "a transferência da capital portuguesa para Salvador.",
-      "a restauração do domínio holandês no Nordeste."
+      "a restauração do domínio holandês no Nordeste.",
+      "a separação política entre as capitanias, sem mudanças sociais."
     ],
     "a": 1,
     "e": "A Conjuração Baiana, também conhecida como Revolta dos Alfaiates, reuniu setores populares e difundiu ideias republicanas, igualitárias e abolicionistas, embora seus participantes tivessem diferentes posições e interesses.",
@@ -3012,7 +3031,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Humanas",
@@ -3059,7 +3079,8 @@
       "todos os bairros apresentam infraestrutura e serviços públicos equivalentes.",
       "grupos sociais com diferentes rendas ocupam espaços com acesso desigual a moradia, transporte e equipamentos urbanos.",
       "a expansão urbana elimina as diferenças de renda entre os moradores.",
-      "as atividades econômicas deixam de influenciar a organização do espaço."
+      "as atividades econômicas deixam de influenciar a organização do espaço.",
+      "a distribuição dos serviços urbanos ocorre de maneira uniforme entre todos os bairros."
     ],
     "a": 1,
     "e": "A segregação socioespacial expressa desigualdades na distribuição dos grupos sociais e no acesso a infraestrutura, serviços e oportunidades. A renda e as políticas urbanas influenciam a localização residencial.",
@@ -3077,7 +3098,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Humanas",
@@ -3090,7 +3112,8 @@
       "uma estrutura fundiária marcada por grandes propriedades e desigualdade no acesso à terra.",
       "uma distribuição igualitária de pequenas propriedades rurais.",
       "um sistema sem conflitos relacionados à posse da terra.",
-      "uma agricultura exclusivamente voltada à subsistência."
+      "uma agricultura exclusivamente voltada à subsistência.",
+      "uma estrutura agrária baseada na divisão igualitária das terras desde o período colonial."
     ],
     "a": 0,
     "e": "A formação histórica da estrutura fundiária brasileira foi marcada por concentração de terras, desde o período colonial. Essa concentração contribui para conflitos agrários e desigualdades no campo.",
@@ -3108,7 +3131,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Humanas",
@@ -3121,7 +3145,8 @@
       "a ausência de fiscalização das ações governamentais.",
       "o acompanhamento das políticas públicas e a participação em espaços coletivos de decisão.",
       "a transferência de todas as decisões para representantes eleitos.",
-      "a proibição de manifestações e associações civis."
+      "a proibição de manifestações e associações civis.",
+      "a participação restrita ao comparecimento às eleições, sem outras formas de atuação."
     ],
     "a": 1,
     "e": "A cidadania inclui direitos e responsabilidades que ultrapassam o processo eleitoral. Conselhos, associações, movimentos sociais, audiências públicas e outras formas de participação permitem acompanhar e influenciar decisões coletivas.",
@@ -3139,7 +3164,8 @@
     ],
     "prioridadeEdital": "complementar",
     "prioridadeTreino": "complementar",
-    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Humanas",
@@ -3186,7 +3212,8 @@
       "exclusivamente para obter uma recompensa ou vantagem pessoal.",
       "por dever, em respeito a princípios que possam valer universalmente.",
       "apenas quando produz consequências agradáveis para quem age.",
-      "de acordo com os costumes, independentemente da razão."
+      "de acordo com os costumes, independentemente da razão.",
+      "a busca da felicidade individual como critério suficiente para definir o dever moral."
     ],
     "a": 1,
     "e": "Para Kant, o valor moral está ligado à ação por dever e à intenção de seguir uma máxima que possa ser universalizada. A moralidade não depende simplesmente de recompensas ou consequências favoráveis.",
@@ -3204,7 +3231,8 @@
     ],
     "prioridadeEdital": "complementar",
     "prioridadeTreino": "complementar",
-    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q101",
