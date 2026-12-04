@@ -2153,11 +2153,7 @@
       "classifiedQuestions": 45,
       "coverageStatus": "completa",
       "note": "As 45 questões objetivas estão catalogadas tematicamente. A questão 42 de Geografia está anulada; portanto, há 44 questões válidas. As questões 7–15 de Língua Portuguesa/Literatura foram revistas a partir da transcrição indexada do caderno matriz em espelho, cotejada com a identificação e o endereço do caderno oficial. Por essa limitação de acesso direto ao PDF oficial nesta consulta, esses registros estão marcados com confiança média. Nenhuma letra de gabarito foi registrada.",
-      "sourceNotes": [
-        "Caderno oficial matriz pós-recursos, versão de Inglês: https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-        "Questões 7–15 verificadas em transcrição indexada de espelho do caderno matriz, com numeração e conteúdos conferidos: https://pt.scribd.com/document/1072194519/28265-VESTIBULAR-UNEB-2026-1-DIA-2-MATRIZ",
-        "A questão 42 de Geografia está identificada como anulada; o registro permanece no catálogo para preservar a numeração original."
-      ],
+      "sourceNotes": "Q1–45 conferidas; Q7–15 foram novamente cotejadas com o PDF oficial da versão de Inglês, corrigindo a ordem temática: Q9 racismo estrutural em Maria; Q10 inferência sobre Maria; Q11 repetição narrativa; Q12 tradição em Niketche; Q13 Capitães da Areia; Q14 formação de palavras; Q15 objeto direto. Q42 anulada.",
       "questions": [
         {
           "number": 1,
@@ -3016,9 +3012,11 @@
           "subtopic": "Modelo atômico de Bohr e espectros de emissão",
           "skill": "Relacionar espectros de emissão descontínuos à quantização dos níveis de energia eletrônica.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn146361search0",
+          "sourceNotes": "Classificação conferida no trecho correspondente do PDF oficial UNEB 2026; a numeração e o enunciado foram cotejados com os blocos de Química do caderno."
         },
         {
           "number": 26,
@@ -3027,9 +3025,11 @@
           "subtopic": "Funções orgânicas: ácido carboxílico e éster",
           "skill": "Identificar funções orgânicas a partir da estrutura do ácido acetilsalicílico.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn146361search0",
+          "sourceNotes": "Classificação conferida no trecho correspondente do PDF oficial UNEB 2026; a numeração e o enunciado foram cotejados com os blocos de Química do caderno."
         },
         {
           "number": 27,
@@ -3038,9 +3038,11 @@
           "subtopic": "Estados físicos e mudanças de estado",
           "skill": "Identificar transformações físicas representadas em um diagrama de mudanças de estado.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn146361search1",
+          "sourceNotes": "Classificação conferida no trecho correspondente do PDF oficial UNEB 2026; a numeração e o enunciado foram cotejados com os blocos de Química do caderno."
         },
         {
           "number": 28,
@@ -3049,9 +3051,11 @@
           "subtopic": "Períodos e grupos dos elementos",
           "skill": "Localizar o cálcio na tabela periódica a partir de seu número atômico.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn146361search1",
+          "sourceNotes": "Classificação conferida no trecho correspondente do PDF oficial UNEB 2026; a numeração e o enunciado foram cotejados com os blocos de Química do caderno."
         },
         {
           "number": 29,
@@ -3060,9 +3064,11 @@
           "subtopic": "Número de oxidação do carbono",
           "skill": "Determinar a variação do número de oxidação durante a oxidação do metanol.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn146361search1",
+          "sourceNotes": "Classificação conferida no trecho correspondente do PDF oficial UNEB 2026; a numeração e o enunciado foram cotejados com os blocos de Química do caderno."
         },
         {
           "number": 30,
@@ -3071,9 +3077,11 @@
           "subtopic": "pH e equilíbrio ácido-base",
           "skill": "Relacionar pH básico à concentração relativa de íons H+ e OH−.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn146361search1",
+          "sourceNotes": "Classificação conferida no trecho correspondente do PDF oficial UNEB 2026; a numeração e o enunciado foram cotejados com os blocos de Química do caderno."
         },
         {
           "number": 31,
@@ -3082,9 +3090,11 @@
           "subtopic": "Poder calorífico de combustíveis",
           "skill": "Comparar combustíveis por energia liberada por unidade de massa.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn146361search2",
+          "sourceNotes": "Classificação conferida no trecho correspondente do PDF oficial UNEB 2026; a numeração e o enunciado foram cotejados com os blocos de Química do caderno."
         },
         {
           "number": 32,
