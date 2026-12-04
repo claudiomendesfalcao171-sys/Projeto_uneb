@@ -278,7 +278,7 @@
     "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado.",
     "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral.",
     "UNEB 2026, 1º dia: 45/45 questões catalogadas, mas a Q42 está anulada. Q7–15 possuem confiança média por terem sido conferidas em transcrição indexada de espelho, já que o PDF oficial não pôde ser aberto diretamente nesta consulta.",
-    "UNEB 2025, 1º dia: o PDF oficial está identificado e parcialmente indexado, mas a abertura/download integral falharam. Nenhuma das 45 questões foi classificada; trechos isolados não são evidência suficiente."
+    "UNEB 2025, 1º dia: classificação parcial de 42/45 baseada em trechos indexados do PDF oficial em inglês; Q7–9 pendentes. Q18 anulada."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -401,7 +401,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
   },
-  "proximaPrioridadeTecnica": "Obter uma cópia integral verificável do PDF oficial do 1º dia da UNEB 2025 (Inglês), validar as 45 posições e anuladas; somente então promover observações e atualizar a comparação dos três primeiros dias.",
+  "proximaPrioridadeTecnica": "Confirmar no PDF oficial em inglês as questões 7–9 do primeiro dia de 2025; então fechar a cobertura 45/45 e atualizar a comparação dos primeiros dias para 2024, 2025 e 2026.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
@@ -516,22 +516,28 @@
       "A distribuição interna entre História e Geografia variou: 2024 teve 12 questões classificadas como Geografia e 8 como História; 2026 teve 8 de Geografia e 12 de História, antes de considerar as anuladas."
     ],
     "limites": [
-      "A amostra contempla somente 2024 e 2026. O primeiro dia de 2025 permanece pendente porque, embora a UNEB publique a página oficial dos espelhos pós-recursos, o arquivo do caderno não foi recuperado nesta etapa.",
-      "Não transformar duas edições em previsão estatística de incidência. A análise serve para orientar revisão e priorização, não para excluir conteúdos do edital."
+      "A comparação quantitativa continua restrita a 2024 e 2026. Em 2025, 42 das 45 posições já têm classificação temática baseada em trechos do PDF oficial em inglês; Q7–9 aguardam confirmação na versão escolhida.",
+      "A amostra é pequena e as classificações temáticas são amplas; não constituem previsão estatística de incidência."
     ]
   },
   "progressoPrimeiroDia2025": {
-    "status": "pdf-oficial-indexado-extracao-integral-pendente",
-    "questoesClassificadas": 0,
+    "status": "classificacao-parcial-pdf-oficial-indexado",
+    "questoesClassificadas": 42,
     "totalQuestoes": 45,
     "questoesValidas": null,
+    "questoesAnuladas": 1,
+    "questoesPendentes": [
+      7,
+      8,
+      9
+    ],
     "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
     "sourcePage": "https://vestibular2025.uneb.br/?p=149",
-    "observacao": "A página oficial confirma as versões Inglês, Espanhol e Francês; o link direto da matriz de Inglês foi identificado no domínio oficial. A indexação retorna apenas trechos do documento (incluindo páginas 10 e 23); a abertura e o download integral falharam. Nenhuma questão do 1º dia de 2025 está validada individualmente nesta auditoria.",
+    "observacao": "Foram recuperados trechos indexados diretamente do PDF oficial da versão Inglês, cobrindo Q1–6 e Q10–45. Q7–9 não foram classificadas porque os trechos localizados para esse bloco vieram da versão Espanhol, não sendo suficiente para validar a versão escolhida. Q18 está explicitamente anulada no caderno em inglês. A comparação dos primeiros dias permanece restrita a 2024 e 2026 até completar as três questões pendentes.",
     "tentativasAcesso": [
-      "A indexação do domínio oficial retornou o PDF matriz e trechos associados às páginas 10 e 23.",
-      "A abertura direta do PDF e da página oficial falhou nas ferramentas de consulta; o download do arquivo integral também falhou.",
-      "Os trechos indexados não cobrem as 45 questões integralmente e, portanto, não sustentam classificação individual."
+      "Recuperados trechos oficiais do PDF em inglês nas páginas indexadas 4–22, incluindo questões de Português, Inglês e Ciências Humanas.",
+      "Abertura direta e download integral do PDF continuam indisponíveis.",
+      "Q7–9 foram localizadas apenas em trecho indexado da versão Espanhol; mantidas pendentes por rigor de versão."
     ]
   },
   "pistasSecundariasPendentes": {
