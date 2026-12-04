@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rota UNEB — preparação gratuita</title>
+<title>UNEB Route — Free Exam Preparation</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eef3f1;--card:#fff;--ink:#12303b;--mut:#5b7480;--az:#1d4e9e;--de:#e8a317;--ok:#1e8e5a;--no:#c23b3b;--bd:#d3dedb}
@@ -231,7 +231,7 @@ a:hover{text-decoration-thickness:2px}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header><b>Rota UNEB</b><span id="who"></span></header>
 <main id="app"></main>
 <script>
@@ -561,22 +561,22 @@ async function record(q,selected,elapsedMs,mode="study"){
 /* ===== TELAS ===== */
 function login(msg){
   $("#who").innerHTML="";
-  $("#app").innerHTML=`<div class="card"><h1>Estude para a UNEB com um plano que aprende com você</h1>
-  <p class="m">Gratuito. Cada pessoa tem seu próprio acompanhamento.</p>
-  <input id="u" placeholder="Nome de usuário" autocomplete="username">
-  <input id="p" type="password" placeholder="Senha (10+ caracteres para novas contas)" autocomplete="current-password" maxlength="128">
+  $("#app").innerHTML=`<div class="card"><h1>Prepare for the UNEB exam with a plan that adapts to you</h1>
+  <p class="m">Free study tools with a personal progress tracker.</p>
+  <input id="u" placeholder="Username" autocomplete="username">
+  <input id="p" type="password" placeholder="Password (10+ characters for new accounts)" autocomplete="current-password" maxlength="128">
   <p id="msg" style="color:var(--no)" role="alert">${esc(msg||"")}</p>
-  <div class="row"><button class="p" onclick="auth(1)">Entrar</button><button onclick="auth(0)">Criar conta</button></div></div>`;
+  <div class="row"><button class="p" onclick="auth(1)">Sign in</button><button onclick="auth(0)">Create account</button></div></div>`;
 }
 async function auth(isLogin){
   const u=$("#u").value.trim().toLowerCase(),p=$("#p").value;
-  if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<1||p.length>128)return login("Informe um usuário válido e uma senha de até 128 caracteres.");
+  if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<1||p.length>128)return login("Enter a valid username and a password of up to 128 characters.");
   const buttons=$("#app").querySelectorAll("button");
   buttons.forEach(button=>button.disabled=true);
-  const message=$("#msg");if(message)message.textContent="Conectando ao servidor…";
+  const message=$("#msg");if(message)message.textContent="Connecting to the server…";
   try{
     const r=await API(isLogin?"login":"register",{u,p});
-    if(!r.ok){login(r.error||"Não foi possível entrar. Tente novamente.");return}
+    if(!r.ok){login(r.error||"Unable to sign in. Please try again.");return}
     S.user=r.user;S.d=r.d;await boot();
   }finally{
     buttons.forEach(button=>button.disabled=false);
@@ -587,14 +587,14 @@ async function boot(){
   const loaded=await loadQ();if(!loaded)return; 
   await loadEditalMatrix();
   const lessonsLoaded=await loadLessons();if(!lessonsLoaded)return;
-  $("#who").innerHTML=`${esc(S.user)} <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sair</button>`;
+  $("#who").innerHTML=`${esc(S.user)} <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sign out</button>`;
   updateSyncStatus();
   go("home");
   await flushPending();
 }
 async function logout(){
   const pending=readQueue().length;
-  if(pending&&!confirm(`Há ${pending} resposta(s) ainda não sincronizada(s). Elas ficarão guardadas neste dispositivo e serão enviadas quando você entrar novamente nesta conta. Deseja sair?`))return;
+  if(pending&&!confirm(`${pending} answer(s) are still waiting to sync. They will remain on this device and sync when you sign in to this account again. Sign out anyway?`))return;
   await API("logout",{});
   S.d=null;S.user=null;login();
 }
@@ -616,45 +616,45 @@ function cycleTheme(){
   const order=["system","light","dark"],next=order[(order.indexOf(UI_PREFS.theme)+1)%order.length];
   UI_PREFS.theme=next;saveUiPrefs();applyUiPrefs();
   const button=document.querySelector(".settings-toolbar button[aria-label='Alternar tema']");
-  if(button)button.textContent="Tema: "+(next==="system"?"Sistema":next==="light"?"Claro":"Escuro");
+  if(button)button.textContent="Theme: "+(next==="system"?"System":next==="light"?"Light":"Dark");
 }
 function changeFont(delta){
   UI_PREFS.fontScale=Math.max(.9,Math.min(1.2,Math.round((UI_PREFS.fontScale+delta)*100)/100));
   saveUiPrefs();applyUiPrefs();
-  const smaller=document.querySelector("[aria-label='Diminuir tamanho da fonte']");
-  const larger=document.querySelector("[aria-label='Aumentar tamanho da fonte']");
+  const smaller=document.querySelector("[aria-label='Decrease text size']");
+  const larger=document.querySelector("[aria-label='Increase text size']");
   if(smaller)smaller.disabled=UI_PREFS.fontScale<=.9;
   if(larger)larger.disabled=UI_PREFS.fontScale>=1.2;
 }
 function toggleFocus(){
   UI_PREFS.focus=!UI_PREFS.focus;saveUiPrefs();applyUiPrefs();
   const btn=$("#focus-toggle");
-  if(btn){btn.textContent=UI_PREFS.focus?"Ativar navegação":"Modo concentração";btn.setAttribute("aria-pressed",String(UI_PREFS.focus))}
+  if(btn){btn.textContent=UI_PREFS.focus?"Show navigation":"Focus mode";btn.setAttribute("aria-pressed",String(UI_PREFS.focus))}
   if(UI_PREFS.focus){
     const target=$("#app h1, #app h2, #app h3");
     if(target){target.setAttribute("tabindex","-1");target.focus()}
   }else{
-    const navButton=document.querySelector("nav[aria-label='Navegação principal'] button");
+    const navButton=document.querySelector("nav[aria-label='Main navigation'] button");
     if(navButton)navButton.focus()
   }
 }
 function shell(inner){
   const groups=[
-    {label:"Visão geral",tabs:[["home","Início"],["plan","Planejamento"]]},
-    {label:"Aprendizagem",tabs:[["learn","Aprender"],["study","Questões"],["formulas","Fórmulas"],["glossary","Glossário"]]},
-    {label:"Prática",tabs:[["sim","Simulados"],["review","Revisão"],["flash","Flashcards"]]},
-    {label:"Acompanhamento",tabs:[["prog","Progresso"],["favorites","Favoritos"]]},
-    {label:"Biblioteca",tabs:[["archive","Provas anteriores"],["backup","Exportar dados"]]}
+    {label:"Overview",tabs:[["home","Home"],["plan","Study plan"]]},
+    {label:"Learning",tabs:[["learn","Lessons"],["study","Question bank"],["formulas","Formulas"],["glossary","Glossary"]]},
+    {label:"Practice",tabs:[["sim","Mock exams"],["review","Review"],["flash","Flashcards"]]},
+    {label:"Progress",tabs:[["prog","Dashboard"],["favorites","Favorites"]]},
+    {label:"Library",tabs:[["archive","Past exams"],["backup","Export data"]]}
   ];
   applyUiPrefs();
   const nav=groups.map(group=>`<div class="nav-group"><span class="nav-group-label">${group.label}</span>${group.tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</div>`).join("");
-  $("#app").innerHTML=`<nav aria-label="Navegação principal">${nav}</nav>
-  <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
-    <span class="setting-label">Aparência:</span><button type="button" onclick="cycleTheme()" aria-label="Alternar tema">Tema: ${UI_PREFS.theme==="system"?"Sistema":UI_PREFS.theme==="light"?"Claro":"Escuro"}</button>
-    <span class="setting-label">Fonte:</span><button type="button" onclick="changeFont(-.1)" aria-label="Diminuir tamanho da fonte" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button><button type="button" onclick="changeFont(.1)" aria-label="Aumentar tamanho da fonte" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
-    <button id="focus-toggle" type="button" onclick="toggleFocus()" aria-pressed="${String(UI_PREFS.focus)}">${UI_PREFS.focus?"Ativar navegação":"Modo concentração"}</button>
+  $("#app").innerHTML=`<nav aria-label="Main navigation">${nav}</nav>
+  <div class="settings-toolbar" role="group" aria-label="Display preferences">
+    <span class="setting-label">Theme:</span><button type="button" onclick="cycleTheme()" aria-label="Change theme">Theme: ${UI_PREFS.theme==="system"?"System":UI_PREFS.theme==="light"?"Light":"Dark"}</button>
+    <span class="setting-label">Text size:</span><button type="button" onclick="changeFont(-.1)" aria-label="Decrease text size" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button><button type="button" onclick="changeFont(.1)" aria-label="Increase text size" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
+    <button id="focus-toggle" type="button" onclick="toggleFocus()" aria-pressed="${String(UI_PREFS.focus)}">${UI_PREFS.focus?"Show navigation":"Focus mode"}</button>
   </div>
-  <div class="focus-exit"><button type="button" onclick="toggleFocus()">Sair do modo concentração</button></div><section class="app-content" id="main-content" tabindex="-1">${inner}</section>`;
+  <div class="focus-exit"><button type="button" onclick="toggleFocus()">Exit focus mode</button></div><section class="app-content" id="main-content" tabindex="-1">${inner}</section>`;
 }
 function renderLearn(){
   const areas=["Todas",...AREAS];
