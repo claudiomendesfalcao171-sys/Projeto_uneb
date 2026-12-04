@@ -2187,7 +2187,23 @@
       "id": "lingua-portuguesa--inferencia-e-efeitos-de-sentido",
       "discipline": "Língua Portuguesa",
       "topic": "Inferência e efeitos de sentido",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "IRe1duamo0M",
+          "title": "Pressupostos e subentendidos",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.unoesc.edu.br/wp-content/uploads/2024/06/Sequencia-didatica.pdf#page=122",
+          "scopeNote": "Link e título conferidos visualmente na página 122 da sequência didática da Unoesc (2024); abertura direta do vídeo falhou nesta consulta. Trabalha inferência implícita; complementar outros efeitos de sentido.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--conjuncoes",
@@ -2230,13 +2246,45 @@
       "id": "lingua-portuguesa--coesao-e-referencia-pronominal",
       "discipline": "Língua Portuguesa",
       "topic": "Coesão e referência pronominal",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "iIQU2sb8GZU",
+          "title": "Anáfora e catáfora",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=iIQU2sb8GZU",
+          "scopeNote": "Descrição pública confirma processos de referenciação; complementar dêixis, elipse e substituição.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--gramatica",
       "discipline": "Língua Portuguesa",
       "topic": "Gramática",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "bLg5Ug8SBYw",
+          "title": "Termos da sintaxe — aula 1",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=bLg5Ug8SBYw",
+          "scopeNote": "Título da página e índice secundário confirmam adjuntos adverbial e adnominal e complemento nominal. Entrada parcial para gramática contextualizada.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--crase",
@@ -2285,7 +2333,38 @@
       "id": "lingua-portuguesa--verbos",
       "discipline": "Língua Portuguesa",
       "topic": "Verbos",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "T8MB4vzTAv4",
+          "title": "Verbo — aula 1",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=T8MB4vzTAv4",
+          "scopeNote": "Descrição pública confirma conceito, tempos e verbos regulares e irregulares.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "SSWbcOQS9hc",
+          "title": "Conjugação de verbos regulares",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://glasp.co/youtube/SSWbcOQS9hc",
+          "scopeNote": "Índice secundário identifica radical, desinências e conjugação; não substitui o estudo de vozes e modos.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--semantica",
@@ -2437,13 +2516,62 @@
       "id": "literatura-brasileira--literatura-e-contexto-social",
       "discipline": "Literatura Brasileira",
       "topic": "Literatura e contexto social",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "YlqUollEjyo",
+          "title": "Modernismo — segunda geração (prosa)",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=YlqUollEjyo",
+          "scopeNote": "Descrição pública confirma romances regionais e urbanos da década de 1930; estudar também literatura colonial e contemporânea.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "literatura-brasileira--literatura-brasileira-jorge-amado-e-capitaes-da-areia",
       "discipline": "Literatura Brasileira",
       "topic": "Literatura brasileira: Jorge Amado e Capitães da Areia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "qBFXWIeI3pU",
+          "title": "Capitães da Areia — análise literária",
+          "channel": "Brasil Escola",
+          "role": "principal",
+          "durationSeconds": 884,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://playlistduration.com/playlist/PL-cWjvjoSJcdfGMGe94aeD7ZzcTTkqrbO",
+          "scopeNote": "Análise literária de Jorge Amado. Identificação e duração confirmadas na listagem de vídeos públicos; reprodução direta não pôde ser testada. Recurso compartilhado com a biblioteca de obras; conclusão contabilizada uma única vez. A abertura direta não funcionou na conferência de 04/12/2026.",
+          "playbackVerified": false,
+          "publishedAt": "2020-02-18",
+          "durationSourceUrl": "https://playlistduration.com/playlist/PL-cWjvjoSJcdfGMGe94aeD7ZzcTTkqrbO"
+        },
+        {
+          "youtubeId": "oVwPRq1y2vU",
+          "title": "Fragmento da análise de Capitães da Areia",
+          "channel": "Vestibuler com prof. Altemir",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=oVwPRq1y2vU",
+          "scopeNote": "A descrição informa explicitamente que é apenas um fragmento de análise, não uma aula integral.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--reading-comprehension",
@@ -4828,6 +4956,21 @@
             "playbackVerified": false,
             "publishedAt": "2020-02-18",
             "durationSourceUrl": "https://playlistduration.com/playlist/PL-cWjvjoSJcdfGMGe94aeD7ZzcTTkqrbO"
+          },
+          {
+            "youtubeId": "oVwPRq1y2vU",
+            "title": "Fragmento da análise de Capitães da Areia",
+            "channel": "Vestibuler com prof. Altemir",
+            "role": "reforco",
+            "durationSeconds": null,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://www.youtube.com/watch?v=oVwPRq1y2vU",
+            "scopeNote": "A descrição informa explicitamente que é apenas um fragmento de análise, não uma aula integral.",
+            "playbackVerified": false
           }
         ]
       },
