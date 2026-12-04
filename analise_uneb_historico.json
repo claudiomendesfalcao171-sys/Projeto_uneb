@@ -1803,6 +1803,20 @@
           "url": "https://www.vestibular2014.uneb.br/wp-content/themes/vestibular/docs/edital_vestibular_2014_republicado.pdf",
           "evidencia": "O Edital nº 084/2013, no item 7.12, estabelece que os gabaritos seriam divulgados a partir das 15h de 26/11/2013. Isso corrobora a data da notícia contemporânea de divulgação.",
           "limite": "O edital comprova a previsão oficial de divulgação, não recupera o gabarito definitivo nem identifica qual diagrama dos PDFs secundários corresponde a cada caderno. Não usar para transcrever respostas."
+        },
+        {
+          "ano": 2012,
+          "tipo": "inventario-independente-identifica-cores-dos-cadernos-e-links-oficiais",
+          "url": "https://www.acheprovas.com.br/provas-da-uneb-anos-anteriores",
+          "evidencia": "O inventário independente consultado identifica a prova do 1º dia como Caderno Azul e a do 2º dia como Caderno Verde, indicando que os botões correspondentes abrem os arquivos no site oficial da UNEB. Isso fornece identificadores adicionais para distinguir os dois dias e orientar a recuperação dos links institucionais.",
+          "limite": "A página é de acervo independente e não substitui os PDFs institucionais. Os destinos diretos dos cadernos não foram recuperados nesta etapa; as cores não devem ser generalizadas para outras edições ou variantes."
+        },
+        {
+          "ano": 2014,
+          "tipo": "inventario-independente-registra-indisponibilidade-atual-dos-arquivos",
+          "url": "https://www.acheprovas.com.br/provas-da-uneb-anos-anteriores",
+          "evidencia": "Inventário independente consultado em 30/11/2026 informa que os arquivos de 2014 não estavam acessíveis nos servidores da UNEB naquela consulta, apesar de a página histórica de 2018 ainda listar links para Caderno 1 e Caderno 2.",
+          "limite": "Há divergência entre a existência de links na página histórica e a disponibilidade efetiva dos arquivos. Não concluir que os PDFs foram recuperados ou que os links permanecem funcionais; manter a busca por cópias institucionais acessíveis e cotejo dos diagramas pendentes."
         }
       ],
       "observacoesDeRecuperacao": [
