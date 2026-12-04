@@ -872,7 +872,7 @@ function renderFlashcards(){
      +"<button onclick=\"startFlashcardSession('all')\">Study collection</button></div>"
      +"<p class=\"m\">Review intervals and personal cards are saved in this browser and kept separate for each account. They are not synced across devices.</p></div>"
      +"<div class=\"card\"><h3>"+(editing?"Edit my flashcard":"Create a flashcard")+"</h3><label for=\"fc-topic\">Topic</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"e.g. Newton’s laws\" value=\""+esc(editing?.topic||"")+"\">"
-     +"<label for=\"fc-area\">Subject area</label><select id=\"fc-area\"><option value="Geral" "+(selectedArea==="Geral"?"selected":"")+">General</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
+     +"<label for=\"fc-area\">Subject area</label><select id=\"fc-area\"><option value=\"Geral\" "+(selectedArea==="Geral"?"selected":"")+">General</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
      +"<label for=\"fc-front\">Front · question</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Write a question or concept to remember\">"+esc(editing?.front||"")+"</textarea>"
      +"<label for=\"fc-back\">Back · answer</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Write the answer or explanation\">"+esc(editing?.back||"")+"</textarea>"
      +"<button class=\"p\" onclick=\"createFlashcard()\">"+(editing?"Save changes":"Save flashcard")+"</button>"+(editing?" <button onclick=\"cancelFlashcardEdit()\">Cancel editing</button>":"")+"</div>"
@@ -1019,7 +1019,7 @@ function plannerTasksForDay(date,minutes,lessonIndex){
     tasks.push({type:"lesson",ref:lesson.id,title:"Study: "+lesson.title,detail:lesson.disciplina+" · "+lesson.area,minutes:lessonMinutes,done:false});
     remaining-=lessonMinutes;
   }
-  tasks.push({type:"practice",ref:area,title:"Practice: "+area,detail:"Smart practice priorizando assuntos com menor aproveitamento",minutes:Math.max(10,remaining),done:false});
+  tasks.push({type:"practice",ref:area,title:"Practice: "+area,detail:"Smart practice prioritizing topics with lower accuracy",minutes:Math.max(10,remaining),done:false});
   const total=tasks.reduce((sum,t)=>sum+t.minutes,0);
   if(total>minutes)tasks[tasks.length-1].minutes=Math.max(5,tasks[tasks.length-1].minutes-(total-minutes));
   return tasks;
@@ -1764,7 +1764,7 @@ function prog(){
   const due=dueList().length;
   const next=topicRows.length
     ?`Prioritize <b>${esc(topicRows[0].key)}</b>, which has the lowest recorded accuracy.`
-    :`Faça um primeiro treino para que o sistema comece a identificar seus pontos fortes e os assuntos que precisam de atenção.`;
+     :`Complete a first practice session so the system can identify your strengths and the topics that need attention.`;
   const dias=[...Array(30)].map((_,i)=>{const date=dateOffset(i-29);return{date,count:S.d.log[date]||0}});
   const mx=Math.max(1,...dias.map(d=>d.count));
   const recentTotal=dias.reduce((sum,d)=>sum+d.count,0);
