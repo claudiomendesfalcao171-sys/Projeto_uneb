@@ -2642,7 +2642,23 @@
       "id": "ingles--text-genre-and-purpose",
       "discipline": "Inglês",
       "topic": "Text genre and purpose",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "UgEKNRvUHa0",
+          "title": "Tipos textuais: como identificar e interpretar no ENEM",
+          "channel": "Colégio Adélia",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=UgEKNRvUHa0",
+          "scopeNote": "Entrada para identificação de tipos textuais e suas características; complementar gêneros específicos e intenção comunicativa.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--multimodal-text-and-communicative-purpose",
@@ -2677,20 +2693,6 @@
       "discipline": "Inglês",
       "topic": "Vocabulary in context",
       "videos": [
-        {
-          "youtubeId": "LLzTw0RQ9lo",
-          "title": "Estratégias de leitura em inglês — Skipping Words",
-          "channel": "Doutor Inglês",
-          "durationSeconds": null,
-          "durationApproximate": false,
-          "role": "reforco",
-          "status": "verified",
-          "free": true,
-          "checkedAt": "2026-12-04",
-          "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://www.youtube.com/watch?v=LLzTw0RQ9lo",
-          "scopeNote": "Leitura seletiva e inferência contextual de vocabulário; complementar com exercícios."
-        },
         {
           "youtubeId": "LLzTw0RQ9lo",
           "title": "Estratégias de leitura em inglês — Skipping Words",
@@ -2755,7 +2757,23 @@
       "id": "ingles--phrasal-verbs",
       "discipline": "Inglês",
       "topic": "Phrasal verbs",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "K8s5pLNsdy8",
+          "title": "Verbos frasais (Phrasal Verbs) — Inglês ENEM",
+          "channel": "Canal Descomplicado",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=K8s5pLNsdy8",
+          "scopeNote": "Aula do projeto Sala de Estudo com exemplos de verbos frasais aplicados ao ENEM.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--synonyms-and-antonyms",
@@ -2811,13 +2829,60 @@
       "id": "ingles--reference-and-inference",
       "discipline": "Inglês",
       "topic": "Reference and inference",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "HRHG9rDUvS4",
+          "title": "Pronomes relativos e conectivos — revisão ENEM 2025",
+          "channel": "Curso Enem Gratuito",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=HRHG9rDUvS4",
+          "scopeNote": "Entrada para referência pronominal; complementar com inferência contextual.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "LLzTw0RQ9lo",
+          "title": "Estratégias de leitura em inglês — Skipping Words",
+          "channel": "Doutor Inglês",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=LLzTw0RQ9lo",
+          "scopeNote": "Complemento para dedução de significado pelo contexto.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--verb-tenses",
       "discipline": "Inglês",
       "topic": "Verb tenses",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "_CppK6z-MXc",
+          "title": "Tempos verbais em inglês — cinco tempos frequentes",
+          "channel": "AEA ENGLISH by Priscila e Rejane",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=_CppK6z-MXc",
+          "scopeNote": "Capítulos confirmam presente simples, passado simples, futuro, present perfect e present continuous; não cobre todos os tempos.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--passive-voice",
@@ -2835,13 +2900,45 @@
       "id": "ingles--prepositions-of-time-and-place",
       "discipline": "Inglês",
       "topic": "Prepositions of time and place",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "342I1uuugcE",
+          "title": "IN ON AT: preposições em inglês",
+          "channel": "Wizard iLearn",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=342I1uuugcE",
+          "scopeNote": "Título e descrição identificam preposições de tempo e lugar; complementar demais preposições.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--word-formation-and-affixes",
       "discipline": "Inglês",
       "topic": "Word formation and affixes",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "5mAiw9goaTc",
+          "title": "Prefixos e sufixos mais usados em inglês",
+          "channel": "Você Aprende Agora",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=5mAiw9goaTc",
+          "scopeNote": "Descrição confirma formação de palavras com prefixos e sufixos frequentes.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--word-classes-and-grammatical-function",
