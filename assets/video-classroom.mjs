@@ -22,6 +22,32 @@ export function moduleSequence(module){
  for(const id of available.keys())append(id);
  return items.sort((a,b)=>stageOrder.indexOf(a.stage)-stageOrder.indexOf(b.stage));
 }
+// Preserve a sequência global inclusive quando novas aulas ainda não têm capítulo explícito.
+export function moduleChapters(module){
+ const items=moduleSequence(module),byVideo=new Map(),groups=[];
+ for(const ch of module?.chapters??[])for(const id of ch.videoIds)if(!byVideo.has(id))byVideo.set(id,ch);
+ for(const [index,item] of items.entries()){
+  const ch=byVideo.get(item.video.youtubeId);
+  const valid=ch&&ch.stage===item.stage;
+  const key=valid?ch.id:"fallback-"+item.stage;
+  let group=groups[groups.length-1];
+  if(!group||group.key!==key){group={key,title:valid?ch.title:stageLabels[item.stage],stage:item.stage,items:[]};groups.push(group)}
+  group.items.push({item,index});
+ }
+ return groups;
+}
+export function chapterProgress(group,progress){
+ const total=group.items.length,completed=group.items.filter(x=>progress[x.item.video.youtubeId]===true).length;
+ return {total,completed,percent:total?Math.round(completed/total*100):0};
+}
+export function sharedVideoLocations(modules){
+ const map=new Map();
+ for(const m of modules)for(const item of moduleSequence(m)){
+  const id=item.video.youtubeId;if(!map.has(id))map.set(id,[]);
+  map.get(id).push({id:m.id,discipline:m.discipline,axis:m.axis});
+ }
+ return map;
+}
 export function moduleProgress(module,progress){
  const items=moduleSequence(module),total=items.length,completed=items.filter(x=>progress[x.video.youtubeId]===true).length;
  return {total,completed,percent:total?Math.round(completed/total*100):0};
@@ -31,7 +57,8 @@ export function nextLessonIndex(items,progress){
  return i>=0?i:items.length?0:-1;
 }
 export function mountClassroom(root,catalog,options){
- const d=root.ownerDocument,modules=catalog.modules;
+ const d=root.ownerDocument,modules=catalog.modules,sharedLocations=sharedVideoLocations(modules);
+ let chapterViews=[];
  const make=(tag,text,cls)=>{const n=d.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
  const button=(label,action)=>{const n=make("button",label);n.type="button";n.addEventListener("click",action);return n};
  const select=(label,items)=>{const wrap=make("label",label),field=make("select");for(const [value,title] of items){const opt=make("option",title);opt.value=value;field.append(opt)}wrap.append(field);return {wrap,field}};
@@ -68,6 +95,7 @@ export function mountClassroom(root,catalog,options){
  const notes=mountVideoNotes(notesRoot,{storage:options.storage,user:options.user,active:options.active,onChange:()=>{refresh();options.onLibraryChange?.()}});
  const save=()=>{try{if(module&&items[index])options.storage.setItem(key,JSON.stringify({moduleId:module.id,videoId:items[index].video.youtubeId}));}catch{}};
  const isFavorite=id=>{try{return readFavorite(options.storage,options.user,id)}catch{return false}};
+ function sharedLabel(id){const locations=sharedLocations.get(id)??[];return locations.length>1?" · Compartilhada em "+locations.length+" módulos":""}
  function refresh(){
   const id=items[index]?.video.youtubeId;const marked=id?isFavorite(id):false;
   favorite.disabled=!id;favorite.textContent=marked?"Remover dos favoritos":"Adicionar aos favoritos";favorite.setAttribute("aria-pressed",String(marked));
@@ -77,11 +105,13 @@ export function mountClassroom(root,catalog,options){
    b.querySelector("[data-lesson-state]").textContent=(done?"Concluída":"Pendente")+(notes.hasNote(item.video.youtubeId)?" · Com anotação":"")+(isFavorite(item.video.youtubeId)?" · Favorita":"");
    b.setAttribute("aria-current",i===index?"step":"false");
   }
+  for(const {group,summary,meter} of chapterViews){const p=chapterProgress(group,options.getProgress());summary.textContent=p.completed+"/"+p.total+" aulas · "+p.percent+"%";meter.value=p.percent;}
   resume.disabled=!items.length||p.completed===p.total;
  }
  function choose(i,{persist=true}={}){
   if(i<0||i>=items.length)return;
-  index=i;favoriteStatus.textContent="";const {video,topic,topics,stage}=items[i];heading.textContent=video.title;meta.textContent="Aula "+(i+1)+" de "+items.length+" · "+stageLabels[stage]+" · "+topic.topic;
+  index=i;favoriteStatus.textContent="";const {video,topic,topics,stage}=items[i];heading.textContent=video.title;meta.textContent="Aula "+(i+1)+" de "+items.length+" · "+stageLabels[stage]+" · "+topic.topic+sharedLabel(video.youtubeId);
+  for(const {group,section} of chapterViews)if(group.items.some(x=>x.index===i))section.open=true;
   resource.innerHTML=options.renderResources([video]);notes.show(video);
   resources.replaceChildren();const linkedTopics=topics.map(t=>({topic:t,...options.topicResources(t)}));const written=new Set();
   for(const linked of linkedTopics){
@@ -97,21 +127,26 @@ export function mountClassroom(root,catalog,options){
   for(const [i,x] of modules.filter(x=>x.discipline===m.discipline).entries()){
    const opt=make("option",(i+1)+". "+x.axis);opt.value=x.id;moduleSelect.field.append(opt)
   }
-  moduleSelect.field.value=m.id;items=moduleSequence(m);index=-1;outline.replaceChildren();objectiveBody.replaceChildren();
+  moduleSelect.field.value=m.id;items=moduleSequence(m);index=-1;chapterViews=[];outline.replaceChildren();objectiveBody.replaceChildren();
   assessment.show(m);
   if(m.prerequisites.length)objectiveBody.append(make("p","Pré-requisitos sugeridos: "+m.prerequisites.map(id=>modules.find(x=>x.id===id)?.axis).filter(Boolean).join(" · "),"m"));
   const ul=make("ul");for(const o of m.objectives)ul.append(make("li",o.label));objectiveBody.append(ul);
   if(m.curriculumNote)objectiveBody.append(make("p",m.curriculumNote,"m"));
-  for(const stage of stageOrder){
-   const group=items.map((item,i)=>({item,i})).filter(x=>x.item.stage===stage);
-   if(!group.length)continue;
-   const section=make("section");section.append(make("h4",stageLabels[stage]+" ("+group.length+")"));const list=make("ol");
-   for(const {item,i} of group){
+  const groups=moduleChapters(m);
+  for(const [chapterIndex,group] of groups.entries()){
+   const section=make("details",undefined,"video-chapter"),head=make("summary");
+   const name=make("span",String(chapterIndex+1).padStart(2,"0")+" · "+group.title);
+   const summary=make("small",undefined,"m"),meter=make("progress");meter.max=100;meter.value=0;meter.setAttribute("aria-label","Progresso de "+group.title);
+   head.append(name,summary);section.append(head,meter);
+   section.open=groups.length===1;
+   const list=make("ol");
+   for(const {item,index:i} of group.items){
     const li=make("li"),b=button("",()=>choose(i));b.dataset.classroomIndex=String(i);
-    b.append(make("span",(i+1)+". "+item.video.title),make("small",item.topic.topic+" · "+(roleLabels[item.video.role]||"Aula"),"m"));const state=make("small");state.dataset.lessonState="";b.append(state);li.append(b);list.append(li)
+    b.append(make("span",(i+1)+". "+item.video.title),make("small",item.topic.topic+" · "+(roleLabels[item.video.role]||"Aula")+sharedLabel(item.video.youtubeId),"m"));const state=make("small");state.dataset.lessonState="";b.append(state);li.append(b);list.append(li)
    }
-   section.append(list);outline.append(section);
+   section.append(list);outline.append(section);chapterViews.push({group,section,summary,meter});
   }
+  if(items.some(x=>(sharedLocations.get(x.video.youtubeId)?.length??0)>1))objectiveBody.append(make("p","Aulas compartilhadas aparecem em mais de um módulo. A conclusão e as anotações são únicas por vídeo; não é necessário assistir novamente para registrar progresso.","m"));
   practice.replaceChildren(make("h4","Prática do módulo"));
   const practiceTopics=[];
   for(const t of m.topics){const linked=options.topicResources(t);if(linked.questions.length){practiceTopics.push({topic:t,count:linked.questions.length})}}
