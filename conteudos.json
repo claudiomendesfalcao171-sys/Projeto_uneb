@@ -94,7 +94,10 @@
       "Identifique a presença de reivindicações de igualdade social e questionamentos à escravidão.",
       "Relacione esses elementos à maior participação de setores populares, sem supor que todos os participantes defendiam exatamente as mesmas propostas."
     ],
-    "tip": "Para contextualizar, relacione o movimento à Salvador colonial, à desigualdade social e à circulação de ideias iluministas."
+    "tip": "Para contextualizar, relacione o movimento à Salvador colonial, à desigualdade social e à circulação de ideias iluministas.",
+    "matrixTopics": [
+      "História da Bahia"
+    ]
   },
   {
     "id": "mat-funcoes",
@@ -321,7 +324,10 @@
       "Identifique tensões entre projetos centralizadores e demandas provinciais.",
       "Relacione as revoltas às disputas por poder, autonomia e condições sociais."
     ],
-    "tip": "Organize o período em três etapas: Primeiro Reinado, Regências e Segundo Reinado."
+    "tip": "Organize o período em três etapas: Primeiro Reinado, Regências e Segundo Reinado.",
+    "matrixTopics": [
+      "Brasil Império"
+    ]
   },
   {
     "id": "hum-geografia-urbana",
@@ -617,7 +623,10 @@
       "Reconheça a ampliação da regulamentação das relações de trabalho.",
       "Considere também o controle estatal sobre sindicatos e a construção de apoio político ao governo."
     ],
-    "tip": "Evite interpretar a política trabalhista apenas como concessão: analise simultaneamente direitos, controle sindical e propaganda."
+    "tip": "Evite interpretar a política trabalhista apenas como concessão: analise simultaneamente direitos, controle sindical e propaganda.",
+    "matrixTopics": [
+      "Era Vargas"
+    ]
   },
   {
     "id": "hum-geografia-brasil",
