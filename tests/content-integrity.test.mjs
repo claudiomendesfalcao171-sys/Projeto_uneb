@@ -226,3 +226,5 @@ test("priority foundational authored items use the current five-choice exam form
 test("all English items use five distinct choices",()=>{const english=questions.filter(q=>q.disciplina==="Inglês");assert.ok(english.length>0);for(const q of english){assert.equal(q.o.length,5,q.id);assert.equal(new Set(q.o.map(x=>x.trim().toLowerCase())).size,5,q.id);}});
 
 test("all language and literature items use five distinct choices",()=>{const items=questions.filter(q=>q.area==="Linguagens");assert.equal(items.length,59);for(const q of items){assert.equal(q.o.length,5,q.id);assert.equal(new Set(q.o.map(x=>x.trim().toLowerCase())).size,5,q.id);}});
+
+test("all mathematics and natural science items use five distinct choices",()=>{const items=questions.filter(q=>["Matemática","Natureza"].includes(q.area));assert.ok(items.length>0);for(const q of items){assert.equal(q.o.length,5,q.id);assert.equal(new Set(q.o.map(x=>x.trim().toLowerCase())).size,5,q.id);}});
