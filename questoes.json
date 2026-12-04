@@ -9,6 +9,7 @@
       "R$ 170",
       "R$ 175",
       "R$ 180",
+      "R$ 185",
       "R$ 185"
     ],
     "a": 0,
@@ -40,7 +41,8 @@
       "igual",
       "4% menor",
       "4% maior",
-      "20% menor"
+      "20% menor",
+      "valor 20% maior"
     ],
     "a": 1,
     "e": "Podemos considerar um valor inicial de 100. Após o aumento de 20%, ele passa a 120. A redução seguinte é de 20% sobre 120, isto é, 24; portanto, o resultado é 96. Como 96 corresponde a 4% menos que 100, o valor final fica 4% abaixo do inicial. Percentuais sucessivos incidem sobre bases diferentes.",
@@ -71,7 +73,8 @@
       "5",
       "7",
       "12",
-      "17"
+      "17",
+      "9"
     ],
     "a": 1,
     "e": "Para calcular f(4), substituímos x por 4 na expressão: f(4) = 3·4 − 5 = 12 − 5 = 7. Portanto, a alternativa correta é 7.",
@@ -102,7 +105,8 @@
       "18 cm²",
       "27 cm²",
       "9 cm²",
-      "36 cm²"
+      "36 cm²",
+      "12 cm²"
     ],
     "a": 1,
     "e": "A área do círculo é calculada por A = πr². Como o raio mede 3 cm e o enunciado determina π = 3, temos A = 3 × 3² = 3 × 9 = 27 cm².",
@@ -133,7 +137,8 @@
       "1/6",
       "1/3",
       "1/2",
-      "2/3"
+      "2/3",
+      "5/6"
     ],
     "a": 2,
     "e": "Um dado comum possui seis resultados igualmente prováveis: 1, 2, 3, 4, 5 e 6. Três deles são pares (2, 4 e 6). Assim, P = casos favoráveis/casos possíveis = 3/6 = 1/2, ou 50%.",
@@ -164,7 +169,8 @@
       "300 km",
       "360 km",
       "400 km",
-      "420 km"
+      "420 km",
+      "480 km"
     ],
     "a": 2,
     "e": "Primeiro calculamos a velocidade: 240 km ÷ 3 h = 80 km/h. Mantendo essa velocidade por 5 horas, a distância será d = v·t = 80 × 5 = 400 km.",
@@ -195,7 +201,8 @@
       "6",
       "7",
       "8",
-      "9"
+      "9",
+      "5"
     ],
     "a": 1,
     "e": "A média aritmética é obtida somando os valores e dividindo pela quantidade de elementos. Assim: (4 + 6 + 8 + 10) ÷ 4 = 28 ÷ 4 = 7.",
@@ -257,7 +264,8 @@
       "muito",
       "estudaram",
       "Os alunos",
-      "alunos muito"
+      "alunos muito",
+      "O verbo"
     ],
     "a": 2,
     "e": "O sujeito é o termo sobre o qual se declara algo e com o qual o verbo concorda. Na oração, “Os alunos” é o sujeito; “estudaram” é o verbo e “muito” funciona como advérbio que modifica a ação.",
@@ -288,7 +296,8 @@
       "Fazem dois anos que cheguei.",
       "Faz dois anos que cheguei.",
       "Houveram muitos problemas.",
-      "Haviam muitas pessoas."
+      "Haviam muitas pessoas.",
+      "Fazem cinco anos que moro aqui."
     ],
     "a": 1,
     "e": "A alternativa correta é “Faz dois anos que cheguei”. O verbo “fazer”, quando indica tempo decorrido, é impessoal e permanece na terceira pessoa do singular, mesmo que a expressão temporal esteja no plural. O verbo “haver”, com sentido de existir, também é impessoal: por isso, “Houveram muitos problemas” e “Haviam muitas pessoas” não seguem a norma-padrão nesse uso.",
@@ -353,7 +362,8 @@
       "narrar fatos neutros",
       "criticar fatos atuais com humor",
       "descrever paisagens",
-      "dar instruções"
+      "dar instruções",
+      "apresentar uma sequência de instruções"
     ],
     "a": 1,
     "e": "A charge combina linguagem verbal e/ou visual para comentar criticamente acontecimentos, comportamentos ou temas de interesse público. O humor, a ironia e a caricatura ajudam a construir uma crítica, muitas vezes dependente do contexto histórico e social. Diferentemente de uma notícia estritamente informativa, a charge apresenta um ponto de vista.",
@@ -384,7 +394,8 @@
       "heterótrofo",
       "decompositor",
       "autótrofo",
-      "parasita"
+      "parasita",
+      "consumidor primário"
     ],
     "a": 2,
     "e": "Organismos autótrofos produzem matéria orgânica a partir de substâncias inorgânicas. Nas plantas e em muitos outros organismos fotossintetizantes, a energia luminosa é utilizada para converter água e dióxido de carbono em compostos orgânicos, com liberação de oxigênio. Heterótrofos, por sua vez, obtêm matéria orgânica de outros seres.",
@@ -415,7 +426,8 @@
       "joule",
       "watt",
       "newton",
-      "pascal"
+      "pascal",
+      "coulomb"
     ],
     "a": 2,
     "e": "No Sistema Internacional de Unidades (SI), a força é medida em newtons, cujo símbolo é N. O joule mede energia, o watt mede potência e o pascal mede pressão.",
@@ -446,7 +458,8 @@
       "0",
       "7",
       "10",
-      "14"
+      "14",
+      "pH 7,4"
     ],
     "a": 1,
     "e": "Na escala usual de pH, a 25 °C, uma solução neutra apresenta pH igual a 7. Valores menores que 7 indicam acidez, enquanto valores maiores que 7 indicam basicidade, nas condições usuais.",
@@ -477,7 +490,8 @@
       "o efeito estufa",
       "a camada de ozônio",
       "a maré vermelha",
-      "a erosão costeira"
+      "a erosão costeira",
+      "aumenta diretamente a incidência de radiação ultravioleta na superfície"
     ],
     "a": 0,
     "e": "A queima de carvão, petróleo e derivados libera dióxido de carbono, um gás de efeito estufa. O aumento de sua concentração na atmosfera intensifica a retenção de energia térmica e contribui para o aquecimento global. Esse processo não deve ser confundido com a destruição da camada de ozônio, que envolve outros compostos e mecanismos.",
@@ -508,6 +522,7 @@
       "1,5 N",
       "5 N",
       "6 N",
+      "9 N",
       "9 N"
     ],
     "a": 2,
