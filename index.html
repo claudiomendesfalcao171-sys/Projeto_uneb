@@ -52,6 +52,77 @@ body.focus-mode nav,body.focus-mode .settings-toolbar{display:none}
 body.focus-mode .focus-exit{display:block}
 @media(max-width:520px){header{align-items:flex-start;flex-direction:column}header #who{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:5px}main{padding:10px}nav button{flex:1 1 auto}.settings-toolbar button{flex:1 1 auto}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* ===== DESIGN SYSTEM / EXPERIÊNCIA DE NAVEGAÇÃO ===== */
+:root{--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff;--shadow:0 8px 24px rgba(28,48,82,.06);--radius:16px}
+:root[data-theme="light"]{color-scheme:light;--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1422;--card:#111f32;--ink:#e6edf8;--mut:#a3b2c8;--az:#82a8ff;--de:#e9bd64;--ok:#4ac69a;--no:#ff858d;--bd:#293b54;--surface:#17263a;--shadow:0 8px 24px rgba(0,0,0,.18)}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6}
+header{position:sticky;top:0;z-index:30;min-height:68px;padding:12px max(18px,calc((100vw - 1440px)/2));border:0;border-bottom:1px solid var(--bd);background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px)}
+header b{font-size:22px;letter-spacing:-.04em}
+header b:before{content:"";display:inline-block;width:10px;height:10px;margin:0 10px 2px 0;border-radius:4px;background:var(--az);box-shadow:5px 5px 0 var(--de)}
+#who{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+#app{width:min(1440px,100%);max-width:1440px;min-height:calc(100vh - 68px);margin:0 auto;padding:22px 24px 48px;display:grid;grid-template-columns:224px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:26px;align-items:start}
+#app>nav{grid-column:1;grid-row:1/4;position:sticky;top:88px;display:flex;flex-direction:column;align-items:stretch;gap:5px;margin:0;padding:14px 10px;border:1px solid var(--bd);border-radius:18px;background:var(--card);box-shadow:var(--shadow)}
+#app>nav:before{content:"SUA JORNADA";padding:5px 10px 10px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.14em}
+#app>nav button{width:100%;min-height:42px;padding:9px 12px;text-align:left;border:1px solid transparent;border-radius:10px;background:transparent;color:var(--mut);font-size:14px;font-weight:650;transition:background .18s ease,color .18s ease,transform .18s ease}
+#app>nav button:hover{background:var(--surface);color:var(--ink);transform:translateX(2px)}
+#app>nav button.on{background:color-mix(in srgb,var(--az) 12%,var(--card));color:var(--az);border-color:color-mix(in srgb,var(--az) 22%,var(--bd));box-shadow:inset 3px 0 0 var(--az)}
+.settings-toolbar{grid-column:2;grid-row:1;justify-content:flex-end;margin:0 0 14px;padding:8px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
+.settings-toolbar button{border-radius:9px;background:var(--surface);border-color:var(--bd);font-size:12px}
+.settings-toolbar button:hover{border-color:var(--az);color:var(--az)}
+.settings-toolbar .setting-label{font-size:11px;font-weight:700;letter-spacing:.04em}
+.focus-exit{grid-column:2;grid-row:2}
+#app>.app-content{grid-column:2;grid-row:2/4;min-width:0}
+.card{padding:20px;margin:0 0 16px;border:1px solid var(--bd);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
+.card h2{font-size:clamp(1.35rem,2.4vw,1.8rem);letter-spacing:-.035em}
+.card h3{font-size:1.08rem;letter-spacing:-.02em}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.grid>.card{height:100%}
+.n{font-size:clamp(28px,3vw,38px);letter-spacing:-.05em}
+button,select,input,textarea{border-radius:10px}
+button{transition:transform .16s ease,border-color .16s ease,background .16s ease,box-shadow .16s ease}
+button:not(:disabled):active{transform:translateY(1px)}
+button.p,nav button.on{background:var(--az);color:#fff;border-color:var(--az)}
+button.p{font-weight:750;box-shadow:0 5px 12px color-mix(in srgb,var(--az) 18%,transparent)}
+button.p:hover{filter:brightness(1.06);box-shadow:0 8px 18px color-mix(in srgb,var(--az) 24%,transparent)}
+input,select,textarea{background:var(--surface);border:1px solid var(--bd);padding:11px 12px}
+input:hover,select:hover,textarea:hover{border-color:color-mix(in srgb,var(--az) 45%,var(--bd))}
+.bar{height:11px;border-radius:999px;background:var(--surface)}
+.bar i{border-radius:999px;background:linear-gradient(90deg,var(--az),#6e91e6)}
+.opt{border-radius:12px;padding:14px 15px;line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--az);background:color-mix(in srgb,var(--az) 7%,var(--card))}
+.exp{border-left-width:4px;border-radius:0 12px 12px 0;background:var(--surface);padding:12px 15px}
+details.card{padding:18px}
+details summary{padding:3px 0}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 12px;border-bottom:1px solid var(--bd);text-align:left}
+th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+a{color:var(--az);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--de)!important;outline-offset:3px!important}
+@media(min-width:1100px){#app>.app-content>.card:first-child{padding:26px}}
+@media(max-width:900px){#app{grid-template-columns:190px minmax(0,1fr);column-gap:16px;padding:16px}#app>nav{padding:10px 7px}}
+@media(max-width:680px){
+ header{position:relative;min-height:0;padding:12px 14px;flex-direction:row;align-items:center}
+ header b{font-size:20px}
+ #who{justify-content:flex-end}
+ #app{display:flex;flex-direction:column;gap:12px;padding:12px 12px 32px}
+ #app>nav{position:sticky;top:0;z-index:20;width:100%;flex-direction:row;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;padding:7px;border-radius:13px;box-shadow:0 5px 16px rgba(28,48,82,.08);scrollbar-width:thin}
+ #app>nav:before{display:none}
+ #app>nav button{flex:0 0 auto;width:auto;min-height:38px;padding:8px 11px;text-align:center;font-size:12px}
+ #app>nav button:hover{transform:none}
+ #app>nav button.on{box-shadow:inset 0 -3px 0 var(--az)}
+ .settings-toolbar{width:100%;justify-content:flex-start;margin:0;padding:7px 9px}
+ #app>.app-content{width:100%}
+ .card{padding:16px;border-radius:14px}
+ .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:10px}
+ .row{align-items:stretch}
+ .row>*{min-width:0;max-width:100%}
+}
+@media(max-width:390px){#who{font-size:11px}header b{font-size:18px}.settings-toolbar .setting-label{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -463,15 +534,22 @@ function toggleFocus(){
   }
 }
 function shell(inner){
-  const tabs=[["home","Início"],["plan","Planejamento"],["learn","Aprender"],["formulas","Fórmulas"],["glossary","Glossário"],["favorites","Favoritos"],["study","Estudar"],["review","Revisão"],["flash","Flashcards"],["sim","Simulado"],["prog","Progresso"],["backup","Exportar dados"],["archive","Provas anteriores"]];
+  const groups=[
+    {label:"Visão geral",tabs:[["home","Início"],["plan","Planejamento"]]},
+    {label:"Aprendizagem",tabs:[["learn","Aprender"],["study","Questões"],["formulas","Fórmulas"],["glossary","Glossário"]]},
+    {label:"Prática",tabs:[["sim","Simulados"],["review","Revisão"],["flash","Flashcards"]]},
+    {label:"Acompanhamento",tabs:[["prog","Progresso"],["favorites","Favoritos"]]},
+    {label:"Biblioteca",tabs:[["archive","Provas anteriores"],["backup","Exportar dados"]]}
+  ];
   applyUiPrefs();
-  $("#app").innerHTML=`<nav aria-label="Navegação principal">${tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</nav>
+  const nav=groups.map(group=>`<div class="nav-group"><span class="nav-group-label">${group.label}</span>${group.tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</div>`).join("");
+  $("#app").innerHTML=`<nav aria-label="Navegação principal">${nav}</nav>
   <div class="settings-toolbar" role="group" aria-label="Preferências de visualização">
     <span class="setting-label">Aparência:</span><button type="button" onclick="cycleTheme()" aria-label="Alternar tema">Tema: ${UI_PREFS.theme==="system"?"Sistema":UI_PREFS.theme==="light"?"Claro":"Escuro"}</button>
     <span class="setting-label">Fonte:</span><button type="button" onclick="changeFont(-.1)" aria-label="Diminuir tamanho da fonte" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button><button type="button" onclick="changeFont(.1)" aria-label="Aumentar tamanho da fonte" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
     <button id="focus-toggle" type="button" onclick="toggleFocus()" aria-pressed="${String(UI_PREFS.focus)}">${UI_PREFS.focus?"Ativar navegação":"Modo concentração"}</button>
   </div>
-  <div class="focus-exit"><button type="button" onclick="toggleFocus()">Sair do modo concentração</button></div>${inner}`;
+  <div class="focus-exit"><button type="button" onclick="toggleFocus()">Sair do modo concentração</button></div><section class="app-content" id="main-content" tabindex="-1">${inner}</section>`;
 }
 function renderLearn(){
   const areas=["Todas",...AREAS];
