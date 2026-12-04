@@ -94,6 +94,30 @@ body.focus-mode .focus-exit{display:block}
 @media(max-width:850px){.dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-mark{flex-basis:110px;width:110px;height:110px}.hero-mark span{font-size:60px}}
 @media(max-width:560px){.dashboard-heading{align-items:flex-start;flex-direction:column;gap:6px}.dashboard-date{white-space:normal}.dashboard-hero{min-height:0;padding:20px}.hero-mark{display:none}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-card{min-height:155px;padding:13px}.dashboard-lower{grid-template-columns:1fr}.section-heading{align-items:flex-start;flex-direction:column;gap:8px}}
 @media(max-width:360px){.quick-grid{grid-template-columns:1fr}.dashboard-metrics{gap:8px}.metric-card{padding:12px}}
+
+.study-page{display:flex;flex-direction:column;gap:15px}
+.study-heading{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.study-heading h1{margin:.1em 0;font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.05em}
+.study-total{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:112px;padding:12px;border:1px solid var(--bd);border-radius:15px;background:var(--card);box-shadow:var(--shadow)}
+.study-total b{font-size:30px;line-height:1.2;color:var(--az)}
+.study-total span{font-size:11px;color:var(--mut)}
+.study-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.study-stats>div{display:flex;flex-direction:column;padding:13px 15px;border:1px solid var(--bd);border-radius:13px;background:var(--card)}
+.study-stats b{font-size:23px;line-height:1.25;color:var(--az)}
+.study-stats span{font-size:11px;color:var(--mut)}
+.study-filter-card{margin:0}
+.filter-tag{padding:6px 10px;border:1px solid var(--bd);border-radius:999px;background:var(--surface);color:var(--mut);font-size:11px;font-weight:700;white-space:nowrap}
+.filter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.filter-grid label{display:flex;flex-direction:column;gap:5px;color:var(--mut);font-size:12px;font-weight:750}
+.filter-grid select,.filter-grid input{width:100%;min-width:0;margin:0;color:var(--ink);font-weight:500}
+.filter-grid .filter-search{grid-column:span 2}
+.pool-summary{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:17px;padding:13px 14px;border:1px solid var(--bd);border-radius:13px;background:var(--surface)}
+.pool-summary p{margin:0}
+.pool-summary button{flex:0 0 auto}
+.study-note{margin:14px 0 0}
+.study-page>details.card{margin:0}
+@media(max-width:850px){.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.study-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.study-heading{align-items:flex-start}.study-total{min-width:82px;padding:9px}.study-total b{font-size:24px}.filter-grid{grid-template-columns:1fr}.filter-grid .filter-search{grid-column:auto}.pool-summary{align-items:stretch;flex-direction:column}.pool-summary button{width:100%}}
 /* ===== DESIGN SYSTEM / EXPERIÊNCIA DE NAVEGAÇÃO ===== */
 :root{--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff;--shadow:0 8px 24px rgba(28,48,82,.06);--radius:16px}
 :root[data-theme="light"]{color-scheme:light;--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff}
@@ -1229,27 +1253,31 @@ function go(v){
   if(v==="glossary")renderGlossary();
   if(v==="favorites")renderFavorites();
   if(v==="flash")renderFlashcards(); 
-  if(v==="study")shell(`<div class="card"><h2>Banco de questões</h2>
-    <p class="m">O banco atual tem <b>${Q.length}</b> questões: <b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b> oficiais da UNEB, <b>${Q.filter(q=>(q.origemTipo||"autoral")==="vestibular").length}</b> de outros vestibulares e <b>${Q.filter(q=>(q.origemTipo||"autoral")==="autoral").length}</b> autorais. Destas, <b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b> treinam padrões UNEB. Filtre o conteúdo e monte seu treino. ${renderCoverageMatrix()}</p>
-    <div class="row">
-      <select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select>
-      <select id="discipline" aria-label="Disciplina" onchange="fillTopics();updatePoolCount()"><option value="">Todas as disciplinas</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select>
-      <select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select>
+  if(v==="study")shell(`<div class="study-page">
+    <div class="study-heading"><div><p class="eyebrow">PRÁTICA PERSONALIZADA</p><h1>Banco de questões</h1><p class="m">Encontre questões adequadas ao edital, escolha o foco do treino e pratique com feedback.</p></div><div class="study-total"><b>${Q.length}</b><span>questões no acervo</span></div></div>
+    <div class="study-stats">
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b><span>Oficiais UNEB</span></div>
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="vestibular").length}</b><span>Outros vestibulares</span></div>
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="autoral").length}</b><span>Autorais</span></div>
+      <div><b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b><span>Padrão UNEB</span></div>
     </div>
-    <div class="row">
-      <select id="difficulty" aria-label="Dificuldade" onchange="updatePoolCount()">
-        <option value="">Todas as dificuldades</option><option>Fácil</option><option>Intermediária</option><option>Difícil</option>
-      </select>
-      <input id="qsearch" type="search" placeholder="Buscar palavra no enunciado ou assunto" aria-label="Buscar questão" oninput="updatePoolCount()">
-      <select id="source-type" aria-label="Origem da questão" onchange="updatePoolCount()"><option value="">Todas as origens</option><option value="uneb">Provas anteriores da UNEB</option><option value="vestibular">Outros vestibulares</option><option value="autoral">Autoria da plataforma</option></select>
-      <select id="priority-type" aria-label="Prioridade para a UNEB" onchange="updatePoolCount()"><option value="">Todas as prioridades</option><option value="nucleo">Núcleo da prova UNEB 2027</option><option value="complementar">Conteúdo complementar</option></select>
-      <select id="quantity" aria-label="Quantidade de questões" onchange="updatePoolCount()">
-        <option value="5">5 questões</option><option value="10" selected>10 questões</option><option value="20">20 questões</option><option value="all">Todas as disponíveis</option>
-      </select>
-    </div>
-    <p class="m" id="pool-count" aria-live="polite"></p>
-    <button class="p" onclick="startQuiz('area')">Começar treino</button>
-    <p class="m">O treino inteligente prioriza questões ainda não respondidas, assuntos com menor aproveitamento e revisões vencidas. Questões do núcleo explícito da prova UNEB 2027 recebem maior peso; conteúdos complementares continuam disponíveis, mas não ocupam o mesmo espaço do treino principal.</p></div>`); 
+    <section class="card study-filter-card">
+      <div class="section-heading"><div><p class="eyebrow">CONFIGURE SUA SESSÃO</p><h2>Monte seu treino</h2><p class="m">Combine os filtros para encontrar exatamente o que precisa praticar.</p></div><span class="filter-tag">Filtros dinâmicos</span></div>
+      <div class="filter-grid">
+        <label>Área<select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select></label>
+        <label>Disciplina<select id="discipline" aria-label="Disciplina" onchange="fillTopics();updatePoolCount()"><option value="">Todas as disciplinas</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select></label>
+        <label>Assunto<select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select></label>
+        <label>Dificuldade<select id="difficulty" aria-label="Dificuldade" onchange="updatePoolCount()"><option value="">Todas as dificuldades</option><option>Fácil</option><option>Intermediária</option><option>Difícil</option></select></label>
+        <label class="filter-search">Buscar questão<input id="qsearch" type="search" placeholder="Palavra do enunciado ou assunto" aria-label="Buscar questão" oninput="updatePoolCount()"></label>
+        <label>Origem<select id="source-type" aria-label="Origem da questão" onchange="updatePoolCount()"><option value="">Todas as origens</option><option value="uneb">Provas anteriores da UNEB</option><option value="vestibular">Outros vestibulares</option><option value="autoral">Autoria da plataforma</option></select></label>
+        <label>Prioridade<select id="priority-type" aria-label="Prioridade para a UNEB" onchange="updatePoolCount()"><option value="">Todas as prioridades</option><option value="nucleo">Núcleo da prova UNEB 2027</option><option value="complementar">Conteúdo complementar</option></select></label>
+        <label>Quantidade<select id="quantity" aria-label="Quantidade de questões" onchange="updatePoolCount()"><option value="5">5 questões</option><option value="10" selected>10 questões</option><option value="20">20 questões</option><option value="all">Todas as disponíveis</option></select></label>
+      </div>
+      <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" onclick="startQuiz('area')">Começar treino</button></div>
+      <p class="m study-note">O treino inteligente prioriza questões ainda não respondidas, assuntos com menor aproveitamento e revisões vencidas. Questões do núcleo explícito da prova UNEB 2027 recebem maior peso; conteúdos complementares continuam disponíveis, mas não ocupam o mesmo espaço do treino principal.</p>
+    </section>
+    ${renderCoverageMatrix()}
+  </div>`);
     fillTopics();updatePoolCount();
   if(v==="review")renderReview();
   if(v==="sim")renderSimSetup();
