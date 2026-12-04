@@ -24,3 +24,7 @@ Esta parte não altera tabelas e não exige migração. Não apague nem recrie o
 
 ## Testes
 Validação sintática do JavaScript embutido no HTML e da API. Não foi realizado teste de ponta a ponta em uma implantação Cloudflare Pages/D1 real.
+
+## Migração 3 — acervo oficial
+
+Aplique `migration_part3.sql` no D1 existente (`rota-uneb-db`) antes de ativar a sincronização da interface. O comando é aditivo e idempotente; não exclui tabelas nem altera XP ou histórico autoral. A API `/api/official-progress` usa versões por campo para rejeitar sobrescritas conflitantes e mantém respostas em branco como registros explícitos. Até a integração da interface, o acervo continua salvando localmente. Se a tabela estiver ausente, apenas a nova rota informa `OFFICIAL_MIGRATION_REQUIRED`; as demais funções permanecem independentes.

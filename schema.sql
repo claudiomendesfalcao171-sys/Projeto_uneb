@@ -71,3 +71,17 @@ CREATE INDEX IF NOT EXISTS idx_answers_user_created ON answer_history(user_id, c
 CREATE INDEX IF NOT EXISTS idx_answers_user_qid ON answer_history(user_id, qid);
 CREATE INDEX IF NOT EXISTS idx_answers_user_mode_created ON answer_history(user_id, mode, created);
 CREATE INDEX IF NOT EXISTS idx_rate_window ON auth_rate_limits(window_start);
+
+-- Rota UNEB: respostas do acervo oficial, independentes de XP e revisão.
+-- Execute uma vez no D1 existente; seguro repetir. Não apaga dados.
+CREATE TABLE IF NOT EXISTS official_exam_fields (
+  user_id INTEGER NOT NULL,
+  paper_id TEXT NOT NULL,
+  question_number INTEGER NOT NULL CHECK(question_number BETWEEN 1 AND 45),
+  field TEXT NOT NULL CHECK(field IN ('answer','key')),
+  value TEXT NOT NULL CHECK(value IN ('','A','B','C','D','E')),
+  version INTEGER NOT NULL CHECK(version >= 1),
+  updated INTEGER NOT NULL,
+  PRIMARY KEY(user_id,paper_id,question_number,field),
+  FOREIGN KEY(user_id) REFERENCES users(id) ON DELETE CASCADE
+);

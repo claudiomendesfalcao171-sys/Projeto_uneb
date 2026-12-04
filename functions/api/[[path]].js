@@ -3,6 +3,7 @@
 // Requer: binding D1 chamado DB. O banco de questões é importado do arquivo raiz.
 
 import QUESTIONS from "../../questoes.json";
+import HISTORICAL from "../../historico_questoes.json";
 
 const DAY = 86400000;
 const SESSION_DAYS = 30;
@@ -467,6 +468,47 @@ async function handleAnswer(env, user, body) {
   return json({ saved: true, user: user.username, correct: !!correct, gainedXp: xp, d: await loadData(env, user.id) });
 }
 
+function officialQuestion(paperId,number) {
+  if(typeof paperId!=="string"||!Number.isInteger(number)||number<1||number>45)return null;
+  const sources=[...HISTORICAL.editions,...(HISTORICAL.pendingSources||[])];
+  const paper=sources.find(p=>"uneb-"+(p.year===2022?"2022-2":p.year)+":day"+p.day===paperId);
+  return paper?.questions?.find(q=>q.number===number)||null;
+}
+
+async function loadOfficialFields(env,user) {
+  const {results}=await env.DB.prepare(
+    "SELECT paper_id,question_number,field,value,version FROM official_exam_fields WHERE user_id=? ORDER BY paper_id,question_number,field"
+  ).bind(user.id).all();
+  return json({user:user.username,fields:results});
+}
+
+async function saveOfficialField(env,user,body) {
+  if(body.expectedUser!==user.username)return json({code:"ACCOUNT_MISMATCH",error:"A sessão mudou. Recarregue a página."},409);
+  const {paperId,number,field,value,expectedVersion}=body;
+  const q=officialQuestion(paperId,number);
+  if(!q||q.status==="anulada"||!["answer","key"].includes(field)||!["","A","B","C","D","E"].includes(value)||!Number.isSafeInteger(expectedVersion)||expectedVersion<0||(field==="key"&&/^[A-E]$/.test(q.officialAnswer||""))) {
+    return json({code:"INVALID_OFFICIAL_FIELD",error:"Resposta ou campo do caderno inválido."},400);
+  }
+  const now=Date.now();
+  if(expectedVersion===0) {
+    await env.DB.prepare(`
+      INSERT INTO official_exam_fields(user_id,paper_id,question_number,field,value,version,updated)
+      VALUES(?,?,?,?,?,1,?) ON CONFLICT(user_id,paper_id,question_number,field) DO NOTHING
+    `).bind(user.id,paperId,number,field,value,now).run();
+  }else{
+    await env.DB.prepare(`
+      UPDATE official_exam_fields SET value=?,version=version+1,updated=?
+      WHERE user_id=? AND paper_id=? AND question_number=? AND field=? AND version=? AND value<>?
+    `).bind(value,now,user.id,paperId,number,field,expectedVersion,value).run();
+  }
+  const current=await env.DB.prepare(
+    "SELECT paper_id,question_number,field,value,version FROM official_exam_fields WHERE user_id=? AND paper_id=? AND question_number=? AND field=?"
+  ).bind(user.id,paperId,number,field).first();
+  // A retry of a previously accepted value is safe; a different remote value is a conflict.
+  if(!current||current.value!==value)return json({code:"OFFICIAL_CONFLICT",user:user.username,current:current||null},409);
+  return json({saved:true,user:user.username,current});
+}
+
 export async function onRequest({ request, env }) {
   if (!env.DB) return json({ error: "Banco D1 não conectado. Verifique o binding DB." }, 500);
 
@@ -521,6 +563,17 @@ export async function onRequest({ request, env }) {
 
     if (route === "answer" && method === "POST") {
       return await handleAnswer(env, user, body);
+    }
+
+    if (route === "official-progress" && (method === "GET" || method === "POST")) {
+      try {
+        return method==="GET"?await loadOfficialFields(env,user):await saveOfficialField(env,user,body);
+      } catch(error) {
+        if(/no such table.*official_exam_fields/i.test(String(error?.message||error))) {
+          return json({code:"OFFICIAL_MIGRATION_REQUIRED",error:"O armazenamento oficial ainda não foi configurado."},503);
+        }
+        throw error;
+      }
     }
 
     // O endpoint antigo aceitava XP e estatísticas enviados pelo navegador.
