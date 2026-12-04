@@ -419,11 +419,11 @@
       "itensComEtiquetasTematicas": 55,
       "itensSemEtiquetasTematicas": 0,
       "dificuldade": {
-        "facil": 84,
-        "intermediaria": 101,
+        "facil": 99,
+        "intermediaria": 86,
         "dificil": 3
       },
-      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por disciplina. As questões de núcleo possuem correspondência explícita na matriz; as complementares de Filosofia/Sociologia ficam fora da matriz nuclear. A dificuldade foi recalibrada: questões conceituais ou de aplicação direta foram reclassificadas, e o nível difícil ficou reservado a problemas multietapas."
+      "observacao": "Calibração por demanda cognitiva: fácil para reconhecimento ou aplicação direta de um conceito/procedimento curto; intermediária para interpretação contextual, seleção de estratégia ou encadeamento de etapas; difícil para integração de conceitos e resolução multietapas. A classificação não representa estatística oficial da banca."
     },
     "questoesAutoria": "Todas as questões do banco são autorais; as classificações históricas servem para orientar habilidades e temas, não para reproduzir provas oficiais.",
     "ultimaRevisaoBanco": {
@@ -454,7 +454,25 @@
       "questoesComplementares": 9,
       "questoesDificeis": 3,
       "alternativasDeCincoOpcoes": 84,
-      "nota": "Três questões autorais difíceis foram acrescentadas em probabilidade condicional, circuitos elétricos e estequiometria com reagente limitante. A classificação de dificuldade foi recalibrada para não confundir aplicação direta de conceitos com problemas multietapas. Todas as questões adicionadas são inéditas e vinculadas à matriz, sem alegação de incidência histórica. Auditoria pedagógica de 03/12/2026: explicações ampliadas em 27 itens, q54 substituída para eliminar repetição temática com q94 e distribuição de posições do gabarito registrada como pendência de versionamento. Segunda rodada: explicações curtas de q35, q66, q69, q70, q72, q87, q88, q89, q102, q104, q109 e q110 ampliadas; nenhuma explicação do banco ficou abaixo de 100 caracteres. Implementada randomização das alternativas por sessão, com mapeamento para índices canônicos e persistência da ordem em rascunhos de simulados. Nesta rodada, 11 questões introdutórias receberam distratores mais plausíveis e passaram de quatro para cinco alternativas, mantendo os índices dos gabaritos. O banco agora tem 84 questões de cinco alternativas."
+      "nota": "Três questões autorais difíceis foram acrescentadas em probabilidade condicional, circuitos elétricos e estequiometria com reagente limitante. A classificação de dificuldade foi recalibrada para não confundir aplicação direta de conceitos com problemas multietapas. Todas as questões adicionadas são inéditas e vinculadas à matriz, sem alegação de incidência histórica. Auditoria pedagógica de 03/12/2026: explicações ampliadas em 27 itens, q54 substituída para eliminar repetição temática com q94 e distribuição de posições do gabarito registrada como pendência de versionamento. Segunda rodada: explicações curtas de q35, q66, q69, q70, q72, q87, q88, q89, q102, q104, q109 e q110 ampliadas; nenhuma explicação do banco ficou abaixo de 100 caracteres. Implementada randomização das alternativas por sessão, com mapeamento para índices canônicos e persistência da ordem em rascunhos de simulados. Nesta rodada, 11 questões introdutórias receberam distratores mais plausíveis e passaram de quatro para cinco alternativas, mantendo os índices dos gabaritos. O banco agora tem 84 questões de cinco alternativas. Auditoria de dificuldade: 16 itens com reconhecimento ou aplicação direta foram reclassificados de intermediário para fácil após aplicação de critérios cognitivos explícitos; nenhum item foi promovido artificialmente a difícil. Distribuição revisada: 99 fáceis, 86 intermediárias e 3 difíceis.",
+      "questoesReclassificadasDificuldade": [
+        "q24",
+        "q28",
+        "q29",
+        "q30",
+        "q32",
+        "q44",
+        "q65",
+        "q71",
+        "q139",
+        "q141",
+        "q142",
+        "q152",
+        "q173",
+        "q181",
+        "q183",
+        "q184"
+      ]
     },
     "auditoriaQualidadePedagogica": {
       "data": "2026-12-03",
@@ -541,7 +559,36 @@
         "q39",
         "q61",
         "q94"
-      ]
+      ],
+      "calibracaoDificuldade": {
+        "criterioFacil": "Reconhecimento de conceito ou aplicação direta por procedimento curto, sem interpretação extensa nem integração de conteúdos.",
+        "criterioIntermediaria": "Interpretação de contexto, seleção de estratégia ou encadeamento de duas ou mais decisões/etapas.",
+        "criterioDificil": "Integração de conceitos e resolução multietapas, com necessidade de combinar relações, restrições ou procedimentos.",
+        "questoesReclassificadasDeIntermediariaParaFacil": [
+          "q24",
+          "q28",
+          "q29",
+          "q30",
+          "q32",
+          "q44",
+          "q65",
+          "q71",
+          "q139",
+          "q141",
+          "q142",
+          "q152",
+          "q173",
+          "q181",
+          "q183",
+          "q184"
+        ],
+        "distribuicao": {
+          "facil": 99,
+          "intermediaria": 86,
+          "dificil": 3
+        },
+        "ressalva": "Classificação pedagógica interna do banco autoral; não equivale a uma escala oficial da UNEB nem a uma previsão de TRI."
+      }
     }
   },
   "proximaPrioridadeTecnica": "Com a auditoria temática das seis provas concluída e o banco ampliado para 169 questões, a próxima etapa é preencher lacunas específicas da matriz: trigonometria e resolução de triângulos, divisão celular/reprodução/desenvolvimento, história medieval e formação do mundo islâmico, além de ampliar leitura e vocabulário contextual em Inglês. Manter a autoria explícita e não importar texto de provas protegidas.",
