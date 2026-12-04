@@ -2092,7 +2092,8 @@
       "2 e 6",
       "3 e 4",
       "−3 e −4",
-      "1 e 12"
+      "1 e 12",
+      "2 e 5"
     ],
     "a": 1,
     "e": "Procuramos dois números cujo produto seja 12 e cuja soma seja 7: 3 e 4. Assim, x² − 7x + 12 = (x − 3)(x − 4) = 0. Portanto, as soluções são x = 3 e x = 4.",
@@ -2110,7 +2111,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Matemática",
@@ -2123,7 +2125,8 @@
       "9 m",
       "10 m",
       "12 m",
-      "14 m"
+      "14 m",
+      "8 m"
     ],
     "a": 1,
     "e": "Como o triângulo é retângulo, aplicamos o teorema de Pitágoras: h² = c₁² + c₂². Substituindo os catetos de 6 m e 8 m, temos h² = 36 + 64 = 100. A medida da hipotenusa é a raiz positiva, h = 10 m. A resposta não é 14 m, pois não somamos diretamente os catetos.",
@@ -2141,7 +2144,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Matemática",
@@ -2154,7 +2158,8 @@
       "160 m",
       "800 m",
       "1,6 km",
-      "16 km"
+      "16 km",
+      "3,2 km"
     ],
     "a": 2,
     "e": "Na escala 1:50.000, cada centímetro no mapa representa 50.000 cm na realidade. Então, 3,2 × 50.000 = 160.000 cm, que equivalem a 1.600 m ou 1,6 km.",
@@ -2172,7 +2177,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Matemática",
@@ -2185,7 +2191,8 @@
       "1/5",
       "1/4",
       "3/10",
-      "2/5"
+      "2/5",
+      "1/10"
     ],
     "a": 2,
     "e": "Na primeira retirada, a chance de sair vermelha é 3/5. Sem reposição, restam 2 vermelhas entre 4 bolas: a chance seguinte é 2/4. Multiplicando: (3/5) · (2/4) = 6/20 = 3/10.",
@@ -2203,7 +2210,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Matemática",
@@ -2216,7 +2224,8 @@
       "7,8",
       "8,0",
       "8,1",
-      "8,3"
+      "8,3",
+      "7,5"
     ],
     "a": 2,
     "e": "A média ponderada considera cada nota multiplicada pelo respectivo peso. Calculamos 6×2 = 12, 8×3 = 24 e 9×5 = 45; a soma ponderada é 81. A soma dos pesos é 2+3+5 = 10. Dividindo 81 por 10, obtemos média 8,1. Notas com maior peso influenciam mais o resultado.",
@@ -2234,7 +2243,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Matemática",
@@ -2247,7 +2257,8 @@
       "28",
       "30",
       "31",
-      "34"
+      "34",
+      "29"
     ],
     "a": 2,
     "e": "Em uma progressão aritmética, cada termo é obtido somando a razão ao termo anterior. Para encontrar diretamente o termo de ordem n, usamos aₙ = a₁ + (n−1)r. Como a₁=4, r=3 e n=10, temos a₁₀ = 4 + 9×3 = 31. Subtrai-se 1 de n porque o primeiro termo já corresponde ao início da sequência.",
@@ -2265,7 +2276,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Matemática",
@@ -2278,7 +2290,8 @@
       "R$ 100,00",
       "R$ 120,00",
       "R$ 140,00",
-      "R$ 240,00"
+      "R$ 240,00",
+      "R$ 144,00"
     ],
     "a": 1,
     "e": "Nos juros simples, J = C·i·t. Logo, J = 1.200 · 0,02 · 5 = R$ 120,00. Esse é o valor dos juros, não o montante final.",
@@ -2296,7 +2309,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Matemática",
@@ -2309,7 +2323,8 @@
       "5",
       "8",
       "10",
-      "20"
+      "20",
+      "15"
     ],
     "a": 2,
     "e": "Como a ordem dos estudantes escolhidos não altera a comissão, usamos combinação, e não arranjo. Assim, C(5,2) = 5!/[2!·(5−2)!] = 5!/(2!·3!) = (5×4)/2 = 10. Cada grupo é contado uma única vez, independentemente da ordem em que seus integrantes sejam selecionados.",
@@ -2327,7 +2342,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Linguagens",
@@ -2340,7 +2356,8 @@
       "explicação",
       "oposição",
       "conclusão",
-      "alternância"
+      "alternância",
+      "temporal"
     ],
     "a": 1,
     "e": "A conjunção “mas” é adversativa: introduz uma ideia que contrasta com a anterior. O crescimento da cidade não garantiu, necessariamente, benefícios a todos os moradores.",
@@ -2358,7 +2375,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Linguagens",
@@ -2405,7 +2423,8 @@
       "personificação",
       "hipérbole",
       "eufemismo",
-      "onomatopeia"
+      "onomatopeia",
+      "metonímia"
     ],
     "a": 0,
     "e": "A personificação, ou prosopopeia, atribui características ou ações humanas — ou próprias de seres vivos — a elementos abstratos ou inanimados. A notícia é apresentada como se pudesse correr.",
@@ -2423,7 +2442,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Linguagens",
@@ -2436,7 +2456,8 @@
       "O estudante começou à estudar cedo.",
       "A reunião será às oito horas.",
       "Entreguei o documento à ele.",
-      "Chegamos à Salvador pela manhã."
+      "Chegamos à Salvador pela manhã.",
+      "A aula começará à partir das nove."
     ],
     "a": 1,
     "e": "Em “às oito horas”, ocorre a fusão da preposição “a” com o artigo feminino plural “as”, diante de indicação de horário. Não há crase antes de verbo ou pronome pessoal; diante de nome de cidade sem artigo, em regra, também não.",
@@ -2454,7 +2475,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Linguagens",
@@ -2467,7 +2489,8 @@
       "causa",
       "consequência",
       "concessão",
-      "condição"
+      "condição",
+      "finalidade"
     ],
     "a": 2,
     "e": "“Embora” é uma conjunção subordinativa concessiva. Ela apresenta um fato que poderia dificultar a ação principal, mas não a impede: apesar do cansaço, a pesquisadora concluiu o relatório.",
@@ -2485,7 +2508,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Linguagens",
@@ -2498,7 +2522,8 @@
       "a linguagem informal é sempre inadequada.",
       "as variedades linguísticas dependem de fatores sociais e da situação comunicativa.",
       "somente a norma-padrão constitui uma forma legítima de língua.",
-      "as expressões regionais indicam desconhecimento da língua."
+      "as expressões regionais indicam desconhecimento da língua.",
+      "as variedades linguísticas devem ser uniformizadas em qualquer contexto."
     ],
     "a": 1,
     "e": "A língua apresenta variedades relacionadas à região, ao grupo social, ao tempo e à situação de comunicação. Adequar o registro ao contexto demonstra competência comunicativa, sem tornar uma variedade inferior à outra.",
@@ -2516,7 +2541,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Linguagens",
@@ -2529,7 +2555,8 @@
       "contraditório",
       "bem fundamentado",
       "superficial",
-      "improvável"
+      "improvável",
+      "bem estruturado"
     ],
     "a": 1,
     "e": "No contexto, “consistente” caracteriza um argumento sólido, coerente e bem fundamentado. As demais alternativas expressam sentidos diferentes ou opostos.",
@@ -2547,7 +2574,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Linguagens",
