@@ -31,8 +31,8 @@
     "topicsWithInitialLesson": 123,
     "modules": 55,
     "objectives": 146,
-    "uniqueVerifiedVideoIds": 191,
-    "uniqueRegisteredVideoIds": 214
+    "uniqueVerifiedVideoIds": 193,
+    "uniqueRegisteredVideoIds": 221
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -263,7 +263,7 @@
         "youtubeIds": [
           "o347WMyy4aE"
         ],
-        "note": "MUV; lançamentos, queda livre e movimento circular ainda requerem curadoria. Título e canal identificados em resultados públicos do YouTube; reprodução e cobertura integral não testadas."
+        "note": "MUV; lançamentos, queda livre e movimento circular ainda requerem curadoria. Título e canal identificados em resultados públicos do YouTube; reprodução e cobertura integral não testadas. Candidatos de queda livre e movimento circular localizados em índices secundários; confirmação direta pendente."
       }
     },
     {
@@ -378,7 +378,7 @@
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
         "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "note": "Dois recursos de fenômenos ondulatórios registrados no módulo pré-requisito mod-fisica-07 (QhXWKQ_wN_g e c4oi1SE2glw), com título e canal identificados na indexação do YouTube, sem teste de reprodução. Candidato de espelho plano aguardando confirmação direta. Mantida pendência de óptica e o vínculo curricular original."
       }
     },
     {
