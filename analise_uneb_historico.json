@@ -1026,8 +1026,8 @@
             "Provas do 1º dia",
             "Provas do 2º dia"
           ],
-          "gabaritos": "Os PDFs oficiais dos dois dias foram localizados no domínio da UNEB e contêm gabaritos impressos nos próprios arquivos: página 22 do Caderno 1 (códigos numéricos 01–05, com variantes de idioma) e página 18 do Caderno 2. As transcrições textuais já estão registradas, mas o cotejo visual e a confirmação de definitividade/pós-recursos ainda estão pendentes.",
-          "status": "PDFs oficiais dos dois dias localizados; gabaritos impressos nos próprios cadernos e transcritos do índice textual; revisão visual, confirmação de definitividade e classificação temática integral pendentes"
+          "gabaritos": "Os PDFs oficiais dos dois dias foram localizados no domínio da UNEB e contêm gabaritos impressos nos próprios arquivos: página 22 do Caderno 1 (códigos numéricos 01–05, com variantes de idioma) e página 18 do Caderno 2. O edital oficial republicado, item 7.12, previa divulgação dos gabaritos a partir das 15h de 16/01/2013. As transcrições textuais já estão registradas, mas o cotejo visual e a confirmação de definitividade/pós-recursos ainda estão pendentes.",
+          "status": "PDFs oficiais dos dois dias localizados; gabaritos impressos nos próprios cadernos e transcritos do índice textual; edital oficial confirma publicação prevista dos gabaritos em 16/01/2013; revisão visual, confirmação pós-recursos e classificação temática integral pendentes"
         },
         {
           "ano": 2012,
@@ -1852,6 +1852,13 @@
           "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/71915/uneb-2013-uneb-vestibular-matematica-ciencias-da-natureza-prova.pdf#page=22",
           "evidencia": "Resultado indexado identifica o documento como prova de Matemática e Ciências da Natureza do Processo Seletivo 2014 da UNEB, aplicada em 25/11/2013. A página 22 contém uma tabela de gabarito e declara que ela corresponde a um caderno com diagramas específicos. É uma pista concreta para o Caderno 2 e permite orientar o cotejo da variante.",
           "limite": "Arquivo hospedado em repositório secundário, não no domínio da UNEB. O nome técnico do arquivo contém 'uneb-2013', embora o texto extraído do próprio documento identifique o Processo Seletivo 2014 e a aplicação em 25/11/2013. Não tratar como prova oficial hospedada pela UNEB nem transcrever respostas antes de conferir o caderno oficial e o diagrama correspondente."
+        },
+        {
+          "ano": 2013,
+          "tipo": "edital-oficial-com-data-de-divulgacao-dos-gabaritos",
+          "url": "https://vestibular2013.uneb.br/wp-content/uploads/EDITAL-Vestibular-2013-_republicado_.pdf#page=7",
+          "evidencia": "O Edital oficial republicado do Vestibular UNEB 2013, item 7.12, determina a divulgação dos gabaritos na internet a partir das 15h de 16/01/2013. A cláusula 7.10 informa que no segundo dia o candidato poderia levar os cadernos do primeiro e do segundo dias após quatro horas do início da aplicação.",
+          "limite": "O edital confirma a data prevista de publicação, mas não comprova sozinho que o gabarito impresso nos cadernos seja a versão definitiva pós-recursos. É necessário localizar o comunicado/arquivo definitivo e cotejá-lo por código de identificação."
         }
       ],
       "observacoesDeRecuperacao": [
