@@ -3049,6 +3049,21 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=-8gzAYNfeXM",
           "scopeNote": "Revisão ampla com capítulos identificados na descrição. Não substitui o estudo de História da Bahia nem o edital UNEB."
+        },
+        {
+          "youtubeId": "qSUysC_Y9Q4",
+          "title": "Introdução aos Estudos Históricos — Unidade 1",
+          "channel": "Paulo César dos Santos (UNINTA)",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://md.uninta.edu.br/geral/introducao-aos-estudos-historicos/",
+          "scopeNote": "Introdução aos conceitos de História e historiografia; complementar com a revisão cronológica já cadastrada. Fonte institucional identifica o vídeo; reprodução não testada.",
+          "playbackVerified": false
         }
       ]
     },
@@ -3510,7 +3525,40 @@
       "id": "geografia--geopolitica-e-leitura-de-mapas",
       "discipline": "Geografia",
       "topic": "Geopolítica e leitura de mapas",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "RAQePDTdCcI",
+          "title": "Elementos da Cartografia II — Projeção, escala e legenda",
+          "channel": "Geografia em Tudo",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=RAQePDTdCcI",
+          "scopeNote": "Leitura crítica de mapas, incluindo o eurocentrismo das projeções. Complementar geopolítica.",
+          "playbackVerified": false,
+          "publishedAt": "2025-08-04"
+        },
+        {
+          "youtubeId": "QGvwWyP1S4o",
+          "title": "Globalização — aula completa",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QGvwWyP1S4o",
+          "scopeNote": "Complemento de globalização e geopolítica; combinar com leitura crítica de mapas.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-11"
+        }
+      ]
     },
     {
       "id": "geografia--climatologia",
@@ -3604,7 +3652,24 @@
       "id": "geografia--bioma-caatinga-e-semiarido",
       "discipline": "Geografia",
       "topic": "Bioma Caatinga e semiárido",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "A2OzBH-PKcA",
+          "title": "Biomas — Caatinga",
+          "channel": "LTE / Instituto de Biologia da Unicamp",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.embriao.ib.unicamp.br/acervo/biomas-caatinga/index.html",
+          "scopeNote": "Vídeo educativo sobre adaptações, biodiversidade e convivência com o semiárido. Link original identificado na página institucional; abertura direta falhou nesta consulta.",
+          "playbackVerified": false,
+          "publishedAt": "2011-05-09"
+        }
+      ]
     },
     {
       "id": "geografia--geografia-urbana",
@@ -3656,7 +3721,24 @@
       "id": "geografia--ilhas-de-calor-e-planejamento-urbano",
       "discipline": "Geografia",
       "topic": "Ilhas de calor e planejamento urbano",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "QGYh6-i15-o",
+          "title": "Geografia — Ilhas de calor",
+          "channel": "Geografia Simplificada - Prof. Lucas",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QGYh6-i15-o",
+          "scopeNote": "Introdução ao fenômeno e causas urbanas; complementar medidas de planejamento e arborização.",
+          "playbackVerified": false,
+          "publishedAt": "2021-11-03"
+        }
+      ]
     },
     {
       "id": "geografia--globalizacao-e-geopolitica",
@@ -3708,19 +3790,70 @@
       "id": "geografia--geografia-do-brasil",
       "discipline": "Geografia",
       "topic": "Geografia do Brasil",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "5RrRAsuHicI",
+          "title": "Regionalização brasileira — IBGE, Geiger e Milton Santos",
+          "channel": "Geografia em Tudo",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=5RrRAsuHicI",
+          "scopeNote": "Descrição confirma divisões regionais, desigualdades e exercícios; entrada parcial em Geografia do Brasil.",
+          "playbackVerified": false,
+          "publishedAt": "2025-09-24"
+        }
+      ]
     },
     {
       "id": "geografia--logistica-transportes-e-producao-agropecuaria",
       "discipline": "Geografia",
       "topic": "Logística, transportes e produção agropecuária",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "Ec63U16mPsM",
+          "title": "Matriz de transportes do Brasil",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Ec63U16mPsM",
+          "scopeNote": "Modais de transporte e histórico brasileiro; complementar logística da produção agropecuária.",
+          "playbackVerified": false,
+          "publishedAt": "2020-10-15"
+        }
+      ]
     },
     {
       "id": "geografia--espaco-agrario-e-estrutura-fundiaria",
       "discipline": "Geografia",
       "topic": "Espaço agrário e estrutura fundiária",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "ZW7a8pJzUbI",
+          "title": "O espaço agrário e as contradições da estrutura fundiária brasileira",
+          "channel": "Escolha Educação",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=ZW7a8pJzUbI",
+          "scopeNote": "Descrição confirma concentração fundiária, reforma agrária e questões de vestibular.",
+          "playbackVerified": false,
+          "publishedAt": "2024-10-30"
+        }
+      ]
     },
     {
       "id": "matematica--logica-matematica",
@@ -4217,7 +4350,23 @@
       "id": "fisica--fisica",
       "discipline": "Física",
       "topic": "Física",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "MLEZI03kUkE",
+          "title": "Grandezas físicas, notação padrão e ordem de grandeza",
+          "channel": "Física Total — Ivys Urquiza",
+          "durationSeconds": 1380,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
+          "scopeNote": "Recurso introdutório compartilhado sobre grandezas e unidades. Não representa a cobertura de toda a Física.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "fisica--grandezas-e-unidades-fisicas",
@@ -4457,7 +4606,23 @@
       "id": "fisica--fisica-moderna-e-nuclear",
       "discipline": "Física",
       "topic": "Física moderna e nuclear",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "zQ8az4za-pg",
+          "title": "Física Moderna — efeito fotoelétrico: exemplos",
+          "channel": "FisicaModernaUFF",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.videoaulas.uff.br/f%C3%ADsica-moderna-cap-404-efeito-fotoel%C3%A9trico-exemplos",
+          "scopeNote": "Recurso da UFF de física moderna; nível universitário, usar seletivamente. Cobre apenas efeito fotoelétrico, não física nuclear.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "fisica--ondulatoria-e-acustica",
@@ -4783,7 +4948,24 @@
       "id": "biologia--biologia",
       "discipline": "Biologia",
       "topic": "Biologia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "ofhodyprH4k",
+          "title": "O que é vida? Introdução à Biologia",
+          "channel": "BioSapientia",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=ofhodyprH4k",
+          "scopeNote": "Conceitos introdutórios, características dos seres vivos, metabolismo e evolução; não abrange toda a disciplina.",
+          "playbackVerified": false,
+          "publishedAt": "2020-05-31"
+        }
+      ]
     },
     {
       "id": "biologia--organismos-autotroficos-e-fotossintese",
