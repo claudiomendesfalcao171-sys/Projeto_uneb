@@ -62,3 +62,7 @@ Alteração de senha autenticada, revogação de todas as sessões ao alterar a 
 ### Trilhas audiovisuais — interface inicial
 
 A página Videoaulas e seu módulo JavaScript independente (`assets/video-trails.mjs`) foram implementados, com carregamento sob demanda, pesquisa, filtros, indicadores de cobertura, links de aula escrita e de treino por assunto. Somente vídeos com estado verificado e metadados válidos serão exibidos. O catálogo continua sem vídeos; conferência do edital, curadoria, progresso audiovisual e player incorporado permanecem pendentes. Testes da segurança da conta (`54f5b16`) aprovados antes desta rodada.
+
+### Auditoria curricular — primeira conferência documental
+
+Em 04/12/2026 foi localizada a confirmação institucional do Edital 082/2026 e a página do processo no sistema de seleção. O PDF primário não ficou acessível; foi inspecionada visualmente a cópia da republicação (páginas físicas 67–69). Os 13 módulos de Português, Literatura e Inglês receberam objetivos didáticos preliminares, rastreáveis às páginas. Etiquetas do banco permanecem intactas. Os seis grupos restantes e a lista de obras do Anexo III precisam de conferência. Objetivo não equivale a vídeo verificado. Testes da interface inicial (`b0bff77`) aprovados.

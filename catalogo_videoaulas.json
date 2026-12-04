@@ -14,6 +14,24 @@
         "lingua-portuguesa--tipologia-textual",
         "lingua-portuguesa--funcoes-da-linguagem",
         "lingua-portuguesa--inferencia-e-efeitos-de-sentido"
+      ],
+      "objectives": [
+        {
+          "id": "mod-lingua-portuguesa-01-obj-01",
+          "label": "Interpretar textos escritos, orais e visuais, distinguindo gênero, suporte, público e finalidade.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-lingua-portuguesa-01-obj-02",
+          "label": "Diferenciar as estruturas de narração, descrição, argumentação e instrução.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -24,6 +42,32 @@
       "topicIds": [
         "lingua-portuguesa--conjuncoes",
         "lingua-portuguesa--coesao-e-referencia-pronominal"
+      ],
+      "objectives": [
+        {
+          "id": "mod-lingua-portuguesa-02-obj-01",
+          "label": "Identificar referências retrospectivas, antecipações e marcas dêiticas.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-lingua-portuguesa-02-obj-02",
+          "label": "Analisar omissões, substituições, conectores e relações de sentido.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-lingua-portuguesa-02-obj-03",
+          "label": "Avaliar coerência e condições de interpretação.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -37,6 +81,40 @@
         "lingua-portuguesa--figuras-de-linguagem",
         "lingua-portuguesa--verbos",
         "lingua-portuguesa--semantica"
+      ],
+      "objectives": [
+        {
+          "id": "mod-lingua-portuguesa-03-obj-01",
+          "label": "Aplicar convenções ortográficas e analisar formação, flexão e classes de palavras.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-lingua-portuguesa-03-obj-02",
+          "label": "Identificar funções sintáticas e relações entre orações.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-lingua-portuguesa-03-obj-03",
+          "label": "Interpretar concordância, regência, colocação pronominal, crase e pontuação.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-lingua-portuguesa-03-obj-04",
+          "label": "Analisar linguagem figurada e recursos expressivos.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -46,6 +124,24 @@
       "order": 4,
       "topicIds": [
         "lingua-portuguesa--variacao-linguistica"
+      ],
+      "objectives": [
+        {
+          "id": "mod-lingua-portuguesa-04-obj-01",
+          "label": "Relacionar variedades regionais, sociais e históricas ao contexto.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-lingua-portuguesa-04-obj-02",
+          "label": "Avaliar a adequação dos registros formal e informal.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -55,6 +151,24 @@
       "order": 5,
       "topicIds": [
         "lingua-portuguesa--intertextualidade-e-parodia"
+      ],
+      "objectives": [
+        {
+          "id": "mod-lingua-portuguesa-05-obj-01",
+          "label": "Distinguir reformulação, paráfrase, paródia e citação.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-lingua-portuguesa-05-obj-02",
+          "label": "Interpretar formas de apresentação da fala de personagens.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -68,6 +182,24 @@
         "literatura-brasileira--modernismo-brasileiro",
         "literatura-brasileira--literatura-e-contexto-social",
         "literatura-brasileira--literatura-brasileira-jorge-amado-e-capitaes-da-areia"
+      ],
+      "objectives": [
+        {
+          "id": "mod-literatura-brasileira-01-obj-01",
+          "label": "Situar manifestações literárias do período colonial.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-literatura-brasileira-01-obj-02",
+          "label": "Relacionar escolhas estéticas e contextos históricos e sociais.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -78,6 +210,24 @@
       "topicIds": [
         "literatura-brasileira--romantismo-brasileiro",
         "literatura-brasileira--realismo-brasileiro"
+      ],
+      "objectives": [
+        {
+          "id": "mod-literatura-brasileira-02-obj-01",
+          "label": "Relacionar a produção oitocentista à formação cultural do Brasil independente.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-literatura-brasileira-02-obj-02",
+          "label": "Comparar Romantismo e Realismo.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -89,6 +239,32 @@
         "literatura-brasileira--modernismo-brasileiro",
         "literatura-brasileira--literatura-e-contexto-social",
         "literatura-brasileira--literatura-brasileira-jorge-amado-e-capitaes-da-areia"
+      ],
+      "objectives": [
+        {
+          "id": "mod-literatura-brasileira-03-obj-01",
+          "label": "Situar a ruptura modernista de 1922 e o romance social dos anos 1930.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-literatura-brasileira-03-obj-02",
+          "label": "Distinguir a produção de meados do século XX e a literatura pós-1964.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-literatura-brasileira-03-obj-03",
+          "label": "Interpretar tendências contemporâneas.",
+          "sourcePages": [
+            67
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -103,6 +279,26 @@
         "ingles--text-genre-and-purpose",
         "ingles--multimodal-text-and-communicative-purpose",
         "ingles--reading-comprehension-inference"
+      ],
+      "objectives": [
+        {
+          "id": "mod-ingles-01-obj-01",
+          "label": "Compreender textos escritos e recursos visuais.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-ingles-01-obj-02",
+          "label": "Localizar tema e informações específicas.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -116,6 +312,26 @@
         "ingles--false-cognates",
         "ingles--phrasal-verbs",
         "ingles--synonyms-and-antonyms"
+      ],
+      "objectives": [
+        {
+          "id": "mod-ingles-02-obj-01",
+          "label": "Inferir sentidos pelo contexto e estabelecer relações semânticas.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-ingles-02-obj-02",
+          "label": "Aplicar vocabulário conhecido a novos contextos.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -127,6 +343,26 @@
         "ingles--pronoun-reference",
         "ingles--connectors",
         "ingles--reference-and-inference"
+      ],
+      "objectives": [
+        {
+          "id": "mod-ingles-03-obj-01",
+          "label": "Interpretar conectores e preposições.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-ingles-03-obj-02",
+          "label": "Identificar referentes e funções dos pronomes pessoais, possessivos, reflexivos, indefinidos, interrogativos e relativos.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -139,6 +375,35 @@
         "ingles--passive-voice",
         "ingles--second-conditional",
         "ingles--prepositions-of-time-and-place"
+      ],
+      "objectives": [
+        {
+          "id": "mod-ingles-04-obj-01",
+          "label": "Interpretar modos, tempos e formas verbais; reconhecer verbos regulares, irregulares, auxiliares, impessoais e modais.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-ingles-04-obj-02",
+          "label": "Reconhecer verbos com partículas, vozes verbais e usos do gerúndio.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-ingles-04-obj-03",
+          "label": "Interpretar discurso relatado e estruturas condicionais.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -149,6 +414,44 @@
       "topicIds": [
         "ingles--word-formation-and-affixes",
         "ingles--word-classes-and-grammatical-function"
+      ],
+      "objectives": [
+        {
+          "id": "mod-ingles-05-obj-01",
+          "label": "Distinguir plurais, gênero, contabilidade, posse e modificadores nominais.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-ingles-05-obj-02",
+          "label": "Interpretar artigos, determinantes e demonstrativos.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-ingles-05-obj-03",
+          "label": "Reconhecer graus dos adjetivos, numerais e funções dos advérbios.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-ingles-05-obj-04",
+          "label": "Analisar derivação lexical por afixos e relações de sentido.",
+          "sourcePages": [
+            68,
+            69
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1320,5 +1623,23 @@
       "videos": []
     }
   ],
-  "officialQuestionResolutions": []
+  "officialQuestionResolutions": [],
+  "curriculumAudit": {
+    "checkedAt": "2026-12-04",
+    "status": "partial-mirror-review",
+    "officialAnnouncementUrl": "https://portal.uneb.br/2026/10/05/uneb-divulga-edital-do-vestibular-2027-inscricoes-comecam-em-15-de-setembro/",
+    "officialPortalUrl": "https://uneb.selecao.net.br/informacoes/23/",
+    "mirrorPdfUrl": "https://blog.pensarcursos.com.br/wp-content/uploads/2026/10/edital-082-2026-Republicacao.pdf",
+    "reviewedDisciplines": [
+      "Língua Portuguesa",
+      "Literatura Brasileira",
+      "Inglês"
+    ],
+    "sourcePages": [
+      67,
+      68,
+      69
+    ],
+    "note": "Páginas físicas, iniciadas em 1. Objetivos didáticos sintetizados da cópia da republicação. PDF primário inacessível nesta consulta. Não equivale a validação integral; objetivos não alteram etiquetas nem contam como vídeos cobertos."
+  }
 }

@@ -21,7 +21,12 @@ export function prepareCatalog(raw){
   if(!m||!idPattern.test(m.id||"")||ids.has(m.id)||typeof m.discipline!=="string"||typeof m.axis!=="string"||!Number.isInteger(m.order)||!Array.isArray(m.topicIds)||!m.topicIds.length||new Set(m.topicIds).size!==m.topicIds.length)throw Error("Módulo inválido.");
   ids.add(m.id);
   const items=m.topicIds.map(id=>{const t=topics.get(id);if(!t||t.discipline!==m.discipline)throw Error("Vínculo curricular inválido.");referenced.add(id);return t});
-  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items};
+  const objectives=Array.isArray(m.objectives)?m.objectives.map(o=>{
+   if(!o||!idPattern.test(o.id||"")||typeof o.label!=="string"||!o.label.trim()||!Array.isArray(o.sourcePages)||!o.sourcePages.length||!o.sourcePages.every(p=>Number.isInteger(p)&&p>0)||o.status!=="mapped-from-mirror")throw Error("Objetivo curricular inválido.");
+   return {id:o.id,label:o.label,sourcePages:o.sourcePages};
+  }):[];
+  if(new Set(objectives.map(o=>o.id)).size!==objectives.length)throw Error("Objetivos duplicados.");
+  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items,objectives};
  });
  if(referenced.size!==topics.size)throw Error("Assuntos sem módulo.");
  return {modules,topics};
@@ -33,7 +38,7 @@ export function coverage(catalog){
 export function filterTrails(catalog,{discipline="",query="",status=""}={}){
  const term=normalize(query);
  return catalog.modules.filter(m=>!discipline||m.discipline===discipline).map(m=>{
-  const full=normalize(m.axis+" "+m.discipline).includes(term);
+  const full=normalize(m.axis+" "+m.discipline+" "+m.objectives.map(o=>o.label).join(" ")).includes(term);
   const topics=m.topics.filter(t=>{
    const available=t.videos.some(v=>v.role==="principal");
    return (!status||(status==="covered"?available:!available))&&(full||normalize(t.topic+" "+t.videos.map(v=>v.title+" "+v.channel).join(" ")).includes(term));
@@ -67,7 +72,7 @@ export function mountVideoTrails(root,catalog,options){
   const unique=new Set(filtered.flatMap(m=>m.topics.map(t=>t.id)));
   counter.textContent=filtered.length+" módulo(s) · "+unique.size+" assunto(s)";
   if(!filtered.length){results.innerHTML='<div class="card"><h3>Nenhum resultado</h3><p>Altere os filtros ou a busca.</p></div>';return}
-  results.innerHTML=filtered.map(m=>'<details class="card video-module" data-module="'+esc(m.id)+'" '+(openIds.has(m.id)||search.value.trim()?'open':'')+'><summary><div><span class="m">'+esc(m.discipline)+'</span><h3>'+esc(m.axis)+'</h3></div><span class="m">'+m.topics.filter(t=>t.videos.some(v=>v.role==="principal")).length+'/'+m.topics.length+' assuntos com aula</span></summary><div class="video-topic-list">'+m.topics.map(t=>{
+  results.innerHTML=filtered.map(m=>'<details class="card video-module" data-module="'+esc(m.id)+'" '+(openIds.has(m.id)||search.value.trim()?'open':'')+'><summary><div><span class="m">'+esc(m.discipline)+'</span><h3>'+esc(m.axis)+'</h3></div><span class="m">'+m.topics.filter(t=>t.videos.some(v=>v.role==="principal")).length+'/'+m.topics.length+' assuntos com aula</span></summary>'+(m.objectives.length?'<section class="video-topic"><h4>Objetivos de aprendizagem</h4><p class="m">Mapeamento preliminar do edital · cópia da republicação</p><ul>'+m.objectives.map(o=>'<li>'+esc(o.label)+'</li>').join("")+'</ul></section>':'')+'<div class="video-topic-list">'+m.topics.map(t=>{
    const r=topicResources(t,options.matrix,options.questions,options.lessons);
    const videos=t.videos.map(v=>'<article class="video-resource"><div><span class="m">'+roles[v.role]+' · '+duration(v.durationSeconds)+'</span><h4>'+esc(v.title)+'</h4><p class="m">'+esc(v.channel)+' · verificado em '+esc(v.checkedAt)+'</p></div><a href="https://www.youtube.com/watch?v='+esc(v.youtubeId)+'" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></article>').join("");
    return '<article class="video-topic"><h4>'+esc(t.topic)+'</h4>'+(!t.videos.some(v=>v.role==="principal")?'<p class="m">Aula principal aguardando curadoria.</p>':'')+videos+
