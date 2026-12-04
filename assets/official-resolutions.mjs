@@ -29,6 +29,15 @@ export function paperResolutions(index,paper){
  }
  return entries;
 }
+export function pendingResolutionCount(raw,paper){
+ const paperId=paper.exam.id+":"+paper.day.id;
+ const ids=new Set();
+ for(const row of raw.officialQuestionResolutions??[]){
+  const q=paper.questions.get(row.questionNumber);
+  if(row.status==="pending"&&row.paperId===paperId&&row.officialSourceUrl===paper.day.pdf&&q&&q.status!=="anulada"&&validAnswer.test(q.officialAnswer??"")&&youtubeId.test(row.youtubeId??"")&&Number.isSafeInteger(row.questionNumber)&&row.questionNumber>=1&&row.questionNumber<=paper.day.questions)ids.add(row.questionNumber);
+ }
+ return ids.size;
+}
 export function resolutionUrl(entry){
  if(!youtubeId.test(entry?.youtubeId??"")||(entry.startSeconds!==undefined&&(!Number.isSafeInteger(entry.startSeconds)||entry.startSeconds<0)))throw Error("Identificador inválido.");
  return "https://www.youtube.com/watch?v="+entry.youtubeId+(entry.startSeconds===undefined?"":"&t="+entry.startSeconds+"s");

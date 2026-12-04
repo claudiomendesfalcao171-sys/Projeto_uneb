@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
-import {resolutionIndex,paperResolutions,resolutionUrl} from "../assets/official-resolutions.mjs";
+import {resolutionIndex,paperResolutions,resolutionUrl,pendingResolutionCount} from "../assets/official-resolutions.mjs";
 const read=name=>JSON.parse(readFileSync(new URL("../"+name,import.meta.url),"utf8"));
 const raw=read("catalogo_videoaulas.json"),hist=read("historico_questoes.json");
 const p=raw.officialResolutionPapers.find(x=>x.paperId==="uneb-2023:day1");
@@ -33,4 +33,15 @@ test("resoluções do bloco de matemática de 2024 excluem as duas anuladas",()=
  const entries=[...index.values()].filter(x=>x.paperId==="uneb-2024:day2");
  assert.deepEqual(entries.map(x=>x.questionNumber).sort((a,b)=>a-b),[1,2,3,4,5,6,8,9,10,11,12,13,15]);
  assert.ok(entries.every(x=>x.matchEvidenceUrl.startsWith(x.officialSourceUrl+"#page=")));
+});
+
+test("capítulos de 2023 permanecem pendentes e não são exibidos como resoluções",()=>{
+ const p=raw.officialResolutionPapers.find(x=>x.paperId==="uneb-2023:day2");
+ const h=[...hist.editions,...hist.pendingSources].find(x=>x.sourceUrl===p.officialSourceUrl);
+ const paper={exam:{id:"uneb-2023"},day:{id:"day2",pdf:p.officialSourceUrl,questions:40},questions:new Map(h.questions.map(q=>[q.number,q]))};
+ assert.equal(pendingResolutionCount(raw,paper),12);
+ assert.equal(paperResolutions(resolutionIndex(raw,hist),paper).length,0);
+ const candidates=raw.officialQuestionResolutions.filter(x=>x.paperId===p.paperId);
+ assert.ok(candidates.every(x=>x.status==="pending"&&x.verificationLevel==="chapter-metadata"&&x.officialAnswer===undefined));
+ assert.equal(pendingResolutionCount({...raw,officialQuestionResolutions:[...candidates,...candidates]},paper),12);
 });
