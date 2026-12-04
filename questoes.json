@@ -6161,5 +6161,113 @@
       "tabela de variação de concentrações",
       "resolução algébrica e validação física das raízes"
     ]
+  },
+  {
+    "fonte": "Autoral",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e interpretação de evidências; não representa alegação de incidência histórica.",
+    "notaProveniencia": "Questão inédita e autoral, elaborada com estímulo e dados originais para avaliar raciocínio integrado; não reproduz enunciado, alternativa ou material de prova oficial.",
+    "id": "q192",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Genética",
+    "dificuldade": "Difícil",
+    "q": "Em um organismo diploide, três genes ligados, A, B e C, estão no mesmo cromossomo. Um indivíduo heterozigoto ABC/abc foi cruzado com um indivíduo abc/abc. Entre 1.000 descendentes, foram obtidas as seguintes classes: ABC = 340; abc = 330; Abc = 70; aBC = 70; ABc = 35; abC = 35; AbC = 10; aBc = 10. Considerando que as classes mais frequentes são parentais e as menos frequentes resultam de duplo crossing-over, qual conclusão é correta?",
+    "o": [
+      "A ordem é A–C–B, e as distâncias são A–C = 16 cM e C–B = 9 cM.",
+      "A ordem é A–B–C, e as distâncias são A–B = 16 cM e B–C = 9 cM.",
+      "A ordem é B–A–C, e as distâncias são B–A = 9 cM e A–C = 16 cM.",
+      "A ordem é A–B–C, mas as distâncias são A–B = 14 cM e B–C = 7 cM, pois duplos crossing-overs não entram no cálculo.",
+      "Não é possível inferir a ordem dos genes, pois as classes recombinantes têm frequências diferentes."
+    ],
+    "a": 1,
+    "e": "As classes parentais são ABC e abc, por serem as mais frequentes. As classes de duplo crossing-over são AbC e aBc, por serem as menos frequentes. Comparando ABC com AbC, apenas o alelo do gene B muda; isso identifica B como gene intermediário e estabelece a ordem A–B–C. Para a distância A–B, somamos as classes de crossing-over simples nesse intervalo (Abc e aBC) e as duas classes de duplo crossing-over (AbC e aBc): 70+70+10+10=160 descendentes, ou 16%. Para B–C, somamos ABc, abC e as duas classes duplas: 35+35+10+10=90, ou 9%. Assim, as distâncias estimadas são 16 cM e 9 cM. Os duplos crossing-overs precisam ser incluídos nos dois intervalos, pois envolvem recombinação em ambos; ignorá-los subestimaria as distâncias.",
+    "apoio": "Cruzamento-teste autoral de três genes ligados, com oito classes de descendentes para inferir ordem gênica e distâncias de mapa.",
+    "perfilCobranca": [
+      "ligação gênica e crossing-over",
+      "análise de cruzamento-teste",
+      "ordem de genes por duplo crossing-over",
+      "cálculo de distância genética e interpretação de frequências"
+    ]
+  },
+  {
+    "fonte": "Autoral",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e interpretação de evidências; não representa alegação de incidência histórica.",
+    "notaProveniencia": "Questão inédita e autoral, elaborada com estímulo e dados originais para avaliar raciocínio integrado; não reproduz enunciado, alternativa ou material de prova oficial.",
+    "id": "q193",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "Independência da Bahia",
+    "dificuldade": "Difícil",
+    "q": "Considere a síntese histórica: “Na Bahia, a ruptura política com Portugal não se resolveu apenas com a proclamação feita no Centro-Sul em 1822. Em Salvador, tropas portuguesas permaneceram organizadas, enquanto diferentes vilas do Recôncavo articularam resistência. A mobilização envolveu proprietários, comerciantes, soldados, trabalhadores livres, pessoas escravizadas e libertas, embora esses grupos não compartilhassem necessariamente os mesmos projetos sociais.” Qual interpretação explica melhor a especificidade do processo de Independência na Bahia?",
+    "o": [
+      "Foi uma guerra exclusivamente popular, cujo objetivo comum era abolir imediatamente a escravidão e implantar uma república socialmente igualitária.",
+      "Foi uma disputa restrita às tropas portuguesas e brasileiras, sem participação de grupos civis ou articulação regional.",
+      "Foi um processo militar e político prolongado, com articulação regional e participação social heterogênea, no qual a convergência contra o domínio português não eliminou diferenças de interesses e projetos.",
+      "Foi uma consequência automática da proclamação de 1822, pois a autoridade portuguesa deixou de existir na Bahia sem resistência organizada.",
+      "Foi um movimento separatista que pretendia manter a Bahia como território independente tanto de Portugal quanto do governo sediado no Rio de Janeiro."
+    ],
+    "a": 2,
+    "e": "A síntese destaca que a ruptura na Bahia exigiu confronto prolongado e coordenação entre Salvador e localidades do Recôncavo. A presença de grupos sociais diversos mostra que a luta não ficou limitada a exércitos regulares. Entretanto, a participação conjunta contra o domínio português não significa que todos defendessem as mesmas mudanças: proprietários, trabalhadores livres, pessoas escravizadas e libertas podiam atribuir sentidos distintos à ruptura. Por isso, a interpretação mais consistente reconhece simultaneamente a dimensão militar, a articulação regional e a heterogeneidade social. As alternativas que atribuem um projeto abolicionista comum ou uma revolução social homogênea extrapolam a evidência apresentada; as que reduzem o processo a uma decisão automática ignoram a resistência portuguesa e a mobilização local.",
+    "apoio": "Síntese interpretativa original sobre a Independência na Bahia, destacando escala regional, conflito armado e diversidade dos participantes.",
+    "perfilCobranca": [
+      "Independência da Bahia",
+      "articulação entre Salvador e Recôncavo",
+      "participação de diferentes grupos sociais",
+      "distinção entre convergência política e identidade de projetos sociais"
+    ]
+  },
+  {
+    "fonte": "Autoral",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e interpretação de evidências; não representa alegação de incidência histórica.",
+    "notaProveniencia": "Questão inédita e autoral, elaborada com estímulo e dados originais para avaliar raciocínio integrado; não reproduz enunciado, alternativa ou material de prova oficial.",
+    "id": "q194",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Risco ambiental e urbanização",
+    "dificuldade": "Difícil",
+    "q": "Uma prefeitura compara três setores de uma mesma bacia hidrográfica para definir prioridades de redução do risco de inundação. O índice adotado é R = E × V, em que E é a fração da população exposta a inundações e V é um indicador de vulnerabilidade social entre 0 e 1. Os dados são: Setor A — E = 0,30 e V = 0,50; Setor B — E = 0,18 e V = 0,80; Setor C — E = 0,25 e V = 0,70. O Setor B também concentra parte das áreas impermeabilizadas situadas a montante dos outros dois setores. Qual decisão combina corretamente o índice e a dinâmica da bacia?",
+    "o": [
+      "Priorizar A, pois seu índice é 0,80; intervir apenas nas margens dos rios, já que a impermeabilização a montante não altera o escoamento a jusante.",
+      "Priorizar B, pois o maior indicador de vulnerabilidade isolado determina o risco; transferir toda a população exposta para o Setor C.",
+      "Priorizar C, cujo índice é 0,175, e incluir ações de infiltração e retenção em B, pois intervenções a montante podem reduzir picos de escoamento a jusante.",
+      "Priorizar A e C igualmente, pois o índice de risco corresponde à soma E + V; desconsiderar B porque sua exposição é a menor.",
+      "Priorizar B, cujo índice é 0,144, por ser a área a montante; considerar que obras locais eliminam o risco nos setores a jusante."
+    ],
+    "a": 2,
+    "e": "Calculamos R em cada setor: A = 0,30×0,50 = 0,150; B = 0,18×0,80 = 0,144; C = 0,25×0,70 = 0,175. Portanto, C apresenta o maior índice combinado, apesar de não ter o maior valor isolado de exposição ou vulnerabilidade. A decisão não deve, porém, se limitar ao setor com maior índice: a impermeabilização em B, situado a montante, pode acelerar o escoamento superficial e elevar vazões nos setores a jusante. Medidas de infiltração, retenção de água e recuperação de áreas permeáveis em B podem complementar a proteção de C. O problema exige calcular um indicador composto e compreender que a bacia funciona como sistema conectado, não como unidades administrativas independentes.",
+    "apoio": "Situação-problema autoral com índice composto de risco socioambiental e relação entre impermeabilização a montante e inundação a jusante.",
+    "perfilCobranca": [
+      "risco e vulnerabilidade socioambiental",
+      "leitura e comparação de indicadores compostos",
+      "bacia hidrográfica e escoamento superficial",
+      "planejamento territorial integrado"
+    ]
   }
 ]
