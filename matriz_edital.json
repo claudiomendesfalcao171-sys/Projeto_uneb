@@ -150,14 +150,16 @@
             "Colonização portuguesa e Governo-Geral",
             "Independência da Bahia",
             "Economia açucareira colonial",
-            "Salvador como capital colonial"
+            "Salvador como capital colonial",
+            "História da Bahia"
           ],
           "pattern": "Analisar agentes, interesses, alianças e consequências da conquista e colonização."
         },
         {
           "label": "Revoluções e capitalismo industrial",
           "topics": [
-            "Revolução Industrial"
+            "Revolução Industrial",
+            "Revolução Industrial e trabalho"
           ],
           "pattern": "Relacionar transformações produtivas, trabalho, ideias políticas e conflitos sociais."
         },
@@ -268,7 +270,8 @@
           "topics": [
             "Conjuntos numéricos",
             "Progressões",
-            "Razão e proporção"
+            "Razão e proporção",
+            "Mínimo múltiplo comum em contexto"
           ],
           "pattern": "Reconhecer conjuntos, propriedades operatórias e padrões numéricos."
         },
@@ -285,7 +288,8 @@
           "label": "Álgebra, equações e funções",
           "topics": [
             "Funções",
-            "Equações"
+            "Equações",
+            "Função quadrática e valor máximo"
           ],
           "pattern": "Modelar situações, interpretar gráficos e analisar variação."
         },
