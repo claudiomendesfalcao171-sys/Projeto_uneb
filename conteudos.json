@@ -280,7 +280,10 @@
       "Substitua: vₘ = 100/20.",
       "A velocidade média é 5 m/s."
     ],
-    "tip": "Velocidade média considera deslocamento; rapidez média considera a distância total percorrida."
+    "tip": "Velocidade média considera deslocamento; rapidez média considera a distância total percorrida.",
+    "matrixTopics": [
+      "Cinemática"
+    ]
   },
   {
     "id": "nat-tabela-periodica",
@@ -582,7 +585,10 @@
       "Isole a corrente: i = U/R.",
       "Substitua: i = 12/6 = 2 A."
     ],
-    "tip": "Confira as unidades: tensão em volts (V), corrente em ampères (A) e resistência em ohms (Ω)."
+    "tip": "Confira as unidades: tensão em volts (V), corrente em ampères (A) e resistência em ohms (Ω).",
+    "matrixTopics": [
+      "Eletricidade"
+    ]
   },
   {
     "id": "nat-misturas",
@@ -1560,6 +1566,204 @@
     "tip": "Evite afirmar que qualquer alteração produz o mesmo efeito em todos os ecossistemas: contexto, escala e intensidade importam.",
     "matrixTopics": [
       "Ecologia"
+    ]
+  },
+  {
+    "id": "nat-grandezas-unidades",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Grandezas e unidades físicas",
+    "title": "Grandezas físicas, unidades e análise dimensional",
+    "summary": "A Física descreve fenômenos por meio de grandezas mensuráveis. Para interpretar resultados e resolver problemas, é necessário reconhecer unidades, converter medidas, distinguir grandezas escalares e vetoriais e verificar a coerência dimensional das relações utilizadas.",
+    "concepts": [
+      "Grandeza física é uma propriedade que pode ser medida e expressa por um valor numérico acompanhado de unidade.",
+      "O Sistema Internacional utiliza unidades básicas como metro (m), quilograma (kg), segundo (s), ampere (A), kelvin (K) e mol (mol).",
+      "Grandezas derivadas são construídas a partir das básicas: velocidade pode ser expressa em m/s e força em newtons (N = kg·m/s²).",
+      "Grandezas escalares são descritas por módulo e unidade; grandezas vetoriais exigem também direção e sentido.",
+      "Conversões devem preservar a equivalência: 1 km = 1.000 m; 1 h = 3.600 s; 1 m/s = 3,6 km/h.",
+      "Notação científica facilita a representação de valores muito grandes ou muito pequenos.",
+      "Análise dimensional permite verificar se os dois lados de uma equação apresentam dimensões compatíveis, embora não prove sozinha que a fórmula está correta."
+    ],
+    "example": "Uma velocidade de 72 km/h equivale a 72 ÷ 3,6 = 20 m/s.",
+    "solution": [
+      "Identifique a grandeza pedida e a unidade em que o resultado deve ser apresentado.",
+      "Converta os dados para unidades compatíveis, preferencialmente do SI.",
+      "Substitua os valores na relação física adequada e mantenha as unidades durante o cálculo.",
+      "Verifique se a unidade final corresponde à grandeza solicitada e se a ordem de grandeza é plausível."
+    ],
+    "tip": "Antes de calcular, confira as unidades. Muitas respostas erradas surgem de misturar horas com segundos ou quilômetros com metros.",
+    "matrixTopics": [
+      "Física",
+      "Grandezas e unidades físicas"
+    ]
+  },
+  {
+    "id": "nat-dinamica-newton",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Dinâmica e leis de Newton",
+    "title": "Dinâmica: forças e leis de Newton",
+    "summary": "A dinâmica estuda as causas dos movimentos e as interações que os modificam. A análise de forças exige identificar o corpo estudado, representar as interações em um diagrama e aplicar as leis de Newton com atenção à direção e ao sentido das grandezas.",
+    "concepts": [
+      "A primeira lei de Newton, ou princípio da inércia, afirma que um corpo mantém repouso ou movimento retilíneo uniforme quando a força resultante é nula.",
+      "A segunda lei relaciona força resultante, massa e aceleração: Fresultante = m·a.",
+      "A terceira lei estabelece que forças de ação e reação têm mesma intensidade e direção, sentidos opostos e atuam em corpos diferentes.",
+      "Peso é a força gravitacional exercida sobre um corpo: P = m·g; massa e peso são grandezas diferentes.",
+      "A força normal é uma força de contato perpendicular à superfície, e não é sempre igual ao peso.",
+      "O atrito atua paralelamente às superfícies em contato e se opõe ao deslizamento ou à tendência de deslizamento relativo.",
+      "Em diagramas de corpo livre, represente apenas as forças que atuam sobre o corpo escolhido."
+    ],
+    "example": "Um bloco de 2 kg recebe força horizontal resultante de 6 N. Sua aceleração é a = 6/2 = 3 m/s².",
+    "solution": [
+      "Escolha o corpo e represente todas as forças externas que atuam nele.",
+      "Defina eixos convenientes e decomponha forças quando necessário.",
+      "Calcule a força resultante em cada eixo e aplique ΣF = m·a.",
+      "Verifique se o sentido da aceleração é coerente com o sinal da força resultante."
+    ],
+    "tip": "Ação e reação não se anulam no diagrama de um único corpo, pois atuam em corpos diferentes.",
+    "matrixTopics": [
+      "Dinâmica e leis de Newton"
+    ]
+  },
+  {
+    "id": "nat-energia",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Energia",
+    "title": "Trabalho, energia e conservação",
+    "summary": "O conceito de energia permite analisar transformações e movimentos sem precisar acompanhar cada detalhe das forças ao longo do percurso. Trabalho, energia cinética, energia potencial e potência são ferramentas centrais para resolver situações mecânicas e tecnológicas.",
+    "concepts": [
+      "O trabalho de uma força constante é W = F·d·cosθ, em que θ é o ângulo entre a força e o deslocamento.",
+      "O trabalho é positivo quando a força favorece o deslocamento, negativo quando se opõe e nulo quando é perpendicular ao deslocamento.",
+      "A energia cinética de um corpo é Ec = m·v²/2.",
+      "Próximo à superfície terrestre, a energia potencial gravitacional pode ser calculada por Ep = m·g·h, tomando um nível de referência.",
+      "A energia potencial elástica de uma mola ideal é Eel = k·x²/2.",
+      "O teorema trabalho-energia relaciona o trabalho da força resultante à variação da energia cinética.",
+      "Em sistemas conservativos, a energia mecânica se conserva; forças dissipativas, como atrito, transformam parte da energia mecânica em outras formas."
+    ],
+    "example": "Um objeto de 2 kg passa de 3 m/s para 5 m/s. A variação de energia cinética é ΔEc = (2/2)·(25−9) = 16 J.",
+    "solution": [
+      "Identifique o sistema e as formas de energia presentes no estado inicial e no final.",
+      "Escolha o nível de referência da energia potencial e mantenha-o durante a resolução.",
+      "Aplique conservação da energia mecânica quando as forças dissipativas forem desprezíveis; caso contrário, inclua o trabalho dessas forças.",
+      "Confira se a resposta está em joules e se o sinal da variação faz sentido."
+    ],
+    "tip": "Conservação de energia não significa que toda energia mecânica permanece constante: atrito pode transformar energia mecânica em energia térmica.",
+    "matrixTopics": [
+      "Energia"
+    ]
+  },
+  {
+    "id": "nat-termodinamica-calor",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Termologia e propagação de calor",
+    "title": "Calor, temperatura e transferência de energia térmica",
+    "summary": "A Termologia estuda temperatura, calor, dilatação e mudanças de estado. Calor é energia transferida devido a uma diferença de temperatura; sua interpretação exige distinguir equilíbrio térmico, capacidade térmica, calor específico e mecanismos de propagação.",
+    "concepts": [
+      "Temperatura está relacionada ao estado térmico e à energia cinética média microscópica das partículas; calor é energia em trânsito entre corpos com temperaturas diferentes.",
+      "No equilíbrio térmico, corpos em contato deixam de apresentar fluxo líquido de calor entre si.",
+      "O calor sensível altera a temperatura sem mudança de estado: Q = m·c·ΔT.",
+      "O calor latente está associado à mudança de estado físico, sem variação de temperatura durante a transformação ideal: Q = m·L.",
+      "Condução ocorre por transferência de energia através de interações microscópicas, sem transporte macroscópico de matéria.",
+      "Convecção envolve movimento de porções de fluidos e transporte de energia; irradiação ocorre por ondas eletromagnéticas e não exige meio material.",
+      "A dilatação térmica corresponde à variação das dimensões de um corpo devido à mudança de temperatura."
+    ],
+    "example": "Para aquecer 0,5 kg de água em 10 °C, usando c = 4.200 J/(kg·°C), Q = 0,5 × 4.200 × 10 = 21.000 J.",
+    "solution": [
+      "Identifique se ocorre variação de temperatura, mudança de estado ou ambas em etapas distintas.",
+      "Selecione Q = m·c·ΔT para calor sensível ou Q = m·L para calor latente.",
+      "Se houver mais de uma etapa, calcule cada parcela de energia e some os resultados com os sinais apropriados.",
+      "Na propagação, reconheça se o processo dominante é condução, convecção ou irradiação."
+    ],
+    "tip": "Calor e temperatura não são sinônimos. Um corpo pode receber calor durante uma mudança de estado sem aumentar sua temperatura.",
+    "matrixTopics": [
+      "Termologia",
+      "Termologia e propagação de calor"
+    ]
+  },
+  {
+    "id": "nat-optica-lentes",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Óptica geométrica e lentes",
+    "title": "Óptica geométrica: espelhos, refração e lentes",
+    "summary": "A óptica geométrica descreve a propagação da luz por meio de raios e permite analisar reflexão, refração e formação de imagens. Em sistemas com espelhos e lentes, a posição, a orientação e o tamanho da imagem dependem da geometria do sistema e da posição do objeto.",
+    "concepts": [
+      "Em meios homogêneos e transparentes, a luz se propaga aproximadamente em linha reta, modelo que fundamenta a óptica geométrica.",
+      "Na reflexão, o ângulo de incidência é igual ao ângulo de reflexão, medidos em relação à normal à superfície.",
+      "Na refração, a velocidade da luz muda ao passar de um meio para outro; a frequência permanece constante e o comprimento de onda muda.",
+      "O índice de refração é n = c/v, relacionando a velocidade da luz no vácuo à velocidade no meio.",
+      "Lentes convergentes tendem a reunir raios paralelos ao eixo principal; lentes divergentes tendem a afastá-los.",
+      "A equação de Gauss para lentes delgadas pode ser escrita 1/f = 1/p + 1/p', com convenção de sinais consistente.",
+      "A ampliação linear relaciona tamanho e posição da imagem ao objeto; o sinal indica orientação conforme a convenção adotada."
+    ],
+    "example": "Uma lente convergente de distância focal 10 cm recebe um objeto a 30 cm. Pela equação 1/10 = 1/30 + 1/p', resulta p' = 15 cm.",
+    "solution": [
+      "Identifique o tipo de lente ou espelho e a posição do objeto em relação ao foco.",
+      "Faça um esquema de raios principais para prever qualitativamente a imagem.",
+      "Quando necessário, aplique a equação de Gauss com unidades e convenção de sinais consistentes.",
+      "Interprete o sinal e o valor de p' para classificar a imagem como real ou virtual e determinar sua posição."
+    ],
+    "tip": "Antes de usar fórmulas, desenhe o esquema óptico: ele ajuda a evitar erros sobre a natureza e a orientação da imagem.",
+    "matrixTopics": [
+      "Óptica geométrica e lentes"
+    ]
+  },
+  {
+    "id": "nat-fisica-moderna",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Física moderna e nuclear",
+    "title": "Física moderna: fótons, radioatividade e energia nuclear",
+    "summary": "A Física moderna ampliou a compreensão da matéria e da radiação ao introduzir conceitos quânticos e nucleares. Questões introdutórias costumam explorar quantização da energia, natureza da luz, estabilidade nuclear, tipos de emissão e decaimento radioativo.",
+    "concepts": [
+      "A energia de um fóton é E = h·f, proporcional à frequência da radiação eletromagnética.",
+      "No efeito fotoelétrico, a luz pode liberar elétrons de um material quando a frequência supera uma frequência de corte; aumentar a intensidade não substitui essa condição.",
+      "Núcleos atômicos são formados por prótons e nêutrons; a estabilidade depende da interação nuclear e da relação entre essas partículas.",
+      "Emissão alfa corresponde à liberação de um núcleo de hélio; emissão beta envolve transformação nuclear com emissão de partícula; emissão gama é radiação eletromagnética de alta energia.",
+      "Meia-vida é o intervalo necessário para que metade dos núcleos radioativos de uma amostra não decaídos se desintegre.",
+      "Após n meias-vidas, a fração restante é (1/2)^n da quantidade inicial, em um modelo de decaimento exponencial.",
+      "Fissão divide núcleos pesados; fusão combina núcleos leves. Ambos os processos podem liberar energia devido à diferença de energia de ligação por núcleon."
+    ],
+    "example": "Uma amostra tem 80 g de material radioativo e meia-vida de 5 dias. Após 15 dias, passaram-se três meias-vidas e restam 80 × (1/2)^3 = 10 g.",
+    "solution": [
+      "Identifique o tipo de fenômeno: interação da luz, emissão radioativa ou reação nuclear.",
+      "Em problemas de meia-vida, divida o tempo total pelo valor da meia-vida para encontrar o número de períodos.",
+      "Aplique a fração restante (1/2)^n e multiplique pela quantidade inicial.",
+      "Diferencie fissão de fusão e não confunda emissão gama com emissão de partículas."
+    ],
+    "tip": "Meia-vida não significa que toda a amostra desaparece após um período; a quantidade restante cai pela metade a cada intervalo.",
+    "matrixTopics": [
+      "Física moderna e nuclear"
+    ]
+  },
+  {
+    "id": "nat-ondulatoria-acustica",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Ondulatória e acústica",
+    "title": "Ondas, som e movimento harmônico simples",
+    "summary": "Ondas transportam energia e informação sem transporte líquido de matéria no meio. Sua descrição envolve frequência, período, amplitude, comprimento de onda e velocidade. O movimento harmônico simples é um modelo de oscilação periódica que aparece em sistemas como massa-mola e pêndulos para pequenas oscilações.",
+    "concepts": [
+      "Período T é o tempo de uma oscilação completa; frequência f é o número de oscilações por segundo e f = 1/T.",
+      "A velocidade de propagação de uma onda relaciona-se a comprimento de onda e frequência: v = λ·f.",
+      "Amplitude mede o afastamento máximo em relação à posição de equilíbrio e está associada à energia transportada em diversos modelos.",
+      "Ondas mecânicas precisam de meio material; ondas eletromagnéticas podem se propagar no vácuo.",
+      "O som é uma onda mecânica longitudinal no ar; altura está relacionada à frequência e intensidade sonora à amplitude e à energia por área.",
+      "No movimento harmônico simples, a força restauradora é proporcional ao deslocamento e aponta para o equilíbrio; no sistema massa-mola ideal, T = 2π√(m/k).",
+      "Ressonância ocorre quando a frequência de excitação se aproxima de uma frequência natural do sistema, podendo ampliar a amplitude de oscilação."
+    ],
+    "example": "Uma onda tem frequência de 5 Hz e comprimento de onda de 2 m. Sua velocidade de propagação é v = 5 × 2 = 10 m/s.",
+    "solution": [
+      "Identifique os dados e verifique se a questão trata de oscilação ou propagação de onda.",
+      "Converta período e frequência usando f = 1/T, se necessário.",
+      "Para ondas, aplique v = λ·f e confira as unidades.",
+      "Para MHS, identifique o sistema e use a relação de período adequada, observando as hipóteses do modelo."
+    ],
+    "tip": "Frequência e velocidade não são a mesma coisa: ao mudar o meio, a velocidade pode mudar, enquanto a frequência é determinada pela fonte.",
+    "matrixTopics": [
+      "Ondulatória e acústica"
     ]
   }
 ]
