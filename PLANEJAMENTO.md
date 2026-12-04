@@ -166,3 +166,7 @@ A prioridade atual é a qualidade da experiência de estudo, antes da expansão 
 ### Central de cursos, avaliações e anotações — 04/12/2026
 
 Central de cursos com nove disciplinas e 55 módulos, progresso deduplicado e navegação à sala de aula. Avaliações formativas locais em todos os módulos: 22 com 5–10 questões textuais, 33 treinos curtos; 240 posições de questões, com compartilhamentos. Não equivalem à cobertura integral, não alteram XP e não incluem imagens nesta versão. Caderno pessoal por videoaula e conta, com salvamento local imediato, limite de 8.000 caracteres, indicação de aulas anotadas, tratamento de armazenamento inválido e conflitos entre abas, sem sincronização de notas. Em caso de falha de gravação, o rascunho permanece apenas na sessão aberta. Próximos passos: favoritos, índice de anotações e revisão personalizada; ampliar recursos de revisão, avaliações e resoluções oficiais; validar interface publicada e persistência em navegador real.
+
+### Biblioteca pessoal — 04/12/2026
+
+Implementados favoritos por vídeo e conta, biblioteca de anotações e favoritos com busca por título, assunto, disciplina e texto das notas, filtro por coleção, status de conclusão e acesso à aula exata. Indexação deduplicada dos vídeos curriculares disponíveis, sem incluir vídeos exclusivos da seção literária nesta versão. Registros locais não sincronizados, sem alteração do XP. Próxima etapa: revisão personalizada e recomendações baseadas em resultados das avaliações, com expansão do banco de questões e cobertura das lacunas.
