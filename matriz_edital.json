@@ -46,8 +46,7 @@
         {
           "label": "Intertextualidade e formas do discurso",
           "topics": [
-            "Intertextualidade e paródia",
-            "Word formation and affixes"
+            "Intertextualidade e paródia"
           ],
           "pattern": "Paráfrase, paródia, citação e formas direta, indireta e indireta livre ainda precisam de itens específicos."
         }
@@ -131,7 +130,9 @@
         },
         {
           "label": "Classes de palavras e formação de palavras",
-          "topics": [],
+          "topics": [
+            "Word formation and affixes"
+          ],
           "pattern": "Substantivos, artigos, demonstrativos, adjetivos, numerais, advérbios e derivação por prefixos e sufixos ainda precisam de questões específicas."
         }
       ]
