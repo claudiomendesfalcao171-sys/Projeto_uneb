@@ -43,7 +43,13 @@
       "Perceba que o texto apresenta um efeito positivo e outro negativo.",
       "Uma interpretação adequada deve preservar essa relação, sem afirmar que a expansão trouxe apenas benefícios ou apenas prejuízos."
     ],
-    "tip": "Na questão, volte ao trecho que sustenta sua resposta. Não escolha uma alternativa apenas porque ela parece verdadeira no mundo real."
+    "tip": "Na questão, volte ao trecho que sustenta sua resposta. Não escolha uma alternativa apenas porque ela parece verdadeira no mundo real.",
+    "matrixTopics": [
+      "Interpretação",
+      "Tipologia textual",
+      "Funções da linguagem",
+      "Inferência e efeitos de sentido"
+    ]
   },
   {
     "id": "nat-ecologia",
@@ -198,7 +204,13 @@
       "Pergunte como a ação foi realizada.",
       "“Cuidadosamente” modifica o verbo e indica modo."
     ],
-    "tip": "Em questões de texto, não basta nomear a classe: explique o efeito que a palavra produz no contexto."
+    "tip": "Em questões de texto, não basta nomear a classe: explique o efeito que a palavra produz no contexto.",
+    "matrixTopics": [
+      "Gramática",
+      "Crase",
+      "Verbos",
+      "Semântica"
+    ]
   },
   {
     "id": "ling-modernismo",
@@ -467,7 +479,10 @@
       "Reconheça que ela introduz uma concessão.",
       "A oração principal informa que a atividade foi concluída, apesar da condição apresentada."
     ],
-    "tip": "Em interpretação, substituir mentalmente a conjunção por outra pode alterar a relação entre as ideias e o sentido do texto."
+    "tip": "Em interpretação, substituir mentalmente a conjunção por outra pode alterar a relação entre as ideias e o sentido do texto.",
+    "matrixTopics": [
+      "Conjunções"
+    ]
   },
   {
     "id": "ling-figuras",
@@ -489,7 +504,10 @@
       "Perceba que o vento é apresentado como se pudesse realizar uma ação humana.",
       "O recurso é a personificação, também chamada prosopopeia."
     ],
-    "tip": "Não classifique uma figura apenas por uma palavra isolada; considere o efeito produzido no contexto."
+    "tip": "Não classifique uma figura apenas por uma palavra isolada; considere o efeito produzido no contexto.",
+    "matrixTopics": [
+      "Figuras de linguagem"
+    ]
   },
   {
     "id": "ling-variacao",
@@ -511,7 +529,10 @@
       "Reconheça que a adequação depende do contexto, do interlocutor e da finalidade.",
       "Conclua que a mudança de registro não significa que uma variedade seja inferior à outra."
     ],
-    "tip": "Norma-padrão é uma variedade de referência em determinados contextos formais; não é a única forma legítima de uso da língua."
+    "tip": "Norma-padrão é uma variedade de referência em determinados contextos formais; não é a única forma legítima de uso da língua.",
+    "matrixTopics": [
+      "Variação linguística"
+    ]
   },
   {
     "id": "nat-citologia",
@@ -898,6 +919,114 @@
     "matrixTopics": [
       "Literatura brasileira: Jorge Amado e Capitães da Areia",
       "Literatura e contexto social"
+    ]
+  },
+  {
+    "id": "ling-funcoes-linguagem",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Funções da linguagem",
+    "title": "Funções da linguagem: intenção e foco da comunicação",
+    "summary": "As funções da linguagem descrevem a ênfase predominante de uma mensagem em determinado elemento da comunicação. Um mesmo texto pode combinar várias funções; a classificação depende do objetivo que se destaca no contexto.",
+    "concepts": [
+      "Função referencial: privilegia a informação sobre o contexto ou referente, comum em textos informativos.",
+      "Função emotiva: evidencia sentimentos e avaliações do emissor, frequentemente com marcas de primeira pessoa.",
+      "Função conativa ou apelativa: busca influenciar o interlocutor, como em campanhas e instruções persuasivas.",
+      "Função fática: enfatiza o canal e o contato, verificando ou mantendo a comunicação.",
+      "Função metalinguística: utiliza a linguagem para explicar a própria linguagem, como em verbetes e definições.",
+      "Função poética: destaca a organização da mensagem e seus efeitos expressivos, sem se limitar a poemas."
+    ],
+    "example": "Uma campanha apresenta a frase “Proteja os rios: reduza o descarte de resíduos”. A questão pergunta qual função predomina.",
+    "solution": [
+      "Identifique o interlocutor a quem a mensagem se dirige.",
+      "Observe o uso do imperativo e a tentativa de orientar uma conduta.",
+      "Conclua que predomina a função conativa, pois a mensagem procura influenciar o comportamento do leitor.",
+      "Considere o contexto: a campanha também informa, mas a finalidade principal é mobilizar."
+    ],
+    "tip": "Não associe cada gênero a uma única função fixa. Analise a finalidade predominante do trecho apresentado.",
+    "matrixTopics": [
+      "Funções da linguagem"
+    ]
+  },
+  {
+    "id": "ling-coesao-referencia",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Coesão e referência pronominal",
+    "title": "Coesão textual e referência pronominal",
+    "summary": "A coesão conecta partes do texto por mecanismos gramaticais e lexicais. Pronomes, expressões nominais e conectivos retomam informações, evitam repetições e organizam a progressão das ideias.",
+    "concepts": [
+      "Anáfora ocorre quando uma expressão retoma um elemento apresentado anteriormente.",
+      "Catáfora ocorre quando uma expressão antecipa uma informação que será apresentada depois.",
+      "Pronomes pessoais, demonstrativos e relativos podem estabelecer relações de referência no texto.",
+      "Elipse permite recuperar um termo omitido a partir do contexto linguístico.",
+      "Substituição lexical e repetição controlada ajudam a manter o tópico sem tornar o texto confuso.",
+      "A referência deve ser identificada considerando concordância, proximidade e coerência global; nem sempre o antecedente é o termo mais próximo."
+    ],
+    "example": "Em “Marina conversou com Júlia depois da aula. Ela estava preocupada com a prova”, a questão pergunta a quem o pronome “ela” se refere.",
+    "solution": [
+      "Localize o pronome e procure possíveis referentes no contexto anterior.",
+      "Verifique concordância e sentido: ambas as pessoas podem ser candidatas gramaticais.",
+      "Leia o contexto ampliado para verificar qual interpretação é sustentada pelas informações do texto.",
+      "Se o trecho isolado permitir mais de uma leitura, reconheça a ambiguidade em vez de inventar uma certeza."
+    ],
+    "tip": "Em questões de referência, não escolha automaticamente o substantivo mais próximo: confirme a relação pelo sentido do texto.",
+    "matrixTopics": [
+      "Coesão e referência pronominal"
+    ]
+  },
+  {
+    "id": "ling-crase",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Crase",
+    "title": "Crase: identificação e uso contextual",
+    "summary": "Crase é o fenômeno de fusão de sons vocálicos iguais, geralmente indicado pelo acento grave em construções com a preposição “a” e o artigo feminino “a” ou “as”. O reconhecimento depende da regência e do contexto, não apenas de uma regra decorada.",
+    "concepts": [
+      "O acento grave marca, em muitos casos, a fusão da preposição “a” com o artigo feminino “a/as”.",
+      "Verifique se o termo anterior exige a preposição “a” e se o termo seguinte admite artigo feminino.",
+      "Uma estratégia é substituir o termo feminino por um masculino equivalente: se surgir “ao”, há indício de crase no feminino.",
+      "Em geral, não ocorre crase antes de verbos, pronomes pessoais e palavras masculinas, ressalvadas construções específicas.",
+      "Locuções adverbiais, prepositivas e conjuntivas femininas frequentemente recebem acento grave, como “à noite” e “à medida que”.",
+      "A indicação de horas determinadas costuma exigir crase: “A aula começa às oito”; compare com usos sem artigo."
+    ],
+    "example": "Complete: “A pesquisadora fez referência ___ descoberta e retornou ___ laboratório”.",
+    "solution": [
+      "Observe a regência de “referência”: a expressão é “referência a”.",
+      "“Descoberta” admite artigo feminino; ocorre a fusão de “a” preposição com “a” artigo: “à descoberta”.",
+      "“Laboratório” é palavra masculina; nesse contexto, usa-se “ao laboratório”, sem acento grave.",
+      "Revise cada ocorrência individualmente, considerando regência e artigo."
+    ],
+    "tip": "Teste a substituição pelo masculino quando possível, mas confirme a regência: o teste é uma ferramenta, não uma regra universal.",
+    "matrixTopics": [
+      "Crase"
+    ]
+  },
+  {
+    "id": "ling-intertextualidade",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Intertextualidade e paródia",
+    "title": "Intertextualidade, paráfrase e paródia",
+    "summary": "Intertextualidade é a relação que um texto estabelece com outro texto ou repertório cultural. Essa relação pode ocorrer por citação explícita, alusão, paráfrase ou paródia, produzindo sentidos que dependem do reconhecimento do diálogo entre as obras.",
+    "concepts": [
+      "Citação reproduz um fragmento de outro texto e pode indicar explicitamente sua fonte.",
+      "Alusão faz referência indireta a uma obra, personagem, frase ou acontecimento conhecido.",
+      "Paráfrase retoma uma ideia ou estrutura com reformulação, preservando em geral seu sentido central.",
+      "Paródia transforma um texto reconhecível, frequentemente com humor, crítica ou inversão de expectativas.",
+      "Intertextualidade depende do repertório do leitor, mas as pistas do próprio texto devem sustentar a interpretação.",
+      "O diálogo entre textos pode reforçar, atualizar ou contestar sentidos do texto retomado."
+    ],
+    "example": "Uma propaganda recria a estrutura de um conto conhecido, substituindo o conflito original por uma situação ligada ao consumo consciente.",
+    "solution": [
+      "Identifique os elementos que permitem reconhecer o texto ou gênero retomado.",
+      "Compare a estrutura e os sentidos do texto original com a nova versão.",
+      "Observe se a transformação preserva a ideia central ou altera o sentido para produzir crítica ou humor.",
+      "Explique o efeito da relação intertextual no contexto da mensagem atual."
+    ],
+    "tip": "Para distinguir paráfrase de paródia, observe o efeito da transformação: reformulação de sentido ou recriação crítica e frequentemente humorística.",
+    "matrixTopics": [
+      "Intertextualidade e paródia"
     ]
   }
 ]
