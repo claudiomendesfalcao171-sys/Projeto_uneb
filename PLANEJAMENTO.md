@@ -174,3 +174,7 @@ Implementados favoritos por vídeo e conta, biblioteca de anotações e favorito
 ### Revisão personalizada — 04/12/2026
 
 Central de revisão por erros na última avaliação de cada módulo. Novos resultados guardam respostas, identificadores e revisões das questões; recomendações recalculadas somente se a seleção atual corresponde ao registro. Resultados antigos sem respostas ou com seleção alterada pedem nova avaliação, sem inferir erros pela nota. Filtros por disciplina, acesso à aula exata, prática por assunto e retorno à avaliação. Dados locais, sem XP ou sincronização adicional. Próxima etapa: revisar a experiência de navegação e ampliar os recursos de revisão/exercícios dos módulos prioritários, com verificação de fontes e de reprodução no navegador.
+
+### Revisão ativa dos erros — 04/12/2026
+
+A central de revisão recomenda aulas com base em respostas da última avaliação válida por módulo. Novo treino permite refazer somente as questões erradas por assunto, com explicação após resposta e resultado separado. Rascunhos mantidos durante a sessão; seleção invalidada se a avaliação ou revisão da questão mudar. O treino não altera a nota original, XP, progresso ou registros persistentes. Para atualizar o diagnóstico, refazer a avaliação completa. Próximos passos: validar navegação e persistência no navegador, ampliar revisão e exercícios resolvidos por módulo e revisar fontes das aulas já cadastradas antes de liberar novos recursos.
