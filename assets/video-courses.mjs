@@ -54,6 +54,7 @@ export function mountCourseDirectory(root,catalog,{getProgress,onModule,onResume
   const modules=groups.get(name);
   modules.forEach((m,i)=>{
    const card=make("article",undefined,"course-module-card");card.append(make("p","MÓDULO "+String(i+1).padStart(2,"0"),"eyebrow"),make("h4",m.axis));
+   if(m.chapters?.length)card.append(make("p",m.chapters.length+" capítulos temáticos","m"));
    const p=meter(card,"Videoaulas concluídas no módulo "+m.axis);
    const prereq=m.prerequisites.map(id=>catalog.modules.find(x=>x.id===id)?.axis).filter(Boolean);
    if(prereq.length)card.append(make("p","Pré-requisitos sugeridos: "+prereq.join(" · "),"m"));
