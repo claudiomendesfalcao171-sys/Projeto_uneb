@@ -72,7 +72,8 @@
           "label": "Século XX e tendências contemporâneas",
           "topics": [
             "Modernismo brasileiro",
-            "Literatura e contexto social"
+            "Literatura e contexto social",
+            "Literatura brasileira: Jorge Amado e Capitães da Areia"
           ],
           "pattern": "Relacionar ruptura estética, contexto social e vozes literárias."
         }
@@ -147,7 +148,9 @@
           "topics": [
             "Conquista das Américas e alianças indígenas",
             "Colonização portuguesa e Governo-Geral",
-            "Independência da Bahia"
+            "Independência da Bahia",
+            "Economia açucareira colonial",
+            "Salvador como capital colonial"
           ],
           "pattern": "Analisar agentes, interesses, alianças e consequências da conquista e colonização."
         },
@@ -212,7 +215,8 @@
             "Climatologia",
             "Ecologia",
             "Mudanças climáticas e vulnerabilidade socioambiental",
-            "Mudanças climáticas e eventos extremos"
+            "Mudanças climáticas e eventos extremos",
+            "Bioma Caatinga e semiárido"
           ],
           "pattern": "Relacionar dinâmica natural, ação humana, riscos e impactos ambientais."
         },
@@ -237,7 +241,8 @@
           "label": "Nordeste e Bahia",
           "topics": [
             "Geografia do Brasil",
-            "Geopolítica e leitura de mapas"
+            "Geopolítica e leitura de mapas",
+            "Bioma Caatinga e semiárido"
           ],
           "pattern": "Contextualizar contrastes regionais, características socioeconômicas e organização territorial."
         },
@@ -327,7 +332,8 @@
         {
           "label": "Grandezas, unidades, vetores e gráficos",
           "topics": [
-            "Física"
+            "Física",
+            "Grandezas e unidades físicas"
           ],
           "pattern": "Interpretar unidades, relações entre grandezas e gráficos."
         },
@@ -335,7 +341,8 @@
           "label": "Mecânica, forças, movimento e energia",
           "topics": [
             "Cinemática",
-            "Energia"
+            "Energia",
+            "Dinâmica e leis de Newton"
           ],
           "pattern": "Modelar fenômenos mecânicos e aplicar conservação e leis do movimento."
         },
@@ -430,7 +437,8 @@
           "label": "Célula, organização e metabolismo energético",
           "topics": [
             "Citologia",
-            "Biologia"
+            "Biologia",
+            "Organismos autotróficos e fotossíntese"
           ],
           "pattern": "Relacionar estrutura celular, processos e obtenção de energia."
         },
