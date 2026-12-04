@@ -331,7 +331,7 @@ function historicalQuestionPanel(){
 async function loadHistoricalQuestionAnalysis(){
  const el=document.getElementById("historical-question-analysis");if(!el)return;
  try{
-  if(!HISTORICAL_QUESTION_DATA){const response=await fetch("/historico_questoes.json",{cache:"no-store"});if(!response.ok)throw new Error("arquivo indisponível");HISTORICAL_QUESTION_DATA=await response.json();}
+  if(!HISTORICAL_QUESTION_DATA){const response=await fetch("/historico_questoes.json",{cache:"no-store"});if(!response.ok)throw new Error("file unavailable");HISTORICAL_QUESTION_DATA=await response.json();}
   const sections=HISTORICAL_QUESTION_DATA.editions.map(edition=>{
    const questions=edition.questions||[],byDiscipline={},byTopic={};
    for(const q of questions){byDiscipline[q.discipline]=(byDiscipline[q.discipline]||0)+1;const key=q.discipline+" — "+q.topic;byTopic[key]=(byTopic[key]||0)+1;}
@@ -373,15 +373,15 @@ function renderArchive(){
  const exam=EXAM_ARCHIVE.find(x=>x.id===previousExam)||EXAM_ARCHIVE[0];
  const day=exam.days.find(x=>x.id===previousDay)||exam.days[0];
  const data=readArchiveProgress()[exam.id+":"+day.id]||{};
- const html='<section class="card"><h2>Acervo de provas oficiais</h2>'+
+ const html='<section class="card"><h2>Official exam archive</h2>'+
  '<p>Use the original UNEB exam booklet and record your answers here. The PDFs and pages are official external sources; this platform does not reproduce protected exam content.</p>'+
  '<div class="row"><label for="archive-exam" >Edition</label><select id="archive-exam" onchange="renderArchive()">'+EXAM_ARCHIVE.map(x=>'<option value="'+x.id+'" '+(x.id===exam.id?'selected':'')+'>'+x.title+'</option>').join('')+'</select>'+
- '<label for="archive-day">Dia</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+x.id+'" '+(x.id===day.id?'selected':'')+'>'+x.label+'</option>').join('')+'</select></div>'+
- '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">'+esc(day.pdfLabel||"Abrir caderno oficial (PDF)")+'</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">View the official answer-key publication</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Edition website</a></div>'+
+ '<label for="archive-day">Day</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+x.id+'" '+(x.id===day.id?'selected':'')+'>'+x.label+'</option>').join('')+'</select></div>'+
+ '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">'+esc(day.pdfLabel||"Open official exam booklet (PDF)")+'</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">View the official answer-key publication</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Edition website</a></div>'+
  '<p class="m">'+esc(day.answerInfo)+' The official portal may require authentication to display the individual answer key. This platform does not store or request your credentials.</p>'+
  '<p class="m">The official exam includes an essay, but this platform does not provide grading or recording for that section. The sheet below covers objective questions only.</p>'+
  '<h3>Answer sheet</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
- Array.from({length:day.questions},(_,i)=>{const n=i+1,x=data[n]||{};return '<div class="card" style="padding:9px;margin:0"><b>Question '+n+'</b><label class="m" for="archive-a-'+n+'">Your answer</label><select id="archive-a-'+n+'" aria-label="Your answer na question '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'answer\',this.value)"><option value="">Blank</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.answer===v?'selected':'')+'>'+v+'</option>').join('')+'</select><label class="m" for="archive-k-'+n+'">Gabarito oficial</label><select id="archive-k-'+n+'" aria-label="Gabarito da question '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'key\',this.value)"><option value="">Not provided</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.key===v?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'}).join('')+
+ Array.from({length:day.questions},(_,i)=>{const n=i+1,x=data[n]||{};return '<div class="card" style="padding:9px;margin:0"><b>Question '+n+'</b><label class="m" for="archive-a-'+n+'">Your answer</label><select id="archive-a-'+n+'" aria-label="Your answer to question '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'answer\',this.value)"><option value="">Blank</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.answer===v?'selected':'')+'>'+v+'</option>').join('')+'</select><label class="m" for="archive-k-'+n+'">Official answer key</label><select id="archive-k-'+n+'" aria-label="Answer key for question '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'key\',this.value)"><option value="">Not provided</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.key===v?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'}).join('')+
  '</div><p class="m">Answers are saved in this browser and the local app account. Enter the answer key only after checking the final version that matches your booklet.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
  shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();
 }
@@ -536,16 +536,16 @@ const API=async(path,body)=>{
     const data=type.includes("application/json")?await r.json().catch(()=>({})):({});
     let error=typeof data.error==="string"?data.error:"";
     if(!r.ok&&!error){
-      error=r.status===401?"Sua sessão expirou. Entre novamente.":
-        r.status===429?"Muitas attempts. Aguarde um pouco e tente novamente.":
-        r.status>=500?"O servidor está temporariamente indisponível. Tente novamente.":
+      error=r.status===401?"Your session has expired. Please sign in again.":
+        r.status===429?"Too many attempts. Please wait a moment and try again.":
+        r.status>=500?"The server is temporarily unavailable. Please try again.":
         "The operation could not be completed.";
     }
     return{...data,ok:r.ok,status:r.status,error};
   }catch(error){
     return{ok:false,status:0,error:error?.name==="AbortError"?
-      "A operação demorou demais. Verifique sua conexão e tente novamente.":
-      "Offline com o servidor. Seus dados locais foram preservados."};
+      "The request timed out. Check your connection and try again.":
+      "Unable to reach the server. Your local data has been preserved."};
   }finally{clearTimeout(timeout)}
 };
 const $=s=>document.querySelector(s);
@@ -871,16 +871,16 @@ function renderFlashcards(){
      +"<div class=\"row\"><button class=\"p\" onclick=\"startFlashcardSession('due')\">Study due and new cards ("+Math.min(20,due)+")</button>"
      +"<button onclick=\"startFlashcardSession('all')\">Study collection</button></div>"
      +"<p class=\"m\">Review intervals and personal cards are saved in this browser and kept separate for each account. They are not synced across devices.</p></div>"
-     +"<div class=\"card\"><h3>"+(editing?"Editar meu flashcard":"Criar meu flashcard")+"</h3><label for=\"fc-topic\">Assunto</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"Ex.: Leis de Newton\" value=\""+esc(editing?.topic||"")+"\">"
+     +"<div class=\"card\"><h3>"+(editing?"Edit my flashcard":"Create a flashcard")+"</h3><label for=\"fc-topic\">Topic</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"Ex.: Leis de Newton\" value=\""+esc(editing?.topic||"")+"\">"
      +"<label for=\"fc-area\">Subject area</label><select id=\"fc-area\"><option "+(selectedArea==="Geral"?"selected":"")+">Geral</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
-     +"<label for=\"fc-front\">Frente · pergunta</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Escreva uma pergunta ou conceito para lembrar\">"+esc(editing?.front||"")+"</textarea>"
-     +"<label for=\"fc-back\">Verso · resposta</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Write the answer or explanation\">"+esc(editing?.back||"")+"</textarea>"
+     +"<label for=\"fc-front\">Front · question</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Escreva uma pergunta ou conceito para lembrar\">"+esc(editing?.front||"")+"</textarea>"
+     +"<label for=\"fc-back\">Back · answer</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Write the answer or explanation\">"+esc(editing?.back||"")+"</textarea>"
      +"<button class=\"p\" onclick=\"createFlashcard()\">"+(editing?"Save changes":"Save flashcard")+"</button>"+(editing?" <button onclick=\"cancelFlashcardEdit()\">Cancel editing</button>":"")+"</div>"
      +"<div class=\"card\"><h3>Card library</h3><div class=\"row\"><select id=\"fc-filter\" onchange=\"flashArea=this.value;renderFlashcards()\">"
      +areas.map(a=>"<option value=\""+esc(a)+"\" "+(a===flashArea?"selected":"")+">"+esc(a)+"</option>").join("")
      +"</select></div><input id=\"fc-search\" type=\"search\" maxlength=\"100\" placeholder=\"Search cards\" value=\""+esc(flashSearch)+"\" oninput=\"updateFlashSearch(this.value)\">"
      +"<p class=\"m\">"+visible.length+" card(s) found · "+custom.length+" created by you.</p>"
-     +visible.slice(0,30).map(c=>"<div style=\"padding:9px 0;border-bottom:1px solid var(--bd)\"><b>"+esc(c.topic)+"</b><div class=\"m\">"+esc(c.area)+" · "+(c.builtIn?"Da aula":"Pessoal")+"</div><p>"+esc(c.front)+"</p>"+(!c.builtIn?"<div class=\"row\"><button onclick=\"editFlashcard('"+esc(c.id)+"')\">Editar</button><button onclick=\"deleteFlashcard('"+esc(c.id)+"')\">Excluir</button></div>":"")+"</div>").join("")
+     +visible.slice(0,30).map(c=>"<div style=\"padding:9px 0;border-bottom:1px solid var(--bd)\"><b>"+esc(c.topic)+"</b><div class=\"m\">"+esc(c.area)+" · "+(c.builtIn?"From lesson":"Personal")+"</div><p>"+esc(c.front)+"</p>"+(!c.builtIn?"<div class=\"row\"><button onclick=\"editFlashcard('"+esc(c.id)+"')\">Edit</button><button onclick=\"deleteFlashcard('"+esc(c.id)+"')\">Delete</button></div>":"")+"</div>").join("")
      +(visible.length>30?"<p class=\"m\">Showing the first 30 results. Use search to find other cards.</p>":"")
      +"</div>");
 }
@@ -943,7 +943,7 @@ function renderFlashcard(){
     return;
   }
   const card=session.cards[session.index],progress=readFlashData().progress[card.id];
-  const side=FC.flipped?"Verso · resposta":"Frente · tente lembrar";
+  const side=FC.flipped?"Back · answer":"Front · try to remember";
   const body=FC.flipped?card.back:card.front;
   shell("<div class=\"card\"><div class=\"row\" style=\"justify-content:space-between\"><span class=\"m\">Flashcard "+(session.index+1)+" of "+session.cards.length+"</span><span class=\"m\">"+esc(card.topic)+" · "+esc(card.area)+"</span></div>"
     +"<div class=\"bar\"><i style=\"width:"+Math.round(session.index/session.cards.length*100)+"%\"></i></div>"
@@ -1031,7 +1031,7 @@ function plannerAddDays(date,offset){
 function generatePlanner(startDate=today()){
   if(typeof startDate!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(startDate)){alert("Invalid start date.");return}
   const settings=readPlanner();
-  if(!settings.days.length){alert("Selecione pelo menos um dia de estudo.");return}
+  if(!settings.days.length){alert("Select at least one study day.");return}
   const old=settings.plan,oldDone=new Set();
   if(old)old.days.forEach(day=>day.tasks.forEach(task=>{if(task.done)oldDone.add(plannerTaskId(day.date,task.type,task.ref))}));
   const days=[];
@@ -1109,7 +1109,7 @@ function toggleFavorite(type,id){
  catch{alert("Could not save this favorite. Check the available browser storage.");return}
  if(S.view==="favorites"){renderFavorites();return}
  const button=document.getElementById("favorite-"+type+"-"+id);
- if(button){button.textContent=exists?"☆ Adicionar aos favoritos":"★ Remover dos favoritos";button.setAttribute("aria-pressed",String(!exists))}
+ if(button){button.textContent=exists?"☆ Add to favorites":"★ Remove from favorites";button.setAttribute("aria-pressed",String(!exists))}
 }
 function favoriteButton(type,id){
  const safeId=esc(id),active=isFavorite(type,id);
@@ -1142,7 +1142,7 @@ function readNotes(){
 function noteEditor(key,label){
  const value=readNotes()[key]||"";
  const safeKey=esc(key);
- return `<section class="card"><h3>Personal note</h3><label for="note-${safeKey}">${esc(label||"Your notes")}</label><textarea id="note-${safeKey}" rows="3" maxlength="3000" placeholder="Write down questions, reminders, or notes...">${esc(value)}</textarea><div class="row"><button type="button" class="p" onclick="saveNote('${safeKey}','note-${safeKey}')">Salvar anotação</button><span id="note-status-${safeKey}" class="m" role="status" aria-live="polite"></span></div></section>`;
+ return `<section class="card"><h3>Personal note</h3><label for="note-${safeKey}">${esc(label||"Your notes")}</label><textarea id="note-${safeKey}" rows="3" maxlength="3000" placeholder="Write down questions, reminders, or notes...">${esc(value)}</textarea><div class="row"><button type="button" class="p" onclick="saveNote('${safeKey}','note-${safeKey}')">Save note</button><span id="note-status-${safeKey}" class="m" role="status" aria-live="polite"></span></div></section>`;
 }
 function saveNote(key,fieldId){
  const field=document.getElementById(fieldId);if(!field)return;
@@ -1299,7 +1299,7 @@ function renderBackup(){
       <div class="card"><b>${favorites}</b><div class="m">local favorites</div></div>
       <div class="card"><b>${notes}</b><div class="m">saved notes</div></div>
       <div class="card"><b>${cards}</b><div class="m">personal flashcards</div></div>
-      <div class="card"><b>${queue}</b><div class="m">respostas pendentes</div></div>
+      <div class="card"><b>${queue}</b><div class="m">pending answers</div></div>
     </div>
     <button type="button" class="p" onclick="downloadStudyBackup()">Download study backup (.json)</button>
     <p id="backup-status" class="m" role="status" aria-live="polite"></p>
@@ -1615,8 +1615,8 @@ async function finalizeSim(timeExpired){
   const pending=readQueue().length,marked=z.marked.length;
   const answerReview=z.items.map((q,index)=>{
     const has=Object.prototype.hasOwnProperty.call(z.answers,q.id),chosen=has?z.answers[q.id]:null;
-    const status=!has?"Blank":chosen===q.a?"Correta":"Incorreta";
-    const selectedText=has?("ABCDE"[chosen])+") "+esc(q.o[chosen]):"Nenhuma alternativa selecionada";
+    const status=!has?"Blank":chosen===q.a?"Correct":"Incorrect";
+    const selectedText=has?("ABCDE"[chosen])+") "+esc(q.o[chosen]):"No option selected";
     return '<details class="card"><summary>Question '+(index+1)+' · '+status+(z.marked.includes(q.id)?' · Flagged for review':'')+' · '+esc(q.topic)+'</summary><p>'+esc(q.q)+'</p><p><b>Your answer:</b> '+selectedText+'</p><p><b>Answer key:</b> '+("ABCDE"[q.a])+') '+esc(q.o[q.a])+'</p><div class="exp">'+esc(q.e)+'</div></details>';
   }).join("");
   S.view="sim";
@@ -1753,29 +1753,29 @@ function prog(){
       const av=a.acc==null?-1:a.acc,bv=b.acc==null?-1:b.acc;
       return av-bv||a.seen-b.seen;
     }).slice(0,4);
-  const lessonHtml=lessonSuggestions.length?`<div class="card"><h3>Aulas recomendadas</h3>
+  const lessonHtml=lessonSuggestions.length?`<div class="card"><h3>Recommended lessons</h3>
     <p class="m">Suggestions are based on topics with low accuracy or no attempts yet. Completing a lesson removes it from this list.</p>
     ${lessonSuggestions.map(x=>`<div style="padding:10px 0;border-bottom:1px solid var(--bd)">
-      <b>${esc(x.lesson.title)}</b><div class="m">${esc(x.lesson.area)} · ${esc(x.lesson.disciplina)} · ${x.acc==null?"Ainda sem attempts":Math.round(x.acc*100)+"% de acertos"} · ${x.related} related question(s)</div>
-      <button class="p" style="margin-top:7px" onclick='openLesson(${JSON.stringify(x.lesson.id)})'>Estudar esta aula</button>
+      <b>${esc(x.lesson.title)}</b><div class="m">${esc(x.lesson.area)} · ${esc(x.lesson.disciplina)} · ${x.acc==null?"No attempts yet":Math.round(x.acc*100)+"% correct"} · ${x.related} related question(s)</div>
+      <button class="p" style="margin-top:7px" onclick='openLesson(${JSON.stringify(x.lesson.id)})'>Study this lesson</button>
     </div>`).join("")}</div>`:`<div class="card"><h3>Library completed</h3><p>You have marked all available lessons as complete. Keep practicing and reviewing topics.</p><button onclick="go('learn')">Review library</button></div>`;
 
   const untouched=Q.length-answered.length;
   const due=dueList().length;
   const next=topicRows.length
-    ?`Priorize <b>${esc(topicRows[0].key)}</b>, que apresenta o menor aproveitamento registrado.`
+    ?`Prioritize <b>${esc(topicRows[0].key)}</b>, which has the lowest recorded accuracy.`
     :`Faça um primeiro treino para que o sistema comece a identificar seus pontos fortes e os assuntos que precisam de atenção.`;
   const dias=[...Array(30)].map((_,i)=>{const date=dateOffset(i-29);return{date,count:S.d.log[date]||0}});
   const mx=Math.max(1,...dias.map(d=>d.count));
   const recentTotal=dias.reduce((sum,d)=>sum+d.count,0);
   const recentActive=dias.filter(d=>d.count>0).length;
   const chart=`<div role="img" aria-label="Daily activity over the last 30 days: ${recentTotal} questions across ${recentActive} active days" style="display:flex;align-items:flex-end;gap:3px;height:100px;margin-top:12px">${dias.map((d,i)=>`<div title="${d.date}: ${d.count} question(s)" style="flex:1;min-width:2px;height:${Math.max(3,d.count/mx*72)}px;background:var(--az);opacity:${d.count?1:.22};border-radius:3px 3px 0 0"></div>`).join("")}</div>
-  <div class="row" style="justify-content:space-between"><span class="m">${dias[0].date.slice(5)}</span><span class="m">${dias[14].date.slice(5)}</span><span class="m">Hoje</span></div>`;
+  <div class="row" style="justify-content:space-between"><span class="m">${dias[0].date.slice(5)}</span><span class="m">${dias[14].date.slice(5)}</span><span class="m">Today</span></div>`;
   shell(`<h2>Progress overview</h2>
   <div class="grid">
-    <div class="card"><div class="n">${attempts}</div><div class="m">attempts registradas</div></div>
-    <div class="card"><div class="n">${accuracy==null?"—":accuracy+"%"}</div><div class="m">aproveitamento geral</div></div>
-    <div class="card"><div class="n">${coverage}%</div><div class="m">do banco explorado</div></div>
+    <div class="card"><div class="n">${attempts}</div><div class="m">recorded attempts</div></div>
+    <div class="card"><div class="n">${accuracy==null?"—":accuracy+"%"}</div><div class="m">overall accuracy</div></div>
+    <div class="card"><div class="n">${coverage}%</div><div class="m">of the question bank explored</div></div>
     <div class="card"><div class="n">${mastered.length}</div><div class="m">topics with estimated mastery</div></div>
   </div>
   <div class="card"><h3>Your next step</h3><p>${next}</p>
@@ -1788,8 +1788,8 @@ function prog(){
   ${weakHtml}
   ${masteredHtml}
   ${lessonHtml}
-  <div class="card"><h3>Atividade nos últimos 30 dias</h3><p class="m">${recentTotal} questions answereds em ${recentActive} dias com atividade. Cada barra representa um dia; passe o cursor sobre ela para consultar a quantidade.</p>${chart}</div>
-  <div class="card"><b>Como interpretar este diagnóstico</b><p class="m">As recomendações são regras automáticas baseadas no histórico de acertos, nas questions já vistas e nas lessons completed. O sistema ainda não consegue distinguir sozinho falta de conteúdo, dificuldade de interpretação, erro de cálculo ou distração.</p></div>`);
+  <div class="card"><h3>Activity over the last 30 days</h3><p class="m">${recentTotal} questions answered across ${recentActive} active days. Each bar represents one day; hover over it to see the number of questions.</p>${chart}</div>
+  <div class="card"><b>How to interpret this diagnosis</b><p class="m">Recommendations are automatic rules based on your answer history, questions already seen, and completed lessons. The system cannot yet determine on its own whether an error comes from a content gap, reading difficulty, a calculation mistake, or distraction.</p></div>`);
 }
 start();
 </script>
