@@ -1071,7 +1071,8 @@
         "As páginas oficiais dos portais 2018 e 2023 retornaram erro ao tentar abrir seus conteúdos completos nesta sessão. Portanto, os destinos diretos dos arquivos e os conteúdos dos PDFs permanecem pendentes de inspeção.",
         "Não usar espelhos de terceiros como substitutos do gabarito oficial quando houver divergência ou quando a versão/modelo não estiver claramente identificado.",
         "Foi localizado diretamente um PDF oficial do UNEB 2016 — segundo dia, demais cursos, Caderno 2, código 49251. O índice recupera o início do caderno, questões de Matemática e a página 21 identificada como gabarito preliminar. O gabarito definitivo e a classificação integral ainda precisam ser confirmados.",
-        "Foi localizado o PDF oficial do UNEB 2013, segundo dia, Caderno 2. O índice recupera páginas de Ciências da Natureza, referências dos blocos de questões e uma página identificada como GABARITO no próprio arquivo (Matemática 1–15 e Natureza 16–40). As respostas ainda não foram transcritas nem cotejadas, e o trecho não explicita se o gabarito é definitivo."
+        "Foi localizado o PDF oficial do UNEB 2013, segundo dia, Caderno 2. O índice recupera páginas de Ciências da Natureza, referências dos blocos de questões e uma página identificada como GABARITO no próprio arquivo (Matemática 1–15 e Natureza 16–40). As respostas ainda não foram transcritas nem cotejadas, e o trecho não explicita se o gabarito é definitivo.",
+        "Também foi localizado o PDF oficial do UNEB 2013, primeiro dia, Caderno 1. O trecho indexado da página 22 identifica o GABARITO da aplicação de 13/01/2013, incluindo Português/Literatura, versões de língua estrangeira e Ciências Humanas. As respostas ainda não foram transcritas nem cotejadas, e a definitividade não foi estabelecida."
       ],
       "documentosIndividuaisLocalizados": [
         {
@@ -1142,6 +1143,34 @@
           },
           "status": "pdf-oficial-localizado-com-gabarito-no-arquivo-e-conteudo-parcial-indexado; revisao-integral-e-cotejo-de-respostas-pendentes",
           "limites": "Os trechos indexados confirmam a existência do caderno e de uma página de gabarito no mesmo PDF. As letras/códigos de resposta não foram transcritos nem cotejados individualmente; não afirmar que o gabarito é definitivo ou pós-recursos. A classificação temática integral das 40 questões permanece pendente."
+        },
+        {
+          "ano": 2013,
+          "edicao": "Processo Seletivo UNEB 2013",
+          "dia": 1,
+          "versao": "Caderno 1",
+          "tipo": "caderno-oficial-pdf-com-gabarito-no-arquivo",
+          "url": "https://vestibular2017.uneb.br/wp-content/themes/vestibular/docs/UNEB2013_cad1.pdf",
+          "evidencias": [
+            {
+              "pagina": 22,
+              "descricao": "Página identificada como GABARITO do Processo Seletivo 2013, aplicação em 13/01/2013; inclui respostas de Língua Portuguesa/Literatura, línguas estrangeiras e Ciências Humanas, vinculadas à marca UNEB/ no rodapé."
+            }
+          ],
+          "estrutura": {
+            "portuguesLiteratura": "questões 1–15",
+            "linguaEstrangeira": "questões 16–25 (Inglês, Francês ou Espanhol, conforme versão)",
+            "cienciasHumanas": "questões 26–45",
+            "totalQuestoes": 45
+          },
+          "gabarito": {
+            "presenteNoMesmoPdf": true,
+            "incluiVersaoIngles": true,
+            "respostasTranscritas": false,
+            "statusDeDefinitividade": "não explicitado no trecho recuperado"
+          },
+          "status": "pdf-oficial-localizado-com-gabarito-no-arquivo-e-conteudo-parcial-indexado; revisao-integral-e-cotejo-de-respostas-pendentes",
+          "limites": "O trecho indexado confirma a página de gabarito e sua associação ao caderno marcado UNEB/. As respostas não foram transcritas nem cotejadas individualmente; não afirmar que o gabarito é definitivo ou pós-recursos. A classificação temática integral das 45 questões permanece pendente."
         }
       ]
     },
