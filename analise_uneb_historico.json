@@ -408,7 +408,23 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais.",
     "auditoriaTaxonomia": "11 etiquetas genéricas substituídas por temas específicos; matriz curricular atualizada para refletir esses conteúdos. As questões continuam autorais.",
-    "etiquetasGenericasPendentes": 0
+    "etiquetasGenericasPendentes": 0,
+    "auditoriaCoberturaMatriz": {
+      "totalQuestoes": 157,
+      "nucleo": 148,
+      "complementares": 9,
+      "nucleoComCorrespondenciaTematica": 148,
+      "complementaresForaDaMatrizNuclear": 9,
+      "itensMatriz": 54,
+      "itensComEtiquetasTematicas": 45,
+      "itensSemEtiquetasTematicas": 9,
+      "dificuldade": {
+        "facil": 82,
+        "intermediaria": 72,
+        "dificil": 3
+      },
+      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por área. Os nove itens complementares de Filosofia/Sociologia ficam fora da matriz nuclear de disciplinas; não são contabilizados como lacunas de cobertura."
+    }
   },
   "proximaPrioridadeTecnica": "Concluir auditoria cruzada dos temas recorrentes e das habilidades descritas nos seis cadernos, verificando se as famílias temáticas comparativas refletem os enunciados e não apenas rótulos amplos; depois, usar apenas padrões confirmados para orientar a expansão do banco autoral.",
   "acervoVerificado": {
