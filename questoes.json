@@ -5966,7 +5966,7 @@
     "area": "Matemática",
     "disciplina": "Matemática",
     "topic": "Probabilidade",
-    "dificuldade": "Difícil",
+    "dificuldade": "Intermediária",
     "q": "Em uma turma há 6 estudantes que participam de um clube de ciências e 4 que não participam. Três estudantes serão escolhidos ao acaso, sem reposição, para representar a turma. Sabendo que o grupo escolhido contém pelo menos um estudante que não participa do clube, qual é a probabilidade de que exatamente dois dos três escolhidos participem do clube?",
     "o": [
       "2/5",
@@ -6001,7 +6001,7 @@
     "area": "Natureza",
     "disciplina": "Física",
     "topic": "Eletricidade",
-    "dificuldade": "Difícil",
+    "dificuldade": "Intermediária",
     "q": "Uma fonte ideal de 12 V alimenta dois ramos ligados em paralelo. No primeiro ramo, resistores de 6 Ω e 3 Ω estão associados em série; no segundo, há um resistor de 18 Ω. Qual é a potência dissipada exclusivamente pelo resistor de 6 Ω?",
     "o": [
       "8 W",
@@ -6036,7 +6036,7 @@
     "area": "Natureza",
     "disciplina": "Química",
     "topic": "Estequiometria e termoquímica",
-    "dificuldade": "Difícil",
+    "dificuldade": "Intermediária",
     "q": "O cloreto de alumínio pode ser produzido pela reação 2 Al + 3 Cl₂ → 2 AlCl₃. Em um recipiente são colocados 5,4 g de alumínio e 10,65 g de cloro. Considerando massas molares Al = 27 g/mol, Cl₂ = 71 g/mol e AlCl₃ = 133,5 g/mol, qual é a massa máxima de AlCl₃ formada e qual é a massa de alumínio que permanece sem reagir?",
     "o": [
       "13,35 g de AlCl₃ e 2,70 g de Al",
