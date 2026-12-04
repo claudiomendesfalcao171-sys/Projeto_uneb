@@ -2598,13 +2598,45 @@
       "id": "ingles--main-idea",
       "discipline": "Inglês",
       "topic": "Main idea",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "c4nLbkGFG3c",
+          "title": "Estratégias de leitura em inglês — Skimming",
+          "channel": "Doutor Inglês",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=c4nLbkGFG3c",
+          "scopeNote": "Técnica de leitura global para identificar o assunto e a ideia central; complementar com questões de vestibular.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--reading-comprehension-main-idea",
       "discipline": "Inglês",
       "topic": "Reading comprehension — main idea",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "c4nLbkGFG3c",
+          "title": "Estratégias de leitura em inglês — Skimming",
+          "channel": "Doutor Inglês",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=c4nLbkGFG3c",
+          "scopeNote": "Técnica de leitura global para identificar o assunto e a ideia central; complementar com questões de vestibular.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--text-genre-and-purpose",
@@ -2622,7 +2654,23 @@
       "id": "ingles--reading-comprehension-inference",
       "discipline": "Inglês",
       "topic": "Reading comprehension — inference",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "LLzTw0RQ9lo",
+          "title": "Estratégias de leitura em inglês — Skipping Words",
+          "channel": "Doutor Inglês",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=LLzTw0RQ9lo",
+          "scopeNote": "Descrição pública exemplifica dedução contextual de palavras desconhecidas; entrada parcial para inferência, não cobre todos os tipos de implicação.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--vocabulary-in-context",
@@ -2642,6 +2690,21 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=LLzTw0RQ9lo",
           "scopeNote": "Leitura seletiva e inferência contextual de vocabulário; complementar com exercícios."
+        },
+        {
+          "youtubeId": "LLzTw0RQ9lo",
+          "title": "Estratégias de leitura em inglês — Skipping Words",
+          "channel": "Doutor Inglês",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=LLzTw0RQ9lo",
+          "scopeNote": "Descrição pública exemplifica dedução contextual de palavras desconhecidas; entrada parcial para inferência, não cobre todos os tipos de implicação.",
+          "playbackVerified": false
         }
       ]
     },
@@ -2649,7 +2712,23 @@
       "id": "ingles--inference",
       "discipline": "Inglês",
       "topic": "Inference",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "LLzTw0RQ9lo",
+          "title": "Estratégias de leitura em inglês — Skipping Words",
+          "channel": "Doutor Inglês",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=LLzTw0RQ9lo",
+          "scopeNote": "Descrição pública exemplifica dedução contextual de palavras desconhecidas; entrada parcial para inferência, não cobre todos os tipos de implicação.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--false-cognates",
@@ -2688,13 +2767,45 @@
       "id": "ingles--pronoun-reference",
       "discipline": "Inglês",
       "topic": "Pronoun reference",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "HRHG9rDUvS4",
+          "title": "Pronomes relativos e conectivos — revisão ENEM 2025",
+          "channel": "Curso Enem Gratuito",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=HRHG9rDUvS4",
+          "scopeNote": "Descrição e capítulos confirmam antecedentes de pronomes relativos e relações de adição, contraste, causa e efeito; complementar outros pronomes.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--connectors",
       "discipline": "Inglês",
       "topic": "Connectors",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "HRHG9rDUvS4",
+          "title": "Pronomes relativos e conectivos — revisão ENEM 2025",
+          "channel": "Curso Enem Gratuito",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=HRHG9rDUvS4",
+          "scopeNote": "Descrição e capítulos confirmam antecedentes de pronomes relativos e relações de adição, contraste, causa e efeito; complementar outros pronomes.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "ingles--reference-and-inference",
