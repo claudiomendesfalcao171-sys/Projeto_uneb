@@ -2664,7 +2664,24 @@
       "id": "ingles--multimodal-text-and-communicative-purpose",
       "discipline": "Inglês",
       "topic": "Multimodal text and communicative purpose",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "rv7ei8kJAWs",
+          "title": "Leitura de figuras no ENEM 2025 — línguas estrangeiras",
+          "channel": "Rumbora Aprender???",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=rv7ei8kJAWs",
+          "scopeNote": "Descrição confirma leitura combinada de texto e imagem em tirinhas, charges e memes; aula também aborda espanhol. Priorizar exemplos em inglês.",
+          "playbackVerified": false,
+          "publishedAt": "2025-10-19"
+        }
+      ]
     },
     {
       "id": "ingles--reading-comprehension-inference",
@@ -2779,7 +2796,24 @@
       "id": "ingles--synonyms-and-antonyms",
       "discipline": "Inglês",
       "topic": "Synonyms and antonyms",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "dfXA1D_5ad4",
+          "title": "Synonyms & Antonyms — aula de inglês",
+          "channel": "Kevin Spaans",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=dfXA1D_5ad4",
+          "scopeNote": "Aula em inglês com exemplos e exercício de distinção entre sinônimos e antônimos; complementar aplicação em textos de vestibular.",
+          "playbackVerified": false,
+          "publishedAt": "2020-08-16"
+        }
+      ]
     },
     {
       "id": "ingles--pronoun-reference",
@@ -2888,13 +2922,47 @@
       "id": "ingles--passive-voice",
       "discipline": "Inglês",
       "topic": "Passive voice",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "N48rGND6xpA",
+          "title": "Voz ativa e passiva — Inglês ENEM (aula 17)",
+          "channel": "Canal Descomplicado",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=N48rGND6xpA",
+          "scopeNote": "Descrição confirma aula de Déborah Salomão sobre voz ativa e passiva em inglês para o ENEM.",
+          "playbackVerified": false,
+          "publishedAt": "2024-02-05"
+        }
+      ]
     },
     {
       "id": "ingles--second-conditional",
       "discipline": "Inglês",
       "topic": "Second conditional",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "71u-NoY4Ag8",
+          "title": "Second Conditional Sentences + Examples",
+          "channel": "mmmEnglish",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://filmot.com/sidebyside/71u-NoY4Ag8/en/pt/English/Portuguese/Second%2BConditional%2BSentences%2B%2BExamples%2B%7C%2BEnglish%2BGrammar%2BLesson",
+          "scopeNote": "Aula em inglês com legendas em português identificadas pelo índice Filmot. Fonte complementar: https://www.spring.edu/webroom/clauses-youtube.html. Reprodução e legendas no player não testadas.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-27"
+        }
+      ]
     },
     {
       "id": "ingles--prepositions-of-time-and-place",
@@ -2944,7 +3012,24 @@
       "id": "ingles--word-classes-and-grammatical-function",
       "discipline": "Inglês",
       "topic": "Word classes and grammatical function",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "pELuBxTBB4o",
+          "title": "Parts of Speech — classes gramaticais em inglês",
+          "channel": "English Speaking 360",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=pELuBxTBB4o",
+          "scopeNote": "Aula em inglês; descrição confirma nove classes gramaticais, exemplos e atividades. Complementar funções sintáticas em contexto.",
+          "playbackVerified": false,
+          "publishedAt": "2026-06-26"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--historia-geral",
