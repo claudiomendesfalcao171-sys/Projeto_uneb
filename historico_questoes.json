@@ -2232,9 +2232,11 @@
           "subtopic": "Conjunção adversativa e relação de oposição",
           "skill": "Reconhecer a relação de contraste entre orações e selecionar conectivo que preserve o sentido.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn698733search0",
+          "sourceNotes": "Questão conferida diretamente no PDF oficial da matriz UNEB 2026, versão de Inglês."
         },
         {
           "number": 8,
@@ -2243,86 +2245,102 @@
           "subtopic": "Pobreza extrema, exclusão social e precariedade do cuidado",
           "skill": "Relacionar um detalhe narrativo à condição de vulnerabilidade social da personagem.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn698733search0",
+          "sourceNotes": "Questão conferida diretamente no PDF oficial da matriz UNEB 2026, versão de Inglês."
         },
         {
           "number": 9,
           "discipline": "Língua Portuguesa e Literatura",
-          "topic": "Literatura africana de língua portuguesa",
-          "subtopic": "Tradição cultural como justificativa para a poligamia em Niketche",
-          "skill": "Identificar como a personagem mobiliza a tradição cultural para justificar comportamentos e relações de poder.",
+          "topic": "Literatura brasileira e racismo estrutural",
+          "subtopic": "Racismo estrutural e violência racial no conto Maria",
+          "skill": "Identificar como uma acusação racializada evidencia o racismo estrutural na narrativa.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn698733search0",
+          "sourceNotes": "O PDF oficial confirma que a questão trata da acusação racializada contra Maria após o assalto."
         },
         {
           "number": 10,
           "discipline": "Língua Portuguesa e Literatura",
           "topic": "Literatura brasileira e conto",
-          "subtopic": "Repetição de motivo narrativo e construção do desfecho em Maria",
-          "skill": "Relacionar uma expressão recorrente ao sentido global e ao desfecho do conto.",
+          "subtopic": "Inferência narrativa: distinção entre o pai do filho e o assaltante em Maria",
+          "skill": "Inferir por que a protagonista distingue o homem que conheceu do assaltante, com base na caracterização construída na narrativa.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn698733search0",
+          "sourceNotes": "O PDF oficial confirma a questão de inferência sobre a percepção de Maria acerca do pai de seu filho e do assaltante."
         },
         {
           "number": 11,
           "discipline": "Língua Portuguesa e Literatura",
           "topic": "Literatura brasileira e conto",
-          "subtopic": "Construção da personagem e inferência narrativa em Maria",
-          "skill": "Inferir por que a protagonista distingue o homem que conheceu do assaltante, com base na caracterização construída na narrativa.",
+          "subtopic": "Repetição de motivo narrativo e construção do desfecho em Maria",
+          "skill": "Relacionar uma expressão recorrente ao sentido global e ao desfecho do conto.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn436634search0",
+          "sourceNotes": "Questão conferida diretamente no PDF oficial da matriz UNEB 2026, versão de Inglês."
         },
         {
           "number": 12,
           "discipline": "Língua Portuguesa e Literatura",
-          "topic": "Morfologia",
-          "subtopic": "Processos de formação de palavras: composição",
-          "skill": "Reconhecer o processo de formação de uma palavra e compará-lo a outro exemplo.",
+          "topic": "Literatura africana de língua portuguesa",
+          "subtopic": "Tradição cultural como justificativa para a poligamia em Niketche",
+          "skill": "Identificar como a personagem mobiliza a tradição cultural para justificar comportamentos e relações de poder.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn436634search0",
+          "sourceNotes": "Questão conferida diretamente no PDF oficial da matriz UNEB 2026, versão de Inglês."
         },
         {
           "number": 13,
           "discipline": "Língua Portuguesa e Literatura",
           "topic": "Literatura brasileira e crítica social",
-          "subtopic": "Racismo estrutural e violência racial no conto Maria",
-          "skill": "Identificar como uma acusação racializada evidencia o racismo estrutural na narrativa.",
+          "subtopic": "Pobreza, infância vulnerabilizada e abandono estatal em Capitães da Areia",
+          "skill": "Relacionar a representação da infância marginalizada à pobreza estrutural e à ausência de proteção estatal.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn436634search0",
+          "sourceNotes": "Questão conferida diretamente no PDF oficial da matriz UNEB 2026, versão de Inglês."
         },
         {
           "number": 14,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Morfologia",
+          "subtopic": "Processos de formação de palavras: composição",
+          "skill": "Reconhecer o processo de formação de uma palavra e compará-lo a outro exemplo.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "status": "classificada",
+          "sourceEvidence": "turn436634search0",
+          "sourceNotes": "A questão compara a formação de primeira-dama e pontapé; classificação conferida no PDF oficial."
+        },
+        {
+          "number": 15,
           "discipline": "Língua Portuguesa e Literatura",
           "topic": "Sintaxe",
           "subtopic": "Função sintática: objeto direto",
           "skill": "Reconhecer a função sintática de um termo nominal e compará-la à de outro termo em contexto.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
-        },
-        {
-          "number": 15,
-          "discipline": "Língua Portuguesa e Literatura",
-          "topic": "Literatura brasileira e crítica social",
-          "subtopic": "Pobreza, infância vulnerabilizada e abandono estatal em Capitães da Areia",
-          "skill": "Relacionar a representação da infância marginalizada à pobreza estrutural e à ausência de proteção estatal.",
-          "officialAnswer": null,
-          "confidence": "média",
-          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn436634search0",
+          "sourceNotes": "A expressão 'a falação dela' funciona como objeto direto; questão conferida no PDF oficial."
         },
         {
           "number": 16,
