@@ -3359,13 +3359,43 @@
         "id": "torto-arado",
         "title": "Torto Arado",
         "author": "Itamar Vieira Júnior",
-        "videos": []
+        "videos": [
+          {
+            "youtubeId": "STfxPg3flqA",
+            "title": "Análise de uma questão sobre Torto Arado — UESB 2023.1",
+            "channel": "Deco Duarte | Linguagem em Questão",
+            "role": "exercicios",
+            "durationSeconds": null,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://www.youtube.com/watch?v=STfxPg3flqA",
+            "scopeNote": "Resolução de uma questão da UESB sobre a obra, não uma análise integral nem questão oficial da UNEB."
+          }
+        ]
       },
       {
         "id": "olhos-dagua",
         "title": "Olhos D’água",
         "author": "Conceição Evaristo",
-        "videos": []
+        "videos": [
+          {
+            "youtubeId": "9LcMOod2KQg",
+            "title": "Olhos d’água — aula de análise para UNEB 2026",
+            "channel": "Deco Duarte | Linguagem em Questão",
+            "role": "principal",
+            "durationSeconds": null,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://www.youtube.com/watch?v=9LcMOod2KQg",
+            "scopeNote": "A descrição anuncia análise dos contos da coletânea. Material complementar à leitura integral."
+          }
+        ]
       },
       {
         "id": "cadernos-negros-32",
@@ -3383,7 +3413,23 @@
         "id": "niketche",
         "title": "Niketche — uma história de poligamia",
         "author": "Paulina Chiziane",
-        "videos": []
+        "videos": [
+          {
+            "youtubeId": "XFvpQ7Dv2fU",
+            "title": "Niketche — análise literária",
+            "channel": "Brasil Escola",
+            "role": "principal",
+            "durationSeconds": 1074,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://brasilescola.uol.com.br/videos/niketche-uma-historia-de-poligamia.htm",
+            "scopeNote": "Aula de análise da obra, originalmente dirigida a outro vestibular. Reprodução não testada.",
+            "durationSourceUrl": "https://playlistduration.com/playlist/PL-cWjvjoSJceui73rep2pB57c6Mc1vcY_"
+          }
+        ]
       },
       {
         "id": "capitaes-da-areia",
@@ -3395,7 +3441,22 @@
         "id": "contos-indigenas",
         "title": "Contos indígenas brasileiros",
         "author": "Daniel Munduruku",
-        "videos": []
+        "videos": [
+          {
+            "youtubeId": "iJOdXDmZOXI",
+            "title": "Contos indígenas brasileiros — análise de um conto",
+            "channel": "Deco Duarte | Linguagem em Questão",
+            "role": "reforco",
+            "durationSeconds": null,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://www.youtube.com/watch?v=iJOdXDmZOXI",
+            "scopeNote": "Aborda especificamente A pele nova da mulher velha. Não cobre toda a coletânea."
+          }
+        ]
       },
       {
         "id": "laboratorio-de-incertezas",

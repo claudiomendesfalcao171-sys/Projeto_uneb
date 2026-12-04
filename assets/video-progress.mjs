@@ -27,7 +27,7 @@ export function setVideoCompleted(storage,user,id,done,allowed){
  return next;
 }
 export function videoCompletion(catalog,progress){
- const ids=new Set([...catalog.topics.values()].flatMap(t=>t.videos.map(v=>v.youtubeId)));
+ const ids=new Set([...catalog.topics.values(),...(catalog.reading??[])].flatMap(t=>t.videos.map(v=>v.youtubeId)));
  return {available:ids.size,completed:[...ids].filter(id=>progress[id]===true).length,ids};
 }
 export function embedUrl(id){

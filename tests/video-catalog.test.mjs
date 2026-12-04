@@ -29,7 +29,7 @@ test("cada eixo da matriz possui exatamente um módulo e todos os seus assuntos 
 
 test("vídeos cadastrados exigem identificação real, metadados e verificação explícita",()=>{
  const validRole=["principal","reforco","revisao","exercicios"];
- for(const topic of catalog.topics){
+ for(const topic of [...catalog.topics,...catalog.literaryReading.works]){
   assert.ok(Array.isArray(topic.videos),topic.id);
   assert.ok(topic.videos.filter(v=>v.role==="principal"&&v.status==="verified").length<=1,topic.id);
   for(const video of topic.videos){
@@ -86,4 +86,11 @@ test("catálogo audiovisual separa exercícios, revisão e cobertura principal",
  assert.ok(verified.some(v=>v.role==="exercicios"));
  assert.ok(verified.some(v=>v.role==="revisao"));
  for(const t of catalog.topics){assert.ok(t.videos.filter(v=>v.status==="verified"&&v.role==="principal").length<=1);}
+});
+
+test("análises literárias têm procedência e escopo sem confundir recursos complementares com análise principal",()=>{
+ for(const w of catalog.literaryReading.works)for(const v of w.videos){
+  assert.ok(v.scopeNote.trim());assert.match(v.metadataSourceUrl,/^https:\/\//);
+ }
+ assert.ok(catalog.literaryReading.works.find(w=>w.id==="torto-arado").videos.every(v=>v.role!=="principal"));
 });

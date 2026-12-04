@@ -102,3 +102,7 @@ Testes do commit `b136a8a` aprovados. Foram incluídas sete novas aulas com meta
 ### Curadoria audiovisual — Linguagens e Humanas
 
 Testes do commit `6d8d89c` aprovados. Em 04/12/2026 foram incluídos 11 vídeos com identificação pública e metadados, incluindo funções e figuras de linguagem, interpretação, prosa romântica, estratégias de leitura em inglês, Revolução Industrial, revisão de História Geral, cartografia e climatologia. Duração desconhecida permanece `null`; o material de revisão ou exercícios não substitui aula principal. Dois candidatos sobre Independência da Bahia e falsos cognatos aguardam confirmação do acesso direto ao vídeo. Total: 27 vídeos com metadados conferidos, 21 assuntos com aula principal, 5 candidatos pendentes. A revisão integral e teste de reprodução não foram realizados.
+
+### Biblioteca audiovisual das obras indicadas
+
+Testes do commit `da44bef` aprovados. A lista foi reconferida visualmente na página física 87 da cópia da republicação. Quatro vídeos com metadados públicos foram associados a Olhos d’água, Torto Arado, Contos indígenas brasileiros e Niketche; dois são análises principais e dois recursos complementares. Nenhum conteúdo integral das obras foi reproduzido. A interface reaproveita o player sob demanda e o progresso manual, com métricas literárias separadas da cobertura curricular. A conclusão de vídeo não significa leitura da obra. A reprodução e a revisão integral dos vídeos continuam pendentes, e a fonte primária do edital não foi validada. As seis obras restantes permanecem sem vídeo cadastrado.

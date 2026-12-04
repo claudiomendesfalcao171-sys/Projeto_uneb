@@ -34,3 +34,8 @@ test("player usa apenas ID válido, domínio fixo e nenhuma opção de autoplay"
  assert.equal(embedUrl(first),"https://www.youtube-nocookie.com/embed/"+first);
  assert.throws(()=>embedUrl("https://example.org"));
 });
+
+test("progresso reúne vídeos curriculares e literários sem contar duplicatas",()=>{
+ const catalog={topics:new Map([["a",{videos:[{youtubeId:first}]}]]),reading:[{videos:[{youtubeId:first},{youtubeId:second}]}]};
+ const n=videoCompletion(catalog,{[second]:true});assert.equal(n.available,2);assert.equal(n.completed,1);
+});
