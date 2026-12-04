@@ -20,7 +20,11 @@
       "Subtraia do preço original: 200 − 30 = R$ 170,00.",
       "O preço final é R$ 170,00."
     ],
-    "tip": "Atenção: aumentar 20% e depois diminuir 20% não retorna ao valor inicial, pois o segundo percentual é calculado sobre uma base diferente."
+    "tip": "Atenção: aumentar 20% e depois diminuir 20% não retorna ao valor inicial, pois o segundo percentual é calculado sobre uma base diferente.",
+    "matrixTopics": [
+      "Porcentagem",
+      "Porcentagem sucessiva e crescimento"
+    ]
   },
   {
     "id": "ling-interpretação",
@@ -122,7 +126,11 @@
       "Calcule a multiplicação: 8 + 3.",
       "Logo, f(4) = 11."
     ],
-    "tip": "Em gráficos, use o teste da reta vertical: se uma reta vertical cruzar o gráfico em mais de um ponto, ele não representa uma função de x."
+    "tip": "Em gráficos, use o teste da reta vertical: se uma reta vertical cruzar o gráfico em mais de um ponto, ele não representa uma função de x.",
+    "matrixTopics": [
+      "Funções",
+      "Função quadrática e valor máximo"
+    ]
   },
   {
     "id": "mat-geometria",
@@ -144,7 +152,11 @@
       "Perímetro: 8 + 5 + 8 + 5 = 26 cm.",
       "Portanto, a área é 40 cm² e o perímetro é 26 cm."
     ],
-    "tip": "Área usa unidades quadradas (cm², m²); perímetro usa unidades lineares (cm, m)."
+    "tip": "Área usa unidades quadradas (cm², m²); perímetro usa unidades lineares (cm, m).",
+    "matrixTopics": [
+      "Geometria",
+      "Plano cartesiano e distância"
+    ]
   },
   {
     "id": "mat-probabilidade",
@@ -166,7 +178,10 @@
       "Os casos favoráveis são 2, 4 e 6: três casos.",
       "P = 3/6 = 1/2 = 50%."
     ],
-    "tip": "Antes de aplicar a fórmula, verifique se os resultados são realmente equiprováveis."
+    "tip": "Antes de aplicar a fórmula, verifique se os resultados são realmente equiprováveis.",
+    "matrixTopics": [
+      "Probabilidade"
+    ]
   },
   {
     "id": "mat-estatistica",
@@ -188,7 +203,10 @@
       "Mediana: o terceiro valor da lista ordenada é 4.",
       "Moda: 4 aparece duas vezes, mais que os demais."
     ],
-    "tip": "Ordene os dados antes de encontrar a mediana; não confunda mediana com média."
+    "tip": "Ordene os dados antes de encontrar a mediana; não confunda mediana com média.",
+    "matrixTopics": [
+      "Estatística"
+    ]
   },
   {
     "id": "ling-gramatica",
@@ -430,7 +448,10 @@
       "Divida os dois membros por 3: x = 7.",
       "Verifique: 3 · 7 − 5 = 16."
     ],
-    "tip": "Leia o enunciado e defina o que a incógnita representa antes de montar a equação."
+    "tip": "Leia o enunciado e defina o que a incógnita representa antes de montar a equação.",
+    "matrixTopics": [
+      "Equações"
+    ]
   },
   {
     "id": "mat-juros",
@@ -452,7 +473,10 @@
       "Calcule J = 1.000 · 0,02 · 3 = 60.",
       "Some os juros ao capital: M = 1.000 + 60 = R$ 1.060,00."
     ],
-    "tip": "Não use a fórmula de juros simples em situações de capitalização composta; observe como o enunciado descreve o crescimento."
+    "tip": "Não use a fórmula de juros simples em situações de capitalização composta; observe como o enunciado descreve o crescimento.",
+    "matrixTopics": [
+      "Juros"
+    ]
   },
   {
     "id": "mat-razao-proporcao",
@@ -475,7 +499,10 @@
       "Multiplique em cruz: 3x = 120; portanto x = 40.",
       "Cinco cadernos custam R$ 40,00."
     ],
-    "tip": "A regra de três é uma ferramenta, não um atalho automático: confira primeiro a relação entre as grandezas."
+    "tip": "A regra de três é uma ferramenta, não um atalho automático: confira primeiro a relação entre as grandezas.",
+    "matrixTopics": [
+      "Razão e proporção"
+    ]
   },
   {
     "id": "ling-conjuncoes",
@@ -2256,6 +2283,203 @@
     "tip": "Não confunda q com q²: q representa a frequência do alelo recessivo; q² representa a frequência genotípica recessiva esperada sob o modelo.",
     "matrixTopics": [
       "Equilíbrio de Hardy-Weinberg"
+    ]
+  },
+  {
+    "id": "mat-logica",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Lógica matemática",
+    "title": "Lógica matemática: proposições e conectivos",
+    "summary": "A lógica matemática analisa proposições e as relações entre elas. Em questões, é importante distinguir sentenças declarativas com valor lógico de perguntas ou comandos, interpretar conectivos e avaliar a validade de argumentos sem confundir verdade de uma afirmação com a estrutura do raciocínio.",
+    "concepts": [
+      "Proposição é uma sentença declarativa à qual se pode atribuir valor lógico verdadeiro ou falso.",
+      "A negação de p, indicada por ¬p, inverte o valor lógico da proposição.",
+      "A conjunção p ∧ q é verdadeira somente quando ambas as proposições são verdadeiras.",
+      "A disjunção inclusiva p ∨ q é falsa somente quando ambas são falsas.",
+      "A condicional p → q é falsa apenas quando p é verdadeira e q é falsa; sua contrapositiva ¬q → ¬p é logicamente equivalente.",
+      "A bicondicional p ↔ q é verdadeira quando as duas proposições possuem o mesmo valor lógico.",
+      "Um argumento é válido quando não existe situação em que todas as premissas sejam verdadeiras e a conclusão seja falsa."
+    ],
+    "example": "A afirmação “Se estudo, então resolvo mais questões” tem a forma p → q. Ela só é falsa quando estudo (p) e não resolvo mais questões (¬q).",
+    "solution": [
+      "Separe o enunciado em proposições simples e atribua letras a cada uma.",
+      "Identifique o conectivo que relaciona as proposições e escreva sua forma simbólica.",
+      "Use a definição ou a tabela-verdade do conectivo para avaliar o caso.",
+      "Se a questão tratar de argumento, verifique se as premissas podem ser verdadeiras e a conclusão falsa ao mesmo tempo."
+    ],
+    "tip": "Na condicional p → q, não confunda a recíproca q → p com a contrapositiva ¬q → ¬p: apenas a contrapositiva é sempre equivalente.",
+    "matrixTopics": [
+      "Lógica matemática"
+    ]
+  },
+  {
+    "id": "mat-conjuntos-numericos",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Conjuntos numéricos",
+    "title": "Conjuntos numéricos e propriedades operatórias",
+    "summary": "Os conjuntos numéricos organizam os números conforme suas propriedades e formas de representação. Reconhecer inclusões, operações e restrições do domínio ajuda a resolver equações, interpretar intervalos e avaliar se um resultado é admissível em determinado contexto.",
+    "concepts": [
+      "Naturais (ℕ) são usados na contagem; a inclusão do zero depende da convenção adotada no material, que deve ser observada.",
+      "Inteiros (ℤ) incluem naturais, seus opostos e o zero.",
+      "Racionais (ℚ) podem ser escritos como razão entre inteiros com denominador não nulo; incluem decimais finitos e periódicos.",
+      "Irracionais não podem ser representados como fração de inteiros e possuem representação decimal infinita não periódica, como √2 e π.",
+      "Reais (ℝ) reúnem racionais e irracionais; a reta real representa sua ordenação.",
+      "A inclusão usual é ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, e os irracionais pertencem a ℝ, mas não a ℚ.",
+      "Intervalos representam subconjuntos da reta real e podem incluir ou excluir extremos conforme colchetes e parênteses."
+    ],
+    "example": "O número −3 é inteiro, racional e real; √2 é irracional e real; 0,25 é racional porque equivale a 1/4.",
+    "solution": [
+      "Observe a forma de representação do número: fração, decimal finito, periódico ou decimal não periódico.",
+      "Identifique o menor conjunto numérico ao qual ele pertence.",
+      "Use as inclusões para reconhecer também os conjuntos mais amplos que o contêm.",
+      "Ao resolver uma equação, confira se o resultado pertence ao domínio exigido pelo enunciado."
+    ],
+    "tip": "Todo inteiro é racional, pois pode ser escrito com denominador 1; nem todo real é racional.",
+    "matrixTopics": [
+      "Conjuntos numéricos"
+    ]
+  },
+  {
+    "id": "mat-progressoes",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Progressões",
+    "title": "Progressões aritméticas e geométricas",
+    "summary": "Progressões são sequências numéricas definidas por padrões de formação. Na progressão aritmética, a diferença entre termos consecutivos é constante; na geométrica, a razão entre termos consecutivos é constante, desde que a divisão esteja definida.",
+    "concepts": [
+      "Uma sequência é uma lista ordenada de termos que pode seguir uma regra de formação.",
+      "Na progressão aritmética (PA), a razão r é a diferença entre um termo e o anterior: aₙ = a₁ + (n−1)r.",
+      "A soma dos n primeiros termos de uma PA é Sₙ = n(a₁+aₙ)/2.",
+      "Na progressão geométrica (PG), a razão q é o quociente entre termos consecutivos: aₙ = a₁·q^(n−1).",
+      "Para q ≠ 1, a soma dos n primeiros termos de uma PG é Sₙ = a₁(qⁿ−1)/(q−1).",
+      "Uma razão positiva maior que 1 em uma PG pode produzir crescimento multiplicativo; razões entre 0 e 1 produzem decrescimento em módulo, sob condições usuais.",
+      "É importante distinguir crescimento aditivo, típico de PA, de crescimento multiplicativo, típico de PG."
+    ],
+    "example": "Na sequência 4, 7, 10, 13, ... a razão da PA é 3 e o quinto termo é 4 + 4·3 = 16.",
+    "solution": [
+      "Calcule diferenças consecutivas para testar se a sequência é uma PA.",
+      "Se as diferenças não forem constantes, teste quocientes consecutivos para verificar uma PG.",
+      "Identifique primeiro termo, razão e posição do termo solicitado.",
+      "Escolha a fórmula do termo geral ou da soma e confira se n representa a quantidade correta de termos."
+    ],
+    "tip": "Não confunda razão da PA com razão da PG: na PA subtrai-se; na PG divide-se.",
+    "matrixTopics": [
+      "Progressões"
+    ]
+  },
+  {
+    "id": "mat-analise-combinatoria",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Análise combinatória",
+    "title": "Análise combinatória: princípios de contagem",
+    "summary": "A análise combinatória conta possibilidades sem precisar listar todos os resultados. A escolha entre princípio multiplicativo, permutação, arranjo e combinação depende de haver etapas, repetição e importância ou não da ordem.",
+    "concepts": [
+      "O princípio aditivo soma possibilidades de casos mutuamente exclusivos.",
+      "O princípio multiplicativo multiplica as opções de etapas sucessivas, quando cada escolha pode ser combinada com as demais conforme as restrições.",
+      "Fatorial de n é n! = n·(n−1)·...·1, com 0! = 1.",
+      "Permutação simples ordena todos os n elementos distintos: Pₙ = n!.",
+      "Arranjo simples seleciona e ordena p elementos dentre n: A(n,p) = n!/(n−p)!.",
+      "Combinação simples seleciona p elementos dentre n sem considerar a ordem: C(n,p) = n!/[p!(n−p)!].",
+      "Restrições como repetição, elementos juntos ou posições fixas alteram a contagem e precisam ser incorporadas ao modelo."
+    ],
+    "example": "Escolher três estudantes entre oito para formar uma comissão sem cargos é combinação: C(8,3) = 56.",
+    "solution": [
+      "Defina o que está sendo formado e quais elementos podem ser escolhidos.",
+      "Pergunte se trocar a ordem produz um resultado diferente.",
+      "Se a ordem importa, avalie arranjo ou permutação; se não importa, use combinação.",
+      "Aplique o princípio multiplicativo por etapas e desconte casos proibidos quando houver restrições."
+    ],
+    "tip": "A pergunta decisiva é: se eu trocar a ordem dos escolhidos, obtenho um resultado diferente? Isso ajuda a distinguir arranjo de combinação.",
+    "matrixTopics": [
+      "Análise combinatória"
+    ]
+  },
+  {
+    "id": "mat-mmc-contexto",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Mínimo múltiplo comum em contexto",
+    "title": "Mínimo múltiplo comum e eventos periódicos",
+    "summary": "O mínimo múltiplo comum (MMC) é o menor inteiro positivo que é múltiplo de dois ou mais números. Em problemas contextualizados, ele aparece quando eventos com períodos diferentes precisam coincidir novamente, como horários, ciclos e repetições regulares.",
+    "concepts": [
+      "Múltiplo de um número é o resultado de sua multiplicação por um inteiro.",
+      "MMC é o menor múltiplo positivo comum a dois ou mais números.",
+      "A fatoração em primos permite calcular o MMC escolhendo cada fator primo com o maior expoente que aparece nas fatorações.",
+      "Quando dois eventos periódicos começam juntos, o próximo encontro ocorre após o MMC de seus períodos, se os ciclos forem regulares.",
+      "MDC e MMC respondem a problemas diferentes: MDC trata de divisores comuns máximos; MMC, de múltiplos comuns mínimos.",
+      "Se os eventos começam em instantes diferentes, pode ser necessário modelar congruências ou contar a partir de uma referência temporal comum.",
+      "A unidade de tempo deve permanecer consistente durante o cálculo."
+    ],
+    "example": "Um sinal ocorre a cada 6 minutos e outro a cada 8 minutos. Eles coincidem novamente após MMC(6,8) = 24 minutos.",
+    "solution": [
+      "Identifique os intervalos ou períodos de repetição dos eventos.",
+      "Verifique se os eventos começam simultaneamente e se os ciclos são regulares.",
+      "Calcule o MMC por fatoração ou listagem de múltiplos.",
+      "Interprete o resultado na unidade de tempo do problema e some ao instante inicial, se solicitado."
+    ],
+    "tip": "Em problemas de eventos que se repetem, procure palavras como “novamente juntos”, “coincidir” ou “ao mesmo tempo”.",
+    "matrixTopics": [
+      "Mínimo múltiplo comum em contexto"
+    ]
+  },
+  {
+    "id": "mat-sistemas-lineares",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Sistemas lineares e matrizes",
+    "title": "Sistemas lineares e matrizes",
+    "summary": "Sistemas lineares representam situações com várias incógnitas relacionadas por equações do primeiro grau. Matrizes organizam coeficientes e dados em linhas e colunas, permitindo resolver sistemas por substituição, eliminação ou métodos matriciais e interpretar quando há uma, nenhuma ou infinitas soluções.",
+    "concepts": [
+      "Um sistema linear reúne duas ou mais equações do primeiro grau com incógnitas comuns.",
+      "Uma solução do sistema é um conjunto de valores que satisfaz simultaneamente todas as equações.",
+      "Métodos de substituição e eliminação transformam o sistema em outro equivalente, preservando suas soluções.",
+      "A matriz dos coeficientes organiza os números que multiplicam as incógnitas; a matriz aumentada inclui também os termos independentes.",
+      "Um sistema pode ser possível e determinado (uma solução), possível e indeterminado (infinitas soluções) ou impossível (nenhuma solução).",
+      "O determinante da matriz dos coeficientes, em sistemas quadrados, ajuda a identificar solução única quando é diferente de zero.",
+      "A interpretação contextual exige associar cada incógnita a uma quantidade e verificar se os valores obtidos são compatíveis com o problema."
+    ],
+    "example": "No sistema x+y=10 e x−y=2, somando as equações obtém-se 2x=12, então x=6 e y=4.",
+    "solution": [
+      "Defina as incógnitas e escreva as relações do enunciado como equações lineares.",
+      "Escolha substituição ou eliminação para reduzir o número de incógnitas.",
+      "Resolva o sistema e substitua os valores nas equações originais para verificar.",
+      "Interprete os resultados no contexto e avalie se são possíveis, como quantidades não negativas ou inteiras."
+    ],
+    "tip": "Um par de valores que satisfaz apenas uma das equações não resolve o sistema; deve satisfazer todas simultaneamente.",
+    "matrixTopics": [
+      "Sistemas lineares e matrizes"
+    ]
+  },
+  {
+    "id": "mat-trigonometria",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Trigonometria",
+    "title": "Trigonometria: razões e resolução de triângulos",
+    "summary": "A trigonometria relaciona ângulos e comprimentos e permite resolver situações de medida indireta. No triângulo retângulo, seno, cosseno e tangente conectam os lados a um ângulo agudo; em triângulos quaisquer, leis dos senos e dos cossenos ampliam a análise.",
+    "concepts": [
+      "Em um triângulo retângulo, sen(θ) = cateto oposto/hipotenusa e cos(θ) = cateto adjacente/hipotenusa.",
+      "A tangente é tan(θ) = cateto oposto/cateto adjacente e, quando definida, tan(θ)=sen(θ)/cos(θ).",
+      "O teorema de Pitágoras relaciona os lados do triângulo retângulo: a²=b²+c², com a como hipotenusa.",
+      "Ângulos notáveis de 30°, 45° e 60° possuem razões trigonométricas que podem ser obtidas por triângulos especiais.",
+      "A lei dos senos relaciona lados e senos dos ângulos opostos: a/sen A = b/sen B = c/sen C.",
+      "A lei dos cossenos generaliza Pitágoras: a²=b²+c²−2bc·cos A.",
+      "A escolha da razão trigonométrica depende dos lados conhecidos e do lado ou ângulo que se deseja determinar."
+    ],
+    "example": "Em um triângulo retângulo, se o cateto oposto a 30° mede 5 cm, a hipotenusa é 5/sen30° = 10 cm.",
+    "solution": [
+      "Desenhe o triângulo e marque o ângulo, os lados conhecidos e o que se deseja encontrar.",
+      "Se for retângulo, identifique cateto oposto, adjacente e hipotenusa em relação ao ângulo escolhido.",
+      "Selecione seno, cosseno, tangente ou Pitágoras conforme os dados disponíveis.",
+      "Se o triângulo não for retângulo, avalie a lei dos senos ou dos cossenos e confira a unidade e a plausibilidade do resultado."
+    ],
+    "tip": "Os nomes oposto e adjacente dependem do ângulo de referência; a hipotenusa é sempre o lado oposto ao ângulo reto.",
+    "matrixTopics": [
+      "Trigonometria",
+      "Trigonometria no triângulo retângulo"
     ]
   }
 ]
