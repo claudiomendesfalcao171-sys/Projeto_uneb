@@ -3664,6 +3664,38 @@
           "scopeNote": "Aula sobre ascensão de Vargas, economia, movimento operário e Constituição de 1934; complementar Governo Constitucional e Estado Novo.",
           "playbackVerified": false,
           "publishedAt": "2021-08-11"
+        },
+        {
+          "youtubeId": "mlk3LQcbhgY",
+          "title": "Guerra Fria (1947–1991) — Ensino Médio",
+          "channel": "Canal Futura",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=mlk3LQcbhgY",
+          "scopeNote": "Contexto da bipolaridade mundial e disputas por influência; complemento do módulo de História Contemporânea.",
+          "playbackVerified": false,
+          "publishedAt": "2021-03-07"
+        },
+        {
+          "youtubeId": "4PhN6tmLKfo",
+          "title": "Conflitos da Guerra Fria — Ensino Médio",
+          "channel": "Canal Futura",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=4PhN6tmLKfo",
+          "scopeNote": "Contexto histórico das revoluções chinesa e cubana, conflitos internacionais e ditaduras. Continuação temática da aula introdutória.",
+          "playbackVerified": false,
+          "publishedAt": "2021-03-07"
         }
       ]
     },
@@ -3896,6 +3928,22 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=gEkiek-X1ac",
           "scopeNote": "Latitude, altitude, massas de ar, correntes marítimas, continentalidade e maritimidade. Complementar com tipos climáticos."
+        },
+        {
+          "youtubeId": "E3lOxx6e_D8",
+          "title": "Relevo do Brasil — aula completa",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=E3lOxx6e_D8",
+          "scopeNote": "Formas do relevo e classificações de Aroldo de Azevedo, Aziz Ab'Saber e Jurandyr Ross. Complemento de Geografia Física.",
+          "playbackVerified": false,
+          "publishedAt": "2020-04-08"
         }
       ]
     },
@@ -4234,13 +4282,15 @@
           "role": "reforco",
           "durationSeconds": null,
           "durationApproximate": false,
-          "status": "pending",
-          "free": false,
+          "status": "verified",
+          "free": true,
           "checkedAt": "2026-12-04",
-          "verificationLevel": "candidate",
-          "metadataSourceUrl": "https://pickscribe.com/v/6FFjh9O0KXc",
-          "scopeNote": "Complemento do módulo de economia e infraestrutura; título em índice secundário, página direta indisponível.",
-          "playbackVerified": false
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=6FFjh9O0KXc",
+          "scopeNote": "Matriz energética e elétrica brasileira, fontes renováveis e não renováveis. Atualizar dados quantitativos em fontes recentes.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://pickscribe.com/v/6FFjh9O0KXc",
+          "publishedAt": "2020-09-21"
         }
       ]
     },
@@ -5412,6 +5462,38 @@
           "scopeNote": "Título da série corroborado pelo canal oficial; identificador em índice secundário. Não liberar sem confirmação direta.",
           "playbackVerified": false,
           "corroboratingSourceUrl": "https://www.youtube.com/channel/UCHqTiCfWd6NCeXuRrD8ODAA"
+        },
+        {
+          "youtubeId": "KtiEiMBpso8",
+          "title": "Introdução ao estudo das soluções",
+          "channel": "Química com Prof. Paulo Valim",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=KtiEiMBpso8",
+          "scopeNote": "Classificação das soluções e coeficiente de solubilidade; estudar antes de concentração.",
+          "playbackVerified": false,
+          "publishedAt": "2020-09-09"
+        },
+        {
+          "youtubeId": "yliBypW94j8",
+          "title": "Concentração das soluções",
+          "channel": "Química com Prof. Paulo Valim",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=yliBypW94j8",
+          "scopeNote": "Concentração comum, densidade, título, molaridade e ppm; diluição ainda necessita de recurso específico.",
+          "playbackVerified": false,
+          "publishedAt": "2020-09-16"
         }
       ]
     },
