@@ -2525,6 +2525,22 @@
           "scopeNote": "Poesia de 1945 e João Cabral de Melo Neto; complementar prosa e tendências posteriores.",
           "playbackVerified": false,
           "publishedAt": "2019-10-21"
+        },
+        {
+          "youtubeId": "IrpO7h-ER7g",
+          "title": "2ª e 3ª geração do Modernismo",
+          "channel": "Curso Enem Gratuito — Camila Brambilla",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=IrpO7h-ER7g",
+          "scopeNote": "A descrição confirma comparação das gerações, prosa regionalista e introspectiva, Clarice Lispector e Guimarães Rosa.",
+          "playbackVerified": false,
+          "publishedAt": "2022-04-01"
         }
       ]
     },
@@ -2563,6 +2579,23 @@
           "scopeNote": "Características gerais, contexto e desdobramentos da literatura contemporânea; complementar autores e obras do edital.",
           "playbackVerified": false,
           "publishedAt": "2019-05-30"
+        },
+        {
+          "youtubeId": "dWmGwQCl32s",
+          "title": "Literatura Contemporânea",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=dWmGwQCl32s",
+          "scopeNote": "Título confirmado na página do YouTube e referência bibliográfica no eduCAPES; introdução ao pós-modernismo e tendências contemporâneas. Complementar produção pós-1964 e análise de textos.",
+          "playbackVerified": false,
+          "publishedAt": "2019-10-28",
+          "corroboratingSourceUrl": "https://educapes.capes.gov.br/bitstream/capes/719058/4/Tra%C3%A7os%20e%20Reflex%C3%B5es%20Educa%C3%A7%C3%A3o%20e%20Ensino%20-%20Volume%204.pdf#page=93"
         }
       ]
     },
@@ -5034,21 +5067,6 @@
       "topic": "Funções orgânicas: ésteres e esterificação",
       "videos": [
         {
-          "youtubeId": "luamyKSoHq0",
-          "title": "Ésteres e esterificação: conceitos",
-          "channel": "Química com Biel",
-          "role": "principal",
-          "durationSeconds": null,
-          "durationApproximate": false,
-          "status": "verified",
-          "free": true,
-          "checkedAt": "2026-12-04",
-          "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://www.youtube.com/watch?v=luamyKSoHq0",
-          "scopeNote": "Descrição pública identifica aula conceitual de Química Orgânica.",
-          "playbackVerified": false
-        },
-        {
           "youtubeId": "XDCV1tqBOgU",
           "title": "Nomenclatura de hidrocarbonetos",
           "channel": "Brasil Escola Oficial",
@@ -5063,6 +5081,37 @@
           "scopeNote": "Identificação e nomenclatura escolar por cadeia carbônica e tipo de ligação.",
           "playbackVerified": false,
           "publishedAt": "2022-06-09"
+        },
+        {
+          "youtubeId": "_ihebP_SmbM",
+          "title": "Química | Funções orgânicas",
+          "channel": "FGV",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=_ihebP_SmbM",
+          "scopeNote": "Aula de ensino médio de identificação de grupos oxigenados e nitrogenados em contexto aplicado. Não substitui nomenclatura completa ou estudo de biomoléculas.",
+          "playbackVerified": false,
+          "publishedAt": "2024-12-16"
+        },
+        {
+          "youtubeId": "luamyKSoHq0",
+          "title": "Ésteres e esterificação: conceitos",
+          "channel": "Química com Biel",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=luamyKSoHq0",
+          "scopeNote": "Descrição pública identifica aula conceitual de Química Orgânica.",
+          "playbackVerified": false
         },
         {
           "youtubeId": "fxowiXQNP1E",
@@ -5244,6 +5293,53 @@
           "scopeNote": "Aula de ensino médio sobre transcrição e tradução; complementar replicação do DNA.",
           "playbackVerified": false,
           "publishedAt": "2023-10-29"
+        },
+        {
+          "youtubeId": "KAB-ZCP_ie8",
+          "title": "Síntese Proteica (Parte 1) — Transcrição",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=KAB-ZCP_ie8",
+          "scopeNote": "Título confirmado no YouTube e conteúdo introdutório corroborado por transcrição indexada. Estudar antes da tradução.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://pickscribe.com/v/KAB-ZCP_ie8/"
+        },
+        {
+          "youtubeId": "Fgz9w0zGUxM",
+          "title": "Síntese Proteica (Parte 2) — Tradução",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Fgz9w0zGUxM",
+          "scopeNote": "Continuação da aula sobre síntese proteica, com foco na tradução. Complementar replicação e código genético.",
+          "playbackVerified": false,
+          "publishedAt": "2016-10-18"
+        },
+        {
+          "youtubeId": "LFqaBPFXAh0",
+          "title": "DNA e RNA — Ácidos nucleicos",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://glasp.co/youtube/LFqaBPFXAh0",
+          "scopeNote": "Título e autoria corroborados por fontes secundárias; consulta direta ao YouTube falhou. Manter oculto até revalidação.",
+          "playbackVerified": false
         }
       ]
     },
