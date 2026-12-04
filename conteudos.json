@@ -1486,8 +1486,7 @@
     ],
     "tip": "Globalização cultural não significa homogeneização completa: procure identificar tanto padrões globais quanto recriações locais.",
     "matrixTopics": [
-      "Globalização e cultura",
-      "Globalização e geopolítica"
+      "Globalização e cultura"
     ]
   },
   {
@@ -1994,6 +1993,63 @@
     "tip": "Diferencie éster de éter: o éster contém o grupo carbonila ligado ao oxigênio (–COO–); o éter apresenta C–O–C sem carbonila adjacente.",
     "matrixTopics": [
       "Funções orgânicas: ésteres e esterificação"
+    ]
+  },
+  {
+    "id": "geo-clima-vulnerabilidade",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
+    "title": "Mudanças climáticas e vulnerabilidade socioambiental",
+    "summary": "As mudanças climáticas alteram padrões de temperatura e precipitação e aumentam a frequência ou intensidade de alguns eventos extremos em diferentes regiões. Seus impactos dependem da exposição e da vulnerabilidade dos territórios. A análise geográfica relaciona processos atmosféricos, uso da terra, infraestrutura, desigualdade e políticas de adaptação.",
+    "concepts": [
+      "O aquecimento global contemporâneo está associado principalmente ao aumento de gases de efeito estufa emitidos por atividades humanas.",
+      "Mitigação busca reduzir emissões ou ampliar a remoção de gases de efeito estufa; adaptação reduz danos e vulnerabilidades.",
+      "Eventos extremos não produzem impactos iguais em todos os lugares: exposição e vulnerabilidade influenciam os danos.",
+      "A urbanização sem planejamento pode ampliar alagamentos, deslizamentos e ondas de calor.",
+      "Mudanças no uso da terra, desmatamento e degradação ambiental afetam o balanço de energia e os ciclos hidrológicos.",
+      "Justiça climática considera a distribuição desigual das responsabilidades, dos riscos e da capacidade de resposta.",
+      "A análise de dados climáticos exige observar período, escala, fonte e diferença entre tendência de longo prazo e variação pontual."
+    ],
+    "example": "Dois municípios recebem chuvas intensas semelhantes, mas o que possui drenagem insuficiente e maior ocupação de áreas suscetíveis pode sofrer impactos mais severos.",
+    "solution": [
+      "Identifique o evento ou tendência climática descrita e a escala temporal dos dados.",
+      "Separe ameaça física, exposição da população e vulnerabilidade social e infraestrutural.",
+      "Relacione o uso do território aos impactos, sem atribuir todo o desastre apenas à chuva ou ao clima.",
+      "Diferencie medidas de mitigação das estratégias de adaptação e redução de riscos."
+    ],
+    "tip": "Não confunda mudança climática com qualquer episódio isolado de tempo extremo; procure evidências de tendências e considere a escala temporal.",
+    "matrixTopics": [
+      "Mudanças climáticas e vulnerabilidade socioambiental",
+      "Mudanças climáticas e eventos extremos"
+    ]
+  },
+  {
+    "id": "geo-globalizacao-geopolitica",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Globalização e geopolítica",
+    "title": "Globalização e geopolítica: cadeias produtivas e poder",
+    "summary": "A globalização articula territórios por meio de fluxos de mercadorias, capitais, dados, pessoas e tecnologias. Essa integração cria interdependência, mas não elimina desigualdades. A geopolítica investiga como Estados, empresas e outros atores disputam recursos, infraestrutura, rotas, mercados e posições estratégicas nas redes globais.",
+    "concepts": [
+      "Cadeias globais de valor distribuem etapas de pesquisa, extração, fabricação, montagem e comercialização entre diferentes territórios.",
+      "A interdependência pode ampliar oportunidades comerciais, mas também transmite crises logísticas, financeiras e políticas entre países.",
+      "O controle de tecnologias, patentes, financiamento, minerais estratégicos e infraestrutura pode gerar vantagens geopolíticas.",
+      "Empresas transnacionais organizam redes produtivas que atravessam fronteiras e influenciam decisões econômicas e territoriais.",
+      "A divisão internacional do trabalho é desigual: países podem ocupar posições distintas em atividades de maior ou menor valor agregado.",
+      "Sanções, disputas comerciais, conflitos e bloqueios de rotas podem reorganizar fluxos e cadeias produtivas.",
+      "A análise geopolítica deve distinguir integração econômica, dependência e assimetria de poder, sem supor que todos os participantes se beneficiem igualmente."
+    ],
+    "example": "Uma interrupção no fornecimento de um componente fabricado em poucos países afeta indústrias de várias regiões do mundo.",
+    "solution": [
+      "Identifique os territórios envolvidos e as etapas da cadeia produtiva.",
+      "Observe quais etapas concentram tecnologia, financiamento e maior valor agregado.",
+      "Explique como a interrupção local se propaga pela rede global.",
+      "Avalie a interdependência e as assimetrias de poder entre os participantes."
+    ],
+    "tip": "Ao analisar globalização, pergunte não apenas quem participa dos fluxos, mas quem controla etapas estratégicas e captura maior valor.",
+    "matrixTopics": [
+      "Globalização e geopolítica"
     ]
   }
 ]
