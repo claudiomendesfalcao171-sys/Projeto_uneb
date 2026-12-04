@@ -1260,6 +1260,12 @@
               "01",
               "04",
               "03"
+            ],
+            "questoesAnuladas": [
+              13
+            ],
+            "questoesComGabaritoAlterado": [
+              4
             ]
           },
           "limite": "Fonte hospedada fora do domínio da UNEB e da Consultec; o cabeçalho do documento identifica expressamente o código 49251 e o gabarito definitivo. Foi possível cotejar o código com o PDF institucional do Caderno 2 localizado anteriormente. Manter a origem como reprodução secundária e os códigos 01–05 sem conversão para letras. A questão anulada deve permanecer sem resposta."
@@ -1313,7 +1319,7 @@
             "totalQuestoes": 40
           },
           "status": "pdf-oficial-localizado-com-40-questoes-classificadas-tematicamente-e-gabarito-definitivo-identificado-por-codigo-em-reproducao-secundaria",
-          "limites": "A classificação temática individual foi elaborada a partir dos enunciados indexados no PDF oficial, sem reproduzir os textos das questões. Não foi possível validar visualmente a tabela de respostas do gabarito preliminar, cuja extração textual não expõe as alternativas corretas. O gabarito definitivo foi localizado em reprodução secundária, com identificação explícita do código 49251 e cotejo do código com o caderno institucional. O arquivo definitivo diretamente hospedado no portal institucional ainda não foi recuperado. Também não houve revisão integral das figuras e fórmulas presentes no PDF.",
+          "limites": "A classificação temática individual foi elaborada a partir dos enunciados indexados no PDF oficial, sem reproduzir os textos das questões. Não foi possível validar visualmente a tabela de respostas do gabarito preliminar, cuja extração textual não expõe as alternativas corretas. O gabarito definitivo foi localizado em reprodução secundária, com identificação explícita do código 49251 e cotejo do código com o caderno institucional. A questão 13 de Matemática aparece anulada e a questão 4 aparece com gabarito alterado. O arquivo definitivo diretamente hospedado no portal institucional ainda não foi recuperado. Também não houve revisão integral das figuras e fórmulas presentes no PDF.",
           "classificacaoTematicaIndividual": [
             {
               "questao": 1,
