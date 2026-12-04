@@ -5313,6 +5313,38 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://enemhub.com.br/topico/propriedades-periodicas/mfObV_CKrYo",
           "scopeNote": "Organização em grupos e períodos; complementar com propriedades periódicas e configuração eletrônica."
+        },
+        {
+          "youtubeId": "FRtMMJuUMGY",
+          "title": "Leis ponderais e evolução dos modelos atômicos — Química I, aula 3",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": 3480,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=FRtMMJuUMGY",
+          "scopeNote": "Dalton, Thomson, Rutherford e Bohr; duração corroborada no canal oficial.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://www.youtube.com/channel/UCHqTiCfWd6NCeXuRrD8ODAA"
+        },
+        {
+          "youtubeId": "17HKkknyTVM",
+          "title": "Átomo, íons e distribuição eletrônica — Química I, aula 4",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": 4994,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://videohighlight.com/v/17HKkknyTVM?language=pt",
+          "scopeNote": "Isótopos, íons e configuração eletrônica; título e duração corroborados pelo canal oficial, mas página direta indisponível.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://www.youtube.com/channel/UCHqTiCfWd6NCeXuRrD8ODAA"
         }
       ]
     },
@@ -5542,6 +5574,36 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=wCUJQGv9rr8",
           "scopeNote": "Reversibilidade, equilíbrio dinâmico e interpretação de gráficos; complementar com constantes e deslocamento.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "mV7_RK-8t0U",
+          "title": "Constante de concentração Kc — Química II, aula 14",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=mV7_RK-8t0U",
+          "scopeNote": "Expressão e cálculo de Kc; sequência da introdução ao equilíbrio.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "y8_8CCbWsYU",
+          "title": "Constante de pressão Kp — Química II, aula 15",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=y8_8CCbWsYU",
+          "scopeNote": "Expressão de Kp e relação com Kc; sequência da aula 14.",
           "playbackVerified": false
         }
       ]
@@ -6284,7 +6346,23 @@
           "checkedAt": "2026-12-04",
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://pickscribe.com/v/uN7ZjHVLQMs/",
-          "scopeNote": "Metadados e trecho indexado confirmam fisiologia e hormônios vegetais; disponibilidade de reprodução não verificada.",
+          "scopeNote": "Transcrição indexada corrobora nutrientes, transporte de água pelo xilema, transpiração, trocas gasosas e introdução aos fitormônios. Não houve revisão integral nem teste de reprodução.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://pickscribe.com/v/uN7ZjHVLQMs/"
+        },
+        {
+          "youtubeId": "hVoJM7VuomY",
+          "title": "Estômatos — estrutura e função",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://videohighlight.com/v/hVoJM7VuomY?language=pt",
+          "scopeNote": "Candidato específico para trocas gasosas; página direta indisponível.",
           "playbackVerified": false
         }
       ]
