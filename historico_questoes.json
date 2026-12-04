@@ -1513,10 +1513,11 @@
           "subtopic": "Emigração e migração de retorno",
           "skill": "Distinguir conceitos de deslocamento populacional a partir de narrativas e representações.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search2"
+          "sourceEvidence": "turn672969search0",
+          "sourceNotes": "Enunciado e classificação conferidos em trecho indexado do PDF oficial UNEB 2025, versão de Inglês."
         },
         {
           "number": 41,
@@ -1525,10 +1526,11 @@
           "subtopic": "Curvas de nível e declividade",
           "skill": "Interpretar espaçamento de curvas de nível para inferir inclinação do relevo.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search3"
+          "sourceEvidence": "turn672969search0",
+          "sourceNotes": "Enunciado e classificação conferidos em trecho indexado do PDF oficial UNEB 2025, versão de Inglês."
         },
         {
           "number": 42,
@@ -1537,10 +1539,11 @@
           "subtopic": "Secas no semiárido e consequências demográficas",
           "skill": "Relacionar eventos climáticos extremos a deslocamentos e estratégias de mobilidade populacional.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search3"
+          "sourceEvidence": "turn992499search0",
+          "sourceNotes": "Enunciado e classificação conferidos em trecho indexado do PDF oficial UNEB 2025, versão de Inglês."
         },
         {
           "number": 43,
@@ -1549,10 +1552,11 @@
           "subtopic": "Conflito Rússia-Ucrânia e controle territorial",
           "skill": "Interpretar mapa temático para identificar áreas sob controle de um Estado.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search3"
+          "sourceEvidence": "turn992499search0",
+          "sourceNotes": "Enunciado e classificação conferidos em trecho indexado do PDF oficial UNEB 2025, versão de Inglês."
         },
         {
           "number": 44,
@@ -1561,22 +1565,24 @@
           "subtopic": "Homestead Act e acesso à terra",
           "skill": "Relacionar política de distribuição de terras a efeitos sociais e fundiários.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search3"
+          "sourceEvidence": "turn992499search0",
+          "sourceNotes": "Enunciado e classificação conferidos em trecho indexado do PDF oficial UNEB 2025, versão de Inglês."
         },
         {
           "number": 45,
           "discipline": "Geografia",
-          "topic": "Cultura e espaço geográfico",
-          "subtopic": "Cultura afro-brasileira, religiosidade e territorialidade",
-          "skill": "Relacionar práticas culturais e religiosas à produção e à transformação do espaço.",
+          "topic": "Biomas brasileiros e vegetação",
+          "subtopic": "Mata Atlântica no Recôncavo Baiano",
+          "skill": "Relacionar características da vegetação regional ao domínio natural predominante.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search3"
+          "sourceEvidence": "turn992499search2",
+          "sourceNotes": "Enunciado e classificação conferidos em trecho indexado do PDF oficial UNEB 2025, versão de Inglês."
         }
       ],
       "annulledQuestions": [
@@ -3069,9 +3075,11 @@
           "subtopic": "Fitormônios: etileno",
           "skill": "Relacionar a ação do etileno ao amadurecimento de frutos e à abscisão foliar.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn806114search45",
+          "sourceNotes": "Enunciado e classificação conferidos em trecho indexado do PDF oficial UNEB 2026."
         },
         {
           "number": 33,
@@ -3080,9 +3088,11 @@
           "subtopic": "Darwinismo e seleção natural",
           "skill": "Explicar a evolução pela seleção natural atuando sobre a variabilidade existente.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn806114search45",
+          "sourceNotes": "Enunciado e classificação conferidos em trecho indexado do PDF oficial UNEB 2026."
         },
         {
           "number": 34,
