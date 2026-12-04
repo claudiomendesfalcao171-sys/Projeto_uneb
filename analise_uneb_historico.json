@@ -2156,6 +2156,10 @@
             {
               "pagina": 18,
               "descricao": "Página identificada como GABARITO, referente ao caderno com sigla UNEB no rodapé; apresenta respostas para Matemática (1–15) e Ciências da Natureza (16–40)."
+            },
+            {
+              "pagina": 18,
+              "descricao": "Texto integral da tabela de gabarito recuperado diretamente do PDF oficial aberto; foram conferidas as 15 respostas de Matemática e as 25 de Ciências da Natureza, com identificação da variante UNEB/."
             }
           ],
           "estruturaConfirmada": {
@@ -2215,10 +2219,10 @@
                 "03"
               ]
             },
-            "fonteDaTranscricao": "Página 18 do PDF oficial; índice textual recuperado da própria página"
+            "fonteDaTranscricao": "Página 18 do PDF oficial aberta e conferida pelo texto extraído da própria página; a tabela identifica a configuração UNEB/ no rodapé. Fonte pública: https://vestibular2017.uneb.br/wp-content/themes/vestibular/docs/UNEB2013_cad2.pdf#page=18"
           },
-          "status": "pdf-oficial-localizado-com-gabarito-no-arquivo-e-codigos-transcritos-do-indice-textual; cotejo-visual-e-revisao-integral-pendentes",
-          "limites": "Os códigos numéricos foram transcritos do texto indexado da página 18 do PDF oficial, mas ainda precisam de cotejo visual direto com o documento. Não converter códigos 01–05 para letras A–E. A definitividade/pós-recursos não foi estabelecida. A classificação temática integral das 40 questões permanece pendente."
+          "status": "pdf-oficial-aberto-com-gabarito-no-arquivo-e-tabela-de-respostas-conferida-no-texto-extraido; definitividade-pos-recursos-e-classificacao-tematica-integral-pendentes",
+          "limites": "A tabela da página 18 foi conferida no texto extraído do PDF oficial aberto e corresponde à configuração UNEB/ no rodapé. A definitividade/pós-recursos não foi estabelecida. A classificação temática integral das 40 questões permanece pendente."
         },
         {
           "ano": 2013,
@@ -2231,6 +2235,10 @@
             {
               "pagina": 22,
               "descricao": "Página identificada como GABARITO do Processo Seletivo 2013, aplicação em 13/01/2013; inclui respostas de Língua Portuguesa/Literatura, línguas estrangeiras e Ciências Humanas, vinculadas à marca UNEB/ no rodapé."
+            },
+            {
+              "pagina": 22,
+              "descricao": "Texto integral da tabela de gabarito recuperado diretamente do PDF oficial aberto; foram conferidas as respostas numéricas de Português/Literatura (1–15), Inglês/Francês/Espanhol (16–25) e Ciências Humanas (26–45), bem como a indicação da variante UNEB/."
             }
           ],
           "estrutura": {
@@ -2324,10 +2332,10 @@
                 "01"
               ]
             },
-            "fonteDaTranscricao": "Página 22 do PDF oficial; índice textual recuperado da própria página"
+            "fonteDaTranscricao": "Página 22 do PDF oficial aberta e conferida pelo texto extraído da própria página; a tabela associa as respostas à marcação UNEB/ no rodapé. Fonte pública: https://vestibular2017.uneb.br/wp-content/themes/vestibular/docs/UNEB2013_cad1.pdf#page=22"
           },
-          "status": "pdf-oficial-localizado-com-gabarito-no-arquivo-e-conteudo-parcial-indexado; revisao-integral-e-cotejo-de-respostas-pendentes",
-          "limites": "Os códigos numéricos foram transcritos da página 22 conforme o índice textual do PDF, mas ainda precisam de cotejo visual direto com o documento. São códigos 01–05, não letras A–E. A definitividade/pós-recursos não foi estabelecida. A classificação temática integral das 45 questões permanece pendente."
+          "status": "pdf-oficial-aberto-com-gabarito-no-arquivo-e-tabela-de-respostas-conferida-no-texto-extraido; definitividade-pos-recursos-e-classificacao-tematica-integral-pendentes",
+          "limites": "A tabela da página 22 foi conferida no texto extraído do PDF oficial aberto e corresponde especificamente à marcação UNEB/ no rodapé. As quatro variantes de diagrama/sigla não podem ser misturadas. A definitividade/pós-recursos não foi estabelecida. A classificação temática integral das 45 questões permanece pendente."
         }
       ]
     },
