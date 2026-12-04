@@ -3010,6 +3010,22 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=HRHG9rDUvS4",
           "scopeNote": "Descrição e capítulos confirmam antecedentes de pronomes relativos e relações de adição, contraste, causa e efeito; complementar outros pronomes.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "8x4-yfS8GYs",
+          "title": "Pronomes pessoais e possessivos em inglês",
+          "channel": "English in Brazil — Carina Fragozo",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=8x4-yfS8GYs",
+          "scopeNote": "Pronomes de sujeito, objeto e posse; complementar reflexivos, indefinidos e interrogativos.",
+          "playbackVerified": false,
+          "publishedAt": "2017-02-27"
         }
       ]
     },
@@ -3091,6 +3107,21 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=_CppK6z-MXc",
           "scopeNote": "Capítulos confirmam presente simples, passado simples, futuro, present perfect e present continuous; não cobre todos os tempos.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "IJ5nqhFaqoY",
+          "title": "Modal verbs — aula 12",
+          "channel": "English in Brazil — Carina Fragozo",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://rutube.ru/video/04cb0fba20720b95f26ee3f408d26963/",
+          "scopeNote": "ID corroborado por descrição de fonte secundária; página direta não abriu. Manter oculto.",
+          "playbackVerified": false
         }
       ]
     },
@@ -3137,6 +3168,21 @@
           "scopeNote": "Aula em inglês com legendas em português identificadas pelo índice Filmot. Fonte complementar: https://www.spring.edu/webroom/clauses-youtube.html. Reprodução e legendas no player não testadas.",
           "playbackVerified": false,
           "publishedAt": "2020-03-27"
+        },
+        {
+          "youtubeId": "D7X_WmvJMnA",
+          "title": "First conditional — aula 179",
+          "channel": "Canal a confirmar",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://educ.rec.br/educarecife/wp-content/uploads/2022/11/38-semana-3.pdf#page=33",
+          "scopeNote": "Referência de plano de estudo da rede municipal do Recife; página direta indisponível.",
+          "playbackVerified": false
         }
       ]
     },
@@ -3443,6 +3489,22 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://staging.enemhub.com.br/topico/revolucao-industrial/t6nJNv-pNr8",
           "scopeNote": "Revisão introdutória da Revolução Industrial; aprofundar fases e efeitos sociais."
+        },
+        {
+          "youtubeId": "ppInSLfkRWo",
+          "title": "Revolução Francesa — aula completa",
+          "channel": "Débora Aladim",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=ppInSLfkRWo",
+          "scopeNote": "Complemento do módulo de revoluções modernas: Antigo Regime, Iluminismo e fases da Revolução Francesa. Não é aula de Revolução Industrial.",
+          "playbackVerified": false,
+          "publishedAt": "2025-07-14"
         }
       ]
     },
@@ -3464,6 +3526,22 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://staging.enemhub.com.br/topico/revolucao-industrial/t6nJNv-pNr8",
           "scopeNote": "Recurso compartilhado como introdução histórica. Complementar relações de trabalho, condições operárias e organização sindical."
+        },
+        {
+          "youtubeId": "hApq0SEfJOE",
+          "title": "Imperialismo — aula completa",
+          "channel": "Débora Aladim",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=hApq0SEfJOE",
+          "scopeNote": "Complemento do módulo sobre industrialização e imperialismo. A descrição aborda justificativas ideológicas, expansão colonial e resistência. Conferência de Berlim: 1884–1885; a descrição do vídeo contém data divergente.",
+          "playbackVerified": false,
+          "publishedAt": "2026-07-30"
         }
       ]
     },
@@ -4047,6 +4125,22 @@
           "scopeNote": "Descrição confirma história, consequências e críticas à globalização. Complementar disputas geopolíticas e circulação cultural.",
           "playbackVerified": false,
           "publishedAt": "2020-03-11"
+        },
+        {
+          "youtubeId": "CJfx3XgTjxw",
+          "title": "Blocos econômicos: tipos, características e exemplos",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=CJfx3XgTjxw",
+          "scopeNote": "Integração econômica: zona de livre comércio, união aduaneira, mercado comum e união monetária. Atualizar exemplos e membros dos blocos.",
+          "playbackVerified": false,
+          "publishedAt": "2020-04-24"
         }
       ]
     },
@@ -4132,6 +4226,21 @@
           "scopeNote": "Modais de transporte e histórico brasileiro; complementar logística da produção agropecuária.",
           "playbackVerified": false,
           "publishedAt": "2020-10-15"
+        },
+        {
+          "youtubeId": "6FFjh9O0KXc",
+          "title": "Matriz energética do Brasil — aula completa",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://pickscribe.com/v/6FFjh9O0KXc",
+          "scopeNote": "Complemento do módulo de economia e infraestrutura; título em índice secundário, página direta indisponível.",
+          "playbackVerified": false
         }
       ]
     },
