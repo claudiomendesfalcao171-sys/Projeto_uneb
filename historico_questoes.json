@@ -522,7 +522,9 @@
         3,
         32
       ],
-      "validQuestions": 43
+      "validQuestions": 43,
+      "editionEn": "UNEB 2024 — Day 1 (45/45 questions catalogued)",
+      "noteEn": "All 45 objective questions are catalogued. Questions 3 and 32 are marked as annulled in the consulted paper. English-language and Humanities questions were classified using the official English-version answer sheet. No answer-key letters have been entered in the database."
     },
     {
       "year": 2024,
@@ -1019,7 +1021,9 @@
         }
       ],
       "annulledQuestions": [],
-      "validQuestions": 40
+      "validQuestions": 40,
+      "editionEn": "UNEB 2024 — Day 2",
+      "noteEn": "All 40 objective questions were classified individually. The records include subject, topic, skill and, when explicitly shown in the consulted answer sheet, the corresponding answer letter. Question statements, source texts, images and options are not stored. The subject distribution was checked against the topic index: question 32 belongs to Chemistry; Physics questions are 33–40."
     },
     {
       "year": 2025,
@@ -1588,7 +1592,9 @@
       "annulledQuestions": [
         18
       ],
-      "validQuestions": 44
+      "validQuestions": 44,
+      "editionEn": "UNEB 2025 — Day 1, English version",
+      "noteEn": "All 45 questions were classified by topic using indexed excerpts from the official PDF in the English version. Question 18 is annulled, leaving 44 valid questions. Full opening and download of the PDF remain unavailable; no answer keys have been recorded."
     },
     {
       "year": 2025,
@@ -2141,7 +2147,9 @@
       "annulledQuestions": [
         26
       ],
-      "validQuestions": 39
+      "validQuestions": 39,
+      "editionEn": "UNEB 2025 — Day 2",
+      "noteEn": "All 40 questions from Day 2 were catalogued and checked against indexed excerpts from the official paper. Mathematics (Q1–15), Physics (Q16–23), Chemistry (Q24–31) and Biology (Q32–40) have verified topic classifications; Q26 is explicitly marked as annulled. This leaves 39 valid questions. Definitive answer letters have not been entered because the official lookup is individualized in the candidate portal."
     },
     {
       "year": 2026,
@@ -2672,7 +2680,9 @@
       "annulledQuestions": [
         42
       ],
-      "validQuestions": 44
+      "validQuestions": 44,
+      "editionEn": "UNEB 2026 — Day 1 (45 questions catalogued; 44 valid and one annulled)",
+      "noteEn": "All 45 objective questions are catalogued by topic. Geography question 42 is annulled, leaving 44 valid questions. Portuguese Language/Literature questions 7–15 were reviewed using the indexed transcription of the mirrored master paper, checked against the identification and address of the official paper. Because direct access to the official PDF was limited during this review, these records have medium confidence. No answer-key letters have been recorded."
     },
     {
       "year": 2026,
@@ -3219,7 +3229,9 @@
         10,
         11
       ],
-      "validQuestions": 37
+      "validQuestions": 37,
+      "editionEn": "UNEB 2026 — Day 2",
+      "noteEn": "All 40 positions in the paper have been classified by topic. Questions 4, 10 and 11 are marked as annulled in the official paper and are identified separately. Question 3 was revalidated against the official index on page 4: comparison of distances in the Cartesian plane. Answer letters have not been entered because the definitive answer sheet is individualized in the examination board portal. Topic classification for the remaining questions was checked against the official paper and secondary indexes; confidence is medium where the official index provides insufficient textual description. The subject distribution was reviewed: Physics covers questions 16–23 and Chemistry questions 24–31; question 25 is Chemistry."
     }
   ],
   "comparativeAnalysis": {
@@ -4333,7 +4345,10 @@
       "note": "As 45 questões objetivas da Prova 1 do primeiro dia foram classificadas por disciplina, tópico, habilidade e gabarito definitivo pós-recursos, considerando somente Inglês na seção de língua estrangeira. O texto integral ainda não foi incorporado ao banco de treino; a plataforma deve exibir a fonte oficial e distinguir o catálogo de questões disponíveis para resolução. Gabarito definitivo pós-recursos mapeado questão a questão para a versão registrada.",
       "answerKeyUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/Gabarito-UNEB-primeiro-dia-Pos-recursos.pdf",
       "sourceVersion": 1,
-      "answerKeyMappedQuestions": 45
+      "answerKeyMappedQuestions": 45,
+      "editionEn": "UNEB 2022.2 — Day 1",
+      "sourceTypeEn": "Official paper — Test 1 — definitive post-appeal answer key",
+      "noteEn": "All 45 objective questions from Test 1 on Day 1 were classified by subject, topic, skill and definitive post-appeal answer key, considering English only in the foreign-language section. The full question text has not yet been added to the practice bank; the platform should display the official source and distinguish this catalogue from questions available for solving. The definitive post-appeal key is mapped question by question to the recorded version."
     },
     {
       "year": 2022,
@@ -4921,7 +4936,10 @@
       "note": "As 40 questões da Prova 3 do segundo dia foram classificadas por disciplina, tópico, habilidade e gabarito definitivo. O texto integral das questões ainda não foi incorporado ao banco de treino; a plataforma deve apresentar a fonte oficial e distinguir este catálogo de questões efetivamente disponíveis para resolução. Gabarito definitivo pós-recursos mapeado questão a questão para a versão registrada.",
       "answerKeyUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/Gabarito-UNEB-segundo-dia.pdf",
       "sourceVersion": 3,
-      "answerKeyMappedQuestions": 40
+      "answerKeyMappedQuestions": 40,
+      "editionEn": "UNEB 2022.2 — Day 2",
+      "sourceTypeEn": "Official paper — Test 3 — definitive post-appeal answer key",
+      "noteEn": "All 40 questions from Test 3 on Day 2 were classified by subject, topic, skill and definitive answer key. The full question text has not yet been added to the practice bank; the platform should display the official source and distinguish this catalogue from questions actually available for solving. The definitive post-appeal key is mapped question by question to the recorded version."
     },
     {
       "year": 2023,
@@ -5625,7 +5643,10 @@
         "O caderno oficial e o gabarito estão vinculados diretamente; não foram reproduzidos enunciados ou alternativas.",
         "Classificação temática realizada por leitura individual do caderno oficial completo. A seção de idioma usa somente as questões de Inglês (16–25), sem incluir Espanhol ou Francês."
       ],
-      "note": "As 45 questões objetivas foram classificadas individualmente a partir do caderno oficial Prova 3. A seção de língua estrangeira considera exclusivamente Inglês, conforme a configuração do projeto. O gabarito definitivo do código 3 foi cotejado; Q19 (Inglês) e Q33 (Ciências Humanas) estão anuladas e não devem ser oferecidas como itens válidos de treino."
+      "note": "As 45 questões objetivas foram classificadas individualmente a partir do caderno oficial Prova 3. A seção de língua estrangeira considera exclusivamente Inglês, conforme a configuração do projeto. O gabarito definitivo do código 3 foi cotejado; Q19 (Inglês) e Q33 (Ciências Humanas) estão anuladas e não devem ser oferecidas como itens válidos de treino.",
+      "editionEn": "UNEB 2023 — Day 1, Test 3 (English)",
+      "sourceTypeEn": "Official paper and definitive post-appeal answer key — code 3",
+      "noteEn": "All 45 objective questions were individually classified using the official Test 3 paper. The foreign-language section considers English only, in line with the project's configuration. The definitive answer key for code 3 was checked; Q19 (English) and Q33 (Humanities) are annulled and must not be offered as valid practice items."
     },
     {
       "year": 2023,
@@ -6257,7 +6278,10 @@
         "O caderno oficial e o gabarito estão vinculados diretamente; não foram reproduzidos enunciados ou alternativas.",
         "Classificação temática feita por leitura individual do caderno oficial completo, com registro de página aproximada por questão."
       ],
-      "note": "As 40 questões foram classificadas individualmente a partir do caderno oficial Prova 2. O gabarito definitivo do código 2 foi cotejado; Q3, Q12, Q14 e Q38 estão anuladas, e Q8 teve gabarito alterado para D. As questões anuladas permanecem no catálogo histórico, mas não devem ser usadas como itens válidos de treino."
+      "note": "As 40 questões foram classificadas individualmente a partir do caderno oficial Prova 2. O gabarito definitivo do código 2 foi cotejado; Q3, Q12, Q14 e Q38 estão anuladas, e Q8 teve gabarito alterado para D. As questões anuladas permanecem no catálogo histórico, mas não devem ser usadas como itens válidos de treino.",
+      "editionEn": "UNEB 2023 — Day 2, Test 2",
+      "sourceTypeEn": "Official paper and definitive post-appeal answer key — code 2",
+      "noteEn": "All 40 questions were individually classified using the official Test 2 paper. The definitive answer key for code 2 was checked; Q3, Q12, Q14 and Q38 are annulled, and Q8 had its answer changed to D. Annulled questions remain in the historical catalogue but must not be used as valid practice items."
     }
   ]
 }
