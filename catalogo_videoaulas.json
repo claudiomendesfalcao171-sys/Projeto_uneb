@@ -3231,6 +3231,21 @@
           "verificationLevel": "candidate",
           "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
           "scopeNote": "Candidato corroborado por referências de ensino; página do vídeo não pôde ser aberta. Revalidar antes de exibir."
+        },
+        {
+          "youtubeId": "A4wFJ_np1Z0",
+          "title": "Grandezas físicas e unidades de medida",
+          "channel": "Professor Thiago Calza",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=A4wFJ_np1Z0",
+          "scopeNote": "Descrição pública confirma introdução à Física, SI e notação científica; complementar ordem de grandeza.",
+          "playbackVerified": false
         }
       ]
     },
@@ -3274,7 +3289,38 @@
       "id": "fisica--energia",
       "discipline": "Física",
       "topic": "Energia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "cyRn0Hla-TM",
+          "title": "Energia mecânica e sistemas conservativos",
+          "channel": "Professor Boaro",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://glasp.co/youtube/cyRn0Hla-TM",
+          "scopeNote": "Metadados secundários identificam conservação de energia mecânica; complementar sistemas dissipativos.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "NWRAAqRnUHs",
+          "title": "Trabalho de uma força",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://glasp.co/youtube/NWRAAqRnUHs",
+          "scopeNote": "Trabalho mecânico e interpretação de gráficos força-deslocamento.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "fisica--dinamica-e-leis-de-newton",
@@ -3532,7 +3578,38 @@
       "id": "quimica--estequiometria-e-termoquimica",
       "discipline": "Química",
       "topic": "Estequiometria e termoquímica",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "FrP6Z2N0X44",
+          "title": "Introdução à termoquímica",
+          "channel": "Plataforma Fábrica D — Marcelão da Química",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=FrP6Z2N0X44",
+          "scopeNote": "Entalpia e lei de Hess conforme descrição; não cobre toda a estequiometria.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "UfQ60Kw6MxQ",
+          "title": "Estequiometria: reagente em excesso e limitante",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=UfQ60Kw6MxQ",
+          "scopeNote": "Cálculos estequiométricos com reagente limitante; complementar fundamentos de mol e proporções.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "quimica--equilibrio-quimico",
@@ -3560,25 +3637,120 @@
       "id": "quimica--cinetica-quimica-e-fatores-que-alteram-a-velocidade",
       "discipline": "Química",
       "topic": "Cinética química e fatores que alteram a velocidade",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "qXEYZzMv3os",
+          "title": "Cinética química: fatores que alteram a velocidade das reações",
+          "channel": "Aula De",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=qXEYZzMv3os",
+          "scopeNote": "Fatores de velocidade e interpretação qualitativa.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "BPCGXNwjTwo",
+          "title": "Cinética química: lei da velocidade",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=BPCGXNwjTwo",
+          "scopeNote": "Aprofundamento acadêmico em ordem de reação e leitura de tabelas e gráficos.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "quimica--polimeros-e-materiais",
       "discipline": "Química",
       "topic": "Polímeros e materiais",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "MQxau1D7AVI",
+          "title": "Polímeros: introdução, adição e copolímeros",
+          "channel": "Marcelão da Química",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.abq.org.br/cbq/2022/trabalhos/6/148-224.html",
+          "scopeNote": "Identificação por trabalho educacional apresentado no Congresso Brasileiro de Química; complementar polímeros de condensação e reciclagem.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "OxQ32K84jEM",
+          "title": "Polímeros: conceito e classificação",
+          "channel": "Paulo Valim",
+          "role": "reforco",
+          "durationSeconds": 1131,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.abq.org.br/cbq/2022/trabalhos/6/148-224.html",
+          "scopeNote": "Referência acadêmica identifica conceitos e classificação de polímeros.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://www.abq.org.br/cbq/2022/trabalhos/6/148-224.html"
+        }
+      ]
     },
     {
       "id": "quimica--eletroquimica",
       "discipline": "Química",
       "topic": "Eletroquímica",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "viGHq4B4Epo",
+          "title": "Introdução à eletroquímica",
+          "channel": "Marcelão da Química",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://pickscribe.com/v/viGHq4B4Epo",
+          "scopeNote": "Fonte secundária confirma introdução a pilhas e eletrólise; requer aprofundamento dos potenciais e cálculos.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "quimica--funcoes-organicas-esteres-e-esterificacao",
       "discipline": "Química",
       "topic": "Funções orgânicas: ésteres e esterificação",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "luamyKSoHq0",
+          "title": "Ésteres e esterificação: conceitos",
+          "channel": "Química com Biel",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=luamyKSoHq0",
+          "scopeNote": "Descrição pública identifica aula conceitual de Química Orgânica.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "biologia--citologia",
@@ -3669,13 +3841,45 @@
       "id": "biologia--equilibrio-de-hardy-weinberg",
       "discipline": "Biologia",
       "topic": "Equilíbrio de Hardy-Weinberg",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "LhfGI54koXI",
+          "title": "Genética de populações: equilíbrio de Hardy-Weinberg",
+          "channel": "Aula De — Prof. Álvaro",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=LhfGI54koXI",
+          "scopeNote": "Condições de equilíbrio e frequências alélicas; complementar exercícios.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "biologia--evolucao-e-selecao-natural",
       "discipline": "Biologia",
       "topic": "Evolução e seleção natural",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "WZ-u3NUMkXc",
+          "title": "Tipos de seleção natural",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=WZ-u3NUMkXc",
+          "scopeNote": "Tipos de seleção; complementar mecanismos evolutivos e evidências.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "biologia--ecologia",
@@ -3702,7 +3906,23 @@
       "id": "biologia--saude",
       "discipline": "Biologia",
       "topic": "Saúde",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "JloOHKblzL0",
+          "title": "Saneamento básico como saúde pública",
+          "channel": "Instituto Trata Brasil",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://sme.goiania.go.gov.br/conexaoescola/eaja/saneamento-basico-e-saude-publica/",
+          "scopeNote": "Identificado em atividade da Secretaria Municipal de Educação de Goiânia; aborda saneamento e prevenção, sem cobrir toda a saúde.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "biologia--divisao-celular-e-meiose",
@@ -3730,7 +3950,23 @@
       "id": "biologia--reproducao-das-angiospermas",
       "discipline": "Biologia",
       "topic": "Reprodução das angiospermas",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "gTn0j304jDk",
+          "title": "Ciclo reprodutivo das angiospermas",
+          "channel": "Brasil Escola",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://eesalimfarahmaluf.blogspot.com/2020/09/3-eja-do-ensino-medio-semana-de-21-25.html",
+          "scopeNote": "Plano de aula identifica o ID; escopo corroborado em https://brasilescola.uol.com.br/videos/ciclo-reprodutivo-das-angiospermas.htm.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "biologia--fisiologia-vegetal-e-hormonios",
