@@ -1845,6 +1845,13 @@
           "url": "https://www.vestibular2014.uneb.br/wp-content/themes/vestibular/docs/edital_vestibular_2014_republicado.pdf",
           "evidencia": "O Edital nº 084/2013 confirma que o Vestibular 2014 teve provas em 24 e 25/11/2013, com 15 questões de Língua Portuguesa/Literatura, 10 de Língua Estrangeira e 20 de Ciências Humanas no primeiro dia; no segundo, 15 de Matemática e 25 de Ciências da Natureza. O item 7.12 prevê divulgação dos gabaritos a partir das 15h de 26/11/2013.",
           "limite": "O edital comprova a estrutura da prova e a previsão de divulgação, mas não substitui os cadernos nem o arquivo do gabarito. Não transcrever respostas sem recuperar e parear a versão exata do caderno e a versão definitiva do gabarito."
+        },
+        {
+          "ano": 2014,
+          "tipo": "reproducao-secundaria-de-caderno-do-segundo-dia-com-gabarito-no-arquivo",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/71915/uneb-2013-uneb-vestibular-matematica-ciencias-da-natureza-prova.pdf#page=22",
+          "evidencia": "Resultado indexado identifica o documento como prova de Matemática e Ciências da Natureza do Processo Seletivo 2014 da UNEB, aplicada em 25/11/2013. A página 22 contém uma tabela de gabarito e declara que ela corresponde a um caderno com diagramas específicos. É uma pista concreta para o Caderno 2 e permite orientar o cotejo da variante.",
+          "limite": "Arquivo hospedado em repositório secundário, não no domínio da UNEB. O nome técnico do arquivo contém 'uneb-2013', embora o texto extraído do próprio documento identifique o Processo Seletivo 2014 e a aplicação em 25/11/2013. Não tratar como prova oficial hospedada pela UNEB nem transcrever respostas antes de conferir o caderno oficial e o diagrama correspondente."
         }
       ],
       "observacoesDeRecuperacao": [
