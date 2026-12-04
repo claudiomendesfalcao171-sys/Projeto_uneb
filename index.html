@@ -315,7 +315,7 @@ const HISTORICAL_COVERAGE_2026=[
  {discipline:"Biologia",range:"Questions 32–40",pattern:"Fisiologia vegetal, hormônios e evolução/seleção natural.",skills:"Aplicar conceitos a fenômenos biológicos."}
 ];
 function renderHistoricalPatterns(){
- return '<details class="card"><summary><b>Patterns observed in previous exams</b></summary><p class="m">Qualitative sample identified in the 2024, 2025, and 2026 UNEB exam booklets. The ranges below describe the subject distribution in the 2026 booklet; they are not counts of recurring topics.</p><div class="grid">'+HISTORICAL_COVERAGE_2026.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+'</b><p class="m">'+esc(x.range)+'</p><p>'+esc(x.pattern)+'</p><p class="m">Habilidade: '+esc(x.skills)+'</p></article>').join('')+'</div><h3>Habilidades transversais observadas</h3><ul><li>Interpretar textos-base e inferir sem extrapolar.</li><li>Ler mapas, gráficos, tabelas e imagens considerando legenda, escala e unidade.</li><li>Relacionar agentes, interesses, causas e consequências em História e Humanas.</li><li>Modelar situações contextualizadas em Matemática e aplicar conceitos em Ciências da Natureza.</li></ul><p class="m">Ainda não há ranking estatístico por assunto: isso exigirá classificar individualmente todas as questions dos cadernos completos. Os padrões acima orientam o treino, mas não devem ser interpretados como previsão de incidência.</p></details>';
+ return '<details class="card"><summary><b>Patterns observed in previous exams</b></summary><p class="m">A qualitative sample identified in the 2024, 2025, and 2026 UNEB exam booklets. The ranges below describe the subject distribution in the 2026 booklet; they are not counts of recurring topics.</p><div class="grid">'+HISTORICAL_COVERAGE_2026.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+'</b><p class="m">'+esc(x.range)+'</p><p>'+esc(x.pattern)+'</p><p class="m">Habilidade: '+esc(x.skills)+'</p></article>').join('')+'</div><h3>Cross-cutting skills observed</h3><ul><li>Interpret source texts and make inferences without overreaching.</li><li>Read maps, charts, tables, and images while considering legends, scale, and units.</li><li>Connect actors, interests, causes, and consequences in History and the Humanities.</li><li>Model contextualized situations in Mathematics and apply concepts in the Natural Sciences.</li></ul><p class="m">There is no statistical topic ranking yet: that requires classifying every question in the complete exam booklets. The patterns above can guide practice, but should not be treated as predictions of future exam content.</p></details>';
 }
 function renderHistoricalComparison(data){
  if(!data)return '';
@@ -1340,7 +1340,7 @@ function go(v){
       </div>
       <div class="section-heading"><div><p class="eyebrow">QUICK ACCESS</p><h2>What would you like to do?</h2></div><span class="m">Choose a section to continue</span></div>
       <div class="quick-grid">${quick.map(([view,icon,title,description])=>`<button type="button" class="quick-card" onclick="go('${view}')"><span class="quick-icon" aria-hidden="true">${icon}</span><span class="quick-title">${title}</span><span class="quick-description">${description}</span><span class="quick-link">Abrir <span aria-hidden="true">→</span></span></button>`).join("")}</div>
-      <section class="dashboard-lower"><div class="card"><div class="section-heading"><div><p class="eyebrow">PROGRESS</p><h2>Study areas</h2></div><button onclick="go('prog')">View progress</button></div>${accs.length?accs.map(([area,value])=>`<div class="area-progress"><div><b>${esc(area)}</b><span>${Math.round(value*100)}%</span></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,value*100))}%"></i></div></div>`).join(""):'<p class="m">Seu desempenho por área aparecerá aqui depois das primeiras respostas.</p>'}</div>
+      <section class="dashboard-lower"><div class="card"><div class="section-heading"><div><p class="eyebrow">PROGRESS</p><h2>Study areas</h2></div><button onclick="go('prog')">View progress</button></div>${accs.length?accs.map(([area,value])=>`<div class="area-progress"><div><b>${esc(area)}</b><span>${Math.round(value*100)}%</span></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,value*100))}%"></i></div></div>`).join(""):'<p class="m">Your performance by subject area will appear here after your first answers.</p>'}</div>
       <div class="card next-card"><p class="eyebrow">YOUR ROUTINE</p><h2>Study planner</h2><p>Schedule topics, track tasks, and maintain a sustainable routine.</p><button class="p" onclick="go('plan')">Open study plan</button><div class="next-divider"></div><p class="eyebrow">REVIEWS DUE</p><div class="next-number">${due}</div><p class="m">${due?"questions ready for review":"No questions are due right now"}</p><button onclick="go('review')">Open review</button></div></section>
     </div>`);
   }
@@ -1571,7 +1571,7 @@ async function confirmFinishSim(){
   const z=S.quiz;if(!z||z.mode!=="sim"||z.finalizing)return;
   trackSimTime();
   const blank=z.items.length-Object.keys(z.answers).length;
-  if(!confirm("Entregar o simulado? "+blank+" question(s) are still unanswered. You will not be able to change the attempt after submission."))return;
+  if(!confirm( "Submit this practice exam? "+blank+" question(s) are still unanswered. You will not be able to change the attempt after submission."))return;
   await finalizeSim(false);
 }
 async function finalizeSim(timeExpired){
@@ -1693,7 +1693,7 @@ function prog(){
   const coverage=Math.round(answered.length/Math.max(1,Q.length)*100);
   const rows=AREAS.map(a=>{
     const x=areaAcc(a),tot=Q.filter(q=>q.area===a),vis=tot.filter(q=>S.d.s[q.id]).length;
-    return `<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(a)}</b><span class="m">${x==null?"sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} questions vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`;
+    return `<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(a)}</b><span class="m">${x==null?"no data":Math.round(x*100)+"% correct"} · ${vis}/${tot.length} questions seen</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`;
   }).join("");
 
   const disciplines={};
@@ -1714,7 +1714,7 @@ function prog(){
       <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} vistas</span></div>
       <div class="m">${v.avgSeconds==null?"Average time unavailable":"Average time: "+(v.avgSeconds<60?Math.round(v.avgSeconds)+" s":Math.floor(v.avgSeconds/60)+" min "+Math.round(v.avgSeconds%60)+" s")+" per question"}</div>
       <div class="bar"><i style="width:${v.acc==null?0:Math.round(v.acc*100)}%"></i></div>
-      <button style="margin-top:7px" onclick='go("study");document.querySelector("#area").value=${JSON.stringify(v.area)};document.querySelector("#discipline").value=${JSON.stringify(v.discipline)};fillTopics();updatePoolCount()'>Praticar disciplina</button>
+      <button style="margin-top:7px" onclick='go("study");document.querySelector("#area").value=${JSON.stringify(v.area)};document.querySelector("#discipline").value=${JSON.stringify(v.discipline)};fillTopics();updatePoolCount()'>Practice this subject</button>
     </div>`).join("")}</div>`;
 
   const T={};
@@ -1731,7 +1731,7 @@ function prog(){
   const mastered=topicRows.filter(v=>v.n>=5&&v.acc>=0.8);
   const masteredHtml=mastered.length?`<div class="card"><h3>Topics with estimated mastery</h3>
     <p class="m">Indicative criterion: at least 5 attempts and 80% accuracy. Keep reviewing to retain what you have learned.</p>
-    ${mastered.slice(0,8).map(v=>`<div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--bd)"><b>${esc(v.key)}</b><span class="m">${Math.round(v.acc*100)}% · ${v.n} attempts</span></div>`).join("")}</div>`:`<div class="card"><h3>Building mastery</h3><p class="m">When a topic atingir pelo menos 5 attempts e 80% de acertos, ele aparecerá aqui como domínio estimado.</p></div>`;
+    ${mastered.slice(0,8).map(v=>`<div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--bd)"><b>${esc(v.key)}</b><span class="m">${Math.round(v.acc*100)}% · ${v.n} attempts</span></div>`).join("")}</div>`:`<div class="card"><h3>Building mastery</h3><p class="m">When a topic reaches at least 5 attempts and 80% accuracy, it will appear here as estimated mastery.</p></div>`;
   const weak=topicRows.slice(0,5);
   const weakHtml=weak.length?`<div class="card"><h3>Topics that need attention</h3>
     <p class="m">Sorted by lowest accuracy among practiced topics. A small number of attempts is only an early signal, not a definitive conclusion.</p>
