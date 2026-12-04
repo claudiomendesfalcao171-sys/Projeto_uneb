@@ -59,7 +59,7 @@ test("dados locais de estudo usam chaves separadas por usuário", () => {
 test("backup lê somente chaves de estudo da conta e exclui credenciais", () => {
   assert.match(app, /function exportAccountKey\(prefix\)[\s\S]{0,100}S\.user/);
   assert.match(app, /exportAccountKey\("rota-uneb-outbox-v2"\)/);
-  assert.match(app, /Não inclui senha, sessão, cookies ou credenciais/);
+  assert.match(app, /Passwords, sessions, cookies, and credentials are not included./);
 });
 
 test("respostas são associadas à identidade autenticada, não a um user_id enviado pelo navegador", () => {
