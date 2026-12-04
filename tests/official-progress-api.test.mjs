@@ -9,7 +9,17 @@ function setup(){
  const db=new DatabaseSync(":memory:");
  db.exec(read("schema.sql"));db.exec(read("migration_part3.sql"));db.exec(read("migration_part3.sql"));
  db.exec("INSERT INTO users(id,username,salt,pass_hash,created) VALUES(1,'alice','s','h',1),(2,'bob','s','h',1)");
- const env={DB:{prepare(sql){return {bind(...args){return {async run(){return db.prepare(sql).run(...args)},async first(){return db.prepare(sql).get(...args)||null},async all(){return {results:db.prepare(sql).all(...args)}}}}}}};
+ const env={DB:{
+   prepare(sql){
+     return {bind(...args){
+       return {
+         async run(){return db.prepare(sql).run(...args)},
+         async first(){return db.prepare(sql).get(...args)||null},
+         async all(){return {results:db.prepare(sql).all(...args)}}
+       };
+     }};
+   }
+ }};
  const ctx={HISTORICAL:catalogue,json:(data,status=200)=>({data,status})};
  const start=api.indexOf("function officialQuestion("),end=api.indexOf("export async function onRequest(",start);
  assert.ok(start>=0&&end>start);
