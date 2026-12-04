@@ -160,11 +160,14 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "5WeIHwhyDJA",
+          "_WAQOcSU2Co"
+        ],
+        "note": "Recursos associados a parte deste grupo; não implica cobertura integral ou reprodução validada."
       }
     },
     {
@@ -214,11 +217,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "9ngYXYmcZw8"
+        ],
+        "note": "Recursos associados a parte deste grupo; não implica cobertura integral ou reprodução validada."
       }
     },
     {
@@ -1705,8 +1710,8 @@
   ],
   "resourceReviewSummary": {
     "reviewedAt": "2026-12-04",
-    "groupsWithPartialLinks": 19,
-    "groupsAwaitingTargetedReview": 51,
+    "groupsWithPartialLinks": 21,
+    "groupsAwaitingTargetedReview": 49,
     "groupsConfirmedComplete": 0,
     "scope": "Revisão incremental dos lotes recentes; não substitui auditoria completa de objetivos. Status original das lacunas preservado."
   }
