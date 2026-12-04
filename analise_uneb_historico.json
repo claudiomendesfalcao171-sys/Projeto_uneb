@@ -401,26 +401,26 @@
   },
   "statusBancoAtual": {
     "atualizadoEm": "2026-12-04",
-    "totalQuestoes": 183,
+    "totalQuestoes": 185,
     "questoesOficiaisUNEB": 0,
     "questoesOficiaisOutrosVestibulares": 0,
-    "questoesAutorais": 183,
-    "questoesAutoraisComEstiloUNEB": 68,
+    "questoesAutorais": 185,
+    "questoesAutoraisComEstiloUNEB": 70,
     "observacao": "O banco contém questões autorais; nenhuma questão oficial da UNEB ou de outros vestibulares foi importada. O acervo histórico permite abrir os cadernos oficiais e registrar respostas sem reproduzir conteúdo protegido.",
     "auditoriaTaxonomia": "11 etiquetas genéricas substituídas por temas específicos; matriz curricular atualizada para refletir esses conteúdos. As questões continuam autorais.",
     "etiquetasGenericasPendentes": 0,
     "auditoriaCoberturaMatriz": {
-      "totalQuestoes": 183,
-      "nucleo": 174,
+      "totalQuestoes": 185,
+      "nucleo": 176,
       "complementares": 9,
-      "nucleoComCorrespondenciaTematica": 174,
+      "nucleoComCorrespondenciaTematica": 176,
       "complementaresForaDaMatrizNuclear": 9,
       "itensMatriz": 55,
       "itensComEtiquetasTematicas": 55,
       "itensSemEtiquetasTematicas": 0,
       "dificuldade": {
         "facil": 82,
-        "intermediaria": 91,
+        "intermediaria": 93,
         "dificil": 10
       },
       "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por área. Os nove itens complementares de Filosofia/Sociologia ficam fora da matriz nuclear; todos os 55 itens da matriz possuem agora ao menos uma etiqueta temática, mas isso não significa domínio integral de cada subtema."
@@ -442,14 +442,16 @@
         "q180",
         "q181",
         "q182",
-        "q183"
+        "q183",
+        "q184",
+        "q185"
       ],
-      "quantidadeTotal": 183,
-      "questoesNucleo": 174,
+      "quantidadeTotal": 185,
+      "questoesNucleo": 176,
       "questoesComplementares": 9,
       "questoesDificeis": 10,
-      "alternativasDeCincoOpcoes": 68,
-      "nota": "Quatorze questões autorais recentes preencheram lacunas da matriz: lógica e trigonometria, Europa medieval, formação de palavras e classes gramaticais em inglês, Física nuclear e ondulatória, eletroquímica e cinética química, meiose e reprodução vegetal, espaço agrário. Todas possuem cinco alternativas, explicação e vínculo temático na matriz; a inclusão amplia cobertura, sem alegar incidência histórica."
+      "alternativasDeCincoOpcoes": 70,
+      "nota": "Dezesseis questões autorais recentes ampliaram a cobertura de lacunas da matriz, incluindo lógica e trigonometria, leitura e coesão em Inglês, estrutura agrária, Física ondulatória, cinética química, eletroquímica, biologia celular e reprodução. Todas possuem cinco alternativas, explicação e vínculo temático; a inclusão amplia cobertura, sem alegar incidência histórica."
     }
   },
   "proximaPrioridadeTecnica": "Com a auditoria temática das seis provas concluída e o banco ampliado para 169 questões, a próxima etapa é preencher lacunas específicas da matriz: trigonometria e resolução de triângulos, divisão celular/reprodução/desenvolvimento, história medieval e formação do mundo islâmico, além de ampliar leitura e vocabulário contextual em Inglês. Manter a autoria explícita e não importar texto de provas protegidas.",
