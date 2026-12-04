@@ -36,3 +36,7 @@ Execute `migration_part4.sql` no D1 existente. É aditiva e pode ser repetida. A
 ## Planejamento estratégico e módulos audiovisuais
 
 Consulte `PLANEJAMENTO.md` para a ordem de desenvolvimento e `catalogo_videoaulas.json` para a estrutura inicial de trilhas baseada na matriz curricular. O catálogo começa sem vídeos: IDs e vínculos estão preparados, mas a curadoria e a conferência primária do edital permanecem pendentes.
+
+### Migração 5 — progresso audiovisual
+
+No D1 existente, execute o conteúdo de `migration_part5.sql` uma vez (pode repetir com segurança). A rota `/api/video-progress` prepara a sincronização por vídeo, com proteção por conta e versão. A interface ainda utiliza armazenamento local; aplicar a migração não envia automaticamente dados dos dispositivos.

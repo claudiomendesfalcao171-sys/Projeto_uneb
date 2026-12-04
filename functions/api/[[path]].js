@@ -4,6 +4,7 @@
 
 import QUESTIONS from "../../questoes.json";
 import HISTORICAL from "../../historico_questoes.json";
+import VIDEO_CATALOG from "../../catalogo_videoaulas.json";
 
 const DAY = 86400000;
 const SESSION_DAYS = 30;
@@ -517,6 +518,30 @@ async function saveOfficialField(env,user,body) {
   return json({saved:true,user:user.username,current});
 }
 
+function allowedVideoId(id) {
+  if(typeof id!=="string"||!/^[A-Za-z0-9_-]{11}$/.test(id))return false;
+  return [...VIDEO_CATALOG.topics,...(VIDEO_CATALOG.literaryReading?.works??[])].some(t=>t.videos.some(v=>v.youtubeId===id&&v.status==="verified"&&v.free===true));
+}
+async function loadVideoProgress(env,user) {
+  const {results}=await env.DB.prepare("SELECT youtube_id AS youtubeId,completed,version FROM video_progress WHERE user_id=? ORDER BY youtube_id").bind(user.id).all();
+  return json({user:user.username,fields:results.map(r=>({...r,completed:r.completed===1}))});
+}
+async function saveVideoProgress(env,user,body) {
+  if(body.expectedUser!==user.username)return json({code:"ACCOUNT_MISMATCH",error:"A sessão mudou. Recarregue a página."},409);
+  const {youtubeId,completed,expectedVersion}=body;
+  if(!allowedVideoId(youtubeId)||typeof completed!=="boolean"||!Number.isSafeInteger(expectedVersion)||expectedVersion<0)return json({code:"INVALID_VIDEO_PROGRESS",error:"Progresso audiovisual inválido."},400);
+  const value=completed?1:0,now=Date.now();
+  if(expectedVersion===0){
+    await env.DB.prepare("INSERT INTO video_progress(user_id,youtube_id,completed,version,updated) VALUES(?,?,?,1,?) ON CONFLICT(user_id,youtube_id) DO NOTHING").bind(user.id,youtubeId,value,now).run();
+  }else{
+    await env.DB.prepare("UPDATE video_progress SET completed=?,version=version+1,updated=? WHERE user_id=? AND youtube_id=? AND version=? AND completed<>?").bind(value,now,user.id,youtubeId,expectedVersion,value).run();
+  }
+  const row=await env.DB.prepare("SELECT youtube_id AS youtubeId,completed,version FROM video_progress WHERE user_id=? AND youtube_id=?").bind(user.id,youtubeId).first();
+  const current=row?{...row,completed:row.completed===1}:null;
+  if(!current||current.completed!==completed)return json({code:"VIDEO_PROGRESS_CONFLICT",user:user.username,current},409);
+  return json({saved:true,user:user.username,current});
+}
+
 async function getAccountProfile(env,user) {
   return await env.DB.prepare(
     "SELECT display_name AS name,study_goal AS goal,version FROM account_profiles WHERE user_id=?"
@@ -655,6 +680,15 @@ export async function onRequest({ request, env }) {
     if (route === "password" && method === "POST") return await changeAccountPassword(env,request,user,body);
     if (route === "sessions" && method === "GET") return await accountSessionSummary(env,request,user);
     if (route === "sessions" && method === "POST") return await revokeOtherSessions(env,request,user,body);
+
+    if (route === "video-progress") {
+      try {
+        return method==="GET"?await loadVideoProgress(env,user):await saveVideoProgress(env,user,body);
+      }catch(error){
+        if(/no such table.*video_progress/i.test(String(error?.message||error)))return json({code:"VIDEO_MIGRATION_REQUIRED",error:"O progresso audiovisual na nuvem ainda não foi configurado."},503);
+        throw error;
+      }
+    }
 
     if (route === "profile") {
       try {

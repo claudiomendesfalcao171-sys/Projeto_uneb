@@ -98,7 +98,7 @@ test("JavaScript do aplicativo e da API permanece sintaticamente válido", () =>
   assert.equal(scripts.length, 1);
   assert.doesNotThrow(() => new Function(scripts[0][1]));
   const apiSource = api
-    .replace(/^import (?:QUESTIONS|HISTORICAL) from .*;\s*/gm, "")
+    .replace(/^import (?:QUESTIONS|HISTORICAL|VIDEO_CATALOG) from .*;\s*/gm, "")
     .replace("export async function onRequest", "async function onRequest");
   assert.doesNotThrow(() => new Function(apiSource));
 });

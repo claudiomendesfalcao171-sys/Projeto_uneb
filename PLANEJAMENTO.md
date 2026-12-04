@@ -110,3 +110,7 @@ Testes do commit `da44bef` aprovados. A lista foi reconferida visualmente na pá
 ### Curadoria literária — segundo lote
 
 Testes do commit `e7ecd4c` aprovados. Em 04/12/2026 foram adicionados quatro recursos literários com metadados públicos: análise institucional de Torto Arado pela UESB, reforço interdisciplinar da mesma obra, comentário de um conto de Cadernos Negros 32 e análise de Capitães da Areia. A reprodução não foi testada; alguns acessos diretos falharam na consulta, portanto os registros representam confirmação de metadados, não garantia de disponibilidade. Total: 8 vídeos literários em 6 obras, 4 obras com análise principal. Foi registrado o projeto oficial Terças Literárias (PROGRAD UNEB, Vestibular 2025) como fonte de descoberta, com anúncio da SEC e canal oficial, sem contabilizar links de canal como aulas. As gravações individuais ainda precisam de identificação. A fonte primária do edital 2027 e as análises integrais seguem pendentes.
+
+### Sincronização audiovisual — fundação no servidor
+
+Testes de `5b34bdd` aprovados. Criados `migration_part5.sql` e `/api/video-progress` (GET/POST autenticados). Registro por usuário e ID de vídeo, incluindo desmarcações persistentes; controle de versão, repetição idempotente, rejeição de IDs não liberados e conflito explícito. Não afeta XP ou questões. A migração no D1 de produção e a interface de sincronização ainda estão pendentes; os dados locais existentes continuam intactos.
