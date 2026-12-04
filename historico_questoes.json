@@ -3327,7 +3327,7 @@
       2025,
       2026
     ],
-    "scope": "Primeiro dia, questões objetivas Q1–45; comparação temática preliminar",
+    "scope": "Primeiro dia, questões objetivas Q1–45; famílias temáticas comparativas acompanhadas de exemplos de questões válidas por edição.",
     "areaStructure": {
       "portuguesLiteratura": 15,
       "linguaEstrangeira": 10,
@@ -3378,7 +3378,59 @@
           "morfologia e formação de palavras",
           "literatura e crítica social"
         ],
-        "evidence": "Família identificada nos três cadernos (2024, 2025 e 2026); a seleção de obras, gêneros e habilidades específicas varia por edição."
+        "evidence": "Família identificada nos três cadernos (2024, 2025 e 2026); a seleção de obras, gêneros e habilidades específicas varia por edição.",
+        "questionEvidence": {
+          "2024": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "2025": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "2026": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
       },
       {
         "area": "Inglês",
@@ -3387,7 +3439,44 @@
           "vocabulário e semântica contextual",
           "gramática aplicada ao sentido do texto"
         ],
-        "evidence": "Família identificada nos três cadernos (2024, 2025 e 2026), combinando leitura global/detalhada com itens linguísticos contextualizados."
+        "evidence": "Família identificada nos três cadernos (2024, 2025 e 2026), combinando leitura global/detalhada com itens linguísticos contextualizados.",
+        "questionEvidence": {
+          "2024": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "2025": [
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ],
+          "2026": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25
+          ]
+        }
       },
       {
         "area": "História",
@@ -3396,7 +3485,46 @@
           "história do Brasil e conflitos sociais",
           "processos políticos e relações de poder"
         ],
-        "evidence": "Famílias amplas identificadas nas três edições (2024, 2025 e 2026), em itens distintos; não significam repetição de conteúdo ou abordagem."
+        "evidence": "Famílias amplas identificadas nas três edições (2024, 2025 e 2026), em itens distintos; não significam repetição de conteúdo ou abordagem.",
+        "questionEvidence": {
+          "2024": [
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            45
+          ],
+          "2025": [
+            26,
+            27,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "2026": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        }
       },
       {
         "area": "Geografia",
@@ -3405,14 +3533,49 @@
           "espaço urbano e relações socioambientais",
           "dinâmicas territoriais e redes"
         ],
-        "evidence": "Famílias amplas identificadas nas três edições (2024, 2025 e 2026), com pesos e recortes diferentes."
+        "evidence": "Famílias amplas identificadas nas três edições (2024, 2025 e 2026), com pesos e recortes diferentes.",
+        "questionEvidence": {
+          "2024": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34,
+            36,
+            40,
+            44
+          ],
+          "2025": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "2026": [
+            38,
+            39,
+            40,
+            41,
+            43,
+            44,
+            45
+          ]
+        }
       }
     ],
     "caveats": [
       "A comparação considera três edições consecutivas (2024, 2025 e 2026), mas os agrupamentos temáticos são amplos e não estimam incidência futura.",
       "A distribuição bruta inclui as questões anuladas catalogadas; validDisciplineDistribution exclui as anuladas e é a referência para comparar a composição de itens válidos.",
       "A edição de 2025 inclui uma questão classificada em Filosofia; por isso, História, Geografia e Filosofia são discriminadas separadamente.",
-      "A proporção entre História e Geografia variou entre as edições; a prova não deve ser estudada com base em uma distribuição fixa."
+      "A proporção entre História e Geografia variou entre as edições; a prova não deve ser estudada com base em uma distribuição fixa.",
+      "Os números de questões em questionEvidence são exemplos representativos usados para auditar as famílias temáticas; não significam que todas as questões da área pertençam a cada família."
     ],
     "validDisciplineDistribution": [
       {
