@@ -92,5 +92,13 @@ test("análises literárias têm procedência e escopo sem confundir recursos co
  for(const w of catalog.literaryReading.works)for(const v of w.videos){
   assert.ok(v.scopeNote.trim());assert.match(v.metadataSourceUrl,/^https:\/\//);
  }
- assert.ok(catalog.literaryReading.works.find(w=>w.id==="torto-arado").videos.every(v=>v.role!=="principal"));
+ assert.equal(catalog.literaryReading.works.find(w=>w.id==="torto-arado").videos.find(v=>v.youtubeId==="STfxPg3flqA").role,"exercicios");
+});
+
+test("fonte institucional de curadoria não é contabilizada como análise individual",()=>{
+ const source=catalog.literaryReading.curationSources.find(s=>s.id==="tercas-literarias");
+ assert.equal(source.status,"source-discovery");assert.equal(source.edition,"Vestibular 2025");
+ assert.match(source.channelUrl,/^https:\/\/www\.youtube\.com\/@/);assert.equal(source.youtubeId,undefined);
+ const works=catalog.literaryReading.works;assert.ok(works.find(w=>w.id==="torto-arado").videos.some(v=>v.role==="principal"&&v.status==="verified"));
+ assert.ok(works.find(w=>w.id==="cadernos-negros-32").videos.every(v=>v.role!=="principal"));
 });

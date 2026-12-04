@@ -3373,6 +3373,38 @@
             "verificationLevel": "metadata",
             "metadataSourceUrl": "https://www.youtube.com/watch?v=STfxPg3flqA",
             "scopeNote": "Resolução de uma questão da UESB sobre a obra, não uma análise integral nem questão oficial da UNEB."
+          },
+          {
+            "youtubeId": "nqEaTGEKVh0",
+            "title": "Torto Arado — comentário de Maryllu Caixeta",
+            "channel": "UesbOficial",
+            "role": "principal",
+            "durationSeconds": null,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://www.youtube.com/watch?v=nqEaTGEKVh0",
+            "scopeNote": "Análise institucional preparada para o vestibular da UESB 2025; aborda a obra indicada também pela UNEB. Metadados disponíveis na indexação pública, reprodução ainda não testada.",
+            "playbackVerified": false,
+            "publishedAt": "2024-10-30"
+          },
+          {
+            "youtubeId": "1sJ7GKx-5mA",
+            "title": "Torto Arado: análise interdisciplinar",
+            "channel": "WR na Rede",
+            "role": "reforco",
+            "durationSeconds": null,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://www.youtube.com/watch?v=1sJ7GKx-5mA",
+            "scopeNote": "Discussão interdisciplinar com capítulos sobre identidade, relações sociais, território e linguagem. Metadados e descrição públicos; duração integral não confirmada.",
+            "playbackVerified": false,
+            "publishedAt": "2026-07-13"
           }
         ]
       },
@@ -3401,7 +3433,23 @@
         "id": "cadernos-negros-32",
         "title": "Cadernos Negros (vol. 32)",
         "author": "Esmeralda Ribeiro e Márcio Barbosa (org.)",
-        "videos": []
+        "videos": [
+          {
+            "youtubeId": "jw1hTcCAzow",
+            "title": "Cadernos Negros 32 — Jogo eleitoral",
+            "channel": "Deco Duarte | Linguagem em Questão",
+            "role": "reforco",
+            "durationSeconds": null,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://www.youtube.com/watch?v=jw1hTcCAzow",
+            "scopeNote": "Análise específica de um conto, não da coletânea completa. Metadados indexados; reprodução não testada.",
+            "playbackVerified": false
+          }
+        ]
       },
       {
         "id": "casa-do-misterio",
@@ -3435,7 +3483,25 @@
         "id": "capitaes-da-areia",
         "title": "Capitães da areia",
         "author": "Jorge Amado",
-        "videos": []
+        "videos": [
+          {
+            "youtubeId": "qBFXWIeI3pU",
+            "title": "Capitães da Areia — análise literária",
+            "channel": "Brasil Escola",
+            "role": "principal",
+            "durationSeconds": 884,
+            "durationApproximate": false,
+            "status": "verified",
+            "free": true,
+            "checkedAt": "2026-12-04",
+            "verificationLevel": "metadata",
+            "metadataSourceUrl": "https://playlistduration.com/playlist/PL-cWjvjoSJcdfGMGe94aeD7ZzcTTkqrbO",
+            "scopeNote": "Análise literária de Jorge Amado. Identificação e duração confirmadas na listagem de vídeos públicos; reprodução direta não pôde ser testada.",
+            "playbackVerified": false,
+            "publishedAt": "2020-02-18",
+            "durationSourceUrl": "https://playlistduration.com/playlist/PL-cWjvjoSJcdfGMGe94aeD7ZzcTTkqrbO"
+          }
+        ]
       },
       {
         "id": "contos-indigenas",
@@ -3475,6 +3541,18 @@
         "title": "Orixás em Cordel",
         "author": "Bule Bule",
         "videos": []
+      }
+    ],
+    "curationSources": [
+      {
+        "id": "tercas-literarias",
+        "title": "Terças Literárias — PROGRAD UNEB",
+        "announcementUrl": "https://www.ba.gov.br/educacao/noticias/2024-10/556/uneb-realiza-projeto-de-leituras-de-obras-comentadas-do-vestibular-2025",
+        "channelUrl": "https://www.youtube.com/@pro-reitoriadeensinodegrad2601",
+        "edition": "Vestibular 2025",
+        "checkedAt": "2026-12-04",
+        "status": "source-discovery",
+        "note": "Projeto institucional de leituras comentadas das dez obras indicadas para 2025, realizado em novembro e dezembro de 2024. Os links individuais das gravações ainda não foram confirmados; o canal não conta como videoaula."
       }
     ]
   }
