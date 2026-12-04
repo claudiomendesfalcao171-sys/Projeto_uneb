@@ -1277,7 +1277,17 @@
     ],
     "baixaConfianca": [],
     "confiancaMedia": 0,
-    "pendencias": [
+    "pendencias": [],
+    "observacoesRevisao": [
+      "UNEB 2024, 2º dia, Q32: corrigida a classificação para propriedades físicas da matéria (temperaturas de fusão/ebulição, volatilidade e pressão de vapor). O espelho pós-recursos indica alternativa E; a versão inicial indexada apresentava B.",
+      "UNEB 2026, 2º dia: Q19 é Cinemática (deslocamento de carreta); Q20 é Eletrodinâmica (lâmpadas em série); Q22 é propagação do calor; Q23 é equilíbrio de alavancas; Q36 é herança autossômica recessiva.",
+      "UNEB 2025, 1º dia, Q45: corrigida para Mata Atlântica no Recôncavo Baiano; não é uma questão geral de territorialidade religiosa.",
+      "UNEB 2026, 2º dia, Q25–31: as classificações de Química foram conferidas em trechos indexados oficiais das páginas 10–12 do PDF.",
+      "UNEB 2023: 85 questões das duas provas foram classificadas individualmente a partir dos cadernos oficiais Prova 3 (dia 1, Inglês) e Prova 2 (dia 2), com gabaritos definitivos cotejados por código. Q19 e Q33 (dia 1) e Q3, Q12, Q14 e Q38 (dia 2) estão anuladas. Q8 do segundo dia teve gabarito alterado para D.",
+      "UNEB 2022.2: 85 questões classificadas a partir da Prova 1 (dia 1, Inglês) e Prova 3 (dia 2), com gabaritos definitivos cotejados por versão."
+    ],
+    "proximaPrioridadeTecnica": "Com 2022.2 e 2023 classificados, priorizar a conferência dos gabaritos individuais de 2024–2026 quando houver acesso legítimo, depois classificar provas históricas de 2018, 2017, 2016, 2014, 2013 e 2012. Manter o texto integral de questões oficiais fora do banco até haver base de reprodução adequada.",
+    "pendenciasGabarito": [
       {
         "ano": 2024,
         "dia": 1,
@@ -1303,15 +1313,6 @@
         "dia": 2,
         "pendencia": "Letras do gabarito definitivo ainda não registradas; acesso oficial individual pode exigir autenticação."
       }
-    ],
-    "observacoesRevisao": [
-      "UNEB 2024, 2º dia, Q32: corrigida a classificação para propriedades físicas da matéria (temperaturas de fusão/ebulição, volatilidade e pressão de vapor). O espelho pós-recursos indica alternativa E; a versão inicial indexada apresentava B.",
-      "UNEB 2026, 2º dia: Q19 é Cinemática (deslocamento de carreta); Q20 é Eletrodinâmica (lâmpadas em série); Q22 é propagação do calor; Q23 é equilíbrio de alavancas; Q36 é herança autossômica recessiva.",
-      "UNEB 2025, 1º dia, Q45: corrigida para Mata Atlântica no Recôncavo Baiano; não é uma questão geral de territorialidade religiosa.",
-      "UNEB 2026, 2º dia, Q25–31: as classificações de Química foram conferidas em trechos indexados oficiais das páginas 10–12 do PDF.",
-      "UNEB 2023: 85 questões das duas provas foram classificadas individualmente a partir dos cadernos oficiais Prova 3 (dia 1, Inglês) e Prova 2 (dia 2), com gabaritos definitivos cotejados por código. Q19 e Q33 (dia 1) e Q3, Q12, Q14 e Q38 (dia 2) estão anuladas. Q8 do segundo dia teve gabarito alterado para D.",
-      "UNEB 2022.2: 85 questões classificadas a partir da Prova 1 (dia 1, Inglês) e Prova 3 (dia 2), com gabaritos definitivos cotejados por versão."
-    ],
-    "proximaPrioridadeTecnica": "Com 2022.2 e 2023 classificados, priorizar a conferência dos gabaritos individuais de 2024–2026 quando houver acesso legítimo, depois classificar provas históricas de 2018, 2017, 2016, 2014, 2013 e 2012. Manter o texto integral de questões oficiais fora do banco até haver base de reprodução adequada."
+    ]
   }
 }
