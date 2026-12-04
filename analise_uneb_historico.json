@@ -408,7 +408,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
   },
-  "proximaPrioridadeTecnica": "Revalidar as duas questões de baixa confiança do segundo dia de 2026 e conferir as 40 classificações do segundo dia de 2025 diretamente no PDF oficial; em seguida, ampliar o banco autoral com controle de qualidade.",
+  "proximaPrioridadeTecnica": "Concluir auditoria cruzada dos temas recorrentes e das habilidades descritas nos seis cadernos, verificando se as famílias temáticas comparativas refletem os enunciados e não apenas rótulos amplos; depois, usar apenas padrões confirmados para orientar a expansão do banco autoral.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
@@ -535,7 +535,7 @@
         ]
       }
     ],
-    "observacao": "As contagens válidas excluem Q26 (2025) e Q4, Q10 e Q11 (2026); em 2024, nenhuma questão do segundo dia foi registrada como anulada.",
+    "observacao": "As contagens válidas excluem Q26 (2025) e Q4, Q10 e Q11 (2026); em 2024, nenhuma questão do segundo dia foi registrada como anulada. As classificações do caderno de 2025 foram confrontadas com trechos indexados do PDF oficial.",
     "limite": "A amostra contém apenas três edições e os temas são agrupamentos amplos, não previsão estatística."
   },
   "progressoPrimeiroDia2026": {
@@ -632,7 +632,7 @@
   },
   "auditoriaQualidadeHistorica": {
     "escopo": "Seis cadernos do primeiro e segundo dias da UNEB 2024–2026",
-    "cobertura": "Todos os 6 cadernos têm sequência numérica completa, sem duplicatas, e cada questão tem disciplina, tema, subtema, habilidade e fonte.",
+    "cobertura": "Todos os 6 cadernos têm sequência numérica completa, sem duplicatas, e cada questão tem disciplina, tema, subtema, habilidade e fonte. As classificações do segundo dia de 2025 foram confrontadas com trechos indexados do PDF oficial para as 40 questões.",
     "statusPadronizados": "classificada ou anulada",
     "questoesAnuladas": [
       {
@@ -686,10 +686,7 @@
       }
     ],
     "baixaConfianca": [],
-    "confiancaMedia": 98,
-    "pendencias": [
-      "Revisar as classificações do segundo dia de 2025 contra o PDF oficial recém-localizado, reduzindo a dependência de índices educacionais secundários.",
-      "Revisar as classificações do segundo dia de 2025 contra o PDF oficial recém-localizado, reduzindo a dependência de índices educacionais secundários."
-    ]
+    "confiancaMedia": 69,
+    "pendencias": []
   }
 }
