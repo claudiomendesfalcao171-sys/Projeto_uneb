@@ -52,6 +52,13 @@
       "idioma": "Inglês",
       "url": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
       "observacoes": "Caderno matriz com Inglês e seção de Ciências Humanas; questões de língua estrangeira e fontes históricas."
+    },
+    {
+      "ano": 2025,
+      "edicao": "Vestibular UNEB 2025",
+      "dia": "2",
+      "url": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+      "observacoes": "PDF oficial do caderno matriz do segundo dia (40 questões); localizado e indexado no domínio oficial. A classificação temática individual ainda usa índices educacionais secundários como apoio."
     }
   ],
   "estruturaRecente": {
@@ -401,7 +408,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
   },
-  "proximaPrioridadeTecnica": "Auditar a classificação temática das questões de baixa confiança e revisar a fonte oficial do segundo dia de 2025; depois, expandir o acervo de questões autorais com matriz de habilidades e controle de qualidade.",
+  "proximaPrioridadeTecnica": "Revalidar as duas questões de baixa confiança do segundo dia de 2026 e conferir as 40 classificações do segundo dia de 2025 diretamente no PDF oficial; em seguida, ampliar o banco autoral com controle de qualidade.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
@@ -696,8 +703,8 @@
     ],
     "confiancaMedia": 98,
     "pendencias": [
-      "Revalidar as duas questões de baixa confiança do segundo dia de 2026 antes de utilizá-las como evidência de incidência temática.",
-      "Recuperar e conferir o PDF oficial integral do segundo dia de 2025; a catalogação atual aponta para a página oficial de espelhos e usa indexadores secundários como apoio."
+      "Revalidar Q3 e Q11 do segundo dia de 2026, as duas classificações com confiança baixa, diretamente no caderno oficial.",
+      "Revisar as classificações do segundo dia de 2025 contra o PDF oficial recém-localizado, reduzindo a dependência de índices educacionais secundários."
     ]
   }
 }
