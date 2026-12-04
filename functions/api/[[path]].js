@@ -396,23 +396,11 @@ async function handleAnswer(env, user, body) {
   const yesterday = previousDay(day);
   const correct = selected === question.a ? 1 : 0;
 
-  const previous = await env.DB.prepare(
-    "SELECT n,c,ease,iv,due FROM progress WHERE user_id=? AND qid=?"
-  ).bind(user.id, question.id).first();
-
-  const old = previous || { n: 0, c: 0, ease: 2.3, iv: 0, due: 0 };
-  let interval = old.iv;
-  let ease = old.ease;
-
-  if (correct) {
-    interval = interval ? Math.max(1, Math.round(interval * ease)) : 1;
-    ease = Math.min(3, ease + 0.1);
-  } else {
-    interval = 0;
-    ease = Math.max(1.3, ease - 0.2);
-  }
-
-  const due = correct ? now + interval * DAY : now + 10 * 60 * 1000;
+  // Seed a first attempt. On conflict, SQLite computes the next review
+  // from the current row within the same transaction as the answer.
+  const interval = correct ? 1 : 0;
+  const ease = correct ? 2.4 : 2.1;
+  const due = correct ? now + DAY : now + 10 * 60 * 1000;
   const xp = correct ? 10 : 2;
 
   try {
@@ -429,9 +417,13 @@ async function handleAnswer(env, user, body) {
         ON CONFLICT(user_id,qid) DO UPDATE SET
           n=progress.n+1,
           c=progress.c+excluded.c,
-          ease=excluded.ease,
-          iv=excluded.iv,
-          due=excluded.due
+          ease=CASE WHEN excluded.c=1 THEN MIN(3,progress.ease+0.1)
+                    ELSE MAX(1.3,progress.ease-0.2) END,
+          iv=CASE WHEN excluded.c=1 THEN MAX(1,CAST(ROUND(progress.iv*progress.ease) AS INTEGER))
+                  ELSE 0 END,
+          due=CASE WHEN excluded.c=1 THEN excluded.due+
+                    (MAX(1,CAST(ROUND(progress.iv*progress.ease) AS INTEGER))-1)*86400000
+                   ELSE excluded.due END
       `).bind(user.id, question.id, correct, ease, interval, due),
 
       env.DB.prepare(`
@@ -464,6 +456,7 @@ async function handleAnswer(env, user, body) {
     ).bind(attemptId, user.id).first();
 
     if (!duplicate) throw error;
+    return json({ saved: true, user: user.username, duplicate: true, d: await loadData(env, user.id) });
   }
 
   return json({ saved: true, user: user.username, correct: !!correct, gainedXp: xp, d: await loadData(env, user.id) });
