@@ -31,8 +31,8 @@
     "topicsWithInitialLesson": 123,
     "modules": 55,
     "objectives": 146,
-    "uniqueVerifiedVideoIds": 195,
-    "uniqueRegisteredVideoIds": 224
+    "uniqueVerifiedVideoIds": 197,
+    "uniqueRegisteredVideoIds": 227
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -261,9 +261,10 @@
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
         "youtubeIds": [
-          "o347WMyy4aE"
+          "o347WMyy4aE",
+          "NuIKXgcBBnY"
         ],
-        "note": "MUV; lançamentos, queda livre e movimento circular ainda requerem curadoria. Título e canal identificados em resultados públicos do YouTube; reprodução e cobertura integral não testadas. Candidatos de queda livre e movimento circular localizados em índices secundários; confirmação direta pendente."
+        "note": "MUV; lançamentos, queda livre e movimento circular ainda requerem curadoria. Título e canal identificados em resultados públicos do YouTube; reprodução e cobertura integral não testadas. Candidatos de queda livre e movimento circular localizados em índices secundários; confirmação direta pendente. Complemento de interpretação de gráficos de MU e MUV, com título e canal identificados em resultado público do YouTube. Reprodução não testada."
       }
     },
     {
@@ -1559,9 +1560,10 @@
           "Mz63cYySbc4",
           "KAB-ZCP_ie8",
           "Fgz9w0zGUxM",
-          "4c3bEWWvA9c"
+          "4c3bEWWvA9c",
+          "LVrX8vYrODU"
         ],
-        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada. Exercícios de primeira lei de Mendel e quadro de Punnett, corroborados pela descrição pública do vídeo. Reprodução não testada."
       }
     },
     {
