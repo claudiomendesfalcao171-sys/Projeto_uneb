@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-04",
+  "edital": "UNEB Vestibular 2027 — Edital 082/2026, Anexo II",
+  "source": {
+    "url": "https://blog.pensarcursos.com.br/wp-content/uploads/2026/10/edital-082-2026-Republicacao.pdf",
+    "kind": "mirror",
+    "physicalPages": [
+      77,
+      78,
+      79
+    ],
+    "officialAnnouncementUrl": "https://portal.uneb.br/2026/10/05/uneb-divulga-edital-do-vestibular-2027-inscricoes-comecam-em-15-de-setembro/",
+    "primaryPdfVerified": false
+  },
+  "baseline": {
+    "topics": 123,
+    "topicsWithInitialLesson": 123,
+    "modules": 55,
+    "objectives": 146
+  },
+  "scope": "Triagem inicial de Matemática e Física por confronto visual das páginas físicas 77–79 e títulos/metadados do catálogo. Não é auditoria exaustiva nem revisão integral dos vídeos. As lacunas indicam necessidade de conferência ou curadoria específica, não ausência absoluta de conteúdo.",
+  "ambiguities": [
+    {
+      "discipline": "Matemática",
+      "item": "1.3",
+      "page": 77,
+      "note": "Texto truncado na cópia; não completar por conjectura."
+    },
+    {
+      "discipline": "Física",
+      "item": "6",
+      "page": 79,
+      "note": "Título de relatividade seguido de itens de física nuclear; não inferir detalhamento ausente."
+    }
+  ],
+  "entries": [
+    {
+      "id": "lacuna-01",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-02",
+      "editalItem": "2.1",
+      "sourcePage": 77,
+      "topic": "Números complexos (representações algébrica e polar)",
+      "assessment": "Aula específica ainda não identificada",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-02",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-03",
+      "editalItem": "2.4",
+      "sourcePage": 77,
+      "topic": "Permutações, combinações e expansão binomial",
+      "assessment": "Aulas atuais de contagem e arranjos são insuficientes para o conjunto",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-03",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-04",
+      "editalItem": "3.1–3.2",
+      "sourcePage": 77,
+      "topic": "Polinômios e equações polinomiais",
+      "assessment": "Equação linear não substitui esse conteúdo",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-04",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-04",
+      "editalItem": "3.4",
+      "sourcePage": 77,
+      "topic": "Funções modular, exponencial e logarítmica; inequações",
+      "assessment": "Aulas atuais priorizam funções afim e quadrática",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-05",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-05",
+      "editalItem": "4.1–4.2",
+      "sourcePage": 77,
+      "topic": "Semelhança, congruência, relações entre retas e planos, áreas de sólidos",
+      "assessment": "Há aulas de áreas planas e volumes; verificar escopo e complementar",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-06",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-05",
+      "editalItem": "4.3",
+      "sourcePage": 77,
+      "topic": "Retas e circunferências no plano",
+      "assessment": "Aula de distância entre pontos não cobre os demais componentes",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-07",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-07",
+      "editalItem": "6.1–6.2",
+      "sourcePage": 77,
+      "topic": "Dispersão e leitura de gráficos",
+      "assessment": "Aula atual de média, moda e mediana",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-08",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-08",
+      "editalItem": "3.5",
+      "sourcePage": 77,
+      "topic": "Determinantes e operações matriciais",
+      "assessment": "Aula atual de escalonamento; aprofundamento necessário",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-09",
+      "discipline": "Matemática",
+      "moduleId": "mod-matematica-09",
+      "editalItem": "4.4",
+      "sourcePage": 77,
+      "topic": "Funções, identidades, equações trigonométricas e triângulos quaisquer",
+      "assessment": "Aulas atuais de círculo trigonométrico e triângulo retângulo",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-10",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-01",
+      "editalItem": "1.2–1.7",
+      "sourcePage": 78,
+      "topic": "Vetores, análise dimensional e interpretação gráfica",
+      "assessment": "Conferir alcance das aulas introdutórias e complementar",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-11",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-02",
+      "editalItem": "2.1–2.4",
+      "sourcePage": 78,
+      "topic": "MRUV, lançamentos, queda livre e movimento circular",
+      "assessment": "Aulas atuais introdutórias e de movimento uniforme",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-12",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-02",
+      "editalItem": "2.5–2.6",
+      "sourcePage": 78,
+      "topic": "Equilíbrio, atrito, elasticidade e referenciais",
+      "assessment": "Conferir alcance da aula introdutória de dinâmica",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-13",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-02",
+      "editalItem": "2.6–2.7",
+      "sourcePage": 78,
+      "topic": "Impulso, conservação do momento e gravitação",
+      "assessment": "Aulas específicas ainda não identificadas",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-14",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-02",
+      "editalItem": "2.9",
+      "sourcePage": 79,
+      "topic": "Hidrostática",
+      "assessment": "Aula específica ainda não identificada",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-15",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-03",
+      "editalItem": "3.1–3.2",
+      "sourcePage": 79,
+      "topic": "Dilatação, calorimetria e transições de fase",
+      "assessment": "Aulas atuais introdutórias e de transferência de calor",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-16",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-03",
+      "editalItem": "3.3",
+      "sourcePage": 79,
+      "topic": "Gases, primeira lei e rendimento de máquinas térmicas",
+      "assessment": "Aula específica ainda não identificada",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-17",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-04",
+      "editalItem": "4.2–4.3",
+      "sourcePage": 79,
+      "topic": "Fenômenos ondulatórios, espelhos, prismas e refração",
+      "assessment": "Conferir escopo das aulas introdutórias",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-18",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-07",
+      "editalItem": "4.1–4.2",
+      "sourcePage": 79,
+      "topic": "MHS e acústica",
+      "assessment": "Ondulatória introdutória não comprova cobertura dos componentes",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-19",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-05",
+      "editalItem": "5.2–5.4",
+      "sourcePage": 79,
+      "topic": "Força, campo e potencial elétricos, capacitância",
+      "assessment": "Aula de carga elétrica não cobre o conjunto",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-20",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-05",
+      "editalItem": "5.5–5.6",
+      "sourcePage": 79,
+      "topic": "Resistores, circuitos, geradores e receptores",
+      "assessment": "Aula específica ainda não identificada",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-21",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-05",
+      "editalItem": "5.7",
+      "sourcePage": 79,
+      "topic": "Magnetismo e indução eletromagnética",
+      "assessment": "Aula específica ainda não identificada",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-22",
+      "discipline": "Física",
+      "moduleId": "mod-fisica-06",
+      "editalItem": "5.8; 6.1–6.5",
+      "sourcePage": 79,
+      "topic": "Espectro, dualidade da luz e conceitos de física nuclear",
+      "assessment": "Aula de efeito fotoelétrico cobre apenas parte; tratar aplicações civis e conceitos gerais",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    }
+  ],
+  "nextSteps": [
+    "Revisar demais sete grupos curriculares",
+    "Confirmar PDF em fonte primária",
+    "Selecionar aulas adequadas e mapear objetivos individualmente",
+    "Integrar lacunas verificadas à interface sem alterar IDs de questões e progresso"
+  ]
+}
