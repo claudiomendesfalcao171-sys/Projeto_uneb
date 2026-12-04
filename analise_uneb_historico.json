@@ -926,7 +926,21 @@
       "O caderno de Inglês é a variante de língua estrangeira selecionada para este projeto; não incluir espanhol ou francês no fluxo do usuário.",
       "Um link para a página oficial não deve ser apresentado como PDF direto.",
       "Não extrair incidência de assuntos sem classificação questão a questão do caderno integral."
-    ]
+    ],
+    "arquivoHistoricoAnteriorA2022": {
+      "fonte": "https://vestibular2022.uneb.br/provas-vestibulares-anteriores/",
+      "edicoesLocalizadas": [
+        2018,
+        2017,
+        2016,
+        2014,
+        2013,
+        2012
+      ],
+      "tipo": "pagina-oficial-de-arquivo",
+      "status": "pagina-institucional-confirmada; PDFs individuais ainda precisam de conferência e classificação",
+      "observacoes": "A página oficial de provas anteriores lista cadernos e gabaritos das edições indicadas. O registro comprova a existência do acervo institucional, mas não afirma que todos os PDFs individuais foram baixados, conferidos ou analisados questão a questão."
+    }
   },
   "comparacaoSegundosDias": {
     "edicoes": [
