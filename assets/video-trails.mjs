@@ -38,7 +38,13 @@ export function prepareCatalog(raw){
   // Um vídeo removido ou suspenso não invalida o módulo; só não aparece na sequência.
   const planSeen=new Set();
   const lessonPlan=plan.filter(x=>x&&youtubePattern.test(x.videoId||"")&&["study","review","practice"].includes(x.stage)&&available.has(x.videoId)&&!planSeen.has(x.videoId)&&(planSeen.add(x.videoId),true)).map(x=>({videoId:x.videoId,stage:x.stage}));
-  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items,objectives,lessonPlan,prerequisites:m.prerequisites??[],curriculumNote:typeof m.curriculumNote==="string"?m.curriculumNote:""};
+  const chapters=[],chapterIds=new Set(),chapterVideos=new Set(),stagesById=new Map(lessonPlan.map(x=>[x.videoId,x.stage]));
+  for(const ch of Array.isArray(m.chapters)?m.chapters:[]){
+   if(!ch||!idPattern.test(ch.id||"")||chapterIds.has(ch.id)||typeof ch.title!=="string"||!ch.title.trim()||!["study","review","practice"].includes(ch.stage)||!Array.isArray(ch.videoIds))continue;
+   const videoIds=ch.videoIds.filter(id=>available.has(id)&&stagesById.get(id)===ch.stage&&!chapterVideos.has(id)&&(chapterVideos.add(id),true));
+   if(videoIds.length){chapterIds.add(ch.id);chapters.push({id:ch.id,title:ch.title,stage:ch.stage,videoIds})}
+  }
+  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items,objectives,lessonPlan,chapters,prerequisites:m.prerequisites??[],curriculumNote:typeof m.curriculumNote==="string"?m.curriculumNote:""};
  });
  if(referenced.size!==topics.size)throw Error("Assuntos sem módulo.");
  const ordered=orderModules(modules);
