@@ -30,7 +30,9 @@
     "topics": 123,
     "topicsWithInitialLesson": 123,
     "modules": 55,
-    "objectives": 146
+    "objectives": 146,
+    "uniqueVerifiedVideoIds": 177,
+    "uniqueRegisteredVideoIds": 199
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -62,7 +64,14 @@
       "topic": "Números complexos (representações algébrica e polar)",
       "assessment": "Aula específica ainda não identificada",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-02",
@@ -73,7 +82,18 @@
       "topic": "Permutações, combinações e expansão binomial",
       "assessment": "Aulas atuais de contagem e arranjos são insuficientes para o conjunto",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "imVRJaTp4lg",
+          "0USK4yzPQ_M",
+          "epS6Si2eaBs"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-03",
@@ -84,7 +104,14 @@
       "topic": "Polinômios e equações polinomiais",
       "assessment": "Equação linear não substitui esse conteúdo",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-04",
@@ -95,7 +122,14 @@
       "topic": "Funções modular, exponencial e logarítmica; inequações",
       "assessment": "Aulas atuais priorizam funções afim e quadrática",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-05",
@@ -106,7 +140,14 @@
       "topic": "Semelhança, congruência, relações entre retas e planos, áreas de sólidos",
       "assessment": "Há aulas de áreas planas e volumes; verificar escopo e complementar",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-06",
@@ -117,7 +158,14 @@
       "topic": "Retas e circunferências no plano",
       "assessment": "Aula de distância entre pontos não cobre os demais componentes",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-07",
@@ -128,7 +176,14 @@
       "topic": "Dispersão e leitura de gráficos",
       "assessment": "Aula atual de média, moda e mediana",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-08",
@@ -139,7 +194,14 @@
       "topic": "Determinantes e operações matriciais",
       "assessment": "Aula atual de escalonamento; aprofundamento necessário",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-09",
@@ -150,7 +212,14 @@
       "topic": "Funções, identidades, equações trigonométricas e triângulos quaisquer",
       "assessment": "Aulas atuais de círculo trigonométrico e triângulo retângulo",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-10",
@@ -161,7 +230,14 @@
       "topic": "Vetores, análise dimensional e interpretação gráfica",
       "assessment": "Conferir alcance das aulas introdutórias e complementar",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-11",
@@ -172,7 +248,14 @@
       "topic": "MRUV, lançamentos, queda livre e movimento circular",
       "assessment": "Aulas atuais introdutórias e de movimento uniforme",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-12",
@@ -183,7 +266,18 @@
       "topic": "Equilíbrio, atrito, elasticidade e referenciais",
       "assessment": "Conferir alcance da aula introdutória de dinâmica",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "FFh9VYVvifs",
+          "46CYw-ZYI40",
+          "jQ131Wc8E1I"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-13",
@@ -194,7 +288,14 @@
       "topic": "Impulso, conservação do momento e gravitação",
       "assessment": "Aulas específicas ainda não identificadas",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-14",
@@ -205,7 +306,14 @@
       "topic": "Hidrostática",
       "assessment": "Aula específica ainda não identificada",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-15",
@@ -216,7 +324,14 @@
       "topic": "Dilatação, calorimetria e transições de fase",
       "assessment": "Aulas atuais introdutórias e de transferência de calor",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-16",
@@ -227,7 +342,14 @@
       "topic": "Gases, primeira lei e rendimento de máquinas térmicas",
       "assessment": "Aula específica ainda não identificada",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-17",
@@ -238,7 +360,14 @@
       "topic": "Fenômenos ondulatórios, espelhos, prismas e refração",
       "assessment": "Conferir escopo das aulas introdutórias",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-18",
@@ -249,7 +378,14 @@
       "topic": "MHS e acústica",
       "assessment": "Ondulatória introdutória não comprova cobertura dos componentes",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-19",
@@ -260,7 +396,14 @@
       "topic": "Força, campo e potencial elétricos, capacitância",
       "assessment": "Aula de carga elétrica não cobre o conjunto",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-20",
@@ -271,7 +414,17 @@
       "topic": "Resistores, circuitos, geradores e receptores",
       "assessment": "Aula específica ainda não identificada",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "eL1hir1vGBY",
+          "i3Jc_wVFsQ8"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-21",
@@ -282,7 +435,14 @@
       "topic": "Magnetismo e indução eletromagnética",
       "assessment": "Aula específica ainda não identificada",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-22",
@@ -293,7 +453,14 @@
       "topic": "Espectro, dualidade da luz e conceitos de física nuclear",
       "assessment": "Aula de efeito fotoelétrico cobre apenas parte; tratar aplicações civis e conceitos gerais",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-23",
@@ -310,7 +477,14 @@
       "topic": "Gêneros, suportes, finalidade e textos orais/visuais",
       "assessment": "Conferir exemplos específicos, além da tipologia e interpretação gerais.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-24",
@@ -328,7 +502,14 @@
       "topic": "Dêixis, elipse, substituição e coerência",
       "assessment": "Anáfora, catáfora e conjunções representam apenas parte.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-25",
@@ -344,7 +525,16 @@
       "topic": "Ortografia, formação e flexão de palavras",
       "assessment": "Aulas de verbos e sintaxe não demonstram cobertura completa.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "Gjv44CgF68Y"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-26",
@@ -361,7 +551,17 @@
       "topic": "Sintaxe do período, concordância, regência, colocação e pontuação",
       "assessment": "Aulas de termos sintáticos e crase são parciais.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "4ZJnTqTk4_Y",
+          "iZ7Ryffdoc0"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-27",
@@ -378,7 +578,14 @@
       "topic": "Paráfrase, citação e discurso direto, indireto e indireto livre",
       "assessment": "Conferir alcance da aula de intertextualidade.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-28",
@@ -394,7 +601,14 @@
       "topic": "Literatura colonial brasileira",
       "assessment": "Sem aula específica identificada.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-29",
@@ -411,7 +625,14 @@
       "topic": "Poesia romântica e aprofundamento da produção oitocentista",
       "assessment": "Aula romântica atual é de prosa.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-30",
@@ -428,7 +649,18 @@
       "topic": "Literatura de meados do século XX, pós-1964 e contemporânea",
       "assessment": "Aulas atuais concentram-se nas duas primeiras gerações modernistas.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "bQiS0HlnuX4",
+          "dWmGwQCl32s",
+          "O4xTa2aPLpY"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-31",
@@ -445,7 +677,14 @@
       "topic": "Gêneros e intenção comunicativa em textos ingleses",
       "assessment": "A aula de tipos textuais é genérica; selecionar aplicação em inglês.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-32",
@@ -463,7 +702,16 @@
       "topic": "Pronomes pessoais, possessivos, reflexivos, indefinidos e interrogativos; demais preposições",
       "assessment": "Aulas atuais priorizam relativos, conectivos e in/on/at.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "8x4-yfS8GYs"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-33",
@@ -481,7 +729,14 @@
       "topic": "Verbos modais e auxiliares, formas impessoais e gerúndio",
       "assessment": "Aulas atuais abrangem parte dos tempos, voz passiva e verbos frasais.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-34",
@@ -498,7 +753,14 @@
       "topic": "Discurso indireto e demais condicionais",
       "assessment": "Aula atual cobre apenas segunda condicional.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-35",
@@ -517,7 +779,14 @@
       "topic": "Substantivos contáveis e incontáveis, posse, artigos, determinantes, comparativos e advérbios",
       "assessment": "Aula geral de classes não confirma esses componentes.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-36",
@@ -533,7 +802,14 @@
       "topic": "Sociedades antigas orientais e ocidentais",
       "assessment": "Revisão geral não confirma tratamento específico.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-37",
@@ -551,7 +827,14 @@
       "topic": "Expansão comercial, Estados nacionais e colonização; presença francesa e neerlandesa",
       "assessment": "Acervo atual concentra-se na conquista espanhola e administração portuguesa.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-38",
@@ -568,7 +851,14 @@
       "topic": "Emancipações americanas, revoltas coloniais e transferência da corte",
       "assessment": "Independência da Bahia não contempla todo o conjunto.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-39",
@@ -585,7 +875,16 @@
       "topic": "Iluminismo, revoluções inglesa e francesa",
       "assessment": "Sem aulas específicas identificadas.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "ppInSLfkRWo"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-40",
@@ -602,7 +901,16 @@
       "topic": "Liberalismo, socialismo, organização trabalhista e imperialismo",
       "assessment": "Aula introdutória de Revolução Industrial é parcial.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "hApq0SEfJOE"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-41",
@@ -618,7 +926,17 @@
       "topic": "Guerra do Paraguai, imigração e transição republicana",
       "assessment": "Aulas atuais tratam principalmente de abolição e revoltas republicanas.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "9xIx0rAEBAo",
+          "KQp_IX5RNgY"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-42",
@@ -635,7 +953,14 @@
       "topic": "Guerras mundiais, Revolução Russa, crise de 1929 e totalitarismos",
       "assessment": "Aula atual do Governo Provisório de Vargas não cobre o conjunto.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-43",
@@ -653,7 +978,14 @@
       "topic": "Guerra Fria, descolonização, ditaduras latino-americanas, Oriente Médio e redemocratização",
       "assessment": "Sem aulas específicas identificadas.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-44",
@@ -670,7 +1002,14 @@
       "topic": "Transformações soviéticas e chinesas e integração regional",
       "assessment": "Sem aulas específicas identificadas.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-45",
@@ -688,7 +1027,14 @@
       "topic": "Movimentos sociais, desigualdades, identidades e circulação da informação",
       "assessment": "Aulas ambientais e de globalização são parciais.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-46",
@@ -704,7 +1050,14 @@
       "topic": "Movimentos da Terra, estrutura e subsistemas terrestres",
       "assessment": "Cartografia não cobre integralmente o objetivo.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-47",
@@ -721,7 +1074,14 @@
       "topic": "Geologia, relevo, solos, hidrografia e vegetação",
       "assessment": "Acervo concentra-se em clima e Caatinga.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-48",
@@ -738,7 +1098,18 @@
       "topic": "Demografia, migrações e emprego",
       "assessment": "Sem aula específica identificada.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "0K3t7Kfo7RY",
+          "8eX1EkICOf8",
+          "uEXhfeA44W4"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-49",
@@ -755,7 +1126,16 @@
       "topic": "Blocos econômicos, divisão internacional do trabalho, comércio e capitais",
       "assessment": "Conferir alcance da aula geral de globalização.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "CJfx3XgTjxw"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-50",
@@ -773,7 +1153,16 @@
       "topic": "Geografia regional do Nordeste e da Bahia",
       "assessment": "Regionalização e Caatinga não bastam para economia e organização territorial.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "JbsIuCFg7Ek"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-51",
@@ -790,7 +1179,14 @@
       "topic": "Agricultura, políticas agrícolas, biotecnologia e agricultura orgânica",
       "assessment": "Estrutura fundiária é apenas parte.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-52",
@@ -808,7 +1204,14 @@
       "topic": "Indústria, fontes de energia e redes de comunicação",
       "assessment": "Matriz de transportes não cobre todos os componentes.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-53",
@@ -825,7 +1228,14 @@
       "topic": "Propriedades da matéria, substâncias, alotropia e mudanças de estado",
       "assessment": "Aula de separação de misturas é parcial.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-54",
@@ -842,7 +1252,14 @@
       "topic": "Modelos atômicos, isótopos, configuração eletrônica e propriedades periódicas",
       "assessment": "Aula de organização da tabela não confirma os demais componentes.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-55",
@@ -860,7 +1277,14 @@
       "topic": "Estruturas de Lewis, geometria, polaridade e forças intermoleculares",
       "assessment": "Aulas de ligações não demonstram cobertura completa.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-56",
@@ -877,7 +1301,14 @@
       "topic": "Funções inorgânicas e modelos ácido-base",
       "assessment": "Aula de pH e pOH é parcial.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-57",
@@ -896,7 +1327,14 @@
       "topic": "Gases ideais, soluções, concentração, diluição, solubilidade e classificação de reações",
       "assessment": "Sem aulas específicas suficientes.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-58",
@@ -914,7 +1352,17 @@
       "topic": "Balanceamento, leis ponderais, mol, entalpia e lei de Hess",
       "assessment": "Aulas introdutórias e de reagente limitante são parciais.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "n-U31bpF31Q",
+          "tvBTdngh-tI"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-59",
@@ -932,7 +1380,14 @@
       "topic": "Constantes Kc e Kp, deslocamento do equilíbrio e equilíbrio ácido-base",
       "assessment": "Conferir alcance das aulas introdutórias.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-60",
@@ -952,7 +1407,14 @@
       "topic": "Pilhas e eletrólise em nível conceitual; aplicações civis da radioatividade e impactos industriais",
       "assessment": "Complementar introdução à eletroquímica e polímeros com recursos educacionais conceituais.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-61",
@@ -972,7 +1434,18 @@
       "topic": "Nomenclatura e funções orgânicas, propriedades e biomoléculas",
       "assessment": "Ésteres são somente uma parte.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "h5uSHi7BnFo",
+          "XDCV1tqBOgU",
+          "_ihebP_SmbM"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-62",
@@ -990,7 +1463,20 @@
       "topic": "Composição celular, organelas, procariontes, eucariontes e vírus",
       "assessment": "Introdução à citologia exige conferência de escopo.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "9Nf0EJtwxn0",
+          "0DceyvhL-yY",
+          "qw0nCGTXEOM",
+          "7Azal8mQjmk",
+          "0F-cI7n-1Og"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-63",
@@ -1007,7 +1493,16 @@
       "topic": "Respiração celular e fermentação",
       "assessment": "Aulas atuais priorizam fotossíntese.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "1jMu142iAzw"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-64",
@@ -1026,7 +1521,19 @@
       "topic": "DNA, RNA, síntese proteica, heranças mendelianas e não mendelianas",
       "assessment": "Introdução à genética e Hardy-Weinberg não cobrem o conjunto.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "Mz63cYySbc4",
+          "KAB-ZCP_ie8",
+          "Fgz9w0zGUxM",
+          "4c3bEWWvA9c"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-65",
@@ -1044,7 +1551,14 @@
       "topic": "Taxonomia, domínios, reinos e diversidade biológica",
       "assessment": "Aula de seleção natural não cobre classificação.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-66",
@@ -1061,7 +1575,14 @@
       "topic": "Mutação, recombinação e especiação",
       "assessment": "Aula de tipos de seleção é parcial.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-67",
@@ -1080,7 +1601,17 @@
       "topic": "Relações ecológicas, cadeias, ciclos, impactos e ética da biotecnologia",
       "assessment": "Aula de incidência no ENEM não confirma domínio dos subitens.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "partial-resource-linked",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [
+          "TPb-XICyc8U",
+          "qQEFngqVaaA"
+        ],
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      }
     },
     {
       "id": "lacuna-68",
@@ -1097,7 +1628,14 @@
       "topic": "Doenças, prevenção em saúde pública e origem da vida",
       "assessment": "Saneamento e introdução à Biologia são insuficientes.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-69",
@@ -1115,7 +1653,14 @@
       "topic": "Interfase, reprodução animal, embriologia e reprodução humana educativa",
       "assessment": "Aulas atuais concentram-se em mitose, meiose e angiospermas.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     },
     {
       "id": "lacuna-70",
@@ -1131,7 +1676,14 @@
       "topic": "Fisiologia vegetal: transporte, trocas gasosas e regulação",
       "assessment": "Conferir escopo da aula de fisiologia vegetal; fitormônios não são explicitamente confirmados no texto mapeado.",
       "status": "pending-specific-resource",
-      "reviewLevel": "catalog-metadata"
+      "reviewLevel": "catalog-metadata",
+      "resourceReview": {
+        "status": "awaiting-targeted-review",
+        "reviewLevel": "catalog-metadata",
+        "reviewedAt": "2026-12-04",
+        "youtubeIds": [],
+        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      }
     }
   ],
   "nextSteps": [
@@ -1150,5 +1702,12 @@
     "Física",
     "Química",
     "Biologia"
-  ]
+  ],
+  "resourceReviewSummary": {
+    "reviewedAt": "2026-12-04",
+    "groupsWithPartialLinks": 19,
+    "groupsAwaitingTargetedReview": 51,
+    "groupsConfirmedComplete": 0,
+    "scope": "Revisão incremental dos lotes recentes; não substitui auditoria completa de objetivos. Status original das lacunas preservado."
+  }
 }
