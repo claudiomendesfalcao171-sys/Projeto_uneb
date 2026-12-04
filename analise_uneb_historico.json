@@ -401,7 +401,7 @@
     "questoesAutoraisComEstiloUNEB": 42,
     "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
   },
-  "proximaPrioridadeTecnica": "Revisar a consistência final das classificações históricas do primeiro e segundo dias (2024–2026), conferir contagens por disciplina e manter separadas questões anuladas, itens válidos e questões autorais do banco.",
+  "proximaPrioridadeTecnica": "Auditar a classificação temática das questões de baixa confiança e revisar a fonte oficial do segundo dia de 2025; depois, expandir o acervo de questões autorais com matriz de habilidades e controle de qualidade.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
@@ -455,35 +455,81 @@
     ]
   },
   "comparacaoSegundosDias": {
-    "status": "comparação descritiva concluída",
     "edicoes": [
       2024,
       2025,
       2026
     ],
-    "distribuicaoPorDisciplina": {
-      "Matemática": [
-        15,
-        15,
-        15
-      ],
-      "Física": [
-        8,
-        8,
-        8
-      ],
-      "Química": [
-        8,
-        8,
-        8
-      ],
-      "Biologia": [
-        9,
-        9,
-        9
-      ]
-    },
-    "ressalva": "UNEB 2024 Q32 e UNEB 2026 Q25 foram reclassificadas após conferência dos índices temáticos."
+    "distribuicaoBruta": [
+      {
+        "discipline": "Matemática",
+        "counts": [
+          15,
+          15,
+          15
+        ]
+      },
+      {
+        "discipline": "Física",
+        "counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "discipline": "Química",
+        "counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "discipline": "Biologia",
+        "counts": [
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "distribuicaoValida": [
+      {
+        "discipline": "Matemática",
+        "counts": [
+          15,
+          15,
+          14
+        ]
+      },
+      {
+        "discipline": "Física",
+        "counts": [
+          8,
+          8,
+          8
+        ]
+      },
+      {
+        "discipline": "Química",
+        "counts": [
+          8,
+          7,
+          8
+        ]
+      },
+      {
+        "discipline": "Biologia",
+        "counts": [
+          9,
+          9,
+          9
+        ]
+      }
+    ],
+    "observacao": "As contagens válidas excluem Q26 (2025) e Q4 (2026); em 2024, nenhuma questão do segundo dia foi registrada como anulada.",
+    "limite": "A amostra contém apenas três edições e os temas são agrupamentos amplos, não previsão estatística."
   },
   "progressoPrimeiroDia2026": {
     "status": "completa",
@@ -518,7 +564,36 @@
     ],
     "limites": [
       "A comparação reúne três edições consecutivas, mas os agrupamentos temáticos são amplos e não constituem previsão estatística de incidência.",
-      "Questões anuladas permanecem catalogadas, mas não devem ser consideradas itens válidos na interpretação da distribuição."
+      "A tabela bruta inclui questões anuladas; a distribuição válida exclui Q3 e Q32 (2024), Q18 (2025) e Q42 (2026)."
+    ],
+    "distribuicaoValida": [
+      {
+        "year": 2024,
+        "portuguesLiteratura": 14,
+        "ingles": 10,
+        "geografia": 11,
+        "historia": 8,
+        "filosofia": 0,
+        "validTotal": 43
+      },
+      {
+        "year": 2025,
+        "portuguesLiteratura": 15,
+        "ingles": 9,
+        "geografia": 8,
+        "historia": 11,
+        "filosofia": 1,
+        "validTotal": 44
+      },
+      {
+        "year": 2026,
+        "portuguesLiteratura": 15,
+        "ingles": 10,
+        "geografia": 7,
+        "historia": 12,
+        "filosofia": 0,
+        "validTotal": 44
+      }
     ]
   },
   "progressoPrimeiroDia2025": {
