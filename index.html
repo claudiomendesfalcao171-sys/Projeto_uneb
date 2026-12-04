@@ -366,7 +366,7 @@ function updateArchiveScore(examId,dayId){
  let checked=0,correct=0,answered=0;
  for(let n=1;n<=day.questions;n++){const x=data[n]||{};if(x.answer)answered++;if(x.answer&&x.key){checked++;if(x.answer===x.key)correct++}}
  const el=document.getElementById("archive-score");
- if(el)el.textContent=checked?correct+"/"+checked+" acertos nas "+checked+" questions com gabarito preenchido · "+answered+"/"+day.questions+" answereds":answered+"/"+day.questions+" answered · preencha o gabarito para calcular os acertos";
+ if(el)el.textContent=checked?correct+"/"+checked+" correct out of "+checked+" questions with an answer key · "+answered+"/"+day.questions+" answered":answered+"/"+day.questions+" answered · enter the answer key to calculate your score";
 }
 function renderArchive(){
  const previousExam=document.getElementById("archive-exam")?.value,previousDay=document.getElementById("archive-day")?.value;
@@ -872,7 +872,7 @@ function renderFlashcards(){
      +"<button onclick=\"startFlashcardSession('all')\">Study collection</button></div>"
      +"<p class=\"m\">Review intervals and personal cards are saved in this browser and kept separate for each account. They are not synced across devices.</p></div>"
      +"<div class=\"card\"><h3>"+(editing?"Edit my flashcard":"Create a flashcard")+"</h3><label for=\"fc-topic\">Topic</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"e.g. Newton’s laws\" value=\""+esc(editing?.topic||"")+"\">"
-     +"<label for=\"fc-area\">Subject area</label><select id=\"fc-area\"><option "+(selectedArea==="Geral"?"selected":"")+">Geral</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
+     +"<label for=\"fc-area\">Subject area</label><select id=\"fc-area\"><option value="Geral" "+(selectedArea==="Geral"?"selected":"")+">General</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
      +"<label for=\"fc-front\">Front · question</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Write a question or concept to remember\">"+esc(editing?.front||"")+"</textarea>"
      +"<label for=\"fc-back\">Back · answer</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Write the answer or explanation\">"+esc(editing?.back||"")+"</textarea>"
      +"<button class=\"p\" onclick=\"createFlashcard()\">"+(editing?"Save changes":"Save flashcard")+"</button>"+(editing?" <button onclick=\"cancelFlashcardEdit()\">Cancel editing</button>":"")+"</div>"
@@ -1606,11 +1606,11 @@ async function finalizeSim(timeExpired){
   });
   const areaRows=AREAS.filter(area=>byArea[area]).map(area=>{
     const row=byArea[area],accuracy=row.total?Math.round(row.correct/row.total*100):0,attempted=row.answered?Math.round(row.correct/row.answered*100):null;
-    return '<div style="padding:10px 0;border-bottom:1px solid var(--bd)"><div class="row" style="justify-content:space-between"><b>'+area+'</b><span class="m">'+row.correct+'/'+row.total+' acertos · '+accuracy+'% da prova</span></div><div class="bar"><i style="width:'+accuracy+'%"></i></div><p class="m">'+row.answered+'/'+row.total+' answered · '+row.blank+' unanswered · '+(attempted===null?'sem respostas':attempted+'% entre answereds')+'</p></div>';
+    return '<div style="padding:10px 0;border-bottom:1px solid var(--bd)"><div class="row" style="justify-content:space-between"><b>'+area+'</b><span class="m">'+row.correct+'/'+row.total+' acertos · '+accuracy+'% da prova</span></div><div class="bar"><i style="width:'+accuracy+'%"></i></div><p class="m">'+row.answered+'/'+row.total+' answered · '+row.blank+' unanswered · '+(attempted===null?'no answers yet':attempted+'% of answered questions')+'</p></div>';
   }).join("");
   const disciplineRows=Object.entries(byDiscipline).sort((a,b)=>a[1].area.localeCompare(b[1].area,"pt-BR")||a[1].discipline.localeCompare(b[1].discipline,"pt-BR")).map(([key,row])=>{
     const accuracy=row.total?Math.round(row.correct/row.total*100):0,attempted=row.answered?Math.round(row.correct/row.answered*100):null;
-    return '<div style="padding:8px 0;border-bottom:1px solid var(--bd)"><div class="row" style="justify-content:space-between"><b>'+esc(row.discipline)+'</b><span class="m">'+row.correct+'/'+row.total+' acertos · '+accuracy+'% da prova</span></div><div class="bar"><i style="width:'+accuracy+'%"></i></div><p class="m">'+row.answered+'/'+row.total+' answered · '+row.blank+' unanswered · '+(attempted===null?'sem respostas':attempted+'% entre answereds')+'</p></div>';
+    return '<div style="padding:8px 0;border-bottom:1px solid var(--bd)"><div class="row" style="justify-content:space-between"><b>'+esc(row.discipline)+'</b><span class="m">'+row.correct+'/'+row.total+' acertos · '+accuracy+'% da prova</span></div><div class="bar"><i style="width:'+accuracy+'%"></i></div><p class="m">'+row.answered+'/'+row.total+' answered · '+row.blank+' unanswered · '+(attempted===null?'no answers yet':attempted+'% of answered questions')+'</p></div>';
   }).join("");
   const pending=readQueue().length,marked=z.marked.length;
   const answerReview=z.items.map((q,index)=>{
