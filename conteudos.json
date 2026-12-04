@@ -206,10 +206,7 @@
     ],
     "tip": "Em questões de texto, não basta nomear a classe: explique o efeito que a palavra produz no contexto.",
     "matrixTopics": [
-      "Gramática",
-      "Crase",
-      "Verbos",
-      "Semântica"
+      "Gramática"
     ]
   },
   {
@@ -1031,6 +1028,62 @@
     "tip": "Diferencie a relação entre textos (intertextualidade) da forma como a narrativa apresenta a fala (discurso direto, indireto ou indireto livre). São recursos distintos, embora possam aparecer juntos.",
     "matrixTopics": [
       "Intertextualidade e paródia"
+    ]
+  },
+  {
+    "id": "ling-verbos",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Verbos",
+    "title": "Verbos: tempos, modos, vozes e efeitos de sentido",
+    "summary": "Os verbos organizam a predicação e situam processos no tempo, no modo e na voz. Em textos, a escolha de uma forma verbal pode indicar certeza, hipótese, ordem, continuidade, anterioridade ou distanciamento do enunciador. A interpretação depende do contexto e da relação entre as orações.",
+    "concepts": [
+      "Modo indicativo apresenta, em geral, processos como fatos ou informações assumidas pelo enunciador; o subjuntivo aparece frequentemente em hipóteses, desejos e possibilidades.",
+      "O imperativo é usado em ordens, pedidos, orientações e convites, com efeitos que dependem da situação comunicativa.",
+      "O presente pode indicar hábito, fato geral ou presente histórico; o valor temporal não é determinado apenas pela forma isolada.",
+      "O pretérito perfeito costuma apresentar processo concluído; o imperfeito pode indicar duração, hábito ou cenário passado.",
+      "O futuro do pretérito pode expressar hipótese, condição, polidez ou fato futuro em relação a um momento passado.",
+      "Voz ativa, passiva e reflexiva organizam de maneiras diferentes a relação entre sujeito e processo verbal.",
+      "Em períodos compostos, observe a correlação entre tempos e modos, especialmente em construções condicionais e concessivas."
+    ],
+    "example": "Em “Se os dados fossem atualizados, a equipe publicaria o relatório”, as formas verbais constroem uma condição hipotética e sua consequência.",
+    "solution": [
+      "Identifique as formas verbais e seus modos: “fossem” está no subjuntivo; “publicaria” está no futuro do pretérito do indicativo.",
+      "Observe a relação entre as orações: a primeira apresenta a condição; a segunda, o resultado condicionado.",
+      "Interprete o conjunto como hipótese, não como afirmação de que a atualização ocorreu ou de que o relatório foi publicado.",
+      "Na análise de voz, pergunte quem pratica a ação e quem a recebe; compare “A equipe publicou o relatório” com “O relatório foi publicado pela equipe”."
+    ],
+    "tip": "Não classifique o tempo verbal mecanicamente. Explique o valor que a forma assume naquela situação textual.",
+    "matrixTopics": [
+      "Verbos"
+    ]
+  },
+  {
+    "id": "ling-semantica",
+    "area": "Linguagens",
+    "disciplina": "Língua Portuguesa",
+    "topic": "Semântica",
+    "title": "Semântica: relações de sentido e ambiguidade",
+    "summary": "A semântica estuda os sentidos das palavras e das construções linguísticas. Em provas, é importante interpretar o significado contextual, reconhecer relações lexicais e perceber como escolhas vocabulares, polissemia e ambiguidades alteram a leitura.",
+    "concepts": [
+      "Sinonímia é a aproximação de sentidos; a substituição depende do contexto e raramente é perfeita em todos os usos.",
+      "Antonímia estabelece oposição de sentido, que pode ser gradual, complementar ou relacional.",
+      "Homonímia envolve formas iguais na escrita ou na pronúncia com significados distintos; paronímia envolve formas semelhantes.",
+      "Polissemia ocorre quando uma mesma palavra desenvolve sentidos relacionados, selecionados pelo contexto.",
+      "Denotação corresponde ao uso mais literal; conotação envolve sentidos figurados ou associados.",
+      "Ambiguidade ocorre quando uma construção permite mais de uma interpretação; pode ser intencional ou prejudicar a clareza.",
+      "O sentido de uma expressão depende também de relações sintáticas, contexto discursivo, ironia e conhecimento compartilhado."
+    ],
+    "example": "Na frase “O banco fechou cedo”, a palavra “banco” pode designar uma instituição financeira ou um assento, dependendo do contexto.",
+    "solution": [
+      "Localize a palavra cujo sentido está sendo analisado.",
+      "Considere as demais informações do enunciado para identificar qual significado é compatível.",
+      "Se a questão pedir substituição, teste se o sinônimo preserva o sentido e o registro naquele contexto.",
+      "Se houver duas leituras possíveis, identifique os elementos que geram a ambiguidade e explique como o contexto pode resolvê-la."
+    ],
+    "tip": "Em questões de semântica, não escolha sinônimos apenas pelo dicionário: verifique o sentido construído no trecho.",
+    "matrixTopics": [
+      "Semântica"
     ]
   }
 ]
