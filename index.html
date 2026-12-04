@@ -426,7 +426,7 @@ async function loadLessons(){if(L.length)return true;try{const r=await fetch("/c
 
 /* ===== ARMAZENAMENTO E FILA OFFLINE (Parte 2) ===== */
 // A função API é declarada após as rotinas da fila local.
-// Parte 2: fila local de respostas pendentes, separada por conta.
+// Part 2: offline queue of pending answers, separated by account.
 const S={d:null,view:"home",quiz:null,user:null,syncing:false};
 const QUEUE_PREFIX="rota-uneb-outbox-v2:";
 const UUID_PATTERN=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
