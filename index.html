@@ -305,14 +305,14 @@ const EXAM_ARCHIVE=[
 {id:"day2",label:"Day 2 — Mathematics and Natural Sciences",questions:40,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0"}]}
 ];
 const HISTORICAL_COVERAGE_2026=[
- {discipline:"Língua Portuguesa e Literatura",range:"Questions 1–15",pattern:"Leitura de textos literários, efeitos de sentido, recursos linguísticos e análise contextualizada.",skills:"Inferência textual e análise linguística em contexto."},
- {discipline:"Inglês",range:"Questions 16–25",pattern:"Textos-base em inglês, compreensão global, inferência, coesão e vocabulário contextual.",skills:"Ideia central, referente pronominal e intenção comunicativa."},
- {discipline:"História",range:"Questions 26–37",pattern:"Fontes históricas, processos sociais, relações de poder e contextualização de acontecimentos.",skills:"Relacionar agentes, interesses, causas e consequências."},
- {discipline:"Geografia e Atualidades",range:"Questions 38–45",pattern:"Mapas, dados, geopolítica, globalização e circulação cultural.",skills:"Leitura espacial e articulação entre escalas."},
- {discipline:"Matemática",range:"Questions 1–15",pattern:"Problemas contextualizados envolvendo proporcionalidade, periodicidade, geometria, coordenadas e modelagem.",skills:"Traduzir situações em modelos matemáticos."},
- {discipline:"Física",range:"Questions 16–23",pattern:"Fenômenos cotidianos, óptica, calor e equilíbrio/torque.",skills:"Selecionar princípios físicos e relacionar grandezas."},
- {discipline:"Química",range:"Questions 24–31",pattern:"Química orgânica, combustíveis, propriedades físico-químicas e pH.",skills:"Relacionar estrutura, propriedade e aplicação."},
- {discipline:"Biologia",range:"Questions 32–40",pattern:"Fisiologia vegetal, hormônios e evolução/seleção natural.",skills:"Aplicar conceitos a fenômenos biológicos."}
+ {discipline:"Portuguese Language and Literature",range:"Questions 1–15",pattern:"Reading literary texts, interpreting meaning and language effects, and analyzing language in context.",skills:"Textual inference and contextual language analysis."},
+ {discipline:"English",range:"Questions 16–25",pattern:"English source texts, overall comprehension, inference, cohesion, and contextual vocabulary.",skills:"Main idea, pronoun reference, and communicative purpose."},
+ {discipline:"History",range:"Questions 26–37",pattern:"Historical sources, social processes, power relations, and contextualizing events.",skills:"Connecting actors, interests, causes, and consequences."},
+ {discipline:"Geography and Current Affairs",range:"Questions 38–45",pattern:"Maps, data, geopolitics, globalization, and cultural flows.",skills:"Spatial reading and connections across geographic scales."},
+ {discipline:"Mathematics",range:"Questions 1–15",pattern:"Contextualized problems involving proportionality, periodicity, geometry, coordinates, and modeling.",skills:"Translating situations into mathematical models."},
+ {discipline:"Physics",range:"Questions 16–23",pattern:"Everyday phenomena, optics, heat, and equilibrium/torque.",skills:"Selecting physical principles and relating quantities."},
+ {discipline:"Chemistry",range:"Questions 24–31",pattern:"Organic chemistry, fuels, physicochemical properties, and pH.",skills:"Connecting structure, properties, and applications."},
+ {discipline:"Biology",range:"Questions 32–40",pattern:"Plant physiology, hormones, and evolution/natural selection.",skills:"Applying concepts to biological phenomena."}
 ];
 function renderHistoricalPatterns(){
  return '<details class="card"><summary><b>Patterns observed in previous exams</b></summary><p class="m">A qualitative sample identified in the 2024, 2025, and 2026 UNEB exam booklets. The ranges below describe the subject distribution in the 2026 booklet; they are not counts of recurring topics.</p><div class="grid">'+HISTORICAL_COVERAGE_2026.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+'</b><p class="m">'+esc(x.range)+'</p><p>'+esc(x.pattern)+'</p><p class="m">Skill: '+esc(x.skills)+'</p></article>').join('')+'</div><h3>Cross-cutting skills observed</h3><ul><li>Interpret source texts and make inferences without overreaching.</li><li>Read maps, charts, tables, and images while considering legends, scale, and units.</li><li>Connect actors, interests, causes, and consequences in History and the Humanities.</li><li>Model contextualized situations in Mathematics and apply concepts in the Natural Sciences.</li></ul><p class="m">There is no statistical topic ranking yet: that requires classifying every question in the complete exam booklets. The patterns above can guide practice, but should not be treated as predictions of future exam content.</p></details>';
@@ -387,7 +387,7 @@ function renderArchive(){
 }
 
 /* ===== BANCO DE QUESTÕES AUTORAIS ===== */
-const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
+const AREAS=["Mathematics","Linguagens","Natureza","Humanas"];
 let Q=[];
 let L=[];
 let EDITAL_MATRIX=null;
@@ -1154,12 +1154,12 @@ function saveNote(key,fieldId){
 
 /* ===== GLOSSÁRIO DE CONCEITOS ===== */
 const GLOSSARY=[
-{id:"g-funcao",area:"Matemática",term:"Função",definition:"Relação que associa cada elemento de um conjunto de partida a exatamente um elemento de um conjunto de chegada.",example:"Em f(x)=2x+1, cada valor de x determina um único resultado."},
-{id:"g-razao",area:"Matemática",term:"Razão",definition:"Comparação entre duas grandezas por meio de uma divisão, respeitando as unidades envolvidas.",example:"Se há 2 meninas para 3 meninos, a razão entre as quantidades é 2/3."},
-{id:"g-proporcao",area:"Matemática",term:"Proporção",definition:"Igualdade entre duas razões. Em a/b=c/d, com denominadores não nulos, vale a·d=b·c.",example:"2/3 = 4/6 é uma proporção."},
-{id:"g-probabilidade",area:"Matemática",term:"Probabilidade",definition:"Medida da chance de um evento ocorrer. Em um espaço equiprovável, divide-se o número de casos favoráveis pelo total de casos possíveis.",example:"Em um dado honesto, a chance de obter número par é 3/6 = 1/2."},
-{id:"g-mediana",area:"Matemática",term:"Mediana",definition:"Valor central de uma lista de dados organizada em ordem. Com quantidade par de dados, é a média dos dois valores centrais.",example:"Em 2, 4, 7, 9, a mediana é (4+7)/2 = 5,5."},
-{id:"g-funcao-afim",area:"Matemática",term:"Função afim",definition:"Função escrita como f(x)=ax+b. Seu gráfico é uma reta; a indica a inclinação e b o ponto em que cruza o eixo y.",example:"f(x)=3x+2 é crescente porque a=3 é positivo."},
+{id:"g-funcao",area:"Mathematics",term:"Função",definition:"Relação que associa cada elemento de um conjunto de partida a exatamente um elemento de um conjunto de chegada.",example:"Em f(x)=2x+1, cada valor de x determina um único resultado."},
+{id:"g-razao",area:"Mathematics",term:"Razão",definition:"Comparação entre duas grandezas por meio de uma divisão, respeitando as unidades envolvidas.",example:"Se há 2 meninas para 3 meninos, a razão entre as quantidades é 2/3."},
+{id:"g-proporcao",area:"Mathematics",term:"Proporção",definition:"Igualdade entre duas razões. Em a/b=c/d, com denominadores não nulos, vale a·d=b·c.",example:"2/3 = 4/6 é uma proporção."},
+{id:"g-probabilidade",area:"Mathematics",term:"Probabilidade",definition:"Medida da chance de um evento ocorrer. Em um espaço equiprovável, divide-se o número de casos favoráveis pelo total de casos possíveis.",example:"Em um dado honesto, a chance de obter número par é 3/6 = 1/2."},
+{id:"g-mediana",area:"Mathematics",term:"Mediana",definition:"Valor central de uma lista de dados organizada em ordem. Com quantidade par de dados, é a média dos dois valores centrais.",example:"Em 2, 4, 7, 9, a mediana é (4+7)/2 = 5,5."},
+{id:"g-funcao-afim",area:"Mathematics",term:"Função afim",definition:"Função escrita como f(x)=ax+b. Seu gráfico é uma reta; a indica a inclinação e b o ponto em que cruza o eixo y.",example:"f(x)=3x+2 é crescente porque a=3 é positivo."},
 {id:"g-inercia",area:"Física",term:"Inércia",definition:"Tendência de um corpo de manter seu estado de repouso ou de movimento retilíneo uniforme quando a força resultante é nula.",example:"Ao frear um ônibus, os passageiros tendem a continuar em movimento."},
 {id:"g-forca-resultante",area:"Física",term:"Força resultante",definition:"Soma vetorial de todas as forças que atuam sobre um corpo. É ela que determina sua aceleração pela segunda lei de Newton.",example:"Duas forças opostas de 10 N e 4 N produzem resultante de 6 N no sentido da maior."},
 {id:"g-energia",area:"Física",term:"Energia",definition:"Grandeza associada à capacidade de produzir transformações. Pode aparecer em formas como cinética, potencial, térmica e elétrica.",example:"Uma bola em movimento possui energia cinética."},
@@ -1199,14 +1199,14 @@ function renderGlossary(){
 
 /* ===== CADERNO DE FÓRMULAS ===== */
 const FORMULAS=[
-{id:"m-porcentagem",area:"Matemática",title:"Porcentagem",formula:"p% = p/100",use:"Transformar uma porcentagem em fração ou número decimal.",example:"15% = 15/100 = 0,15."},
-{id:"m-media",area:"Matemática",title:"Média aritmética",formula:"\u1e8b = (x1 + x2 + ... + xn)/n",use:"Calcular o valor médio de um conjunto de dados.",example:"Para 6, 8 e 10: média = (6 + 8 + 10)/3 = 8."},
-{id:"m-velocidade",area:"Matemática",title:"Velocidade média",formula:"v_m = Δs/Δt",use:"Relacionar deslocamento e intervalo de tempo.",example:"120 km em 2 h: v_m = 60 km/h."},
-{id:"m-juros",area:"Matemática",title:"Juros simples",formula:"J = C · i · t",use:"Calcular juros quando a taxa incide sempre sobre o capital inicial.",example:"R$ 1.000 a 2% ao mês por 3 meses: J = 1.000 · 0,02 · 3 = R$ 60."},
-{id:"m-montante",area:"Matemática",title:"Montante em juros simples",formula:"M = C + J = C(1 + i·t)",use:"Encontrar o total acumulado em juros simples.",example:"Com capital de R$ 1.000 e juros de R$ 60, M = R$ 1.060."},
-{id:"m-pitagoras",area:"Matemática",title:"Teorema de Pitágoras",formula:"a² = b² + c²",use:"Relacionar a hipotenusa (a) e os catetos (b e c) em triângulo retângulo.",example:"Catetos 3 e 4: a² = 9 + 16; a = 5."},
-{id:"m-area-circulo",area:"Matemática",title:"Subject area do círculo",formula:"A = πr²",use:"Calcular a área de um círculo de raio r.",example:"Para r = 2 cm: A = 4π cm²."},
-{id:"m-prob",area:"Matemática",title:"Probabilidade clássica",formula:"P(A) = casos favoráveis / casos possíveis",use:"Situações com resultados equiprováveis.",example:"Em um dado honesto, P(sair 6) = 1/6."},
+{id:"m-porcentagem",area:"Mathematics",title:"Porcentagem",formula:"p% = p/100",use:"Transformar uma porcentagem em fração ou número decimal.",example:"15% = 15/100 = 0,15."},
+{id:"m-media",area:"Mathematics",title:"Média aritmética",formula:"\u1e8b = (x1 + x2 + ... + xn)/n",use:"Calcular o valor médio de um conjunto de dados.",example:"Para 6, 8 e 10: média = (6 + 8 + 10)/3 = 8."},
+{id:"m-velocidade",area:"Mathematics",title:"Velocidade média",formula:"v_m = Δs/Δt",use:"Relacionar deslocamento e intervalo de tempo.",example:"120 km em 2 h: v_m = 60 km/h."},
+{id:"m-juros",area:"Mathematics",title:"Juros simples",formula:"J = C · i · t",use:"Calcular juros quando a taxa incide sempre sobre o capital inicial.",example:"R$ 1.000 a 2% ao mês por 3 meses: J = 1.000 · 0,02 · 3 = R$ 60."},
+{id:"m-montante",area:"Mathematics",title:"Montante em juros simples",formula:"M = C + J = C(1 + i·t)",use:"Encontrar o total acumulado em juros simples.",example:"Com capital de R$ 1.000 e juros de R$ 60, M = R$ 1.060."},
+{id:"m-pitagoras",area:"Mathematics",title:"Teorema de Pitágoras",formula:"a² = b² + c²",use:"Relacionar a hipotenusa (a) e os catetos (b e c) em triângulo retângulo.",example:"Catetos 3 e 4: a² = 9 + 16; a = 5."},
+{id:"m-area-circulo",area:"Mathematics",title:"Subject area do círculo",formula:"A = πr²",use:"Calcular a área de um círculo de raio r.",example:"Para r = 2 cm: A = 4π cm²."},
+{id:"m-prob",area:"Mathematics",title:"Probabilidade clássica",formula:"P(A) = casos favoráveis / casos possíveis",use:"Situações com resultados equiprováveis.",example:"Em um dado honesto, P(sair 6) = 1/6."},
 {id:"f-velocidade",area:"Física",title:"Movimento uniforme",formula:"s = s₀ + v·t",use:"Determinar a posição em movimento com velocidade constante.",example:"s₀ = 10 m, v = 2 m/s e t = 5 s: s = 20 m."},
 {id:"f-aceleracao",area:"Física",title:"Aceleração média",formula:"a_m = Δv/Δt",use:"Calcular a variação da velocidade por intervalo de tempo.",example:"De 4 m/s para 16 m/s em 3 s: a_m = 4 m/s²."},
 {id:"f-newton",area:"Física",title:"Monunda lei de Newton",formula:"F_resultante = m·a",use:"Relacionar força resultante, massa e aceleração.",example:"m = 2 kg e a = 3 m/s²: F = 6 N."},
@@ -1473,15 +1473,15 @@ function pickExamProportionalGroup(pool,count,disciplines,label){
 function unebExamItems(day){
   if(day===1){
     return shuffleList([
-      ...pickExamProportionalGroup(Q.filter(q=>["Língua Portuguesa","Literatura"].includes(q.disciplina)),15,["Língua Portuguesa","Literatura"],"Português e Literatura"),
-      ...pickExamGroup(Q.filter(q=>q.disciplina==="Inglês"),10,"Língua Estrangeira (Inglês)"),
-      ...pickExamProportionalGroup(Q.filter(q=>["História","Geografia","Atualidades"].includes(q.disciplina)),20,["História","Geografia","Atualidades"],"Ciências Humanas — História, Geografia e Atualidades")
+      ...pickExamProportionalGroup(Q.filter(q=>["Língua Portuguesa","Literatura"].includes(q.disciplina)),15,["Língua Portuguesa","Literatura"],"Portuguese Language and Literature"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="English"),10,"English as a Foreign Language"),
+      ...pickExamProportionalGroup(Q.filter(q=>["História","Geografia","Atualidades"].includes(q.disciplina)),20,["História","Geografia","Atualidades"],"Humanities — History, Geography, and Current Affairs")
     ]);
   }
   if(day===2){
     return shuffleList([
-      ...pickExamGroup(Q.filter(q=>q.disciplina==="Matemática"),15,"Matemática"),
-      ...pickExamProportionalGroup(Q.filter(q=>q.area==="Natureza"),25,["Biologia","Física","Química"],"Ciências da Natureza")
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Mathematics"),15,"Mathematics"),
+      ...pickExamProportionalGroup(Q.filter(q=>q.area==="Natureza"),25,["Biologia","Física","Química"],"Natural Sciences")
     ]);
   }
   throw new Error("Invalid exam day.");
