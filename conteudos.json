@@ -72,7 +72,10 @@
       "O sapo é consumidor secundário, pois se alimenta do gafanhoto.",
       "A cobra é consumidor terciário nessa cadeia simplificada."
     ],
-    "tip": "Não confunda fluxo de energia com ciclagem da matéria: a energia flui pelo ecossistema, enquanto elementos químicos podem ser reutilizados."
+    "tip": "Não confunda fluxo de energia com ciclagem da matéria: a energia flui pelo ecossistema, enquanto elementos químicos podem ser reutilizados.",
+    "matrixTopics": [
+      "Ecologia"
+    ]
   },
   {
     "id": "hum-historia-ba",
@@ -258,7 +261,10 @@
       "A proporção genotípica é 1 AA : 2 Aa : 1 aa.",
       "Com dominância completa, a proporção fenotípica é 3 dominante : 1 recessivo."
     ],
-    "tip": "As proporções mendelianas dependem das hipóteses do problema; leia se há dominância completa, codominância ou herança ligada ao sexo."
+    "tip": "As proporções mendelianas dependem das hipóteses do problema; leia se há dominância completa, codominância ou herança ligada ao sexo.",
+    "matrixTopics": [
+      "Genética"
+    ]
   },
   {
     "id": "nat-cinematica",
@@ -566,7 +572,11 @@
       "Organelas membranosas também são características desse tipo celular.",
       "Células animais, vegetais, de fungos e de muitos protistas são eucarióticas."
     ],
-    "tip": "Compare células procarióticas e eucarióticas pela organização do material genético e pela presença de organelas membranosas."
+    "tip": "Compare células procarióticas e eucarióticas pela organização do material genético e pela presença de organelas membranosas.",
+    "matrixTopics": [
+      "Biologia",
+      "Citologia"
+    ]
   },
   {
     "id": "nat-eletricidade",
@@ -2050,6 +2060,202 @@
     "tip": "Ao analisar globalização, pergunte não apenas quem participa dos fluxos, mas quem controla etapas estratégicas e captura maior valor.",
     "matrixTopics": [
       "Globalização e geopolítica"
+    ]
+  },
+  {
+    "id": "bio-fotossintese",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Organismos autotróficos e fotossíntese",
+    "title": "Autotrofia e fotossíntese: matéria e energia",
+    "summary": "Organismos autotróficos produzem matéria orgânica a partir de substâncias inorgânicas, utilizando energia luminosa ou química. Na fotossíntese, plantas, algas e algumas bactérias convertem energia luminosa em energia química, sustentando grande parte das cadeias alimentares e participando dos ciclos do carbono e do oxigênio.",
+    "concepts": [
+      "Autotrofia é a produção de matéria orgânica a partir de substâncias inorgânicas; pode ocorrer por fotossíntese ou quimiossíntese.",
+      "Na fotossíntese oxigênica, água e dióxido de carbono participam do processo, e o oxigênio liberado provém da água.",
+      "A fase fotoquímica ocorre nas membranas dos tilacoides e envolve absorção de luz, transporte de elétrons e produção de ATP e NADPH.",
+      "O ciclo de Calvin ocorre no estroma dos cloroplastos e utiliza ATP e NADPH para incorporar carbono em moléculas orgânicas.",
+      "Clorofila e outros pigmentos absorvem diferentes faixas da luz; a energia absorvida pode ser utilizada nas reações fotoquímicas.",
+      "A taxa fotossintética pode ser limitada por fatores como intensidade luminosa, concentração de CO₂, temperatura e disponibilidade de água.",
+      "Fotossíntese e respiração celular são processos diferentes e complementares no fluxo de energia e na transformação da matéria."
+    ],
+    "example": "Uma planta mantida sem luz por período prolongado reduz a taxa de reações dependentes de luz e, consequentemente, a disponibilidade de ATP e NADPH para a fixação de carbono.",
+    "solution": [
+      "Identifique se a questão trata da fase fotoquímica, da fixação de carbono ou de fatores limitantes.",
+      "Relacione a luz à produção de ATP e NADPH e a etapa de fixação à incorporação do CO₂.",
+      "Observe qual variável foi alterada e como ela afeta a taxa do processo.",
+      "Não confunda liberação de oxigênio na fotossíntese com produção de energia por respiração celular."
+    ],
+    "tip": "O oxigênio liberado na fotossíntese oxigênica vem da água, não do dióxido de carbono.",
+    "matrixTopics": [
+      "Organismos autotróficos e fotossíntese"
+    ]
+  },
+  {
+    "id": "bio-evolucao-selecao",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Evolução e seleção natural",
+    "title": "Evolução: seleção natural, adaptação e variabilidade",
+    "summary": "A evolução biológica corresponde a mudanças nas características hereditárias das populações ao longo das gerações. A seleção natural atua sobre variações existentes, favorecendo indivíduos que, em determinado ambiente, deixam maior contribuição reprodutiva para as gerações seguintes.",
+    "concepts": [
+      "A variabilidade genética surge por mutações, recombinação e outros processos que geram diferenças hereditárias entre indivíduos.",
+      "A seleção natural atua sobre fenótipos; quando diferenças são herdáveis e afetam o sucesso reprodutivo, frequências de características podem mudar ao longo das gerações.",
+      "Adaptação é uma característica que aumenta o sucesso reprodutivo em determinado contexto ambiental, não uma mudança intencional do indivíduo.",
+      "Deriva genética altera frequências alélicas por acaso, com efeitos mais intensos em populações pequenas.",
+      "Fluxo gênico ocorre quando indivíduos ou gametas migram entre populações e introduzem ou removem alelos.",
+      "Especiação pode ocorrer quando barreiras reprodutivas reduzem o fluxo gênico entre populações ao longo do tempo.",
+      "Evolução não possui finalidade predeterminada; o ambiente seleciona variações existentes, enquanto mutações não surgem porque os organismos precisam delas."
+    ],
+    "example": "Se insetos resistentes a determinado inseticida sobrevivem e deixam mais descendentes, a frequência de alelos associados à resistência pode aumentar na população.",
+    "solution": [
+      "Identifique a variação presente antes da pressão seletiva.",
+      "Observe qual característica influencia sobrevivência ou reprodução no ambiente descrito.",
+      "Verifique se a característica é herdável e se os indivíduos portadores deixam mais descendentes.",
+      "Conclua sobre a mudança na população ao longo de gerações, não sobre uma transformação intencional de cada indivíduo."
+    ],
+    "tip": "A seleção natural não cria a variação de que o organismo precisa; ela altera a frequência de variantes herdáveis já existentes.",
+    "matrixTopics": [
+      "Evolução e seleção natural"
+    ]
+  },
+  {
+    "id": "bio-saude-doencas",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Saúde",
+    "title": "Saúde, prevenção e relações entre ambiente e sociedade",
+    "summary": "A saúde envolve dimensões biológicas, sociais, ambientais e econômicas. A compreensão de doenças exige distinguir agentes causadores, formas de transmissão, fatores de risco e medidas de prevenção, reconhecendo que saneamento, vacinação, alimentação, moradia e acesso aos serviços influenciam as condições de saúde coletiva.",
+    "concepts": [
+      "Doenças infecciosas são causadas por agentes como vírus, bactérias, fungos, protozoários e helmintos; doenças não transmissíveis possuem outros mecanismos e fatores de risco.",
+      "A cadeia de transmissão pode envolver agente, reservatório, porta de saída, via de transmissão, porta de entrada e hospedeiro suscetível.",
+      "Vacinas estimulam a resposta imunológica e contribuem para proteção individual e coletiva, reduzindo a circulação de determinados agentes.",
+      "Saneamento básico, água tratada, manejo de resíduos e controle de vetores reduzem riscos associados a diversas doenças.",
+      "Prevenção primária busca evitar o aparecimento da doença; prevenção secundária envolve detecção precoce; prevenção terciária reduz complicações e limitações.",
+      "Resistência antimicrobiana pode ser favorecida pelo uso inadequado de antimicrobianos e pela seleção de microrganismos resistentes.",
+      "Indicadores de saúde devem ser interpretados considerando faixa etária, território, condições socioeconômicas e acesso aos serviços."
+    ],
+    "example": "A redução de água parada em áreas urbanas, associada a saneamento e vigilância, pode diminuir criadouros de mosquitos transmissores de doenças.",
+    "solution": [
+      "Identifique o agente ou fator de risco e o mecanismo de transmissão, quando houver.",
+      "Diferencie medidas individuais, coletivas e ambientais de prevenção.",
+      "Relacione as condições de moradia, saneamento e acesso à saúde à distribuição do problema.",
+      "Interprete indicadores sem atribuir causalidade a uma única variável quando os dados não permitem."
+    ],
+    "tip": "Em questões de saúde coletiva, não reduza o problema ao comportamento individual: condições ambientais e sociais também interferem na prevenção.",
+    "matrixTopics": [
+      "Saúde"
+    ]
+  },
+  {
+    "id": "bio-meiose-divisao",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Divisão celular e meiose",
+    "title": "Divisão celular: mitose, meiose e variabilidade genética",
+    "summary": "A divisão celular permite crescimento, renovação de tecidos e reprodução. A mitose conserva o número de cromossomos nas células-filhas, enquanto a meiose reduz esse número pela metade e contribui para a variabilidade genética por recombinação e segregação dos cromossomos.",
+    "concepts": [
+      "Na intérfase, a célula cresce e duplica seu DNA na fase S antes da divisão.",
+      "A mitose envolve uma divisão nuclear que, em condições usuais, gera duas células-filhas geneticamente semelhantes à célula original.",
+      "A meiose inclui duas divisões sucessivas após uma única duplicação do DNA, formando células haploides.",
+      "Na prófase I da meiose ocorre pareamento de cromossomos homólogos e pode haver crossing-over entre cromátides não irmãs.",
+      "A segregação independente dos pares de cromossomos homólogos contribui para diferentes combinações cromossômicas nos gametas.",
+      "Na meiose I separam-se cromossomos homólogos; na meiose II separam-se cromátides-irmãs.",
+      "Não disjunção é uma falha de separação cromossômica que pode produzir gametas com número anormal de cromossomos."
+    ],
+    "example": "Uma espécie diploide com 2n = 8 forma, por meiose normal, células haploides com n = 4 cromossomos.",
+    "solution": [
+      "Identifique se o processo descrito é mitose ou meiose e qual sua função biológica.",
+      "Determine se a separação envolve homólogos ou cromátides-irmãs.",
+      "Acompanhe o número de cromossomos e a quantidade de DNA em cada etapa.",
+      "Se houver não disjunção, identifique em qual divisão ocorreu a falha e quais gametas podem ser formados."
+    ],
+    "tip": "Na meiose I separam-se os cromossomos homólogos; na meiose II, as cromátides-irmãs.",
+    "matrixTopics": [
+      "Divisão celular e meiose"
+    ]
+  },
+  {
+    "id": "bio-angiospermas",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Reprodução das angiospermas",
+    "title": "Angiospermas: flores, polinização e dupla fecundação",
+    "summary": "As angiospermas são plantas que produzem flores e sementes protegidas por frutos. Sua reprodução envolve formação de grãos de pólen e óvulos, polinização, crescimento do tubo polínico e dupla fecundação, processo característico do grupo.",
+    "concepts": [
+      "A flor é a estrutura reprodutiva das angiospermas; estames produzem grãos de pólen e carpelos contêm os óvulos.",
+      "Polinização é a transferência do grão de pólen da antera ao estigma, podendo ocorrer por vento, água ou animais.",
+      "Após a polinização, o grão de pólen pode germinar e formar o tubo polínico, que conduz os gametas masculinos até o saco embrionário.",
+      "Na dupla fecundação, um gameta masculino se une à oosfera e forma o zigoto diploide; o outro se une aos núcleos polares e origina o endosperma, geralmente triploide.",
+      "O óvulo desenvolve-se em semente após a fecundação, enquanto o ovário geralmente origina o fruto.",
+      "A semente contém o embrião e reservas nutritivas, que podem sustentar o desenvolvimento inicial da nova planta.",
+      "A dispersão de sementes pode ocorrer por animais, vento, água e outros mecanismos, favorecendo a ocupação de novos ambientes."
+    ],
+    "example": "Na dupla fecundação, um núcleo espermático forma o zigoto com a oosfera e outro participa da formação do endosperma.",
+    "solution": [
+      "Identifique as estruturas florais envolvidas e diferencie pólen de óvulo.",
+      "Acompanhe o percurso do grão de pólen e a formação do tubo polínico.",
+      "Diferencie os dois eventos de fecundação e seus produtos: zigoto e endosperma.",
+      "Relacione óvulo à semente e ovário ao fruto, observando exceções e modificações botânicas quando indicadas."
+    ],
+    "tip": "Não confunda polinização com fecundação: a primeira é a transferência do pólen; a segunda envolve a união dos gametas.",
+    "matrixTopics": [
+      "Reprodução das angiospermas"
+    ]
+  },
+  {
+    "id": "bio-fisiologia-vegetal",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Fisiologia vegetal e hormônios",
+    "title": "Fisiologia vegetal: fitormônios e respostas das plantas",
+    "summary": "As plantas regulam crescimento, desenvolvimento e respostas ambientais por meio de sinais químicos e processos fisiológicos. Os fitormônios atuam em diferentes tecidos e etapas, e seus efeitos dependem da concentração, do órgão, do estágio de desenvolvimento e da interação com outros hormônios.",
+    "concepts": [
+      "Auxinas participam do alongamento celular, dominância apical, formação de raízes e respostas tropísticas.",
+      "Giberelinas estimulam alongamento do caule, germinação de sementes e, em algumas espécies, floração e desenvolvimento de frutos.",
+      "Citocininas estimulam divisão celular e podem retardar a senescência de folhas, atuando em interação com auxinas.",
+      "Etileno é um hormônio gasoso associado ao amadurecimento de frutos, abscisão e respostas a estresses.",
+      "Ácido abscísico participa de respostas ao estresse hídrico, incluindo fechamento dos estômatos e dormência de sementes.",
+      "Fototropismo é uma resposta de crescimento orientada pela luz; a distribuição desigual de auxina pode contribuir para a curvatura do caule.",
+      "Fitormônios não atuam isoladamente: a resposta depende de equilíbrio entre sinais e condições ambientais."
+    ],
+    "example": "Em muitos caules, a iluminação lateral promove redistribuição de auxina e crescimento diferencial, levando à curvatura em direção à luz.",
+    "solution": [
+      "Identifique o processo fisiológico ou a resposta ambiental descrita.",
+      "Associe o fitormônio às funções mais características, sem supor que ele tenha um único efeito em todos os tecidos.",
+      "Considere a concentração, o órgão e a interação com outros hormônios.",
+      "Relacione a resposta ao benefício adaptativo ou ao estágio de desenvolvimento da planta."
+    ],
+    "tip": "Memorize funções típicas dos fitormônios, mas interprete sempre o tecido e o contexto da questão.",
+    "matrixTopics": [
+      "Fisiologia vegetal e hormônios"
+    ]
+  },
+  {
+    "id": "bio-hardy-weinberg",
+    "area": "Natureza",
+    "disciplina": "Biologia",
+    "topic": "Equilíbrio de Hardy-Weinberg",
+    "title": "Genética de populações: equilíbrio de Hardy-Weinberg",
+    "summary": "O princípio de Hardy-Weinberg descreve condições em que frequências alélicas e genotípicas permanecem constantes entre gerações. O modelo funciona como referência para investigar evolução em populações e exige distinguir frequências de alelos, genótipos e fenótipos.",
+    "concepts": [
+      "Para um gene com dois alelos A e a, as frequências alélicas podem ser representadas por p e q, com p + q = 1.",
+      "Sob as condições do equilíbrio, as frequências genotípicas esperadas são p² para AA, 2pq para Aa e q² para aa.",
+      "As condições idealizadas incluem população muito grande, acasalamento ao acaso, ausência de seleção, mutação e migração significativas.",
+      "O modelo permite estimar frequências genotípicas esperadas a partir das frequências alélicas, mas não demonstra sozinho a causa de um desvio observado.",
+      "Se a frequência do genótipo recessivo for conhecida e o equilíbrio for uma hipótese plausível, q² pode ser usado para estimar q e, depois, p.",
+      "Desvios em relação às expectativas podem estar associados a seleção, migração, deriva genética, mutação, acasalamento não aleatório ou estrutura populacional.",
+      "Comparações estatísticas entre valores observados e esperados precisam considerar tamanho amostral, hipótese do modelo e limites da inferência."
+    ],
+    "example": "Se q = 0,2, então p = 0,8; as frequências esperadas são AA = 0,64, Aa = 0,32 e aa = 0,04.",
+    "solution": [
+      "Identifique se os dados informam frequência alélica, genotípica ou fenotípica.",
+      "Use p + q = 1 para relacionar os alelos e p² + 2pq + q² = 1 para as frequências genotípicas.",
+      "Calcule as frequências esperadas e, se necessário, converta-as em números absolutos multiplicando pelo tamanho da população.",
+      "Compare resultados observados e esperados sem atribuir automaticamente um desvio a uma causa específica."
+    ],
+    "tip": "Não confunda q com q²: q representa a frequência do alelo recessivo; q² representa a frequência genotípica recessiva esperada sob o modelo.",
+    "matrixTopics": [
+      "Equilíbrio de Hardy-Weinberg"
     ]
   }
 ]
