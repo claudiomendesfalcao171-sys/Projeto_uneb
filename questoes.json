@@ -7198,5 +7198,73 @@
     "notaProveniencia": "Questão inédita e autoral; não reproduz item oficial.",
     "prioridadeTreino": "nucleo",
     "justificativaPrioridade": "Amplia Óptica com cálculo de posição e características da imagem."
+  },
+  {
+    "id": "q221",
+    "area": "Natureza",
+    "topic": "Polímeros e materiais",
+    "fonte": "Autoral",
+    "q": "Uma cooperativa recebe dois tipos de resíduos plásticos. O material X pode ser aquecido e moldado novamente diversas vezes, enquanto o material Y, após a cura, mantém uma estrutura rígida que não pode ser fundida e remodelada sem sofrer degradação. A diferença está associada principalmente ao fato de que:",
+    "o": [
+      "X é um polímero termofixo e Y é um termoplástico, ambos com cadeias sem ligações entre si.",
+      "X apresenta comportamento termoplástico, enquanto Y apresenta uma rede de ligações cruzadas característica de materiais termofixos.",
+      "X é formado apenas por monômeros naturais, enquanto Y é necessariamente metálico.",
+      "Y possui cadeias mais livres e móveis, por isso não pode ser aquecido novamente.",
+      "a possibilidade de remodelagem depende somente da cor do polímero, não de sua estrutura."
+    ],
+    "a": 1,
+    "e": "Termoplásticos amolecem quando aquecidos e podem ser moldados novamente, pois suas cadeias não formam uma rede tridimensional rígida de ligações cruzadas permanentes. Termofixos, após a cura, apresentam ligações cruzadas que restringem o movimento das cadeias; por isso, não podem ser simplesmente fundidos e remodelados. A reciclagem de ambos depende também de composição, aditivos, contaminação e tecnologia disponível.",
+    "disciplina": "Química",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Questão autoral sobre relação entre estrutura dos polímeros, propriedades térmicas e possibilidades de reaproveitamento.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "relacionar estrutura molecular e propriedade dos materiais",
+      "interpretar aplicação tecnológica e ambiental"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Amplia o tópico de polímeros e materiais com comparação entre termoplásticos e termofixos."
+  },
+  {
+    "id": "q222",
+    "area": "Natureza",
+    "topic": "Funções orgânicas: ésteres e esterificação",
+    "fonte": "Autoral",
+    "q": "Ésteres podem ser obtidos pela reação entre um ácido carboxílico e um álcool. Em uma síntese, ácido etanoico reage com etanol em meio ácido, formando um produto orgânico e água. O produto orgânico esperado pertence à função:",
+    "o": [
+      "aldeído, pois ocorre oxidação do grupo hidroxila do álcool.",
+      "cetona, pois o carbono da carbonila passa a ligar-se a dois carbonos.",
+      "éter, pois a reação elimina o oxigênio da carbonila e une duas cadeias.",
+      "éster, formado pela ligação entre o grupo acila do ácido e o oxigênio proveniente do álcool.",
+      "amida, pois o meio ácido introduz nitrogênio na cadeia orgânica."
+    ],
+    "a": 3,
+    "e": "Na esterificação de Fischer, um ácido carboxílico reage com um álcool, em meio ácido, formando éster e água. O ácido etanoico fornece a parte CH₃COO– e o etanol fornece o grupo etila; o produto é o etanoato de etila (acetato de etila), cuja função orgânica é éster. A reação é reversível, e a remoção de água pode favorecer a formação do produto.",
+    "disciplina": "Química",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Questão autoral sobre identificação de função orgânica a partir de uma reação de esterificação.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "reconhecer funções orgânicas a partir de transformações",
+      "relacionar reagentes, produtos e condições de reação"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Amplia a cobertura de funções orgânicas e esterificação, tópico específico da matriz."
   }
 ]
