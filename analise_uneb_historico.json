@@ -1069,7 +1069,40 @@
         "A página oficial de provas anteriores também foi localizada no portal da edição 2023; ela reproduz a listagem histórica de 2018 a 2012.",
         "Para 2018, foi localizada uma publicação oficial específica de 04/01/2018 intitulada Gabarito definitivo das provas do Processo Seletivo Vestibular 2018.",
         "As páginas oficiais dos portais 2018 e 2023 retornaram erro ao tentar abrir seus conteúdos completos nesta sessão. Portanto, os destinos diretos dos arquivos e os conteúdos dos PDFs permanecem pendentes de inspeção.",
-        "Não usar espelhos de terceiros como substitutos do gabarito oficial quando houver divergência ou quando a versão/modelo não estiver claramente identificado."
+        "Não usar espelhos de terceiros como substitutos do gabarito oficial quando houver divergência ou quando a versão/modelo não estiver claramente identificado.",
+        "Foi localizado diretamente um PDF oficial do UNEB 2016 — segundo dia, demais cursos, Caderno 2, código 49251. O índice recupera o início do caderno, questões de Matemática e a página 21 identificada como gabarito preliminar. O gabarito definitivo e a classificação integral ainda precisam ser confirmados."
+      ],
+      "documentosIndividuaisLocalizados": [
+        {
+          "ano": 2016,
+          "edicao": "Processo Seletivo UNEB 2016",
+          "dia": 2,
+          "versao": "demais cursos — Caderno 2",
+          "codigoCaderno": "49251",
+          "tipo": "caderno-oficial-pdf",
+          "url": "https://www.vestibular2017.uneb.br/wp-content/themes/vestibular/docs/UNEB2016_cad2.pdf",
+          "evidencias": [
+            {
+              "pagina": 1,
+              "descricao": "Identificação do Processo Seletivo 2016, segundo dia, código 49251; questões de Matemática 1–15."
+            },
+            {
+              "pagina": 2,
+              "descricao": "Continuação de Matemática, questões 5–8, com enunciados e alternativas."
+            },
+            {
+              "pagina": 21,
+              "descricao": "Página identificada como Gabarito Preliminar para o caderno de código 49251, incluindo Matemática e Ciências da Natureza."
+            }
+          ],
+          "estruturaInferidaDoCaderno": {
+            "matematica": "questões 1–15",
+            "cienciasDaNatureza": "questões 16–40",
+            "totalQuestoes": 40
+          },
+          "status": "pdf-oficial-localizado-e-conteudo-parcial-indexado; revisao-integral-e-gabarito-definitivo-pendentes",
+          "limites": "A indexação confirma páginas específicas e um gabarito preliminar no próprio PDF. Não foram transcritas letras do gabarito, nem confirmado gabarito definitivo pós-recursos, nem realizada classificação integral das 40 questões."
+        }
       ]
     },
     "estruturaDeProvaHistorica": [
