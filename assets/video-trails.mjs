@@ -1,6 +1,7 @@
 // Rota UNEB — interface de trilhas de vídeo, carregada somente ao abrir a seção.
 import {readVideoProgress,setVideoCompleted,videoCompletion,embedUrl} from "./video-progress.mjs";
 import {mountVideoSync} from "./video-sync.mjs";
+import {mountPriorities} from "./curricular-priorities.mjs";
 const idPattern=/^[a-z0-9][a-z0-9-]{0,160}$/;
 const youtubePattern=/^[A-Za-z0-9_-]{11}$/;
 const normalize=value=>String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
@@ -92,6 +93,7 @@ export function mountVideoTrails(root,catalog,options){
  root.innerHTML='<div class="video-page"><div class="section-heading"><div><p class="eyebrow">TRILHAS DE APRENDIZAGEM</p><h1>Videoaulas</h1><p class="m">Estude por disciplina, eixo e assunto, com aulas gratuitas selecionadas.</p></div></div>'+
  '<div class="grid video-metrics">'+[["Módulos",counts.modules],["Assuntos catalogados",counts.topics],["Assuntos com aula inicial",counts.covered+"/"+counts.topics],["Vídeos com metadados conferidos",counts.videos]].map(([label,n])=>'<article class="card"><div class="n">'+n+'</div><div class="m">'+label+'</div></article>').join("")+'</div>'+
  '<section class="card"><h2>Meu progresso em videoaulas</h2><p id="video-completion" role="status"></p><div class="bar"><i id="video-progress-bar" style="width:0%"></i></div><p class="m">Marque a aula como concluída após estudar. Abrir um vídeo não registra conclusão. O progresso fica neste dispositivo, separado por conta e sem alterar XP.</p><p id="video-progress-status" class="m" role="status">'+esc(progressError)+'</p><details id="video-sync"><summary>Sincronizar entre dispositivos</summary><p class="m">Compare os registros antes de escolher qual manter. Nenhum dado é enviado ou substituído automaticamente.</p><button type="button" data-sync-load>Consultar progresso na nuvem</button><p class="m" data-sync-status role="status"></p><div data-sync-list></div></details></section>'+
+ '<details class="card" id="video-curricular-priorities"><summary>Prioridades de estudo — incidência histórica da UNEB</summary></details>'+
  '<section class="card"><p class="m">Estrutura derivada da matriz curricular atual; a conferência integral do edital ainda está pendente. Só são exibidos vídeos gratuitos com metadados verificados. Isso não significa que toda a aula foi assistida ou todo o objetivo curricular foi coberto. Ausência de vídeo não significa ausência do assunto no edital.</p><div class="video-filters">'+
  '<label>Disciplina<select id="video-discipline"><option value="">Todas as disciplinas</option>'+disciplines.map(d=>'<option value="'+esc(d)+'">'+esc(d)+'</option>').join("")+'</select></label>'+
  '<label>Busca<input id="video-search" type="search" placeholder="Assunto, eixo ou título"></label>'+
@@ -159,4 +161,12 @@ export function mountVideoTrails(root,catalog,options){
   if(button.dataset.practice){const t=catalog.topics.get(button.dataset.practice);if(!t)return;const r=topicResources(t,options.matrix,options.questions,options.lessons);if(r.questions.length)options.onPractice(r.questions[0]);}
  });
  redraw();
+ mountPriorities(root.querySelector("#video-curricular-priorities"),catalog,{active:options.isActive||(()=>true),onModule:id=>{
+  const m=catalog.modules.find(x=>x.id===id);
+  if(!m)return;
+  select.value=m.discipline;search.value="";status.value="";
+  redraw();
+  const node=[...results.querySelectorAll("details[data-module]")].find(n=>n.dataset.module===id);
+  if(node){node.open=true;openIds.add(id);node.querySelector("summary")?.focus();node.scrollIntoView?.({block:"start"});}
+ }});
 }
