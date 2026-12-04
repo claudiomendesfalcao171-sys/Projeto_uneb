@@ -1277,8 +1277,8 @@ function go(v){
       <section class="dashboard-hero"><div class="hero-copy"><span class="hero-kicker">NEXT STEP</span><h2>${due?"Time to review":weak?"Strengthen your priority area":"Start with smart practice"}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${due?"go('review')":'startQuiz("adapt")'}">${due?"Review now":"Start smart practice"}</button><button class="hero-secondary" onclick="go('plan')">View study plan</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
       <div class="dashboard-metrics">
         <article class="metric-card"><span class="metric-icon">✓</span><div class="n">${hoje}</div><div class="m">Questions today</div></article>
-        <article class="metric-card"><span class="metric-icon">↗</span><div class="n">${S.d.streak}</div><div class="m">Dias seguidos</div></article>
-        <article class="metric-card"><span class="metric-icon">✦</span><div class="n">${S.d.xp}</div><div class="m">Pontos acumulados</div></article>
+        <article class="metric-card"><span class="metric-icon">↗</span><div class="n">${S.d.streak}</div><div class="m">Streak days</div></article>
+        <article class="metric-card"><span class="metric-icon">✦</span><div class="n">${S.d.xp}</div><div class="m">Points earned</div></article>
         <article class="metric-card"><span class="metric-icon">▤</span><div class="n">${completedLessons}<small> / ${L.length}</small></div><div class="m">Lessons completed</div></article>
       </div>
       <div class="section-heading"><div><p class="eyebrow">QUICK ACCESS</p><h2>What would you like to do?</h2></div><span class="m">Choose a section to continue</span></div>
