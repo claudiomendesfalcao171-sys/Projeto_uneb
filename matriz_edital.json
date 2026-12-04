@@ -516,6 +516,18 @@
           "pattern": "Relacionar fitormônios, crescimento, amadurecimento e respostas fisiológicas das plantas."
         }
       ]
+    },
+    {
+      "name": "Sociologia",
+      "items": [
+        {
+          "label": "Trabalho, tecnologia e desigualdade",
+          "topics": [
+            "Trabalho, tecnologia e desigualdade"
+          ],
+          "pattern": "Analisar como mudanças tecnológicas reorganizam o trabalho, as formas de controle, a autonomia e a distribuição de custos e riscos."
+        }
+      ]
     }
   ]
 }
