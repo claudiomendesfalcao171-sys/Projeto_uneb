@@ -1008,23 +1008,27 @@
     "disciplina": "Língua Portuguesa",
     "topic": "Intertextualidade e paródia",
     "title": "Intertextualidade, paráfrase e paródia",
-    "summary": "Intertextualidade é a relação que um texto estabelece com outro texto ou repertório cultural. Essa relação pode ocorrer por citação explícita, alusão, paráfrase ou paródia, produzindo sentidos que dependem do reconhecimento do diálogo entre as obras.",
+    "summary": "Intertextualidade é a relação que um texto estabelece com outro texto ou repertório cultural. Essa relação pode ocorrer por citação explícita, alusão, paráfrase ou paródia. A leitura também exige reconhecer como a fala de personagens e outras vozes são incorporadas à narrativa por discurso direto, indireto e indireto livre.",
     "concepts": [
       "Citação reproduz um fragmento de outro texto e pode indicar explicitamente sua fonte.",
       "Alusão faz referência indireta a uma obra, personagem, frase ou acontecimento conhecido.",
       "Paráfrase retoma uma ideia ou estrutura com reformulação, preservando em geral seu sentido central.",
       "Paródia transforma um texto reconhecível, frequentemente com humor, crítica ou inversão de expectativas.",
       "Intertextualidade depende do repertório do leitor, mas as pistas do próprio texto devem sustentar a interpretação.",
-      "O diálogo entre textos pode reforçar, atualizar ou contestar sentidos do texto retomado."
+      "O diálogo entre textos pode reforçar, atualizar ou contestar sentidos do texto retomado.",
+      "Discurso direto apresenta a fala da personagem de modo direto, frequentemente com marcas gráficas e verbos de elocução.",
+      "Discurso indireto incorpora a fala ao enunciado do narrador, com adaptações de pessoa, tempo e organização sintática.",
+      "Discurso indireto livre mistura a voz do narrador e a perspectiva da personagem sem uma fronteira explícita, exigindo atenção ao contexto."
     ],
-    "example": "Uma propaganda recria a estrutura de um conto conhecido, substituindo o conflito original por uma situação ligada ao consumo consciente.",
+    "example": "Um anúncio recria a estrutura de um conto conhecido e, em uma narrativa, o narrador incorpora os pensamentos de uma personagem sem usar marcas de citação.",
     "solution": [
       "Identifique os elementos que permitem reconhecer o texto ou gênero retomado.",
       "Compare a estrutura e os sentidos do texto original com a nova versão.",
       "Observe se a transformação preserva a ideia central ou altera o sentido para produzir crítica ou humor.",
-      "Explique o efeito da relação intertextual no contexto da mensagem atual."
+      "Explique o efeito da relação intertextual no contexto da mensagem atual.",
+      "Quando houver fala ou pensamento de personagem, observe se a voz aparece diretamente, mediada pelo narrador ou mesclada à perspectiva narrativa."
     ],
-    "tip": "Para distinguir paráfrase de paródia, observe o efeito da transformação: reformulação de sentido ou recriação crítica e frequentemente humorística.",
+    "tip": "Diferencie a relação entre textos (intertextualidade) da forma como a narrativa apresenta a fala (discurso direto, indireto ou indireto livre). São recursos distintos, embora possam aparecer juntos.",
     "matrixTopics": [
       "Intertextualidade e paródia"
     ]
