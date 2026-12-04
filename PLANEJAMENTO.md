@@ -1,0 +1,56 @@
+# Rota UNEB — planejamento estratégico vivo
+
+Objetivo: uma plataforma de preparação para o vestibular da UNEB, com português (Brasil) na interface, inglês como língua estrangeira, preparação objetiva sem módulo de redação, histórico de estudo confiável e prioridade para provas reais. Este roteiro orienta as próximas intervenções; a ordem pode ser ajustada quando houver dependências técnicas ou regressões.
+
+## Ordem de execução
+
+| Prioridade | Fase | Entrega verificável |
+|---|---|---|
+| P0 | Estabilidade, conta e idioma | Corrigir regressões, revisar português, alterar senha com segurança, gerenciar sessões, confirmar migrações e funcionamento real. |
+| P1 | Fonte curricular e arquitetura | Conferir o Anexo II na publicação primária, versionar a matriz; separar camada de dados, serviços, componentes e módulos de aprendizagem sem quebrar rotas, IDs ou dados. |
+| P1 | Módulos de videoaulas gratuitas | Catálogo por eixo e assunto; curadoria de links do YouTube; trilhas integradas a aulas, questões, revisão e planejamento. Cobertura medida por assunto, não por número de links. |
+| P1 | Provas oficiais UNEB | Consolidar cadernos e gabaritos por versão, expandir o acervo e integrar a resolução autorizada de itens reais; preservar links oficiais quando a reprodução integral não estiver autorizada. |
+| P1 | Resolução em vídeo por questão oficial | Um vídeo principal específico para cada questão oficial disponível, vinculado à edição, dia, versão do caderno e número. Depende de identificação inequívoca do item e de vídeo correspondente. |
+| P2 | Sincronização de estudo | Progresso das provas, aulas, vídeos, revisões, favoritos e planejador com conflitos tratados e exportação. |
+| P2 | Pedagogia e seleção inteligente | Incidência histórica medida em amostra documentada, recomendações por lacunas e desempenho, questões tradicionais de nível compatível e autorais de apoio. |
+| P2 | Design responsivo | Revisão do desktop e celular, acessibilidade, navegação e carregamento progressivo. |
+| P3 | Validação final | Testes integrados no navegador e no Cloudflare/D1, auditoria de conteúdo, desempenho e links. |
+
+## Estratégia de aprendizagem com vídeo
+
+Cada disciplina agrupa eixos do edital; cada eixo referencia assuntos com IDs estáveis. Um assunto pode pertencer a mais de um eixo sem duplicar seu acervo ou progresso. A matriz atual possui 55 eixos em 9 grupos curriculares; o catálogo inicial contém 123 etiquetas distintas por grupo. Esses números não atestam cobertura integral do edital.
+
+- Organizar por pré-requisitos: fundamentos, teoria, exemplos resolvidos, aplicações no padrão UNEB e revisão.
+- Curadoria por assunto: videoaula principal gratuita e, quando útil, reforço, revisão curta ou resolução de exercícios. Preferir explicações em português; preservar os textos de língua inglesa quando pedagogicamente pertinentes.
+- Atribuir duração, canal, título, ID de vídeo, papel pedagógico, nível, assuntos efetivamente cobertos, data de verificação e estado de disponibilidade. Não cadastrar links inventados nem tratar uma busca como videoaula selecionada.
+- Abrir pelo YouTube ou usar incorporação oficial sob demanda (sem reprodução automática); fallback para abrir no YouTube se o autor bloquear incorporação. Não copiar, baixar ou republicar vídeos. A reprodução depende da disponibilidade pública do serviço e dos direitos do autor.
+- Preferir vídeo focado, correto, gratuito, com boa explicação e escopo adequado ao edital. Evitar exigir inscrição ou pagamento. Registrar lacunas quando não houver vídeo adequado.
+- Interface dinâmica: busca, filtros, duração, pré-requisitos, trilha sugerida, marcar como estudado manualmente, reabrir aula, praticar questões relacionadas. Não assumir que abrir um vídeo equivale a assisti-lo ou dominar o conteúdo.
+- Diagnóstico futuro: associar erros e assuntos fracos a vídeos específicos; priorizar revisão pendente e incidência comprovada; não inferir incidência apenas pela quantidade de questões autorais.
+- Métricas separadas: eixos representados, assuntos identificados, assuntos com videoaula principal verificada, lacunas curriculares, resoluções verificadas por edição e porcentagem de cobertura. Nunca apresentar um catálogo vazio como conteúdo pronto.
+
+## Vídeos de resolução de questões reais
+
+Usar uma chave composta por edição, dia, versão exata do caderno e número, com link oficial e, quando possível, vínculo ao ID estável da questão. Não misturar numeração de cadernos diferentes. O vídeo principal deve resolver a questão exata, e o vínculo deve ser conferido pelo enunciado, alternativas e gabarito final. Pode ser um trecho de uma resolução completa se houver marcação temporal precisa e conferida; nesse caso, indicar o intervalo e não apresentar o vídeo como exclusivo da questão. Se a questão for anulada, identificar essa condição. Não usar vídeo genérico como resolução individual. Ausência de vídeo mantém estado pendente.
+
+Meta: uma resolução gratuita principal por questão oficial elegível, sem prometer disponibilidade universal. Vídeos extras são opcionais. Preservar procedência e licença; quando não houver autorização para reprodução da questão na plataforma, permitir resolver pelo caderno original vinculado. Uma aula autoral similar nunca será classificada como questão oficial.
+
+## Sequência de implementação dos módulos
+
+1. Definir catálogo de IDs estáveis e testes de correspondência com a matriz existente (estrutura inicial em `catalogo_videoaulas.json`).
+2. Conferir o edital em fonte primária; detalhar etiquetas amplas em objetivos de aprendizagem, registrar dependências e versionar a matriz.
+3. Modularizar carregamento e componentes; criar página de trilhas, filtros e estados vazios sem afetar estudos existentes.
+4. Curar um lote piloto por disciplina, validar links, metadados e adequação; medir lacunas reais.
+5. Expandir por prioridade comprovada e pré-requisitos até cobrir todos os assuntos do edital verificado.
+6. Integrar cada aula e vídeo ao banco, diagnóstico, revisão e planejador, com progresso separado e sem contagem artificial de XP.
+7. Consolidar provas reais por edição e versão; acrescentar resoluções individuais verificadas por lote.
+8. Revalidar periodicamente links, restrições de incorporação e atualização do edital. Substituir vídeos indisponíveis sem apagar o progresso.
+
+## Estado desta rodada
+
+- Registro estratégico e estrutura inicial de módulos: implementados.
+- Conferência primária do edital e curadoria audiovisual: pendentes.
+- Nenhum vídeo real foi cadastrado nesta rodada.
+- Interface das trilhas, player e progresso audiovisual: pendentes.
+- Migrações 3 e 4 no D1: dependem de confirmação da aplicação no ambiente existente.
+- Últimos testes confirmados antes desta rodada: commit `0cf35902` aprovado; a nova execução deve ser verificada separadamente.

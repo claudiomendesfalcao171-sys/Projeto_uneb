@@ -1,0 +1,1324 @@
+{
+  "schemaVersion": 1,
+  "edital": "UNEB Vestibular 2027 — Edital 082/2026, Anexo II",
+  "matrixFile": "matriz_edital.json",
+  "notice": "Estrutura inicial derivada da matriz curricular existente. Não comprova cobertura integral do Anexo II. Nenhum vídeo foi verificado ou cadastrado nesta etapa. Os temas do banco são etiquetas curriculares, não necessariamente a granularidade final de cada aula.",
+  "modules": [
+    {
+      "id": "mod-lingua-portuguesa-01",
+      "discipline": "Língua Portuguesa",
+      "axis": "Interpretação, tipologias e gêneros textuais",
+      "order": 1,
+      "topicIds": [
+        "lingua-portuguesa--interpretacao",
+        "lingua-portuguesa--tipologia-textual",
+        "lingua-portuguesa--funcoes-da-linguagem",
+        "lingua-portuguesa--inferencia-e-efeitos-de-sentido"
+      ]
+    },
+    {
+      "id": "mod-lingua-portuguesa-02",
+      "discipline": "Língua Portuguesa",
+      "axis": "Coesão, coerência e relações entre partes do texto",
+      "order": 2,
+      "topicIds": [
+        "lingua-portuguesa--conjuncoes",
+        "lingua-portuguesa--coesao-e-referencia-pronominal"
+      ]
+    },
+    {
+      "id": "mod-lingua-portuguesa-03",
+      "discipline": "Língua Portuguesa",
+      "axis": "Gramática contextualizada e recursos linguísticos",
+      "order": 3,
+      "topicIds": [
+        "lingua-portuguesa--gramatica",
+        "lingua-portuguesa--crase",
+        "lingua-portuguesa--figuras-de-linguagem",
+        "lingua-portuguesa--verbos",
+        "lingua-portuguesa--semantica"
+      ]
+    },
+    {
+      "id": "mod-lingua-portuguesa-04",
+      "discipline": "Língua Portuguesa",
+      "axis": "Variação linguística e adequação",
+      "order": 4,
+      "topicIds": [
+        "lingua-portuguesa--variacao-linguistica"
+      ]
+    },
+    {
+      "id": "mod-lingua-portuguesa-05",
+      "discipline": "Língua Portuguesa",
+      "axis": "Intertextualidade e formas do discurso",
+      "order": 5,
+      "topicIds": [
+        "lingua-portuguesa--intertextualidade-e-parodia"
+      ]
+    },
+    {
+      "id": "mod-literatura-brasileira-01",
+      "discipline": "Literatura Brasileira",
+      "axis": "Leitura literária e contextualização histórico-cultural",
+      "order": 1,
+      "topicIds": [
+        "literatura-brasileira--romantismo-brasileiro",
+        "literatura-brasileira--realismo-brasileiro",
+        "literatura-brasileira--modernismo-brasileiro",
+        "literatura-brasileira--literatura-e-contexto-social",
+        "literatura-brasileira--literatura-brasileira-jorge-amado-e-capitaes-da-areia"
+      ]
+    },
+    {
+      "id": "mod-literatura-brasileira-02",
+      "discipline": "Literatura Brasileira",
+      "axis": "Século XIX: Romantismo e Realismo",
+      "order": 2,
+      "topicIds": [
+        "literatura-brasileira--romantismo-brasileiro",
+        "literatura-brasileira--realismo-brasileiro"
+      ]
+    },
+    {
+      "id": "mod-literatura-brasileira-03",
+      "discipline": "Literatura Brasileira",
+      "axis": "Século XX e tendências contemporâneas",
+      "order": 3,
+      "topicIds": [
+        "literatura-brasileira--modernismo-brasileiro",
+        "literatura-brasileira--literatura-e-contexto-social",
+        "literatura-brasileira--literatura-brasileira-jorge-amado-e-capitaes-da-areia"
+      ]
+    },
+    {
+      "id": "mod-ingles-01",
+      "discipline": "Inglês",
+      "axis": "Compreensão de textos verbais e não verbais",
+      "order": 1,
+      "topicIds": [
+        "ingles--reading-comprehension",
+        "ingles--main-idea",
+        "ingles--reading-comprehension-main-idea",
+        "ingles--text-genre-and-purpose",
+        "ingles--multimodal-text-and-communicative-purpose",
+        "ingles--reading-comprehension-inference"
+      ]
+    },
+    {
+      "id": "mod-ingles-02",
+      "discipline": "Inglês",
+      "axis": "Inferência lexical, sinonímia e vocabulário em contexto",
+      "order": 2,
+      "topicIds": [
+        "ingles--vocabulary-in-context",
+        "ingles--inference",
+        "ingles--false-cognates",
+        "ingles--phrasal-verbs",
+        "ingles--synonyms-and-antonyms"
+      ]
+    },
+    {
+      "id": "mod-ingles-03",
+      "discipline": "Inglês",
+      "axis": "Coesão, conectores e referência pronominal",
+      "order": 3,
+      "topicIds": [
+        "ingles--pronoun-reference",
+        "ingles--connectors",
+        "ingles--reference-and-inference"
+      ]
+    },
+    {
+      "id": "mod-ingles-04",
+      "discipline": "Inglês",
+      "axis": "Conhecimentos linguísticos funcionais",
+      "order": 4,
+      "topicIds": [
+        "ingles--verb-tenses",
+        "ingles--passive-voice",
+        "ingles--second-conditional",
+        "ingles--prepositions-of-time-and-place"
+      ]
+    },
+    {
+      "id": "mod-ingles-05",
+      "discipline": "Inglês",
+      "axis": "Classes de palavras e formação de palavras",
+      "order": 5,
+      "topicIds": [
+        "ingles--word-formation-and-affixes",
+        "ingles--word-classes-and-grammatical-function"
+      ]
+    },
+    {
+      "id": "mod-historia-atualidades-01",
+      "discipline": "História / Atualidades",
+      "axis": "Antiguidade e mundo medieval",
+      "order": 1,
+      "topicIds": [
+        "historia-atualidades--historia-geral"
+      ]
+    },
+    {
+      "id": "mod-historia-atualidades-02",
+      "discipline": "História / Atualidades",
+      "axis": "Modernidade, expansão e colonização",
+      "order": 2,
+      "topicIds": [
+        "historia-atualidades--conquista-das-americas-e-aliancas-indigenas",
+        "historia-atualidades--colonizacao-portuguesa-e-governo-geral",
+        "historia-atualidades--independencia-da-bahia",
+        "historia-atualidades--economia-acucareira-colonial",
+        "historia-atualidades--salvador-como-capital-colonial",
+        "historia-atualidades--historia-da-bahia"
+      ]
+    },
+    {
+      "id": "mod-historia-atualidades-03",
+      "discipline": "História / Atualidades",
+      "axis": "Revoluções e capitalismo industrial",
+      "order": 3,
+      "topicIds": [
+        "historia-atualidades--revolucao-industrial",
+        "historia-atualidades--revolucao-industrial-e-trabalho"
+      ]
+    },
+    {
+      "id": "mod-historia-atualidades-04",
+      "discipline": "História / Atualidades",
+      "axis": "Brasil Império, escravidão e Primeira República",
+      "order": 4,
+      "topicIds": [
+        "historia-atualidades--brasil-imperio",
+        "historia-atualidades--abolicao-e-interesses-economicos",
+        "historia-atualidades--movimentos-sociais-da-primeira-republica"
+      ]
+    },
+    {
+      "id": "mod-historia-atualidades-05",
+      "discipline": "História / Atualidades",
+      "axis": "Século XX, guerras, Guerra Fria e mundo contemporâneo",
+      "order": 5,
+      "topicIds": [
+        "historia-atualidades--era-vargas",
+        "historia-atualidades--democracia-antiga-e-moderna"
+      ]
+    },
+    {
+      "id": "mod-historia-atualidades-06",
+      "discipline": "História / Atualidades",
+      "axis": "Atualidades e questões socioambientais",
+      "order": 6,
+      "topicIds": [
+        "historia-atualidades--mudancas-climaticas-e-vulnerabilidade-socioambiental",
+        "historia-atualidades--mudancas-climaticas-e-eventos-extremos",
+        "historia-atualidades--risco-ambiental-e-urbanizacao",
+        "historia-atualidades--globalizacao-e-geopolitica"
+      ]
+    },
+    {
+      "id": "mod-historia-atualidades-07",
+      "discipline": "História / Atualidades",
+      "axis": "Mundo feudal e formação do mundo islâmico",
+      "order": 7,
+      "topicIds": [
+        "historia-atualidades--mundo-feudal-e-formacao-do-mundo-islamico"
+      ]
+    },
+    {
+      "id": "mod-geografia-01",
+      "discipline": "Geografia",
+      "axis": "Cartografia, escalas e leitura espacial",
+      "order": 1,
+      "topicIds": [
+        "geografia--cartografia-e-escala",
+        "geografia--geopolitica-e-leitura-de-mapas"
+      ]
+    },
+    {
+      "id": "mod-geografia-02",
+      "discipline": "Geografia",
+      "axis": "Natureza, clima e questões ambientais",
+      "order": 2,
+      "topicIds": [
+        "geografia--climatologia",
+        "geografia--ecologia",
+        "geografia--mudancas-climaticas-e-vulnerabilidade-socioambiental",
+        "geografia--mudancas-climaticas-e-eventos-extremos",
+        "geografia--bioma-caatinga-e-semiarido"
+      ]
+    },
+    {
+      "id": "mod-geografia-03",
+      "discipline": "Geografia",
+      "axis": "População, urbanização e desigualdades",
+      "order": 3,
+      "topicIds": [
+        "geografia--geografia-urbana",
+        "geografia--risco-ambiental-e-urbanizacao",
+        "geografia--ilhas-de-calor-e-planejamento-urbano"
+      ]
+    },
+    {
+      "id": "mod-geografia-04",
+      "discipline": "Geografia",
+      "axis": "Economia, globalização e geopolítica",
+      "order": 4,
+      "topicIds": [
+        "geografia--globalizacao-e-geopolitica",
+        "geografia--globalizacao-e-cultura",
+        "geografia--geografia-do-brasil"
+      ]
+    },
+    {
+      "id": "mod-geografia-05",
+      "discipline": "Geografia",
+      "axis": "Nordeste e Bahia",
+      "order": 5,
+      "topicIds": [
+        "geografia--geografia-do-brasil",
+        "geografia--geopolitica-e-leitura-de-mapas",
+        "geografia--bioma-caatinga-e-semiarido"
+      ]
+    },
+    {
+      "id": "mod-geografia-06",
+      "discipline": "Geografia",
+      "axis": "Espaço agrário, indústria, energia e redes de transporte",
+      "order": 6,
+      "topicIds": [
+        "geografia--logistica-transportes-e-producao-agropecuaria",
+        "geografia--espaco-agrario-e-estrutura-fundiaria"
+      ]
+    },
+    {
+      "id": "mod-matematica-01",
+      "discipline": "Matemática",
+      "axis": "Lógica matemática",
+      "order": 1,
+      "topicIds": [
+        "matematica--logica-matematica"
+      ]
+    },
+    {
+      "id": "mod-matematica-02",
+      "discipline": "Matemática",
+      "axis": "Conjuntos numéricos, operações e sequências",
+      "order": 2,
+      "topicIds": [
+        "matematica--conjuntos-numericos",
+        "matematica--progressoes",
+        "matematica--razao-e-proporcao",
+        "matematica--minimo-multiplo-comum-em-contexto"
+      ]
+    },
+    {
+      "id": "mod-matematica-03",
+      "discipline": "Matemática",
+      "axis": "Sequências, combinatória e probabilidade",
+      "order": 3,
+      "topicIds": [
+        "matematica--progressoes",
+        "matematica--analise-combinatoria",
+        "matematica--probabilidade"
+      ]
+    },
+    {
+      "id": "mod-matematica-04",
+      "discipline": "Matemática",
+      "axis": "Álgebra, equações e funções",
+      "order": 4,
+      "topicIds": [
+        "matematica--funcoes",
+        "matematica--equacoes",
+        "matematica--funcao-quadratica-e-valor-maximo"
+      ]
+    },
+    {
+      "id": "mod-matematica-05",
+      "discipline": "Matemática",
+      "axis": "Geometria plana, espacial e analítica; trigonometria",
+      "order": 5,
+      "topicIds": [
+        "matematica--geometria",
+        "matematica--plano-cartesiano-e-distancia"
+      ]
+    },
+    {
+      "id": "mod-matematica-06",
+      "discipline": "Matemática",
+      "axis": "Porcentagem, juros e proporcionalidade",
+      "order": 6,
+      "topicIds": [
+        "matematica--porcentagem",
+        "matematica--razao-e-proporcao",
+        "matematica--juros",
+        "matematica--porcentagem-sucessiva-e-crescimento"
+      ]
+    },
+    {
+      "id": "mod-matematica-07",
+      "discipline": "Matemática",
+      "axis": "Estatística, tabelas e gráficos",
+      "order": 7,
+      "topicIds": [
+        "matematica--estatistica"
+      ]
+    },
+    {
+      "id": "mod-matematica-08",
+      "discipline": "Matemática",
+      "axis": "Sistemas lineares, matrizes e determinantes",
+      "order": 8,
+      "topicIds": [
+        "matematica--sistemas-lineares-e-matrizes"
+      ]
+    },
+    {
+      "id": "mod-matematica-09",
+      "discipline": "Matemática",
+      "axis": "Trigonometria e resolução de triângulos",
+      "order": 9,
+      "topicIds": [
+        "matematica--trigonometria",
+        "matematica--trigonometria-no-triangulo-retangulo"
+      ]
+    },
+    {
+      "id": "mod-fisica-01",
+      "discipline": "Física",
+      "axis": "Grandezas, unidades, vetores e gráficos",
+      "order": 1,
+      "topicIds": [
+        "fisica--fisica",
+        "fisica--grandezas-e-unidades-fisicas"
+      ]
+    },
+    {
+      "id": "mod-fisica-02",
+      "discipline": "Física",
+      "axis": "Mecânica, forças, movimento e energia",
+      "order": 2,
+      "topicIds": [
+        "fisica--cinematica",
+        "fisica--energia",
+        "fisica--dinamica-e-leis-de-newton"
+      ]
+    },
+    {
+      "id": "mod-fisica-03",
+      "discipline": "Física",
+      "axis": "Termodinâmica e calor",
+      "order": 3,
+      "topicIds": [
+        "fisica--termologia",
+        "fisica--termologia-e-propagacao-de-calor"
+      ]
+    },
+    {
+      "id": "mod-fisica-04",
+      "discipline": "Física",
+      "axis": "Oscilações, ondas e óptica",
+      "order": 4,
+      "topicIds": [
+        "fisica--optica-geometrica-e-lentes"
+      ]
+    },
+    {
+      "id": "mod-fisica-05",
+      "discipline": "Física",
+      "axis": "Eletromagnetismo",
+      "order": 5,
+      "topicIds": [
+        "fisica--eletricidade"
+      ]
+    },
+    {
+      "id": "mod-fisica-06",
+      "discipline": "Física",
+      "axis": "Física moderna e nuclear",
+      "order": 6,
+      "topicIds": [
+        "fisica--fisica-moderna-e-nuclear"
+      ]
+    },
+    {
+      "id": "mod-fisica-07",
+      "discipline": "Física",
+      "axis": "Movimento harmônico simples e fenômenos ondulatórios",
+      "order": 7,
+      "topicIds": [
+        "fisica--ondulatoria-e-acustica"
+      ]
+    },
+    {
+      "id": "mod-quimica-01",
+      "discipline": "Química",
+      "axis": "Matéria, estrutura atômica e tabela periódica",
+      "order": 1,
+      "topicIds": [
+        "quimica--tabela-periodica",
+        "quimica--misturas"
+      ]
+    },
+    {
+      "id": "mod-quimica-02",
+      "discipline": "Química",
+      "axis": "Ligações, interações e funções químicas",
+      "order": 2,
+      "topicIds": [
+        "quimica--ligacoes-e-formulas",
+        "quimica--ph-e-carater-acido-base"
+      ]
+    },
+    {
+      "id": "mod-quimica-03",
+      "discipline": "Química",
+      "axis": "Soluções e transformações químicas",
+      "order": 3,
+      "topicIds": [
+        "quimica--misturas",
+        "quimica--ph-e-carater-acido-base"
+      ]
+    },
+    {
+      "id": "mod-quimica-04",
+      "discipline": "Química",
+      "axis": "Estequiometria, termoquímica e equilíbrio",
+      "order": 4,
+      "topicIds": [
+        "quimica--estequiometria-e-termoquimica",
+        "quimica--equilibrio-quimico",
+        "quimica--cinetica-quimica-e-fatores-que-alteram-a-velocidade"
+      ]
+    },
+    {
+      "id": "mod-quimica-05",
+      "discipline": "Química",
+      "axis": "Eletroquímica, radioatividade e processos industriais",
+      "order": 5,
+      "topicIds": [
+        "quimica--polimeros-e-materiais",
+        "quimica--eletroquimica"
+      ]
+    },
+    {
+      "id": "mod-quimica-06",
+      "discipline": "Química",
+      "axis": "Química orgânica: funções, nomenclatura e propriedades",
+      "order": 6,
+      "topicIds": [
+        "quimica--funcoes-organicas-esteres-e-esterificacao"
+      ]
+    },
+    {
+      "id": "mod-biologia-01",
+      "discipline": "Biologia",
+      "axis": "Célula, organização e metabolismo energético",
+      "order": 1,
+      "topicIds": [
+        "biologia--citologia",
+        "biologia--biologia",
+        "biologia--organismos-autotroficos-e-fotossintese"
+      ]
+    },
+    {
+      "id": "mod-biologia-02",
+      "discipline": "Biologia",
+      "axis": "Divisão celular, genética e hereditariedade",
+      "order": 2,
+      "topicIds": [
+        "biologia--genetica",
+        "biologia--equilibrio-de-hardy-weinberg"
+      ]
+    },
+    {
+      "id": "mod-biologia-03",
+      "discipline": "Biologia",
+      "axis": "Evolução e diversidade dos seres vivos",
+      "order": 3,
+      "topicIds": [
+        "biologia--evolucao-e-selecao-natural"
+      ]
+    },
+    {
+      "id": "mod-biologia-04",
+      "discipline": "Biologia",
+      "axis": "Ecologia, biosfera e impactos ambientais",
+      "order": 4,
+      "topicIds": [
+        "biologia--ecologia"
+      ]
+    },
+    {
+      "id": "mod-biologia-05",
+      "discipline": "Biologia",
+      "axis": "Saúde, doenças e origem da vida",
+      "order": 5,
+      "topicIds": [
+        "biologia--saude"
+      ]
+    },
+    {
+      "id": "mod-biologia-06",
+      "discipline": "Biologia",
+      "axis": "Divisão celular, reprodução e desenvolvimento",
+      "order": 6,
+      "topicIds": [
+        "biologia--divisao-celular-e-meiose",
+        "biologia--reproducao-das-angiospermas"
+      ]
+    },
+    {
+      "id": "mod-biologia-07",
+      "discipline": "Biologia",
+      "axis": "Fisiologia vegetal e regulação hormonal",
+      "order": 7,
+      "topicIds": [
+        "biologia--fisiologia-vegetal-e-hormonios"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "lingua-portuguesa--interpretacao",
+      "discipline": "Língua Portuguesa",
+      "topic": "Interpretação",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--tipologia-textual",
+      "discipline": "Língua Portuguesa",
+      "topic": "Tipologia textual",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--funcoes-da-linguagem",
+      "discipline": "Língua Portuguesa",
+      "topic": "Funções da linguagem",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--inferencia-e-efeitos-de-sentido",
+      "discipline": "Língua Portuguesa",
+      "topic": "Inferência e efeitos de sentido",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--conjuncoes",
+      "discipline": "Língua Portuguesa",
+      "topic": "Conjunções",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--coesao-e-referencia-pronominal",
+      "discipline": "Língua Portuguesa",
+      "topic": "Coesão e referência pronominal",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--gramatica",
+      "discipline": "Língua Portuguesa",
+      "topic": "Gramática",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--crase",
+      "discipline": "Língua Portuguesa",
+      "topic": "Crase",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--figuras-de-linguagem",
+      "discipline": "Língua Portuguesa",
+      "topic": "Figuras de linguagem",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--verbos",
+      "discipline": "Língua Portuguesa",
+      "topic": "Verbos",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--semantica",
+      "discipline": "Língua Portuguesa",
+      "topic": "Semântica",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--variacao-linguistica",
+      "discipline": "Língua Portuguesa",
+      "topic": "Variação linguística",
+      "videos": []
+    },
+    {
+      "id": "lingua-portuguesa--intertextualidade-e-parodia",
+      "discipline": "Língua Portuguesa",
+      "topic": "Intertextualidade e paródia",
+      "videos": []
+    },
+    {
+      "id": "literatura-brasileira--romantismo-brasileiro",
+      "discipline": "Literatura Brasileira",
+      "topic": "Romantismo brasileiro",
+      "videos": []
+    },
+    {
+      "id": "literatura-brasileira--realismo-brasileiro",
+      "discipline": "Literatura Brasileira",
+      "topic": "Realismo brasileiro",
+      "videos": []
+    },
+    {
+      "id": "literatura-brasileira--modernismo-brasileiro",
+      "discipline": "Literatura Brasileira",
+      "topic": "Modernismo brasileiro",
+      "videos": []
+    },
+    {
+      "id": "literatura-brasileira--literatura-e-contexto-social",
+      "discipline": "Literatura Brasileira",
+      "topic": "Literatura e contexto social",
+      "videos": []
+    },
+    {
+      "id": "literatura-brasileira--literatura-brasileira-jorge-amado-e-capitaes-da-areia",
+      "discipline": "Literatura Brasileira",
+      "topic": "Literatura brasileira: Jorge Amado e Capitães da Areia",
+      "videos": []
+    },
+    {
+      "id": "ingles--reading-comprehension",
+      "discipline": "Inglês",
+      "topic": "Reading comprehension",
+      "videos": []
+    },
+    {
+      "id": "ingles--main-idea",
+      "discipline": "Inglês",
+      "topic": "Main idea",
+      "videos": []
+    },
+    {
+      "id": "ingles--reading-comprehension-main-idea",
+      "discipline": "Inglês",
+      "topic": "Reading comprehension — main idea",
+      "videos": []
+    },
+    {
+      "id": "ingles--text-genre-and-purpose",
+      "discipline": "Inglês",
+      "topic": "Text genre and purpose",
+      "videos": []
+    },
+    {
+      "id": "ingles--multimodal-text-and-communicative-purpose",
+      "discipline": "Inglês",
+      "topic": "Multimodal text and communicative purpose",
+      "videos": []
+    },
+    {
+      "id": "ingles--reading-comprehension-inference",
+      "discipline": "Inglês",
+      "topic": "Reading comprehension — inference",
+      "videos": []
+    },
+    {
+      "id": "ingles--vocabulary-in-context",
+      "discipline": "Inglês",
+      "topic": "Vocabulary in context",
+      "videos": []
+    },
+    {
+      "id": "ingles--inference",
+      "discipline": "Inglês",
+      "topic": "Inference",
+      "videos": []
+    },
+    {
+      "id": "ingles--false-cognates",
+      "discipline": "Inglês",
+      "topic": "False cognates",
+      "videos": []
+    },
+    {
+      "id": "ingles--phrasal-verbs",
+      "discipline": "Inglês",
+      "topic": "Phrasal verbs",
+      "videos": []
+    },
+    {
+      "id": "ingles--synonyms-and-antonyms",
+      "discipline": "Inglês",
+      "topic": "Synonyms and antonyms",
+      "videos": []
+    },
+    {
+      "id": "ingles--pronoun-reference",
+      "discipline": "Inglês",
+      "topic": "Pronoun reference",
+      "videos": []
+    },
+    {
+      "id": "ingles--connectors",
+      "discipline": "Inglês",
+      "topic": "Connectors",
+      "videos": []
+    },
+    {
+      "id": "ingles--reference-and-inference",
+      "discipline": "Inglês",
+      "topic": "Reference and inference",
+      "videos": []
+    },
+    {
+      "id": "ingles--verb-tenses",
+      "discipline": "Inglês",
+      "topic": "Verb tenses",
+      "videos": []
+    },
+    {
+      "id": "ingles--passive-voice",
+      "discipline": "Inglês",
+      "topic": "Passive voice",
+      "videos": []
+    },
+    {
+      "id": "ingles--second-conditional",
+      "discipline": "Inglês",
+      "topic": "Second conditional",
+      "videos": []
+    },
+    {
+      "id": "ingles--prepositions-of-time-and-place",
+      "discipline": "Inglês",
+      "topic": "Prepositions of time and place",
+      "videos": []
+    },
+    {
+      "id": "ingles--word-formation-and-affixes",
+      "discipline": "Inglês",
+      "topic": "Word formation and affixes",
+      "videos": []
+    },
+    {
+      "id": "ingles--word-classes-and-grammatical-function",
+      "discipline": "Inglês",
+      "topic": "Word classes and grammatical function",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--historia-geral",
+      "discipline": "História / Atualidades",
+      "topic": "História geral",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--conquista-das-americas-e-aliancas-indigenas",
+      "discipline": "História / Atualidades",
+      "topic": "Conquista das Américas e alianças indígenas",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--colonizacao-portuguesa-e-governo-geral",
+      "discipline": "História / Atualidades",
+      "topic": "Colonização portuguesa e Governo-Geral",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--independencia-da-bahia",
+      "discipline": "História / Atualidades",
+      "topic": "Independência da Bahia",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--economia-acucareira-colonial",
+      "discipline": "História / Atualidades",
+      "topic": "Economia açucareira colonial",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--salvador-como-capital-colonial",
+      "discipline": "História / Atualidades",
+      "topic": "Salvador como capital colonial",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--historia-da-bahia",
+      "discipline": "História / Atualidades",
+      "topic": "História da Bahia",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--revolucao-industrial",
+      "discipline": "História / Atualidades",
+      "topic": "Revolução Industrial",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--revolucao-industrial-e-trabalho",
+      "discipline": "História / Atualidades",
+      "topic": "Revolução Industrial e trabalho",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--brasil-imperio",
+      "discipline": "História / Atualidades",
+      "topic": "Brasil Império",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--abolicao-e-interesses-economicos",
+      "discipline": "História / Atualidades",
+      "topic": "Abolição e interesses econômicos",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--movimentos-sociais-da-primeira-republica",
+      "discipline": "História / Atualidades",
+      "topic": "Movimentos sociais da Primeira República",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--era-vargas",
+      "discipline": "História / Atualidades",
+      "topic": "Era Vargas",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--democracia-antiga-e-moderna",
+      "discipline": "História / Atualidades",
+      "topic": "Democracia antiga e moderna",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--mudancas-climaticas-e-vulnerabilidade-socioambiental",
+      "discipline": "História / Atualidades",
+      "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--mudancas-climaticas-e-eventos-extremos",
+      "discipline": "História / Atualidades",
+      "topic": "Mudanças climáticas e eventos extremos",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--risco-ambiental-e-urbanizacao",
+      "discipline": "História / Atualidades",
+      "topic": "Risco ambiental e urbanização",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--globalizacao-e-geopolitica",
+      "discipline": "História / Atualidades",
+      "topic": "Globalização e geopolítica",
+      "videos": []
+    },
+    {
+      "id": "historia-atualidades--mundo-feudal-e-formacao-do-mundo-islamico",
+      "discipline": "História / Atualidades",
+      "topic": "Mundo feudal e formação do mundo islâmico",
+      "videos": []
+    },
+    {
+      "id": "geografia--cartografia-e-escala",
+      "discipline": "Geografia",
+      "topic": "Cartografia e escala",
+      "videos": []
+    },
+    {
+      "id": "geografia--geopolitica-e-leitura-de-mapas",
+      "discipline": "Geografia",
+      "topic": "Geopolítica e leitura de mapas",
+      "videos": []
+    },
+    {
+      "id": "geografia--climatologia",
+      "discipline": "Geografia",
+      "topic": "Climatologia",
+      "videos": []
+    },
+    {
+      "id": "geografia--ecologia",
+      "discipline": "Geografia",
+      "topic": "Ecologia",
+      "videos": []
+    },
+    {
+      "id": "geografia--mudancas-climaticas-e-vulnerabilidade-socioambiental",
+      "discipline": "Geografia",
+      "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
+      "videos": []
+    },
+    {
+      "id": "geografia--mudancas-climaticas-e-eventos-extremos",
+      "discipline": "Geografia",
+      "topic": "Mudanças climáticas e eventos extremos",
+      "videos": []
+    },
+    {
+      "id": "geografia--bioma-caatinga-e-semiarido",
+      "discipline": "Geografia",
+      "topic": "Bioma Caatinga e semiárido",
+      "videos": []
+    },
+    {
+      "id": "geografia--geografia-urbana",
+      "discipline": "Geografia",
+      "topic": "Geografia urbana",
+      "videos": []
+    },
+    {
+      "id": "geografia--risco-ambiental-e-urbanizacao",
+      "discipline": "Geografia",
+      "topic": "Risco ambiental e urbanização",
+      "videos": []
+    },
+    {
+      "id": "geografia--ilhas-de-calor-e-planejamento-urbano",
+      "discipline": "Geografia",
+      "topic": "Ilhas de calor e planejamento urbano",
+      "videos": []
+    },
+    {
+      "id": "geografia--globalizacao-e-geopolitica",
+      "discipline": "Geografia",
+      "topic": "Globalização e geopolítica",
+      "videos": []
+    },
+    {
+      "id": "geografia--globalizacao-e-cultura",
+      "discipline": "Geografia",
+      "topic": "Globalização e cultura",
+      "videos": []
+    },
+    {
+      "id": "geografia--geografia-do-brasil",
+      "discipline": "Geografia",
+      "topic": "Geografia do Brasil",
+      "videos": []
+    },
+    {
+      "id": "geografia--logistica-transportes-e-producao-agropecuaria",
+      "discipline": "Geografia",
+      "topic": "Logística, transportes e produção agropecuária",
+      "videos": []
+    },
+    {
+      "id": "geografia--espaco-agrario-e-estrutura-fundiaria",
+      "discipline": "Geografia",
+      "topic": "Espaço agrário e estrutura fundiária",
+      "videos": []
+    },
+    {
+      "id": "matematica--logica-matematica",
+      "discipline": "Matemática",
+      "topic": "Lógica matemática",
+      "videos": []
+    },
+    {
+      "id": "matematica--conjuntos-numericos",
+      "discipline": "Matemática",
+      "topic": "Conjuntos numéricos",
+      "videos": []
+    },
+    {
+      "id": "matematica--progressoes",
+      "discipline": "Matemática",
+      "topic": "Progressões",
+      "videos": []
+    },
+    {
+      "id": "matematica--razao-e-proporcao",
+      "discipline": "Matemática",
+      "topic": "Razão e proporção",
+      "videos": []
+    },
+    {
+      "id": "matematica--minimo-multiplo-comum-em-contexto",
+      "discipline": "Matemática",
+      "topic": "Mínimo múltiplo comum em contexto",
+      "videos": []
+    },
+    {
+      "id": "matematica--analise-combinatoria",
+      "discipline": "Matemática",
+      "topic": "Análise combinatória",
+      "videos": []
+    },
+    {
+      "id": "matematica--probabilidade",
+      "discipline": "Matemática",
+      "topic": "Probabilidade",
+      "videos": []
+    },
+    {
+      "id": "matematica--funcoes",
+      "discipline": "Matemática",
+      "topic": "Funções",
+      "videos": []
+    },
+    {
+      "id": "matematica--equacoes",
+      "discipline": "Matemática",
+      "topic": "Equações",
+      "videos": []
+    },
+    {
+      "id": "matematica--funcao-quadratica-e-valor-maximo",
+      "discipline": "Matemática",
+      "topic": "Função quadrática e valor máximo",
+      "videos": []
+    },
+    {
+      "id": "matematica--geometria",
+      "discipline": "Matemática",
+      "topic": "Geometria",
+      "videos": []
+    },
+    {
+      "id": "matematica--plano-cartesiano-e-distancia",
+      "discipline": "Matemática",
+      "topic": "Plano cartesiano e distância",
+      "videos": []
+    },
+    {
+      "id": "matematica--porcentagem",
+      "discipline": "Matemática",
+      "topic": "Porcentagem",
+      "videos": []
+    },
+    {
+      "id": "matematica--juros",
+      "discipline": "Matemática",
+      "topic": "Juros",
+      "videos": []
+    },
+    {
+      "id": "matematica--porcentagem-sucessiva-e-crescimento",
+      "discipline": "Matemática",
+      "topic": "Porcentagem sucessiva e crescimento",
+      "videos": []
+    },
+    {
+      "id": "matematica--estatistica",
+      "discipline": "Matemática",
+      "topic": "Estatística",
+      "videos": []
+    },
+    {
+      "id": "matematica--sistemas-lineares-e-matrizes",
+      "discipline": "Matemática",
+      "topic": "Sistemas lineares e matrizes",
+      "videos": []
+    },
+    {
+      "id": "matematica--trigonometria",
+      "discipline": "Matemática",
+      "topic": "Trigonometria",
+      "videos": []
+    },
+    {
+      "id": "matematica--trigonometria-no-triangulo-retangulo",
+      "discipline": "Matemática",
+      "topic": "Trigonometria no triângulo retângulo",
+      "videos": []
+    },
+    {
+      "id": "fisica--fisica",
+      "discipline": "Física",
+      "topic": "Física",
+      "videos": []
+    },
+    {
+      "id": "fisica--grandezas-e-unidades-fisicas",
+      "discipline": "Física",
+      "topic": "Grandezas e unidades físicas",
+      "videos": []
+    },
+    {
+      "id": "fisica--cinematica",
+      "discipline": "Física",
+      "topic": "Cinemática",
+      "videos": []
+    },
+    {
+      "id": "fisica--energia",
+      "discipline": "Física",
+      "topic": "Energia",
+      "videos": []
+    },
+    {
+      "id": "fisica--dinamica-e-leis-de-newton",
+      "discipline": "Física",
+      "topic": "Dinâmica e leis de Newton",
+      "videos": []
+    },
+    {
+      "id": "fisica--termologia",
+      "discipline": "Física",
+      "topic": "Termologia",
+      "videos": []
+    },
+    {
+      "id": "fisica--termologia-e-propagacao-de-calor",
+      "discipline": "Física",
+      "topic": "Termologia e propagação de calor",
+      "videos": []
+    },
+    {
+      "id": "fisica--optica-geometrica-e-lentes",
+      "discipline": "Física",
+      "topic": "Óptica geométrica e lentes",
+      "videos": []
+    },
+    {
+      "id": "fisica--eletricidade",
+      "discipline": "Física",
+      "topic": "Eletricidade",
+      "videos": []
+    },
+    {
+      "id": "fisica--fisica-moderna-e-nuclear",
+      "discipline": "Física",
+      "topic": "Física moderna e nuclear",
+      "videos": []
+    },
+    {
+      "id": "fisica--ondulatoria-e-acustica",
+      "discipline": "Física",
+      "topic": "Ondulatória e acústica",
+      "videos": []
+    },
+    {
+      "id": "quimica--tabela-periodica",
+      "discipline": "Química",
+      "topic": "Tabela periódica",
+      "videos": []
+    },
+    {
+      "id": "quimica--misturas",
+      "discipline": "Química",
+      "topic": "Misturas",
+      "videos": []
+    },
+    {
+      "id": "quimica--ligacoes-e-formulas",
+      "discipline": "Química",
+      "topic": "Ligações e fórmulas",
+      "videos": []
+    },
+    {
+      "id": "quimica--ph-e-carater-acido-base",
+      "discipline": "Química",
+      "topic": "pH e caráter ácido-base",
+      "videos": []
+    },
+    {
+      "id": "quimica--estequiometria-e-termoquimica",
+      "discipline": "Química",
+      "topic": "Estequiometria e termoquímica",
+      "videos": []
+    },
+    {
+      "id": "quimica--equilibrio-quimico",
+      "discipline": "Química",
+      "topic": "Equilíbrio químico",
+      "videos": []
+    },
+    {
+      "id": "quimica--cinetica-quimica-e-fatores-que-alteram-a-velocidade",
+      "discipline": "Química",
+      "topic": "Cinética química e fatores que alteram a velocidade",
+      "videos": []
+    },
+    {
+      "id": "quimica--polimeros-e-materiais",
+      "discipline": "Química",
+      "topic": "Polímeros e materiais",
+      "videos": []
+    },
+    {
+      "id": "quimica--eletroquimica",
+      "discipline": "Química",
+      "topic": "Eletroquímica",
+      "videos": []
+    },
+    {
+      "id": "quimica--funcoes-organicas-esteres-e-esterificacao",
+      "discipline": "Química",
+      "topic": "Funções orgânicas: ésteres e esterificação",
+      "videos": []
+    },
+    {
+      "id": "biologia--citologia",
+      "discipline": "Biologia",
+      "topic": "Citologia",
+      "videos": []
+    },
+    {
+      "id": "biologia--biologia",
+      "discipline": "Biologia",
+      "topic": "Biologia",
+      "videos": []
+    },
+    {
+      "id": "biologia--organismos-autotroficos-e-fotossintese",
+      "discipline": "Biologia",
+      "topic": "Organismos autotróficos e fotossíntese",
+      "videos": []
+    },
+    {
+      "id": "biologia--genetica",
+      "discipline": "Biologia",
+      "topic": "Genética",
+      "videos": []
+    },
+    {
+      "id": "biologia--equilibrio-de-hardy-weinberg",
+      "discipline": "Biologia",
+      "topic": "Equilíbrio de Hardy-Weinberg",
+      "videos": []
+    },
+    {
+      "id": "biologia--evolucao-e-selecao-natural",
+      "discipline": "Biologia",
+      "topic": "Evolução e seleção natural",
+      "videos": []
+    },
+    {
+      "id": "biologia--ecologia",
+      "discipline": "Biologia",
+      "topic": "Ecologia",
+      "videos": []
+    },
+    {
+      "id": "biologia--saude",
+      "discipline": "Biologia",
+      "topic": "Saúde",
+      "videos": []
+    },
+    {
+      "id": "biologia--divisao-celular-e-meiose",
+      "discipline": "Biologia",
+      "topic": "Divisão celular e meiose",
+      "videos": []
+    },
+    {
+      "id": "biologia--reproducao-das-angiospermas",
+      "discipline": "Biologia",
+      "topic": "Reprodução das angiospermas",
+      "videos": []
+    },
+    {
+      "id": "biologia--fisiologia-vegetal-e-hormonios",
+      "discipline": "Biologia",
+      "topic": "Fisiologia vegetal e hormônios",
+      "videos": []
+    }
+  ],
+  "officialQuestionResolutions": []
+}

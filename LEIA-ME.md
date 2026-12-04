@@ -32,3 +32,7 @@ Aplique `migration_part3.sql` no D1 existente (`rota-uneb-db`) antes de ativar a
 ## Migração 4 — perfil opcional
 
 Execute `migration_part4.sql` no D1 existente. É aditiva e pode ser repetida. A seção Minha conta permite enviar, carregar e limpar nome de exibição e objetivo na nuvem após confirmação. Foto permanece no navegador. Sem a migração, a conta local permanece utilizável; a rota de perfil informa `PROFILE_MIGRATION_REQUIRED`.
+
+## Planejamento estratégico e módulos audiovisuais
+
+Consulte `PLANEJAMENTO.md` para a ordem de desenvolvimento e `catalogo_videoaulas.json` para a estrutura inicial de trilhas baseada na matriz curricular. O catálogo começa sem vídeos: IDs e vínculos estão preparados, mas a curadoria e a conferência primária do edital permanecem pendentes.

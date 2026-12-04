@@ -1,0 +1,64 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+const read=name=>JSON.parse(readFileSync(new URL("../"+name,import.meta.url),"utf8"));
+const matrix=read("matriz_edital.json"),catalog=read("catalogo_videoaulas.json");
+
+test("cada eixo da matriz possui exatamente um módulo e todos os seus assuntos estão vinculados",()=>{
+ assert.equal(catalog.schemaVersion,1);
+ assert.equal(catalog.edital,matrix.edital);
+ assert.equal(catalog.modules.length,matrix.disciplines.reduce((n,d)=>n+d.items.length,0));
+ const byId=new Map(catalog.topics.map(t=>[t.id,t]));
+ assert.equal(byId.size,catalog.topics.length);
+ assert.equal(new Set(catalog.modules.map(m=>m.id)).size,catalog.modules.length);
+ const referenced=new Set();
+ for(const discipline of matrix.disciplines){
+  for(const [i,axis] of discipline.items.entries()){
+   const matches=catalog.modules.filter(m=>m.discipline===discipline.name&&m.axis===axis.label);
+   assert.equal(matches.length,1,discipline.name+" / "+axis.label);
+   const module=matches[0];
+   assert.equal(module.order,i+1);
+   assert.deepEqual(module.topicIds.map(id=>{
+    const topic=byId.get(id);assert.ok(topic,id);assert.equal(topic.discipline,discipline.name);
+    referenced.add(id);return topic.topic;
+   }),axis.topics);
+  }
+ }
+ assert.equal(referenced.size,catalog.topics.length);
+});
+
+test("vídeos cadastrados exigem identificação real, metadados e verificação explícita",()=>{
+ const validRole=["principal","reforco","revisao","exercicios"];
+ for(const topic of catalog.topics){
+  assert.ok(Array.isArray(topic.videos),topic.id);
+  assert.ok(topic.videos.filter(v=>v.role==="principal"&&v.status==="verified").length<=1,topic.id);
+  for(const video of topic.videos){
+   assert.match(video.youtubeId,/^[A-Za-z0-9_-]{11}$/);
+   assert.ok(typeof video.title==="string"&&video.title.trim());
+   assert.ok(typeof video.channel==="string"&&video.channel.trim());
+   assert.ok(Number.isInteger(video.durationSeconds)&&video.durationSeconds>0);
+   assert.ok(validRole.includes(video.role));
+   assert.ok(["pending","verified","unavailable"].includes(video.status));
+   if(video.status==="verified"){
+    assert.match(video.checkedAt,/^\d{4}-\d{2}-\d{2}$/);
+    assert.equal(video.free,true);
+   }
+  }
+ }
+});
+
+test("resoluções oficiais possuem identificação de caderno e questão sem duplicação",()=>{
+ const seen=new Set();
+ for(const entry of catalog.officialQuestionResolutions){
+  assert.ok(typeof entry.paperId==="string"&&entry.paperId.trim());
+  assert.ok(typeof entry.bookletVersion==="string"&&entry.bookletVersion.trim());
+  assert.ok(Number.isInteger(entry.questionNumber)&&entry.questionNumber>0);
+  assert.match(entry.officialSourceUrl,/^https:\/\//);
+  assert.match(entry.youtubeId,/^[A-Za-z0-9_-]{11}$/);
+  assert.ok(["pending","verified","unavailable"].includes(entry.status));
+  const key=JSON.stringify([entry.paperId,entry.bookletVersion,entry.questionNumber]);
+  assert.ok(!seen.has(key),key);seen.add(key);
+  if(entry.status==="verified"){assert.match(entry.checkedAt,/^\d{4}-\d{2}-\d{2}$/);assert.equal(entry.free,true)}
+  if(entry.startSeconds!==undefined)assert.ok(Number.isInteger(entry.startSeconds)&&entry.startSeconds>=0);
+ }
+});
