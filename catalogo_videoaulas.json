@@ -2720,7 +2720,38 @@
       "id": "matematica--logica-matematica",
       "discipline": "Matemática",
       "topic": "Lógica matemática",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "QE6ruiq632o",
+          "title": "Proposições e tabelas-verdade dos conectivos",
+          "channel": "Professor Douglas Maioli",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QE6ruiq632o",
+          "scopeNote": "Introdução a proposições, conectivos e tabelas-verdade; complementar com equivalências e argumentos.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "9cq5MZu8Pxs",
+          "title": "Conectivos lógicos e tabela-verdade — exercícios",
+          "channel": "Professora Angela Matemática",
+          "role": "exercicios",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=9cq5MZu8Pxs",
+          "scopeNote": "Aplicação dos conectivos em exercícios de concursos; não são questões UNEB.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--conjuntos-numericos",
@@ -2804,7 +2835,23 @@
       "id": "matematica--minimo-multiplo-comum-em-contexto",
       "discipline": "Matemática",
       "topic": "Mínimo múltiplo comum em contexto",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "PmlNQeBfp7I",
+          "title": "Mínimo múltiplo comum",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://videohighlight.com/v/PmlNQeBfp7I",
+          "scopeNote": "Métodos de cálculo do MMC; complementar com problemas contextualizados de periodicidade.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--analise-combinatoria",
@@ -2894,7 +2941,23 @@
       "id": "matematica--equacoes",
       "discipline": "Matemática",
       "topic": "Equações",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "Dkq9KMlD5yQ",
+          "title": "Equação do primeiro grau — aula e exercícios",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Dkq9KMlD5yQ",
+          "scopeNote": "Equações lineares, inclusive fracionárias; outras classes de equações exigem estudo complementar.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--funcao-quadratica-e-valor-maximo",
@@ -2974,7 +3037,23 @@
       "id": "matematica--plano-cartesiano-e-distancia",
       "discipline": "Matemática",
       "topic": "Plano cartesiano e distância",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "C2vQ9pMkvpU",
+          "title": "Distância entre dois pontos no plano cartesiano",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=C2vQ9pMkvpU",
+          "scopeNote": "Distância horizontal, vertical e geral; exercícios de geometria analítica.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--porcentagem",
@@ -3001,31 +3080,111 @@
       "id": "matematica--juros",
       "discipline": "Matemática",
       "topic": "Juros",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "o8uvnk7Flt8",
+          "title": "Diferença entre juros simples e compostos",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://summarizer.tube/summary/o8uvnk7Flt8",
+          "scopeNote": "Comparação matemática dos dois regimes e cálculos; material de estudo, não recomendação financeira.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--porcentagem-sucessiva-e-crescimento",
       "discipline": "Matemática",
       "topic": "Porcentagem sucessiva e crescimento",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "RI1h1KFGvKE",
+          "title": "Aumentos e descontos percentuais sucessivos",
+          "channel": "Matemática do Zero — Raffaías Santos",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=RI1h1KFGvKE",
+          "scopeNote": "Fatores multiplicativos e variações sucessivas; aprofundar modelagem de crescimento.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--estatistica",
       "discipline": "Matemática",
       "topic": "Estatística",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "GIzwKJL33_g",
+          "title": "Média, moda e mediana",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://conectasemed.com/matematica/atividades/9-a-pesquisa-da-nossa-rua/",
+          "scopeNote": "Medidas de tendência central; complementar com dispersão, tabelas e gráficos.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--sistemas-lineares-e-matrizes",
       "discipline": "Matemática",
       "topic": "Sistemas lineares e matrizes",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "D3CoZyutQZE",
+          "title": "Escalonamento de matrizes e sistemas lineares",
+          "channel": "Prof. Reginaldo Moraes",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=D3CoZyutQZE",
+          "scopeNote": "Resolução por escalonamento e matriz aumentada; complementar operações matriciais e determinantes.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--trigonometria",
       "discipline": "Matemática",
       "topic": "Trigonometria",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "ghn2r-n1pIM",
+          "title": "Círculo trigonométrico",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=ghn2r-n1pIM",
+          "scopeNote": "Sinais e localização de seno, cosseno e tangente; complementar identidades, equações e funções trigonométricas.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--trigonometria-no-triangulo-retangulo",
