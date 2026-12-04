@@ -1007,7 +1007,7 @@
             "Caderno de Provas 2"
           ],
           "gabaritos": "A página consultada lista os cadernos; não explicita links de gabarito no trecho indexado.",
-          "status": "inventário parcial; gabaritos a localizar"
+          "status": "links oficiais dos dois cadernos listados; PDF do Caderno 2 localizado separadamente; destino do PDF do Caderno 1 ainda pendente"
         },
         {
           "ano": 2014,
@@ -1037,7 +1037,7 @@
             "Provas do 2º dia"
           ],
           "gabaritos": "Não informado no trecho indexado da página de arquivo.",
-          "status": "inventário de cadernos confirmado; gabaritos a localizar"
+          "status": "links oficiais dos dois dias listados; destinos diretos dos PDFs ainda pendentes"
         }
       ],
       "totalCadernosListados": 16,
@@ -1077,6 +1077,13 @@
           "url": "https://www.vestibulandoweb.com.br/wp-content/uploads/2022/07/gabarito-uneb-2014-2dia.pdf",
           "evidencia": "Reprodução indexada de gabarito do segundo dia, aplicação em 25/11/2013, com códigos numéricos para Matemática e Ciências da Natureza e múltiplas identificações por diagramas.",
           "limite": "Fonte não hospedada no domínio oficial da UNEB. Não transcrever respostas para o catálogo principal antes de cotejar cada diagrama com o caderno oficial e localizar a versão definitiva."
+        },
+        {
+          "ano": "2012-2016",
+          "tipo": "listagem-oficial-de-cadernos-historicos",
+          "url": "https://vestibular2023.uneb.br/provas-de-vestibulares-anteriores/",
+          "evidencia": "A página oficial agregadora do Vestibular UNEB 2023 lista explicitamente o Caderno de Provas 1 e o Caderno de Provas 2 do Vestibular 2016, além das provas do 1º e do 2º dia do Vestibular 2012. A listagem também mantém links para os cadernos de 2013 e 2014.",
+          "limite": "A página confirma a existência dos links institucionais, mas a extração textual não expõe os destinos diretos dos PDFs de 2012 nem do Caderno 1 de 2016. Não registrar esses arquivos como baixados, nem transcrever questões ou gabaritos com base apenas na listagem."
         }
       ],
       "observacoesDeRecuperacao": [
@@ -1086,7 +1093,8 @@
         "Não usar espelhos de terceiros como substitutos do gabarito oficial quando houver divergência ou quando a versão/modelo não estiver claramente identificado.",
         "Foi localizado diretamente um PDF oficial do UNEB 2016 — segundo dia, demais cursos, Caderno 2, código 49251. O índice recupera o início do caderno, questões de Matemática e a página 21 identificada como gabarito preliminar. O gabarito definitivo e a classificação integral ainda precisam ser confirmados.",
         "Foi localizado o PDF oficial do UNEB 2013, segundo dia, Caderno 2. O índice recupera páginas de Ciências da Natureza, referências dos blocos de questões e uma página identificada como GABARITO no próprio arquivo (Matemática 1–15 e Natureza 16–40). As respostas ainda não foram transcritas nem cotejadas, e o trecho não explicita se o gabarito é definitivo.",
-        "Também foi localizado o PDF oficial do UNEB 2013, primeiro dia, Caderno 1. O trecho indexado da página 22 identifica o GABARITO da aplicação de 13/01/2013, incluindo Português/Literatura, versões de língua estrangeira e Ciências Humanas. As respostas ainda não foram transcritas nem cotejadas, e a definitividade não foi estabelecida."
+        "Também foi localizado o PDF oficial do UNEB 2013, primeiro dia, Caderno 1. O trecho indexado da página 22 identifica o GABARITO da aplicação de 13/01/2013, incluindo Português/Literatura, versões de língua estrangeira e Ciências Humanas. As respostas ainda não foram transcritas nem cotejadas, e a definitividade não foi estabelecida.",
+        "A página agregadora oficial do Vestibular UNEB 2023 foi indexada com os itens de download do Caderno 1 e do Caderno 2 de 2016 e das provas do primeiro e do segundo dia de 2012. Isso confirma os links no arquivo institucional, mas os destinos diretos de 2012 e do Caderno 1 de 2016 ainda não foram recuperados."
       ],
       "documentosIndividuaisLocalizados": [
         {
