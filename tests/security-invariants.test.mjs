@@ -267,15 +267,12 @@ test("regenerar o planejamento preserva tarefas concluídas nas mesmas datas", (
   assert.match(app, /task\.done=oldDone\.has\(plannerTaskId\(date,task\.type,task\.ref\)\)/);
 });
 
-test("document language, sign-in screen, and primary navigation use English", () => {
-  assert.match(app, /<html lang="en">/);
-  assert.match(app, /<title>UNEB Route — Free Exam Preparation<\/title>/);
-  assert.match(app, /Skip to main content/);
-  assert.match(app, /Prepare for the UNEB exam with a plan that adapts to you/);
-  for (const label of ["Overview", "Learning", "Practice", "Progress", "Library", "Question bank", "Past exams", "Export data"]) {
-    assert.ok(app.includes(label), "English interface label missing: " + label);
-  }
-  assert.doesNotMatch(app.slice(app.indexOf("function shell(inner)"), app.indexOf("function renderLearn()")), /Visão geral|Aprendizagem|Acompanhamento|Provas anteriores|Modo concentração|Sair do modo concentração/);
+test("idioma do documento, login e navegação em português",()=>{
+  assert.match(app, /<html lang="pt-BR">/);
+  assert.match(app, /<title>Rota UNEB — Preparação para o vestibular<\/title>/);
+  assert.match(app, /Ir para o conteúdo principal/);
+  assert.match(app, /Prepare-se para a UNEB com um plano adaptado a você/);
+  for(const label of ["Visão geral","Aprendizagem","Prática","Progresso","Biblioteca","Banco de questões","Provas anteriores","Exportar dados","Minha conta"])assert.ok(app.includes(label),label);
 });
 
 test("rejeição definitiva preserva a resposta e libera a próxima", async () => {

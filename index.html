@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UNEB Route — Free Exam Preparation</title>
+<title>Rota UNEB — Preparação para o vestibular</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eef3f1;--card:#fff;--ink:#12303b;--mut:#5b7480;--az:#1d4e9e;--de:#e8a317;--ok:#1e8e5a;--no:#c23b3b;--bd:#d3dedb}
@@ -162,7 +162,7 @@ header b:before{content:"";display:inline-block;width:10px;height:10px;margin:0 
 #who{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
 #app{width:min(1440px,100%);max-width:1440px;min-height:calc(100vh - 68px);margin:0 auto;padding:22px 24px 48px;display:grid;grid-template-columns:224px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:26px;align-items:start}
 #app>nav{grid-column:1;grid-row:1/4;position:sticky;top:88px;display:flex;flex-direction:column;align-items:stretch;gap:5px;margin:0;padding:14px 10px;border:1px solid var(--bd);border-radius:18px;background:var(--card);box-shadow:var(--shadow)}
-#app>nav:before{content:"YOUR JOURNEY";padding:5px 10px 10px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.14em}
+#app>nav:before{content:"SUA JORNADA";padding:5px 10px 10px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.14em}
 .nav-group{display:flex;flex-direction:column;gap:3px}
 .nav-group-label{padding:8px 10px 3px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .nav-group+.nav-group{margin-top:5px;padding-top:7px;border-top:1px solid var(--bd)}
@@ -285,24 +285,25 @@ a:hover{text-decoration-thickness:2px}
   #app>.app-content .card p{max-width:78ch}
 }
 
+.account-page{max-width:920px;margin:auto}.account-page .card{padding:20px}.account-page label{display:block;margin:12px 0 5px;font-weight:600}.account-page input:not([type=file]){width:100%;max-width:480px}.account-page .row{margin-top:12px}.profile-head{display:flex;gap:16px;align-items:center;margin-bottom:20px}.profile-avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--bd);flex-shrink:0}.profile-initial{display:grid;place-items:center;background:var(--bg);font-size:32px;font-weight:800;color:var(--az)}.account-page input[type=file]{max-width:100%;margin:8px 0}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link" href="#main-content">Ir para o conteúdo principal</a>
 <header><b>Rota UNEB</b><span id="who"></span></header>
 <main id="app"></main>
 <script>
 /* ===== ACERVO DE PROVAS OFICIAIS E FOLHA DE RESPOSTAS ===== */
 const EXAM_ARCHIVE=[
-{id:"uneb-2026",year:2026,title:"UNEB Entrance Exam 2026",source:"https://vestibular2026.uneb.br/?p=608",days:[
-{id:"day1",label:"Day 1 — Languages and Humanities",questions:45,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/61/0"},
-{id:"day2",label:"Day 2 — Mathematics and Natural Sciences",questions:40,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/62/0"}]},
-{id:"uneb-2025",year:2025,title:"UNEB Entrance Exam 2025",source:"https://vestibular2025.uneb.br/?p=149",days:[
-{id:"day1",label:"Day 1 — Languages and Humanities",questions:45,pdf:"https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/14/0"},
-{id:"day2",label:"Day 2 — Mathematics and Natural Sciences",questions:40,pdf:"https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",pdfLabel:"Open official exam booklet (PDF)",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/15/0"}]},
-{id:"uneb-2024",year:2024,title:"UNEB Entrance Exam 2024",source:"https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",days:[
-{id:"day1",label:"Day 1 — Languages and Humanities",questions:45,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/1/0"},
-{id:"day2",label:"Day 2 — Mathematics and Natural Sciences",questions:40,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0"}]}
+{id:"uneb-2026",year:2026,title:"Vestibular UNEB 2026",source:"https://vestibular2026.uneb.br/?p=608",days:[
+{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/61/0"},
+{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/62/0"}]},
+{id:"uneb-2025",year:2025,title:"Vestibular UNEB 2025",source:"https://vestibular2025.uneb.br/?p=149",days:[
+{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/14/0"},
+{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",pdfLabel:"Abrir caderno oficial (PDF)",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/15/0"}]},
+{id:"uneb-2024",year:2024,title:"Vestibular UNEB 2024",source:"https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",days:[
+{id:"day1",label:"Dia 1 — Linguagens e Humanas",questions:45,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 1 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/1/0"},
+{id:"day2",label:"Dia 2 — Matemática e Natureza",questions:40,pdf:"https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",answerInfo:"Final individual answer key for Day 2 (the official portal may require authentication).",answerUrl:"https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0"}]}
 ];
 const HISTORICAL_COVERAGE_2026=[
  {discipline:"Portuguese Language and Literature",range:"Questions 1–15",pattern:"Reading literary texts, interpreting meaning and language effects, and analyzing language in context.",skills:"Textual inference and contextual language analysis."},
@@ -315,18 +316,18 @@ const HISTORICAL_COVERAGE_2026=[
  {discipline:"Biology",range:"Questions 32–40",pattern:"Plant physiology, hormones, and evolution/natural selection.",skills:"Applying concepts to biological phenomena."}
 ];
 function renderHistoricalPatterns(){
- return '<details class="card"><summary><b>Patterns observed in previous exams</b></summary><p class="m">A qualitative sample identified in the 2024, 2025, and 2026 UNEB exam booklets. The ranges below describe the subject distribution in the 2026 booklet; they are not counts of recurring topics.</p><div class="grid">'+HISTORICAL_COVERAGE_2026.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+'</b><p class="m">'+esc(x.range)+'</p><p>'+esc(x.pattern)+'</p><p class="m">Skill: '+esc(x.skills)+'</p></article>').join('')+'</div><h3>Cross-cutting skills observed</h3><ul><li>Interpret source texts and make inferences without overreaching.</li><li>Read maps, charts, tables, and images while considering legends, scale, and units.</li><li>Connect actors, interests, causes, and consequences in History and the Humanities.</li><li>Model contextualized situations in Mathematics and apply concepts in the Natural Sciences.</li></ul><p class="m">There is no statistical topic ranking yet: that requires classifying every question in the complete exam booklets. The patterns above can guide practice, but should not be treated as predictions of future exam content.</p></details>';
+ return '<details class="card"><summary><b>Padrões observados em provas anteriores</b></summary><p class="m">A qualitative sample identified in the 2024, 2025, and 2026 UNEB exam booklets. The ranges below describe the subject distribution in the 2026 booklet; não representam contagens de recorrência de assuntos.</p><div class="grid">'+HISTORICAL_COVERAGE_2026.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+'</b><p class="m">'+esc(x.range)+'</p><p>'+esc(x.pattern)+'</p><p class="m">Skill: '+esc(x.skills)+'</p></article>').join('')+'</div><h3>Habilidades transversais observadas</h3><ul><li>Interpret source texts and make inferences without overreaching.</li><li>Read maps, charts, tables, and images while considering legends, scale, and units.</li><li>Connect actors, interests, causes, and consequences in History and the Humanities.</li><li>Model contextualized situations in Mathematics and apply concepts in the Natural Sciences.</li></ul><p class="m">Ainda não há ranking estatístico de assuntos: that requires classifying every question in the complete exam booklets. The patterns above can guide practice, but should not be treated as predictions of future exam content.</p></details>';
 }
 function renderHistoricalComparison(data){
  if(!data)return '';
  const rows=data.disciplineDistribution.map(x=>'<tr><td>'+esc(x.discipline)+'</td>'+x.counts.map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('');
  const themes=data.recurringThemes.map(x=>'<article class="card" style="padding:10px;margin:0"><b>'+esc(x.discipline)+' · '+esc(x.theme)+'</b><p class="m">'+esc(x.evidence)+'</p><p>'+esc(x.pattern)+'</p></article>').join('');
  const caveats=data.caveats.map(x=>'<li>'+esc(x)+'</li>').join('');
- return '<details class="card" open><summary><b>'+esc(data.title)+'</b></summary><p class="m">'+esc(data.method)+'</p><h3>Distribution by subject</h3><table><thead><tr><th>Subject</th><th>2024</th><th>2025</th><th>2026</th></tr></thead><tbody>'+rows+'</tbody></table><h3>Themes identified across the three editions</h3><div class="grid">'+themes+'</div><h3>Comparison limitations</h3><ul>'+caveats+'</ul><p class="m">This comparison can guide revision, but it cannot predict the next exam.</p></details>';
+ return '<details class="card" open><summary><b>'+esc(data.title)+'</b></summary><p class="m">'+esc(data.method)+'</p><h3>Distribuição por disciplina</h3><table><thead><tr><th>Disciplina</th><th>2024</th><th>2025</th><th>2026</th></tr></thead><tbody>'+rows+'</tbody></table><h3>Temas identificados nas três edições</h3><div class="grid">'+themes+'</div><h3>Limitações da comparação</h3><ul>'+caveats+'</ul><p class="m">This comparison can guide revision, but it cannot predict the next exam.</p></details>';
 }
 let HISTORICAL_QUESTION_DATA=null;
 function historicalQuestionPanel(){
- return '<section id="historical-question-analysis" class="card"><h3>Question-by-question analysis</h3><p class="m">Loading verified classification...</p></section>';
+ return '<section id="historical-question-analysis" class="card"><h3>Análise questão por questão</h3><p class="m">Carregando classificação verificada...</p></section>';
 }
 async function loadHistoricalQuestionAnalysis(){
  const el=document.getElementById("historical-question-analysis");if(!el)return;
@@ -344,10 +345,10 @@ async function loadHistoricalQuestionAnalysis(){
     '<div class="grid"><article class="card" style="padding:10px;margin:0"><b>Questions by subject</b><ul>'+disciplineRows+'</ul></article>'+
     '<article class="card" style="padding:10px;margin:0"><b>Identified topics</b><ul>'+topicRows+'</ul></article></div>'+
     '<details><summary>View classification for '+questions.length+' questions</summary><ol>'+questionRows+'</ol></details>'+
-    '<p class="m">'+esc(edition.noteEn||edition.note)+'</p><p><a href="'+esc(edition.sourceUrl)+'" target="_blank" rel="noopener noreferrer">View the official UNEB publication</a></p></details>';
+    '<p class="m">'+esc(edition.noteEn||edition.note)+'</p><p><a href="'+esc(edition.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Ver publicação oficial da UNEB</a></p></details>';
   }).join("");
-  const officialSources=(HISTORICAL_QUESTION_DATA.pendingSources||[]).filter(source=>Array.isArray(source.questions)&&source.questions.length).map(source=>{const byDiscipline={};for(const q of source.questions)byDiscipline[q.discipline]=(byDiscipline[q.discipline]||0)+1;const distribution=Object.entries(byDiscipline).sort((a,b)=>b[1]-a[1]).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");const classified=Number.isInteger(source.classifiedQuestions)?source.classifiedQuestions:source.questions.length;const mapped=Number.isInteger(source.answerKeyMappedQuestions)?source.answerKeyMappedQuestions:source.questions.filter(q=>q.officialAnswer||q.status==="anulada").length;const rows=source.questions.map(q=>{const key=q.status==="anulada"?"Annulled":q.officialAnswer||"not verified";const topic=q.topic==="Topic classification pending"?"Topic classification pending":q.topic;return '<li><b>Q'+q.number+' · '+esc(q.discipline)+'</b> — '+esc(topic)+' <span class="m">('+esc(q.subtopic)+')</span> · <b>Key: '+esc(key)+'</b>'+(q.answerStatus==="gabarito-alterado"?' <span class="m">(altered in final key)</span>':'')+'</li>';}).join("");const status=classified===source.totalQuestions?"All questions have thematic classification.":mapped?mapped+" final-answer entries mapped; individual topic classification is still pending.":"Official source identified; question-level classification is pending.";return '<details><summary><b>'+esc(source.editionEn||('Official UNEB · '+source.year+' · Day '+source.day))+'</b> — '+classified+'/'+source.totalQuestions+' classified · '+mapped+' answer-key entries</summary><p><b>'+status+'</b> The full question text is not reproduced here. Open the original exam PDF to read each question.</p><ul>'+distribution+'</ul><p><a href="'+esc(source.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Open official exam PDF · Version '+source.sourceVersion+'</a> · <a href="'+esc(source.answerKeyUrl)+'" target="_blank" rel="noopener noreferrer">Open final answer key</a></p><details><summary>View all '+source.questions.length+' question records and official answers</summary><ol>'+rows+'</ol></details><p class="m">Source: '+esc(source.sourceTypeEn||("UNEB Vestibular "+source.year))+'. The exam-paper and answer-key versions are paired by identification code.</p><p class="m">'+esc(source.noteEn||"")+'</p></details>';}).join("");el.innerHTML='<h3>Official question-by-question analysis</h3>'+renderHistoricalComparison(HISTORICAL_QUESTION_DATA.comparativeAnalysis)+sections+(officialSources?'<h3>Official UNEB questions · source catalog</h3>'+officialSources:'')+'<p class="m">Counts describe only the classified exam papers; they are not a complete historical frequency ranking or a prediction of future exams.</p>';
- }catch{el.innerHTML='<h3>Question-by-question analysis</h3><p class="m" role="status">The classification could not be loaded. The official archive remains available above.</p>';}
+  const officialSources=(HISTORICAL_QUESTION_DATA.pendingSources||[]).filter(source=>Array.isArray(source.questions)&&source.questions.length).map(source=>{const byDiscipline={};for(const q of source.questions)byDiscipline[q.discipline]=(byDiscipline[q.discipline]||0)+1;const distribution=Object.entries(byDiscipline).sort((a,b)=>b[1]-a[1]).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");const classified=Number.isInteger(source.classifiedQuestions)?source.classifiedQuestions:source.questions.length;const mapped=Number.isInteger(source.answerKeyMappedQuestions)?source.answerKeyMappedQuestions:source.questions.filter(q=>q.officialAnswer||q.status==="anulada").length;const rows=source.questions.map(q=>{const key=q.status==="anulada"?"Anulada":q.officialAnswer||"not verified";const topic=q.topic==="Topic classification pending"?"Topic classification pending":q.topic;return '<li><b>Q'+q.number+' · '+esc(q.discipline)+'</b> — '+esc(topic)+' <span class="m">('+esc(q.subtopic)+')</span> · <b>Key: '+esc(key)+'</b>'+(q.answerStatus==="gabarito-alterado"?' <span class="m">(altered in final key)</span>':'')+'</li>';}).join("");const status=classified===source.totalQuestions?"All questions have thematic classification.":mapped?mapped+" final-answer entries mapped; individual topic classification is still pending.":"Official source identified; question-level classification is pending.";return '<details><summary><b>'+esc(source.editionEn||('Oficiais da UNEB · '+source.year+' · Day '+source.day))+'</b> — '+classified+'/'+source.totalQuestions+' classified · '+mapped+' answer-key entries</summary><p><b>'+status+'</b> The full question text is not reproduced here. Open the original exam PDF to read each question.</p><ul>'+distribution+'</ul><p><a href="'+esc(source.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Open official exam PDF · Version '+source.sourceVersion+'</a> · <a href="'+esc(source.answerKeyUrl)+'" target="_blank" rel="noopener noreferrer">Abrir gabarito definitivo</a></p><details><summary>View all '+source.questions.length+' question records and official answers</summary><ol>'+rows+'</ol></details><p class="m">Source: '+esc(source.sourceTypeEn||("UNEB Vestibular "+source.year))+'. The exam-paper and answer-key versions are paired by identification code.</p><p class="m">'+esc(source.noteEn||"")+'</p></details>';}).join("");el.innerHTML='<h3>Official question-by-question analysis</h3>'+renderHistoricalComparison(HISTORICAL_QUESTION_DATA.comparativeAnalysis)+sections+(officialSources?'<h3>Questões oficiais da UNEB · catálogo de fontes</h3>'+officialSources:'')+'<p class="m">Counts describe only the classified exam papers; they are not a complete historical frequency ranking or a prediction of future exams.</p>';
+ }catch{el.innerHTML='<h3>Análise questão por questão</h3><p class="m" role="status">The classification could not be loaded. The official archive remains available above.</p>';}
 }
 function archiveStorageKey(){return "rota-uneb-official-exams-v1:"+encodeURIComponent(S.user||"anon")}
 function readArchiveProgress(){try{const d=JSON.parse(localStorage.getItem(archiveStorageKey())||"{}");return d&&typeof d==="object"&&!Array.isArray(d)?d:{}}catch{return {}}}
@@ -357,7 +358,7 @@ function archiveEditions(){
  const older=[2023,2022].map(year=>{
   const papers=sources.filter(s=>s.year===year&&[1,2].includes(s.day)&&Array.isArray(s.questions)&&s.sourceUrl&&s.answerKeyUrl).sort((a,b)=>a.day-b.day);
   if(papers.length!==2)return null;
-  return {id:"uneb-"+(year===2022?"2022-2":year),year,title:"UNEB Entrance Exam "+(year===2022?"2022.2":year),source:papers[0].archiveUrl||papers[0].officialMirrorPage||papers[0].sourceUrl,days:papers.map(p=>({id:"day"+p.day,label:(p.day===1?"Day 1 — Languages and Humanities":"Day 2 — Mathematics and Natural Sciences")+" · Test "+p.sourceVersion,questions:p.totalQuestions,pdf:p.sourceUrl,answerUrl:p.answerKeyUrl,answerInfo:"Final answer key for Test "+p.sourceVersion+". Use the exact linked booklet."}))};
+  return {id:"uneb-"+(year===2022?"2022-2":year),year,title:"Vestibular UNEB "+(year===2022?"2022.2":year),source:papers[0].archiveUrl||papers[0].officialMirrorPage||papers[0].sourceUrl,days:papers.map(p=>({id:"day"+p.day,label:(p.day===1?"Dia 1 — Linguagens e Humanas":"Dia 2 — Matemática e Natureza")+" · Test "+p.sourceVersion,questions:p.totalQuestions,pdf:p.sourceUrl,answerUrl:p.answerKeyUrl,answerInfo:"Final answer key for Test "+p.sourceVersion+". Use the exact linked booklet."}))};
  }).filter(Boolean);
  return [...EXAM_ARCHIVE,...older];
 }
@@ -433,14 +434,14 @@ async function loadArchiveDiagnosis(){
   const rows=d.subjects.map(row=>'<li><b>'+esc(row.discipline)+'</b> — '+ratio(row.c,row.n)+(row.n<3?' · small sample':'')+'</li>').join("");
   const priorities=d.priorities.map(row=>'<li><b>'+esc(row.discipline+' — '+row.topic)+'</b> · '+ratio(row.c,row.n)+'</li>').join("");
   const papers=d.papers.filter(p=>p.answered).map(p=>'<li>'+esc(p.edition+' · '+p.day)+' — '+p.answered+'/'+p.valid+' answered · '+ratio(p.verifiedCorrect,p.verifiedChecked)+'</li>').join("");
-  target.innerHTML='<h3>Performance on official UNEB exams</h3><p class="m">Separate from original-question attempts and XP. These are current answers saved on this device, not a record of repeated attempts. Annulled questions are excluded.</p>'+
-   '<div class="grid"><div><b>'+s.answered+'/'+s.valid+'</b><p class="m">Valid questions answered</p></div><div><b>'+ratio(s.verifiedCorrect,s.verifiedChecked)+'</b><p class="m">Verified official keys</p></div><div><b>'+ratio(s.manualCorrect,s.manualChecked)+'</b><p class="m">Manual keys (not used in diagnosis)</p></div><div><b>'+s.ungraded+'</b><p class="m">Awaiting a key</p></div></div>'+
-   (rows?'<h4>Performance by historical subject</h4><ul>'+rows+'</ul>':'<p>No answers with verified keys yet.</p>')+
-   (priorities?'<h4>Topics to revisit based on official questions</h4><p class="m">At least three distinct graded questions and less than 70% accuracy. This is an early signal, not an official cutoff or a mastery estimate.</p><ul>'+priorities+'</ul>':'<p class="m">More verified answers are needed to identify weak topics reliably.</p>')+
-   (papers?'<details><summary>Progress by booklet</summary><ul>'+papers+'</ul></details>':'')+
-   '<button class="p" onclick="go(\'archive\')">Practice official exams</button>';
+  target.innerHTML='<h3>Desempenho nas provas oficiais da UNEB</h3><p class="m">Separate from original-question attempts and XP. These are current answers saved on this device, not a record of repeated attempts. Annulled questions are excluded.</p>'+
+   '<div class="grid"><div><b>'+s.answered+'/'+s.valid+'</b><p class="m">Questões válidas respondidas</p></div><div><b>'+ratio(s.verifiedCorrect,s.verifiedChecked)+'</b><p class="m">Gabaritos oficiais verificados</p></div><div><b>'+ratio(s.manualCorrect,s.manualChecked)+'</b><p class="m">Gabaritos manuais (fora do diagnóstico)</p></div><div><b>'+s.ungraded+'</b><p class="m">Aguardando gabarito</p></div></div>'+
+   (rows?'<h4>Desempenho por disciplina no acervo</h4><ul>'+rows+'</ul>':'<p>Nenhuma resposta com gabarito verificado ainda.</p>')+
+   (priorities?'<h4>Assuntos a revisar com base em questões oficiais</h4><p class="m">At least three distinct graded questions and less than 70% accuracy. This is an early signal, not an official cutoff or a mastery estimate.</p><ul>'+priorities+'</ul>':'<p class="m">More verified answers are needed to identify weak topics reliably.</p>')+
+   (papers?'<details><summary>Progresso por caderno</summary><ul>'+papers+'</ul></details>':'')+
+   '<button class="p" onclick="go(\'archive\')">Praticar provas oficiais</button>';
  }catch{
-  if(S.user===owner&&S.view==="prog"&&document.getElementById("official-diagnosis")===target)target.innerHTML='<h3>Performance on official UNEB exams</h3><p role="alert">Catalogue unavailable. Reopen progress to retry.</p>';
+  if(S.user===owner&&S.view==="prog"&&document.getElementById("official-diagnosis")===target)target.innerHTML='<h3>Desempenho nas provas oficiais da UNEB</h3><p role="alert">Catálogo indisponível. Reabra o progresso para tentar novamente.</p>';
  }
 }
 function saveArchiveField(examId,dayId,number,field,value){
@@ -473,7 +474,7 @@ function updateArchiveScore(examId,dayId){
 async function renderArchive(){
  if(!HISTORICAL_QUESTION_DATA){
   const owner=S.user;
-  shell('<section class="card"><h2>Official exam archive</h2><p role="status">Loading the official exam catalogue…</p></section>');
+  shell('<section class="card"><h2>Acervo de provas oficiais</h2><p role="status">Carregando o catálogo de provas oficiais…</p></section>');
   try{const response=await fetch("/historico_questoes.json",{cache:"no-store"});if(!response.ok)throw new Error("catalogue unavailable");const data=await response.json();if(!Array.isArray(data.editions))throw new Error("invalid catalogue");HISTORICAL_QUESTION_DATA=data}catch{}
   if(S.view!=="archive"||S.user!==owner)return;
  }
@@ -483,22 +484,22 @@ async function renderArchive(){
  const day=exam.days.find(x=>x.id===previousDay)||exam.days[0];
  const paper=archivePaper(exam.id,day.id);
  const data=readArchiveProgress()[exam.id+":"+day.id]||{};
- const html='<section class="card"><h2>Official exam archive</h2>'+
+ const html='<section class="card"><h2>Acervo de provas oficiais</h2>'+
  '<p>Use the original UNEB exam booklet and record your answers here. The PDFs and pages are official external sources; this platform does not reproduce protected exam content.</p>'+
  (!HISTORICAL_QUESTION_DATA?'<p role="alert">The catalogue could not be loaded. Manual answer sheets remain available; reopen this page to retry.</p>':'')+
- '<div class="row"><label for="archive-exam">Edition</label><select id="archive-exam" onchange="renderArchive()">'+editions.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===exam.id?'selected':'')+'>'+esc(x.title)+'</option>').join("")+'</select>'+
- '<label for="archive-day">Day</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===day.id?'selected':'')+'>'+esc(x.label)+'</option>').join("")+'</select></div>'+
- '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Open official exam booklet (PDF)</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">View the official answer-key publication</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Edition website</a></div>'+
- '<p class="m">'+esc(day.answerInfo)+' The official portal may require authentication to display the individual answer key. This platform does not store or request your credentials.</p>'+
+ '<div class="row"><label for="archive-exam">Edição</label><select id="archive-exam" onchange="renderArchive()">'+editions.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===exam.id?'selected':'')+'>'+esc(x.title)+'</option>').join("")+'</select>'+
+ '<label for="archive-day">Dia</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===day.id?'selected':'')+'>'+esc(x.label)+'</option>').join("")+'</select></div>'+
+ '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Abrir caderno oficial (PDF)</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">Consultar publicação do gabarito oficial</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Site da edição</a></div>'+
+ '<p class="m">'+esc(day.answerInfo)+' O portal oficial pode exigir autenticação para exibir o gabarito individual. Esta plataforma não armazena nem solicita suas credenciais.</p>'+
  '<p class="m">Objective questions only. Verified keys are drawn from the catalogue for the exact linked booklet. Manual keys are reported separately. Annulled questions are excluded from the practice score.</p>'+
- '<h3>Answer sheet</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
+ '<h3>Folha de respostas</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
  Array.from({length:day.questions},(_,i)=>{
   const n=i+1,x=data[n]||{},q=paper.questions.get(n),k=archiveKey(q,x);
   const opts=(field)=>["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x[field]===v?'selected':'')+'>'+v+'</option>').join("");
   const handler=field=>'saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\''+field+'\',this.value)';
   return '<div class="card" style="padding:9px;margin:0"><b>Question '+n+'</b>'+(q?'<p class="m">'+esc(q.discipline)+' · '+esc(q.topic)+'</p>':'')+
-   (k.kind==="annulled"?'<p>Annulled</p>':'<label class="m" for="archive-a-'+n+'">Your answer</label><select id="archive-a-'+n+'" aria-label="Your answer to question '+n+'" onchange="'+handler("answer")+'"><option value="">Blank</option>'+opts("answer")+'</select>'+
-   (k.kind==="verified"?'<p class="m">Official answer key (verified)</p>':'<label class="m" for="archive-k-'+n+'">Manual answer key</label><select id="archive-k-'+n+'" aria-label="Manual key for question '+n+'" onchange="'+handler("key")+'"><option value="">Not provided</option>'+opts("key")+'</select>'))+
+   (k.kind==="annulled"?'<p>Anulada</p>':'<label class="m" for="archive-a-'+n+'">Sua resposta</label><select id="archive-a-'+n+'" aria-label="Your answer to question '+n+'" onchange="'+handler("answer")+'"><option value="">Em branco</option>'+opts("answer")+'</select>'+
+   (k.kind==="verified"?'<p class="m">Gabarito oficial (verificado)</p>':'<label class="m" for="archive-k-'+n+'">Gabarito manual</label><select id="archive-k-'+n+'" aria-label="Manual key for question '+n+'" onchange="'+handler("key")+'"><option value="">Não informado</option>'+opts("key")+'</select>'))+
    '<p class="m" id="archive-status-'+n+'" aria-live="polite">'+esc(archiveRowStatus(q,x))+'</p></div>';
  }).join("")+
  '</div><p class="m">Answers are saved on this device for the signed-in account. They are included in study backups but are not yet synced to the cloud.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
@@ -536,16 +537,16 @@ async function loadQ(){if(Q.length)return true;try{
     ids.add(q.id);
   }
   Q=data;return true;
-}catch(error){console.error("Rota UNEB: question bank could not be loaded",error);$("#app").innerHTML='<div class="card" role="alert">Could not load a valid question bank. Reload the page or contact the administrator. <button type="button" onclick="location.reload()">Reload</button></div>';return false}}
+}catch(error){console.error("Rota UNEB: question bank could not be loaded",error);$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar um banco de questões válido. Recarregue a página ou contate o administrador. <button type="button" onclick="location.reload()">Recarregar</button></div>';return false}}
 
 async function loadEditalMatrix(){try{const r=await fetch("/matriz_edital.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data.disciplines)||!data.disciplines.length)throw new Error();EDITAL_MATRIX=data;return true}catch{EDITAL_MATRIX=null;return false}}
-function renderCoverageMatrix(){if(!EDITAL_MATRIX)return "";return '<details class="card"><summary><b>UNEB 2027 exam syllabus coverage matrix</b> · view topics and gaps</summary><p class="m">'+esc(EDITAL_MATRIX.note)+'</p>'+EDITAL_MATRIX.disciplines.map(d=>'<h4>'+esc(d.name)+'</h4><ul>'+d.items.map(item=>{const allowedDisciplines=d.disciplines||[d.name];const matches=Q.filter(q=>allowedDisciplines.includes(q.disciplina)&&item.topics.includes(q.topic));const n=matches.length;return '<li><b>'+esc(item.label)+'</b> — '+n+' related question(s)'+(n===0?' · gap':n<3?' · initial coverage':' · existing coverage')+'<p class="m">'+esc(item.pattern)+'</p></li>'}).join('')+'</ul>').join('')+'<p class="m">A associação usa os assuntos cadastrados no banco; itens com zero correspondências são lacunas prioritárias para novas questions e aulas.</p><a href="'+esc(EDITAL_MATRIX.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Consultar o Anexo II do edital</a></details>'}
+function renderCoverageMatrix(){if(!EDITAL_MATRIX)return "";return '<details class="card"><summary><b>Matriz de cobertura do edital UNEB 2027</b> · view topics and gaps</summary><p class="m">'+esc(EDITAL_MATRIX.note)+'</p>'+EDITAL_MATRIX.disciplines.map(d=>'<h4>'+esc(d.name)+'</h4><ul>'+d.items.map(item=>{const allowedDisciplines=d.disciplines||[d.name];const matches=Q.filter(q=>allowedDisciplines.includes(q.disciplina)&&item.topics.includes(q.topic));const n=matches.length;return '<li><b>'+esc(item.label)+'</b> — '+n+' related question(s)'+(n===0?' · gap':n<3?' · initial coverage':' · existing coverage')+'<p class="m">'+esc(item.pattern)+'</p></li>'}).join('')+'</ul>').join('')+'<p class="m">A associação usa os assuntos cadastrados no banco; itens com zero correspondências são lacunas prioritárias para novas questions e aulas.</p><a href="'+esc(EDITAL_MATRIX.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Consultar o Anexo II do edital</a></details>'}
 
 async function loadLessons(){if(L.length)return true;try{const r=await fetch("/conteudos.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data)||!data.length)throw new Error();const ids=new Set();for(const l of data){if(!l||typeof l.id!=="string"||ids.has(l.id)||!AREAS.includes(l.area)||typeof l.disciplina!=="string"||typeof l.topic!=="string"||typeof l.title!=="string"||typeof l.summary!=="string"||!Array.isArray(l.concepts)||!l.concepts.length||typeof l.example!=="string"||!Array.isArray(l.solution)||!l.solution.length||typeof l.tip!=="string")throw new Error();ids.add(l.id)}L=data;return true}catch{$("#app").innerHTML='<div class="card" role="alert">Could not load learning topics. Reload the page or contact the administrator.</div>';return false}}
 
 /* ===== ARMAZENAMENTO E FILA OFFLINE (Parte 2) ===== */
 // A função API é declarada após as rotinas da fila local.
-// Part 2: offline queue of pending answers, separated by account.
+// Part 2: offline queue of respostas pendentes, separated by account.
 const S={d:null,view:"home",quiz:null,user:null,syncing:false};
 const QUEUE_PREFIX="rota-uneb-outbox-v2:";
 const UUID_PATTERN=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
@@ -684,16 +685,16 @@ const API=async(path,body)=>{
     const data=type.includes("application/json")?await r.json().catch(()=>({})):({});
     let error=typeof data.error==="string"?data.error:"";
     if(!r.ok&&!error){
-      error=r.status===401?"Your session has expired. Please sign in again.":
-        r.status===429?"Too many attempts. Please wait a moment and try again.":
-        r.status>=500?"The server is temporarily unavailable. Please try again.":
-        "The operation could not be completed.";
+      error=r.status===401?"Sua sessão expirou. Entre novamente.":
+        r.status===429?"Muitas tentativas. Tente novamente mais tarde.":
+        r.status>=500?"O servidor está temporariamente indisponível. Tente novamente.":
+        "Não foi possível concluir a operação.";
     }
     return{...data,ok:r.ok,status:r.status,error};
   }catch(error){
     return{ok:false,status:0,error:error?.name==="AbortError"?
-      "The request timed out. Check your connection and try again.":
-      "Unable to reach the server. Your local data has been preserved."};
+      "O tempo da solicitação esgotou. Confira a conexão e tente novamente.":
+      "Não foi possível acessar o servidor. Seus dados locais foram preservados."};
   }finally{clearTimeout(timeout)}
 };
 const $=s=>document.querySelector(s);
@@ -710,7 +711,7 @@ function fillTopics(){
   const filtered=Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d));
   const topics=[...new Set(filtered.map(q=>q.topic))].sort((x,y)=>x.localeCompare(y,"pt-BR"));
   const current=$("#topic").value;
-  $("#topic").innerHTML='<option value="">All topics</option>'+topics.map(x=>`<option>${esc(x)}</option>`).join("");
+  $("#topic").innerHTML='<option value="">Todos os assuntos</option>'+topics.map(x=>`<option>${esc(x)}</option>`).join("");
   if(topics.includes(current))$("#topic").value=current;
 }
 function studyPool(){
@@ -722,7 +723,7 @@ function updatePoolCount(){
   const el=$("#pool-count");if(!el)return;
   const pool=studyPool(),qty=$("#quantity")?.value||"10";
   const n=qty==="all"?pool.length:Math.min(Number(qty)||10,pool.length);
-  el.textContent=pool.length?`${pool.length} question(s) match the filters. Your practice set will contain ${n}.`:"No questions found. Change the filters or search term.";
+  el.textContent=pool.length?`${pool.length} question(s) match the filters. Your practice set will contain ${n}.`:"Nenhuma questão encontrada. Altere os filtros ou a busca.";
 }
 function weight(q){
   const r=S.d.s[q.id],acc=areaAcc(q.area);
@@ -769,22 +770,22 @@ async function record(q,selected,elapsedMs,mode="study"){
 /* ===== TELAS ===== */
 function login(msg){
   $("#who").innerHTML="";
-  $("#app").innerHTML=`<div class="card"><h1>Prepare for the UNEB exam with a plan that adapts to you</h1>
-  <p class="m">Free study tools with a personal progress tracker.</p>
-  <input id="u" placeholder="Username" autocomplete="username">
-  <input id="p" type="password" placeholder="Password (10+ characters for new accounts)" autocomplete="current-password" maxlength="128">
+  $("#app").innerHTML=`<div class="card"><h1>Prepare-se para a UNEB com um plano adaptado a você</h1>
+  <p class="m">Ferramentas gratuitas de estudo com acompanhamento do seu progresso.</p>
+  <input id="u" placeholder="Usuário" autocomplete="username">
+  <input id="p" type="password" placeholder="Senha (mínimo de 10 caracteres para novas contas)" autocomplete="current-password" maxlength="128">
   <p id="msg" style="color:var(--no)" role="alert">${esc(msg||"")}</p>
-  <div class="row"><button class="p" onclick="auth(1)">Sign in</button><button onclick="auth(0)">Create account</button></div></div>`;
+  <div class="row"><button class="p" onclick="auth(1)">Entrar</button><button onclick="auth(0)">Criar conta</button></div></div>`;
 }
 async function auth(isLogin){
   const u=$("#u").value.trim().toLowerCase(),p=$("#p").value;
-  if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<1||p.length>128)return login("Enter a valid username and a password of up to 128 characters.");
+  if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<1||p.length>128)return login("Informe um usuário válido e uma senha de até 128 caracteres.");
   const buttons=$("#app").querySelectorAll("button");
   buttons.forEach(button=>button.disabled=true);
-  const message=$("#msg");if(message)message.textContent="Connecting to the server…";
+  const message=$("#msg");if(message)message.textContent="Conectando ao servidor…";
   try{
     const r=await API(isLogin?"login":"register",{u,p});
-    if(!r.ok){login(r.error||"Unable to sign in. Please try again.");return}
+    if(!r.ok){login(r.error||"Não foi possível entrar. Tente novamente.");return}
     S.user=r.user;S.d=r.d;await boot();
   }finally{
     buttons.forEach(button=>button.disabled=false);
@@ -795,7 +796,7 @@ async function boot(){
   const loaded=await loadQ();if(!loaded)return; 
   await loadEditalMatrix();
   const lessonsLoaded=await loadLessons();if(!lessonsLoaded)return;
-  $("#who").innerHTML=`${esc(S.user)} <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sign out</button>`;
+  $("#who").innerHTML=`${esc(S.user)} <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sair</button>`;
   updateSyncStatus();
   go("home");
   await flushPending();
@@ -823,47 +824,107 @@ function applyUiPrefs(){
 function cycleTheme(){
   const order=["system","light","dark"],next=order[(order.indexOf(UI_PREFS.theme)+1)%order.length];
   UI_PREFS.theme=next;saveUiPrefs();applyUiPrefs();
-  const button=document.querySelector(".settings-toolbar button[aria-label='Change theme']");
-  if(button)button.textContent="Theme: "+(next==="system"?"System":next==="light"?"Light":"Dark");
+  const button=document.querySelector(".settings-toolbar button[aria-label='Alterar tema']");
+  if(button)button.textContent="Tema: "+(next==="system"?"Sistema":next==="light"?"Claro":"Escuro");
 }
 function changeFont(delta){
   UI_PREFS.fontScale=Math.max(.9,Math.min(1.2,Math.round((UI_PREFS.fontScale+delta)*100)/100));
   saveUiPrefs();applyUiPrefs();
-  const smaller=document.querySelector("[aria-label='Decrease text size']");
-  const larger=document.querySelector("[aria-label='Increase text size']");
+  const smaller=document.querySelector("[aria-label='Diminuir tamanho do texto']");
+  const larger=document.querySelector("[aria-label='Aumentar tamanho do texto']");
   if(smaller)smaller.disabled=UI_PREFS.fontScale<=.9;
   if(larger)larger.disabled=UI_PREFS.fontScale>=1.2;
 }
 function toggleFocus(){
   UI_PREFS.focus=!UI_PREFS.focus;saveUiPrefs();applyUiPrefs();
   const btn=$("#focus-toggle");
-  if(btn){btn.textContent=UI_PREFS.focus?"Show navigation":"Focus mode";btn.setAttribute("aria-pressed",String(UI_PREFS.focus))}
+  if(btn){btn.textContent=UI_PREFS.focus?"Mostrar navegação":"Modo foco";btn.setAttribute("aria-pressed",String(UI_PREFS.focus))}
   if(UI_PREFS.focus){
     const target=$("#app h1, #app h2, #app h3");
     if(target){target.setAttribute("tabindex","-1");target.focus()}
   }else{
-    const navButton=document.querySelector("nav[aria-label='Main navigation'] button");
+    const navButton=document.querySelector("nav[aria-label='Navegação principal'] button");
     if(navButton)navButton.focus()
   }
 }
 function shell(inner){
   const groups=[
-    {label:"Overview",tabs:[["home","Home"],["plan","Study plan"]]},
-    {label:"Learning",tabs:[["learn","Lessons"],["study","Question bank"],["formulas","Formulas"],["glossary","Glossary"]]},
-    {label:"Practice",tabs:[["sim","Mock exams"],["review","Review"],["flash","Flashcards"]]},
-    {label:"Progress",tabs:[["prog","Dashboard"],["favorites","Favorites"]]},
-    {label:"Library",tabs:[["archive","Past exams"],["backup","Export data"]]}
+    {label:"Visão geral",tabs:[["home","Início"],["plan","Plano de estudos"]]},
+    {label:"Aprendizagem",tabs:[["learn","Aulas"],["study","Banco de questões"],["formulas","Fórmulas"],["glossary","Glossário"]]},
+    {label:"Prática",tabs:[["sim","Simulados"],["review","Revisões"],["flash","Flashcards"]]},
+    {label:"Progresso",tabs:[["prog","Desempenho"],["favorites","Favoritos"]]},
+    {label:"Biblioteca",tabs:[["archive","Provas anteriores"],["backup","Exportar dados"]]},
+    {label:"Conta",tabs:[["account","Minha conta"]]}
   ];
   applyUiPrefs();
   const nav=groups.map(group=>`<div class="nav-group"><span class="nav-group-label">${group.label}</span>${group.tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</div>`).join("");
-  $("#app").innerHTML=`<nav aria-label="Main navigation">${nav}</nav>
-  <div class="settings-toolbar" role="group" aria-label="Display preferences">
-    <span class="setting-label">Theme:</span><button type="button" onclick="cycleTheme()" aria-label="Change theme">Theme: ${UI_PREFS.theme==="system"?"System":UI_PREFS.theme==="light"?"Light":"Dark"}</button>
-    <span class="setting-label">Text size:</span><button type="button" onclick="changeFont(-.1)" aria-label="Decrease text size" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button><button type="button" onclick="changeFont(.1)" aria-label="Increase text size" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
-    <button id="focus-toggle" type="button" onclick="toggleFocus()" aria-pressed="${String(UI_PREFS.focus)}">${UI_PREFS.focus?"Show navigation":"Focus mode"}</button>
+  $("#app").innerHTML=`<nav aria-label="Navegação principal">${nav}</nav>
+  <div class="settings-toolbar" role="group" aria-label="Preferências de exibição">
+    <span class="setting-label">Tema:</span><button type="button" onclick="cycleTheme()" aria-label="Alterar tema">Tema: ${UI_PREFS.theme==="system"?"Sistema":UI_PREFS.theme==="light"?"Claro":"Escuro"}</button>
+    <span class="setting-label">Tamanho do texto:</span><button type="button" onclick="changeFont(-.1)" aria-label="Diminuir tamanho do texto" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button><button type="button" onclick="changeFont(.1)" aria-label="Aumentar tamanho do texto" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
+    <button id="focus-toggle" type="button" onclick="toggleFocus()" aria-pressed="${String(UI_PREFS.focus)}">${UI_PREFS.focus?"Mostrar navegação":"Modo foco"}</button>
   </div>
-  <div class="focus-exit"><button type="button" onclick="toggleFocus()">Exit focus mode</button></div><section class="app-content" id="main-content" tabindex="-1">${inner}</section>`;
+  <div class="focus-exit"><button type="button" onclick="toggleFocus()">Sair do modo foco</button></div><section class="app-content" id="main-content" tabindex="-1">${inner}</section>`;
 }
+
+function profileStorageKey(user=S.user){return "rota-uneb-profile-v1:"+encodeURIComponent(user||"anon")}
+function normalizeProfile(raw){
+ const name=typeof raw?.name==="string"?raw.name.trim().slice(0,60):"";
+ const goal=typeof raw?.goal==="string"?raw.goal.trim().slice(0,80):"";
+ const photo=typeof raw?.photo==="string"&&raw.photo.length<=240000&&/^data:image\\/jpeg;base64,[A-Za-z0-9+/]+={0,2}$/.test(raw.photo)?raw.photo:"";
+ return {name,goal,photo};
+}
+function readProfile(user=S.user){
+ try{return normalizeProfile(JSON.parse(localStorage.getItem(profileStorageKey(user))||"{}"))}catch{return normalizeProfile({})}
+}
+function writeProfile(profile,user=S.user){
+ if(!user)throw Error("Entre na sua conta para salvar.");
+ localStorage.setItem(profileStorageKey(user),JSON.stringify(normalizeProfile(profile)));
+}
+function profileAvatar(profile){
+ return profile.photo?'<img class="profile-avatar" src="'+esc(profile.photo)+'" alt="Foto do perfil">':'<span class="profile-avatar profile-initial" aria-hidden="true">'+esc((profile.name||S.user||"U").slice(0,1).toUpperCase())+'</span>';
+}
+function renderAccount(){
+ const p=readProfile();
+ shell(`<div class="account-page"><div class="section-heading"><div><p class="eyebrow">PERFIL E PREFERÊNCIAS</p><h1>Minha conta</h1><p class="m">Gerencie seu perfil, sua sessão e seus dados de estudo.</p></div></div>
+ <section class="card"><div class="profile-head">${profileAvatar(p)}<div><h2>${esc(p.name||S.user)}</h2><p class="m">Usuário: ${esc(S.user)}</p></div></div>
+ <label for="profile-name">Nome de exibição (opcional)</label><input id="profile-name" maxlength="60" autocomplete="off" value="${esc(p.name)}" placeholder="Como deseja ser chamado">
+ <label for="profile-goal">Objetivo de estudo (opcional)</label><input id="profile-goal" maxlength="80" value="${esc(p.goal)}" placeholder="Ex.: Medicina na UNEB">
+ <div class="row"><button class="p" onclick="saveProfileDetails()">Salvar perfil</button><button onclick="clearProfile()">Limpar perfil local</button></div>
+ <h3>Foto de perfil</h3><p class="m">Opcional. JPEG, PNG ou WebP, até 5 MB. A imagem é redimensionada e mantida apenas neste navegador.</p>
+ <input id="profile-photo" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto de perfil" onchange="changeProfilePhoto(this)">
+ <button onclick="removeProfilePhoto()">Remover foto</button><p id="profile-status" class="m" role="status" aria-live="polite"></p></section>
+ <section class="card"><h2>Preferências</h2><p>Personalize o tema, tamanho do texto e modo foco na barra de configurações.</p><p class="m">Idioma da interface: português (Brasil). Língua estrangeira do vestibular: inglês.</p></section>
+ <section class="card"><h2>Privacidade e dados</h2><p>O nome de exibição, objetivo e foto ficam neste navegador, separados por conta. Não são necessários CPF, endereço, telefone ou data de nascimento.</p><p>Seu usuário e progresso sincronizado são mantidos no servidor. Você pode exportar os dados de estudo.</p><div class="row"><button onclick="go('backup')">Exportar dados de estudo</button><button onclick="logout()">Sair da conta</button></div><p class="m">Alteração de senha, exclusão definitiva da conta e sincronização do perfil ainda não estão disponíveis.</p></section></div>`);
+}
+function profileMessage(message){const el=$("#profile-status");if(el)el.textContent=message}
+function saveProfileDetails(){
+ try{writeProfile({...readProfile(),name:$("#profile-name").value,goal:$("#profile-goal").value});renderAccount();profileMessage("Perfil salvo neste dispositivo.")}catch{profileMessage("Não foi possível salvar o perfil. Confira o armazenamento.")}
+}
+function clearProfile(){
+ if(!confirm("Limpar nome, objetivo e foto deste dispositivo? Seu progresso de estudo será mantido."))return;
+ try{localStorage.removeItem(profileStorageKey());renderAccount();profileMessage("Perfil local limpo.")}catch{profileMessage("Não foi possível limpar o perfil.")}
+}
+function removeProfilePhoto(){
+ try{writeProfile({...readProfile(),photo:""});renderAccount();profileMessage("Foto removida.")}catch{profileMessage("Não foi possível remover a foto.")}
+}
+async function changeProfilePhoto(input){
+ const file=input.files?.[0],owner=S.user;
+ if(!file)return;
+ if(!["image/jpeg","image/png","image/webp"].includes(file.type)||file.size>5*1024*1024){profileMessage("Selecione JPEG, PNG ou WebP de até 5 MB.");input.value="";return}
+ let bitmap;
+ try{
+  bitmap=await createImageBitmap(file);
+  const size=Math.max(bitmap.width,bitmap.height),scale=Math.min(1,256/size),canvas=document.createElement("canvas");
+  canvas.width=Math.max(1,Math.round(bitmap.width*scale));canvas.height=Math.max(1,Math.round(bitmap.height*scale));
+  const context=canvas.getContext("2d");context.fillStyle="#ffffff";context.fillRect(0,0,canvas.width,canvas.height);context.drawImage(bitmap,0,0,canvas.width,canvas.height);
+  const photo=canvas.toDataURL("image/jpeg",0.82);
+  if(S.user!==owner||S.view!=="account")return;
+  if(!normalizeProfile({photo}).photo)throw Error("Formato inválido.");
+  writeProfile({...readProfile(owner),photo},owner);renderAccount();profileMessage("Foto atualizada neste dispositivo.");
+ }catch{if(S.user===owner&&S.view==="account")profileMessage("Não foi possível carregar a foto.")}finally{bitmap?.close()}
+}
+
 function renderLearn(){
   const areas=["All",...AREAS];
   const disciplines=["All",...[...new Set(L.map(l=>l.disciplina))].sort((a,b)=>a.localeCompare(b,"pt-BR"))];
@@ -872,20 +933,20 @@ function renderLearn(){
   const term=learnSearch.trim().toLocaleLowerCase("pt-BR");
   const list=L.filter(l=>(learnArea==="All"||l.area===learnArea)&&(learnDiscipline==="All"||l.disciplina===learnDiscipline)&&(!term||[l.title,l.topic,l.summary,l.disciplina,...l.concepts].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
   shell(`<div class="learn-page">
-    <div class="learn-heading"><div><p class="eyebrow">LEARNING LIBRARY</p><h1>Learn step by step</h1><p class="m">Study the theory, understand the examples, and turn each topic into practice.</p></div><div class="learn-progress"><b>${percent}%</b><span>of the library completed</span></div></div>
+    <div class="learn-heading"><div><p class="eyebrow">BIBLIOTECA DE AULAS</p><h1>Aprenda passo a passo</h1><p class="m">Estude a teoria, compreenda os exemplos e pratique cada assunto.</p></div><div class="learn-progress"><b>${percent}%</b><span>da biblioteca concluída</span></div></div>
     <section class="card learn-controls">
-      <div class="learn-progress-line"><div><b>Your progress</b><span>${completed} of ${L.length} lessons completed</span></div><div class="bar"><i style="width:${percent}%"></i></div></div>
-      <div class="section-heading"><div><p class="eyebrow">FIND A TOPIC</p><h2>Filter library</h2></div><span class="filter-tag">${list.length} result(s)</span></div>
+      <div class="learn-progress-line"><div><b>Seu progresso</b><span>${completed} of ${L.length} lessons completed</span></div><div class="bar"><i style="width:${percent}%"></i></div></div>
+      <div class="section-heading"><div><p class="eyebrow">ENCONTRE UM ASSUNTO</p><h2>Filtrar biblioteca</h2></div><span class="filter-tag">${list.length} result(s)</span></div>
       <div class="learn-filters">
-        <label>Subject area<select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a)}</option>`).join("")}</select></label>
-        <label>Subject<select id="learn-discipline" onchange="learnDiscipline=this.value;renderLearn()">${disciplines.map(d=>`<option value="${esc(d)}" ${d===learnDiscipline?"selected":""}>${esc(d)}</option>`).join("")}</select></label>
-        <label class="learn-search">Search topics<input id="learn-search" type="search" placeholder="Enter a topic, concept, or title" value="${esc(learnSearch)}" oninput="updateLearnSearch(this.value)"></label>
+        <label>Área<select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a==="All"?"Todas":a)}</option>`).join("")}</select></label>
+        <label>Disciplina<select id="learn-discipline" onchange="learnDiscipline=this.value;renderLearn()">${disciplines.map(d=>`<option value="${esc(d)}" ${d===learnDiscipline?"selected":""}>${esc(d==="All"?"Todas":d)}</option>`).join("")}</select></label>
+        <label class="learn-search">Buscar assuntos<input id="learn-search" type="search" placeholder="Digite um assunto, conceito ou título" value="${esc(learnSearch)}" oninput="updateLearnSearch(this.value)"></label>
       </div>
     </section>
-    <div class="learn-results-heading"><div><p class="eyebrow">STUDY PATHS</p><h2>Available content</h2></div><span class="m">${list.length} of ${L.length} topics</span></div>
-    <div class="grid lesson-grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Completed":"Pending"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} related question(s)</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Review lesson":"Study content"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
-    ${list.length?"":'<div class="card learn-empty"><h3>No content found</h3><p class="m">Try changing the area, subject, or search term.</p><button onclick="learnArea=\u0027All\u0027;learnDiscipline=\u0027All\u0027;learnSearch=\u0027\u0027;renderLearn()">Clear filters</button></div>'}
-    <p class="m learn-footnote">Lesson progress is saved on this device and kept separate for each account. Question answers continue to sync with your account.</p>
+    <div class="learn-results-heading"><div><p class="eyebrow">TRILHAS DE ESTUDO</p><h2>Conteúdo disponível</h2></div><span class="m">${list.length} of ${L.length} topics</span></div>
+    <div class="grid lesson-grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} related question(s)</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Estudar conteúdo"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
+    ${list.length?"":'<div class="card learn-empty"><h3>Nenhum conteúdo encontrado</h3><p class="m">Altere a área, disciplina ou termo de busca.</p><button onclick="learnArea=\u0027All\u0027;learnDiscipline=\u0027All\u0027;learnSearch=\u0027\u0027;renderLearn()">Limpar filtros</button></div>'}
+    <p class="m learn-footnote">O progresso das aulas é salvo neste dispositivo, separado por conta. As respostas das questões continuam sincronizadas.</p>
   </div>`);
 }
 function updateLearnSearch(value){learnSearch=value;renderLearn();const input=$("#learn-search");if(input){input.focus();input.setSelectionRange(learnSearch.length,learnSearch.length)}}
@@ -893,8 +954,8 @@ function openLesson(id){
   const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
   const done=isLessonCompleted(id);
   const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;
-  shell(`<div class="card"><button onclick="renderLearn()">← Back to topics</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} related question(s)</p><h2>${esc(l.title)}</h2><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h3>Key concepts</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Worked example</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Study tip</b><p>${esc(l.tip)}</p></div>
-  ${noteEditor("lesson:"+l.id,"Notes for this lesson")}<div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Practice questions on this topic</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Mark as incomplete":"Mark as complete"}</button></div><p class="m" role="status">${done?"This lesson is marked as completed.":"Mark this lesson as completed when you finish studying."}</p></div>`);
+  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos assuntos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} related question(s)</p><h2>${esc(l.title)}</h2><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
+  ${noteEditor("lesson:"+l.id,"Notes for this lesson")}<div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Mark as incomplete":"Mark as complete"}</button></div><p class="m" role="status">${done?"This lesson is marked as completed.":"Mark this lesson as completed when you finish studying."}</p></div>`);
 }
 function toggleLessonCompleted(id){const next=!isLessonCompleted(id);if(!setLessonCompleted(id,next)){alert("Unable to save progress on this device. Check your browser storage.");return}openLesson(id)}
 function dueList(){return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.due<=Date.now()})}
@@ -909,8 +970,8 @@ function errorList(){
 function renderReview(){
   const due=dueList(),errors=errorList();
   const errorHtml=errors.length
-    ? `<div class="card"><h3>Error notebook · ${errors.length} question(s)</h3>
-      <p class="m">Questions with at least one incorrect answer in your history. The rate includes all recorded attempts.</p>
+    ? `<div class="card"><h3>Caderno de erros · ${errors.length} question(s)</h3>
+      <p class="m">Questões com pelo menos um erro no histórico. A taxa inclui todas as tentativas registradas.</p>
       ${errors.slice(0,12).map(q=>{const r=S.d.s[q.id],wrong=r.n-r.c,rate=Math.round(r.c/r.n*100);return `<div style="padding:10px 0;border-bottom:1px solid var(--bd)">
         <b>${esc(q.topic)}</b><div class="m">${esc(q.area)} · ${esc(q.disciplina)} · ${wrong} error(s) in ${r.n} attempt(s) · ${rate}% correct</div>
         <p>${esc(q.q)}</p><div class="exp">${esc(q.e)}</div>
@@ -918,11 +979,11 @@ function renderReview(){
       ${errors.length>12?`<p class="m">Showing 12 of ${errors.length} questions. Your practice session includes all of them.</p>`:""}
       <button class="p" onclick="startErrorQuiz()">Practice missed questions (${Math.min(10,errors.length)})</button>
     </div>`
-    : `<div class="card"><h3>Error notebook vazio</h3><p>When you answer a question incorrectly, it will appear here for review.</p></div>`;
-  shell(`<div class="card"><h2>Smart review</h2>
-    <p>Due questions follow spaced-repetition intervals. The error notebook collects questions you have answered incorrectly at least once.</p>
+    : `<div class="card"><h3>Caderno de erros vazio</h3><p>Quando você errar uma questão, ela aparecerá aqui para revisão.</p></div>`;
+  shell(`<div class="card"><h2>Revisão inteligente</h2>
+    <p>As questões pendentes seguem intervalos de repetição espaçada. O caderno de erros reúne questões que você já errou.</p>
     <p><b>${due.length}</b> question(s) due for review · <b>${errors.length}</b> question(s) with recorded mistakes</p>
-    ${due.length?`<button class="p" onclick="startQuiz('review')">Review now (${Math.min(10,due.length)} no treino)</button>`:`<p class="m">No reviews are due right now.</p>`}
+    ${due.length?`<button class="p" onclick="startQuiz('review')">Revisar agora (${Math.min(10,due.length)} no treino)</button>`:`<p class="m">Nenhuma revisão pendente no momento.</p>`}
   </div>${errorHtml}`);
 }
 function startErrorQuiz(){
@@ -1015,24 +1076,24 @@ function renderFlashcards(){
   const custom=data.customCards;
   const editing=custom.find(card=>card.id===editingFlashcardId)||null;
   const selectedArea=editing?.area||"Geral";
-  shell("<div class=\"card\"><h2>Flashcards</h2><p>Practice active recall: try to answer before revealing the back. Your rating determines when each card will return for review.</p>"
+  shell("<div class=\"card\"><h2>Flashcards</h2><p>Pratique a recuperação ativa: tente responder antes de revelar o verso. Sua avaliação define a próxima revisão.</p>"
      +"<div class=\"grid\"><div><div class=\"n\">"+all.length+"</div><div class=\"m\">cards available</div></div>"
      +"<div><div class=\"n\">"+due+"</div><div class=\"m\">new or due</div></div>"
      +"<div><div class=\"n\">"+completed+"</div><div class=\"m\">already reviewed</div></div></div>"
      +"<div class=\"row\"><button class=\"p\" onclick=\"startFlashcardSession('due')\">Study due and new cards ("+Math.min(20,due)+")</button>"
-     +"<button onclick=\"startFlashcardSession('all')\">Study collection</button></div>"
+     +"<button onclick=\"startFlashcardSession('all')\">Estudar coleção</button></div>"
      +"<p class=\"m\">Review intervals and personal cards are saved in this browser and kept separate for each account. They are not synced across devices.</p></div>"
-     +"<div class=\"card\"><h3>"+(editing?"Edit my flashcard":"Create a flashcard")+"</h3><label for=\"fc-topic\">Topic</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"e.g. Newton’s laws\" value=\""+esc(editing?.topic||"")+"\">"
-     +"<label for=\"fc-area\">Subject area</label><select id=\"fc-area\"><option value=\"Geral\" "+(selectedArea==="Geral"?"selected":"")+">General</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
-     +"<label for=\"fc-front\">Front · question</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Write a question or concept to remember\">"+esc(editing?.front||"")+"</textarea>"
-     +"<label for=\"fc-back\">Back · answer</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Write the answer or explanation\">"+esc(editing?.back||"")+"</textarea>"
-     +"<button class=\"p\" onclick=\"createFlashcard()\">"+(editing?"Save changes":"Save flashcard")+"</button>"+(editing?" <button onclick=\"cancelFlashcardEdit()\">Cancel editing</button>":"")+"</div>"
-     +"<div class=\"card\"><h3>Card library</h3><div class=\"row\"><select id=\"fc-filter\" onchange=\"flashArea=this.value;renderFlashcards()\">"
+     +"<div class=\"card\"><h3>"+(editing?"Edit my flashcard":"Create a flashcard")+"</h3><label for=\"fc-topic\">Assunto</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"e.g. Newton’s laws\" value=\""+esc(editing?.topic||"")+"\">"
+     +"<label for=\"fc-area\">Área</label><select id=\"fc-area\"><option value=\"Geral\" "+(selectedArea==="Geral"?"selected":"")+">Geral</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
+     +"<label for=\"fc-front\">Frente · pergunta</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Write a question or concept to remember\">"+esc(editing?.front||"")+"</textarea>"
+     +"<label for=\"fc-back\">Verso · resposta</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Write the answer or explanation\">"+esc(editing?.back||"")+"</textarea>"
+     +"<button class=\"p\" onclick=\"createFlashcard()\">"+(editing?"Save changes":"Save flashcard")+"</button>"+(editing?" <button onclick=\"cancelFlashcardEdit()\">Cancelar edição</button>":"")+"</div>"
+     +"<div class=\"card\"><h3>Biblioteca de cartões</h3><div class=\"row\"><select id=\"fc-filter\" onchange=\"flashArea=this.value;renderFlashcards()\">"
      +areas.map(a=>"<option value=\""+esc(a)+"\" "+(a===flashArea?"selected":"")+">"+esc(a)+"</option>").join("")
      +"</select></div><input id=\"fc-search\" type=\"search\" maxlength=\"100\" placeholder=\"Search cards\" value=\""+esc(flashSearch)+"\" oninput=\"updateFlashSearch(this.value)\">"
      +"<p class=\"m\">"+visible.length+" card(s) found · "+custom.length+" created by you.</p>"
-     +visible.slice(0,30).map(c=>"<div style=\"padding:9px 0;border-bottom:1px solid var(--bd)\"><b>"+esc(c.topic)+"</b><div class=\"m\">"+esc(c.area)+" · "+(c.builtIn?"From lesson":"Personal")+"</div><p>"+esc(c.front)+"</p>"+(!c.builtIn?"<div class=\"row\"><button onclick=\"editFlashcard('"+esc(c.id)+"')\">Edit</button><button onclick=\"deleteFlashcard('"+esc(c.id)+"')\">Delete</button></div>":"")+"</div>").join("")
-     +(visible.length>30?"<p class=\"m\">Showing the first 30 results. Use search to find other cards.</p>":"")
+     +visible.slice(0,30).map(c=>"<div style=\"padding:9px 0;border-bottom:1px solid var(--bd)\"><b>"+esc(c.topic)+"</b><div class=\"m\">"+esc(c.area)+" · "+(c.builtIn?"From lesson":"Personal")+"</div><p>"+esc(c.front)+"</p>"+(!c.builtIn?"<div class=\"row\"><button onclick=\"editFlashcard('"+esc(c.id)+"')\">Editar</button><button onclick=\"deleteFlashcard('"+esc(c.id)+"')\">Excluir</button></div>":"")+"</div>").join("")
+     +(visible.length>30?"<p class=\"m\">Exibindo os primeiros 30 resultados. Use a busca para encontrar outros cartões.</p>":"")
      +"</div>");
 }
 function updateFlashSearch(value){
@@ -1090,20 +1151,20 @@ function renderFlashcard(){
   if(!session)return renderFlashcards();
   if(session.index>=session.cards.length){
     FC.session=null;
-    shell("<div class=\"card\"><h2>Session complete!</h2><p>You reviewed "+session.reviewed+"  card(s). The next reviews have been scheduled based on your ratings.</p><button class=\"p\" onclick=\"renderFlashcards()\">Back to flashcards</button></div>");
+    shell("<div class=\"card\"><h2>Sessão concluída!</h2><p>You reviewed "+session.reviewed+"  card(s). The next reviews have been scheduled based on your ratings.</p><button class=\"p\" onclick=\"renderFlashcards()\">Voltar aos flashcards</button></div>");
     return;
   }
   const card=session.cards[session.index],progress=readFlashData().progress[card.id];
-  const side=FC.flipped?"Back · answer":"Front · try to remember";
+  const side=FC.flipped?"Verso · resposta":"Front · try to remember";
   const body=FC.flipped?card.back:card.front;
   shell("<div class=\"card\"><div class=\"row\" style=\"justify-content:space-between\"><span class=\"m\">Flashcard "+(session.index+1)+" of "+session.cards.length+"</span><span class=\"m\">"+esc(card.topic)+" · "+esc(card.area)+"</span></div>"
     +"<div class=\"bar\"><i style=\"width:"+Math.round(session.index/session.cards.length*100)+"%\"></i></div>"
     +"<div class=\"card\" style=\"min-height:190px;display:flex;flex-direction:column;justify-content:center;text-align:center\"><div class=\"m\">"+side+"</div><h2>"+esc(body)+"</h2></div>"
     +(FC.flipped
-      ?"<p>How well did you remember?</p><div class=\"row\"><button onclick=\"gradeFlashcard('again')\">Again</button><button onclick=\"gradeFlashcard('hard')\">Hard</button><button class=\"p\" onclick=\"gradeFlashcard('good')\">Good</button><button onclick=\"gradeFlashcard('easy')\">Easy</button></div>"
-      :"<button class=\"p\" onclick=\"FC.flipped=true;renderFlashcard()\">Reveal answer</button>")
+      ?"<p>Quanto você conseguiu lembrar?</p><div class=\"row\"><button onclick=\"gradeFlashcard('again')\">De novo</button><button onclick=\"gradeFlashcard('hard')\">Difícil</button><button class=\"p\" onclick=\"gradeFlashcard('good')\">Bom</button><button onclick=\"gradeFlashcard('easy')\">Fácil</button></div>"
+      :"<button class=\"p\" onclick=\"FC.flipped=true;renderFlashcard()\">Revelar resposta</button>")
     +"<p class=\"m\">"+(progress&&progress.reps?"Previous reviews: "+progress.reps:"First review of this card")+"</p>"
-    +"<button onclick=\"FC.session=null;renderFlashcards()\">End session</button></div>");
+    +"<button onclick=\"FC.session=null;renderFlashcards()\">Encerrar sessão</button></div>");
 }
 function gradeFlashcard(grade){
   const session=FC.session;
@@ -1237,13 +1298,13 @@ function renderPlanner(){
     const content=weekDays.map(day=>{
       const completed=day.tasks.filter(task=>task.done).length;
       return '<section class="card planner-date"><div class="row" style="justify-content:space-between"><h3>'+esc(plannerDateLabel(day.date))+'</h3><span class="m">'+completed+'/'+day.tasks.length+' completed</span></div>'+day.tasks.map((task,index)=>{
-        const action=task.type==="lesson"?"Open lesson":task.type==="review"?"Open review":"Open practice";
+        const action=task.type==="lesson"?"Open lesson":task.type==="review"?"Abrir revisões":"Open practice";
         return '<div class="planner-task"><label><input type="checkbox" '+(task.done?"checked":"")+' onchange="plannerToggleTask(\''+day.date+'\','+index+')"> <span class="'+(task.done?"planner-done":"")+'"><b>'+esc(task.title)+'</b><span class="m">'+esc(task.detail)+' · '+task.minutes+' min</span></span></label><button onclick="plannerOpenTask(\''+day.date+'\','+index+')">'+action+'</button></div>';
       }).join("")+'</section>';
     }).join("");
-    return '<section class="card"><h3>Week '+(weekIndex+1)+' · '+esc(weekStart)+' to '+esc(weekEnd)+'</h3>'+ (content||'<p class="m">No study days selected for this week.</p>')+'</section>';
-  }).join(""):'<div class="card"><p>Your calendar has not been generated yet. Set your available days and create your next four weeks.</p></div>';
-  shell('<div class="card"><h2>Study planner</h2><p>Organize your next four weeks with realistic goals, lessons, question practice, and pending reviews. The plan is editable: mark tasks as complete and adjust your availability.</p><div class="planner-settings"><b>Available days</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Study time per day</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutes</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Generate / update 4 weeks</button>'+(plan?'<button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Previous period</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Next 4 weeks</button>':'')+'</div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Period goal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutes previstos</p><p class="m">Period started '+esc(plan.startDate||plan.weekStart)+' · generated '+new Date(plan.generatedAt).toLocaleString("en-US")+'</p></div>':'')+daysHtml+'<div class="card"><h3>How the plan is built</h3><p>The system schedules unfinished lessons, practice in areas with lower accuracy, and overdue reviews. Tasks and settings are saved in this browser and kept separate for each account.</p><p class="m">Completing a calendar task does not replace recording answers or marking a lesson as complete. Open the activity and record your study as usual.</p></div>');
+    return '<section class="card"><h3>Week '+(weekIndex+1)+' · '+esc(weekStart)+' to '+esc(weekEnd)+'</h3>'+ (content||'<p class="m">Nenhum dia de estudo selecionado nesta semana.</p>')+'</section>';
+  }).join(""):'<div class="card"><p>Seu calendário ainda não foi gerado. Defina os dias disponíveis e crie as próximas quatro semanas.</p></div>';
+  shell('<div class="card"><h2>Planejador de estudos</h2><p>Organize your next four weeks with realistic goals, lessons, question practice, and pending reviews. The plan is editable: mark tasks as complete and adjust your availability.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutes</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Gerar / atualizar 4 semanas</button>'+(plan?'<button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Período anterior</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Próximas 4 semanas</button>':'')+'</div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta do período</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutes previstos</p><p class="m">Period started '+esc(plan.startDate||plan.weekStart)+' · generated '+new Date(plan.generatedAt).toLocaleString("en-US")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>The system schedules unfinished lessons, practice in areas with lower accuracy, and overdue reviews. Tasks and settings are saved in this browser and kept separate for each account.</p><p class="m">Completing a calendar task does not replace recording answers or marking a lesson as complete. Open the activity and record your study as usual.</p></div>');
 }
 
 /* ===== FAVORITOS ===== */
@@ -1277,11 +1338,11 @@ function renderFavorites(){
  const valid=list.filter(x=>x.type==="lesson"?lessonIds.has(x.id):x.type==="formula"?formulaIds.has(x.id):questionIds.has(x.id));
  if(valid.length!==list.length){try{localStorage.setItem(favoritesStorageKey(),JSON.stringify(valid))}catch{}}
  const groups=[
-  {type:"lesson",title:"Lessons",items:valid.filter(x=>x.type==="lesson").map(x=>{const v=L.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.disciplina+" · "+v.topic}})},
-  {type:"formula",title:"Formulas",items:valid.filter(x=>x.type==="formula").map(x=>{const v=FORMULAS.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.area+" · "+v.formula}})},
+  {type:"lesson",title:"Aulas",items:valid.filter(x=>x.type==="lesson").map(x=>{const v=L.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.disciplina+" · "+v.topic}})},
+  {type:"formula",title:"Fórmulas",items:valid.filter(x=>x.type==="formula").map(x=>{const v=FORMULAS.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.area+" · "+v.formula}})},
   {type:"question",title:"Questions",items:valid.filter(x=>x.type==="question").map(x=>{const v=Q.find(y=>y.id===x.id);return {id:x.id,title:v.q,detail:v.area+" · "+v.topic}})}
  ];
- shell(`<div class="card"><h2>My favorites</h2><p>Collect important questions, lessons, and formulas for quick access while studying.</p><p class="m">${valid.length} item(s) saved on this device, separately for each account.</p></div>${groups.map(g=>`<section class="card"><h3>${g.title} · ${g.items.length}</h3>${g.items.length?g.items.map(item=>`<div style="padding:10px 0;border-bottom:1px solid var(--bd)"><b>${esc(item.title)}</b><p class="m">${esc(item.detail)}</p><div class="row"><button class="p" onclick="openFavorite('${g.type}','${esc(item.id)}')">Abrir</button><button onclick="toggleFavorite('${g.type}','${esc(item.id)}')">Remover</button></div></div>`).join(""):'<p class="m">Nenhum item favoritado nesta categoria.</p>'}</section>`).join("")}`);
+ shell(`<div class="card"><h2>Meus favoritos</h2><p>Reúna questões, aulas e fórmulas importantes para acessar durante o estudo.</p><p class="m">${valid.length} item(s) saved on this device, separately for each account.</p></div>${groups.map(g=>`<section class="card"><h3>${g.title} · ${g.items.length}</h3>${g.items.length?g.items.map(item=>`<div style="padding:10px 0;border-bottom:1px solid var(--bd)"><b>${esc(item.title)}</b><p class="m">${esc(item.detail)}</p><div class="row"><button class="p" onclick="openFavorite('${g.type}','${esc(item.id)}')">Abrir</button><button onclick="toggleFavorite('${g.type}','${esc(item.id)}')">Remover</button></div></div>`).join(""):'<p class="m">Nenhum item favoritado nesta categoria.</p>'}</section>`).join("")}`);
 }
 
 /* ===== ANOTAÇÕES PESSOAIS ===== */
@@ -1293,7 +1354,7 @@ function readNotes(){
 function noteEditor(key,label){
  const value=readNotes()[key]||"";
  const safeKey=esc(key);
- return `<section class="card"><h3>Personal note</h3><label for="note-${safeKey}">${esc(label||"Your notes")}</label><textarea id="note-${safeKey}" rows="3" maxlength="3000" placeholder="Write down questions, reminders, or notes...">${esc(value)}</textarea><div class="row"><button type="button" class="p" onclick="saveNote('${safeKey}','note-${safeKey}')">Save note</button><span id="note-status-${safeKey}" class="m" role="status" aria-live="polite"></span></div></section>`;
+ return `<section class="card"><h3>Anotação pessoal</h3><label for="note-${safeKey}">${esc(label||"Your notes")}</label><textarea id="note-${safeKey}" rows="3" maxlength="3000" placeholder="Write down questions, reminders, or notes...">${esc(value)}</textarea><div class="row"><button type="button" class="p" onclick="saveNote('${safeKey}','note-${safeKey}')">Salvar anotação</button><span id="note-status-${safeKey}" class="m" role="status" aria-live="polite"></span></div></section>`;
 }
 function saveNote(key,fieldId){
  const field=document.getElementById(fieldId);if(!field)return;
@@ -1340,11 +1401,11 @@ function renderGlossaryResults(){
  const term=glossarySearch.trim().toLocaleLowerCase("pt-BR");
  const list=GLOSSARY.filter(g=>(glossaryArea==="All"||g.area===glossaryArea)&&(!term||[g.term,g.area,g.definition,g.example].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
  const target=$("#glossary-results");if(!target)return;
- target.innerHTML=list.length?list.map(g=>`<article class="card"><p class="m">${esc(g.area)}</p><h3>${esc(g.term)}</h3><p>${esc(g.definition)}</p><p class="m"><b>Exemplo:</b> ${esc(g.example)}</p></article>`).join(""):'<div class="card" role="status">No concepts found. Try another word or subject.</div>';
+ target.innerHTML=list.length?list.map(g=>`<article class="card"><p class="m">${esc(g.area)}</p><h3>${esc(g.term)}</h3><p>${esc(g.definition)}</p><p class="m"><b>Exemplo:</b> ${esc(g.example)}</p></article>`).join(""):'<div class="card" role="status">Nenhum conceito encontrado. Tente outra palavra ou disciplina.</div>';
  const count=$("#glossary-count");if(count)count.textContent=list.length+" conceito(s) encontrado(s)";
 }
 function renderGlossary(){
- shell(`<section class="card"><h2>Glossary</h2><p>Explore concise definitions of key concepts, with examples to support understanding and review.</p><label for="glossary-area">Subject area</label><select id="glossary-area" onchange="glossaryArea=this.value;renderGlossaryResults()"><option>All</option><option>Matemática</option><option>Física</option><option>Química</option><option>Biologia</option><option>Linguagens</option><option>Humanas</option></select><label for="glossary-search">Search concepts</label><input id="glossary-search" type="search" placeholder="e.g. natural selection, thesis, inertia" oninput="glossarySearch=this.value;renderGlossaryResults()"><p id="glossary-count" class="m" aria-live="polite"></p></section><div id="glossary-results"></div>`);
+ shell(`<section class="card"><h2>Glossário</h2><p>Explore definições de conceitos essenciais, com exemplos para compreensão e revisão.</p><label for="glossary-area">Área</label><select id="glossary-area" onchange="glossaryArea=this.value;renderGlossaryResults()"><option>Todas</option><option>Matemática</option><option>Física</option><option>Química</option><option>Biologia</option><option>Linguagens</option><option>Humanas</option></select><label for="glossary-search">Buscar conceitos</label><input id="glossary-search" type="search" placeholder="e.g. natural selection, thesis, inertia" oninput="glossarySearch=this.value;renderGlossaryResults()"><p id="glossary-count" class="m" aria-live="polite"></p></section><div id="glossary-results"></div>`);
  $("#glossary-area").value=glossaryArea;$("#glossary-search").value=glossarySearch;renderGlossaryResults();
 }
 
@@ -1378,11 +1439,11 @@ function renderFormulaResults(){
   const term=formulaSearch.trim().toLocaleLowerCase("pt-BR");
   const list=FORMULAS.filter(f=>(formulaArea==="All"||f.area===formulaArea)&&(!term||[f.title,f.area,f.formula,f.use,f.example].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
   const target=$("#formula-results");if(!target)return;
-  target.innerHTML=list.length?list.map(f=>`<article class="card"><div class="row"><span class="m">${esc(f.area)}</span></div><h3>${esc(f.title)}</h3><div class="row">${favoriteButton("formula",f.id)}</div><p><strong>${esc(f.formula)}</strong></p><p>${esc(f.use)}</p><p class="m"><b>Exemplo:</b> ${esc(f.example)}</p>${noteEditor("formula:"+f.id,"Notes about this formula")}</article>`).join(""):'<div class="card" role="status">No formulas found. Try another term or subject.</div>';
+  target.innerHTML=list.length?list.map(f=>`<article class="card"><div class="row"><span class="m">${esc(f.area)}</span></div><h3>${esc(f.title)}</h3><div class="row">${favoriteButton("formula",f.id)}</div><p><strong>${esc(f.formula)}</strong></p><p>${esc(f.use)}</p><p class="m"><b>Exemplo:</b> ${esc(f.example)}</p>${noteEditor("formula:"+f.id,"Notes about this formula")}</article>`).join(""):'<div class="card" role="status">Nenhuma fórmula encontrada. Tente outro termo ou disciplina.</div>';
   const count=$("#formula-count");if(count)count.textContent=list.length+" formula(s) found";
 }
 function renderFormulas(){
-  shell(`<section class="card"><h2>Formula notebook</h2><p>Review key Mathematics, Physics, and Chemistry formulas, including their uses and worked examples.</p><label for="formula-area">Subject</label><select id="formula-area" onchange="formulaArea=this.value;renderFormulaResults()"><option>All</option><option>Matemática</option><option>Física</option><option>Química</option></select><label for="formula-search">Search</label><input id="formula-search" type="search" placeholder="E.g., speed, interest, concentration" oninput="formulaSearch=this.value;renderFormulaResults()"><p id="formula-count" class="m" aria-live="polite"></p></section><div id="formula-results"></div>`);
+  shell(`<section class="card"><h2>Formulário de fórmulas</h2><p>Revise fórmulas de Matemática, Física e Química, suas aplicações e exemplos resolvidos.</p><label for="formula-area">Disciplina</label><select id="formula-area" onchange="formulaArea=this.value;renderFormulaResults()"><option>All</option><option>Matemática</option><option>Física</option><option>Química</option></select><label for="formula-search">Buscar</label><input id="formula-search" type="search" placeholder="E.g., speed, interest, concentration" oninput="formulaSearch=this.value;renderFormulaResults()"><p id="formula-count" class="m" aria-live="polite"></p></section><div id="formula-results"></div>`);
   $("#formula-area").value=formulaArea;$("#formula-search").value=formulaSearch;renderFormulaResults();
 }
 
@@ -1407,6 +1468,7 @@ function buildStudyBackup(){
     notice:"Backup of study data available in this browser and synced progress loaded in this session. Passwords, sessions, cookies, and credentials are not included.",
     synchronizedProgress:S.d&&typeof S.d==="object"?S.d:null,
     localStudy:{
+      profile:readProfile(),
       completedLessons:readExportLocal(exportAccountKey("rota-uneb-lessons-v1"),{}),
       planner:readExportLocal(exportAccountKey("rota-uneb-planner-v1"),null),
       flashcards:readExportLocal(exportAccountKey("rota-uneb-flashcards-v1"),{version:1,customCards:[],progress:{}}),
@@ -1448,20 +1510,20 @@ function renderBackup(){
   const favorites=readFavorites().length;
   const cards=readFlashData().customCards.length;
   shell(`<section class="card">
-    <h2>Export your study data</h2>
-    <p>Download a JSON file containing the synced progress loaded in this session and this account’s local data: completed lessons, planner, personal flashcards and assessments, favorites, notes, unsynced answers, and mock exam draft.</p>
+    <h2>Exportar seus dados de estudo</h2>
+    <p>Download a JSON file containing the synced progress loaded in this session and this account’s local data: completed lessons, planner, flashcards pessoais and assessments, favorites, notes, unsynced answers, and mock exam draft.</p>
     <div class="grid">
-      <div class="card"><b>${favorites}</b><div class="m">local favorites</div></div>
-      <div class="card"><b>${notes}</b><div class="m">saved notes</div></div>
-      <div class="card"><b>${cards}</b><div class="m">personal flashcards</div></div>
-      <div class="card"><b>${queue}</b><div class="m">pending answers</div></div>
-      <div class="card"><b>${rejectedCount}</b><div class="m">rejected answers preserved locally</div></div>
+      <div class="card"><b>${favorites}</b><div class="m">favoritos locais</div></div>
+      <div class="card"><b>${notes}</b><div class="m">anotações salvas</div></div>
+      <div class="card"><b>${cards}</b><div class="m">flashcards pessoais</div></div>
+      <div class="card"><b>${queue}</b><div class="m">respostas pendentes</div></div>
+      <div class="card"><b>${rejectedCount}</b><div class="m">respostas rejeitadas preservadas localmente</div></div>
     </div>
-    <button type="button" class="p" onclick="downloadStudyBackup()">Download study backup (.json)</button>
+    <button type="button" class="p" onclick="downloadStudyBackup()">Baixar backup de estudos (.json)</button>
     <p id="backup-status" class="m" role="status" aria-live="polite"></p>
   </section>
   <section class="card">
-    <h3>What you need to know</h3>
+    <h3>O que você precisa saber</h3>
     <ul>
       <li>This file contains personal study data. Keep it in a private location and do not share it publicly.</li>
       <li>The backup includes only data available in this browser and synced progress received by the app during this session.</li>
@@ -1486,22 +1548,23 @@ function go(v){
       : weak
         ? `Your lowest recorded accuracy is in <b>${esc(weak[0])}</b> (${Math.round(weak[1]*100)}%). Focused practice can help strengthen this area.`
         : "Complete your first practice session so the platform can identify your strengths and topics that need attention.";
-    const quick=[["learn","▤","Learn","Theory, examples, and organized topics."],["study","✎","Question bank","Build practice sessions by subject, topic, and difficulty."],["sim","◷","Mock exams","Practice with exam structure and timing."],["review","↻","Review","Review due questions and past mistakes."],["flash","▣","Flashcards","Review concepts with spaced repetition."],["prog","▥","My performance","Track correct answers and progress by subject area."]];
+    const quick=[["learn","▤","Aprender","Teoria, exemplos e assuntos organizados."],["study","✎","Banco de questões","Monte listas por disciplina, assunto e dificuldade."],["sim","◷","Simulados","Treine com a estrutura e o tempo da prova."],["review","↻","Revisões","Revise questões pendentes e erros anteriores."],["flash","▣","Flashcards","Revise conceitos com repetição espaçada."],["prog","▥","Meu desempenho","Acompanhe acertos e evolução por área."]];
     shell(`<div class="dashboard">
-      <div class="dashboard-heading"><div><p class="eyebrow">UNEB ROUTE · STUDY DASHBOARD</p><h1>Plan your next study session</h1><p class="m">A clear starting point to study, practice, and track your progress.</p></div><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>
-      <section class="dashboard-hero"><div class="hero-copy"><span class="hero-kicker">NEXT STEP</span><h2>${due?"Time to review":weak?"Strengthen your priority area":"Start with smart practice"}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${due?"go('review')":'startQuiz("adapt")'}">${due?"Review now":"Start smart practice"}</button><button class="hero-secondary" onclick="go('plan')">View study plan</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
+      <div class="dashboard-heading"><div><p class="eyebrow">ROTA UNEB · PAINEL DE ESTUDOS</p><h1>Planeje sua próxima sessão de estudos</h1><p class="m">Um ponto de partida para estudar, praticar e acompanhar seu progresso.</p></div><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>
+      <section class="dashboard-hero"><div class="hero-copy"><span class="hero-kicker">PRÓXIMO PASSO</span><h2>${due?"Hora de revisar":weak?"Reforce sua área prioritária":"Start with smart practice"}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${due?"go('review')":'startQuiz("adapt")'}">${due?"Revisar agora":"Iniciar treino adaptativo"}</button><button class="hero-secondary" onclick="go('plan')">Ver plano de estudos</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
       <div class="dashboard-metrics">
-        <article class="metric-card"><span class="metric-icon">✓</span><div class="n">${hoje}</div><div class="m">Questions today</div></article>
-        <article class="metric-card"><span class="metric-icon">↗</span><div class="n">${S.d.streak}</div><div class="m">Streak days</div></article>
-        <article class="metric-card"><span class="metric-icon">✦</span><div class="n">${S.d.xp}</div><div class="m">Points earned</div></article>
-        <article class="metric-card"><span class="metric-icon">▤</span><div class="n">${completedLessons}<small> / ${L.length}</small></div><div class="m">Lessons completed</div></article>
+        <article class="metric-card"><span class="metric-icon">✓</span><div class="n">${hoje}</div><div class="m">Questões hoje</div></article>
+        <article class="metric-card"><span class="metric-icon">↗</span><div class="n">${S.d.streak}</div><div class="m">Dias consecutivos</div></article>
+        <article class="metric-card"><span class="metric-icon">✦</span><div class="n">${S.d.xp}</div><div class="m">Pontos acumulados</div></article>
+        <article class="metric-card"><span class="metric-icon">▤</span><div class="n">${completedLessons}<small> / ${L.length}</small></div><div class="m">Aulas concluídas</div></article>
       </div>
-      <div class="section-heading"><div><p class="eyebrow">QUICK ACCESS</p><h2>What would you like to do?</h2></div><span class="m">Choose a section to continue</span></div>
-      <div class="quick-grid">${quick.map(([view,icon,title,description])=>`<button type="button" class="quick-card" onclick="go('${view}')"><span class="quick-icon" aria-hidden="true">${icon}</span><span class="quick-title">${title}</span><span class="quick-description">${description}</span><span class="quick-link">Open <span aria-hidden="true">→</span></span></button>`).join("")}</div>
-      <section class="dashboard-lower"><div class="card"><div class="section-heading"><div><p class="eyebrow">PROGRESS</p><h2>Study areas</h2></div><button onclick="go('prog')">View progress</button></div>${accs.length?accs.map(([area,value])=>`<div class="area-progress"><div><b>${esc(area)}</b><span>${Math.round(value*100)}%</span></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,value*100))}%"></i></div></div>`).join(""):'<p class="m">Your performance by subject area will appear here after your first answers.</p>'}</div>
-      <div class="card next-card"><p class="eyebrow">YOUR ROUTINE</p><h2>Study planner</h2><p>Schedule topics, track tasks, and maintain a sustainable routine.</p><button class="p" onclick="go('plan')">Open study plan</button><div class="next-divider"></div><p class="eyebrow">REVIEWS DUE</p><div class="next-number">${due}</div><p class="m">${due?"questions ready for review":"No questions are due right now"}</p><button onclick="go('review')">Open review</button></div></section>
+      <div class="section-heading"><div><p class="eyebrow">ACESSO RÁPIDO</p><h2>O que deseja fazer?</h2></div><span class="m">Escolha uma seção para continuar</span></div>
+      <div class="quick-grid">${quick.map(([view,icon,title,description])=>`<button type="button" class="quick-card" onclick="go('${view}')"><span class="quick-icon" aria-hidden="true">${icon}</span><span class="quick-title">${title}</span><span class="quick-description">${description}</span><span class="quick-link">Abrir <span aria-hidden="true">→</span></span></button>`).join("")}</div>
+      <section class="dashboard-lower"><div class="card"><div class="section-heading"><div><p class="eyebrow">PROGRESS</p><h2>Áreas de estudo</h2></div><button onclick="go('prog')">Ver progresso</button></div>${accs.length?accs.map(([area,value])=>`<div class="area-progress"><div><b>${esc(area)}</b><span>${Math.round(value*100)}%</span></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,value*100))}%"></i></div></div>`).join(""):'<p class="m">Seu desempenho por área aparecerá após as primeiras respostas.</p>'}</div>
+      <div class="card next-card"><p class="eyebrow">SUA ROTINA</p><h2>Planejador de estudos</h2><p>Organize assuntos, acompanhe tarefas e mantenha uma rotina sustentável.</p><button class="p" onclick="go('plan')">Abrir plano de estudos</button><div class="next-divider"></div><p class="eyebrow">REVISÕES PENDENTES</p><div class="next-number">${due}</div><p class="m">${due?"questões prontas para revisão":"Nenhuma revisão pendente agora"}</p><button onclick="go('review')">Abrir revisões</button></div></section>
     </div>`);
   }
+  if(v==="account")renderAccount();
   if(v==="plan")renderPlanner();
   if(v==="learn")renderLearn();
   if(v==="formulas")renderFormulas();
@@ -1509,26 +1572,26 @@ function go(v){
   if(v==="favorites")renderFavorites();
   if(v==="flash")renderFlashcards(); 
   if(v==="study")shell(`<div class="study-page">
-    <div class="study-heading"><div><p class="eyebrow">PERSONALIZED PRACTICE</p><h1>Question bank</h1><p class="m">Find questions aligned with the exam syllabus, choose your practice focus, and get feedback.</p></div><div class="study-total"><b>${Q.length}</b><span>questions in the bank</span></div></div>
+    <div class="study-heading"><div><p class="eyebrow">TREINO PERSONALIZADO</p><h1>Banco de questões</h1><p class="m">Encontre questões alinhadas ao edital, escolha o foco do treino e receba feedback.</p></div><div class="study-total"><b>${Q.length}</b><span>questões no banco</span></div></div>
     <div class="study-stats">
-      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b><span>Official UNEB</span></div>
-      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="vestibular").length}</b><span>Other entrance exams</span></div>
-      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="autoral").length}</b><span>Original</span></div>
-      <div><b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b><span>UNEB-style</span></div>
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b><span>Oficiais da UNEB</span></div>
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="vestibular").length}</b><span>Outros vestibulares</span></div>
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="autoral").length}</b><span>Autorais</span></div>
+      <div><b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b><span>Estilo UNEB</span></div>
     </div>
     <section class="card study-filter-card">
-      <div class="section-heading"><div><p class="eyebrow">SET UP YOUR SESSION</p><h2>Build your practice session</h2><p class="m">Combine filters to find exactly what you need to practice.</p></div><span class="filter-tag">Dynamic filters</span></div>
+      <div class="section-heading"><div><p class="eyebrow">CONFIGURE SEU TREINO</p><h2>Monte sua sessão de treino</h2><p class="m">Combine filtros para treinar o que precisa.</p></div><span class="filter-tag">Filtros dinâmicos</span></div>
       <div class="filter-grid">
-        <label>Subject area<select id="area" aria-label="Subject area" onchange="fillTopics();updatePoolCount()"><option value="">All areas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select></label>
-        <label>Subject<select id="discipline" aria-label="Subject" onchange="fillTopics();updatePoolCount()"><option value="">All subjects</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select></label>
-        <label>Topic<select id="topic" aria-label="Topic" onchange="updatePoolCount()"><option value="">All topics</option></select></label>
-        <label>Difficulty<select id="difficulty" aria-label="Difficulty" onchange="updatePoolCount()"><option value="">All difficulties</option><option value="Fácil">Easy</option><option value="Intermediária">Medium</option><option value="Difícil">Hard</option></select></label>
-        <label class="filter-search">Search questions<input id="qsearch" type="search" placeholder="Question wording or topic" aria-label="Search questions" oninput="updatePoolCount()"></label>
-        <label>Source<select id="source-type" aria-label="Question source" onchange="updatePoolCount()"><option value="">All sources</option><option value="uneb">Past UNEB exams</option><option value="vestibular">Other entrance exams</option><option value="autoral">Platform-created</option></select></label>
-        <label>Priority<select id="priority-type" aria-label="UNEB priority" onchange="updatePoolCount()"><option value="">All priorities</option><option value="nucleo">UNEB 2027 core content</option><option value="complementar">Supplementary content</option></select></label>
-        <label>Quantity<select id="quantity" aria-label="Number of questions" onchange="updatePoolCount()"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="20">20 questions</option><option value="all">All available</option></select></label>
+        <label>Área<select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select></label>
+        <label>Disciplina<select id="discipline" aria-label="Disciplina" onchange="fillTopics();updatePoolCount()"><option value="">Todas as disciplinas</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select></label>
+        <label>Assunto<select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select></label>
+        <label>Dificuldade<select id="difficulty" aria-label="Dificuldade" onchange="updatePoolCount()"><option value="">Todas as dificuldades</option><option value="Fácil">Fácil</option><option value="Intermediária">Intermediária</option><option value="Difícil">Difícil</option></select></label>
+        <label class="filter-search">Buscar questões<input id="qsearch" type="search" placeholder="Question wording or topic" aria-label="Buscar questões" oninput="updatePoolCount()"></label>
+        <label>Fonte<select id="source-type" aria-label="Question source" onchange="updatePoolCount()"><option value="">Todas as fontes</option><option value="uneb">Provas anteriores da UNEB</option><option value="vestibular">Outros vestibulares</option><option value="autoral">Autorais</option></select></label>
+        <label>Prioridade<select id="priority-type" aria-label="UNEB priority" onchange="updatePoolCount()"><option value="">Todas as prioridades</option><option value="nucleo">Conteúdo nuclear da UNEB 2027</option><option value="complementar">Conteúdo complementar</option></select></label>
+        <label>Quantidade<select id="quantity" aria-label="Número de questões" onchange="updatePoolCount()"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="20">20 questions</option><option value="all">Todas disponíveis</option></select></label>
       </div>
-      <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" onclick="startQuiz('area')">Start practice</button></div>
+      <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" onclick="startQuiz('area')">Iniciar treino</button></div>
       <p class="m study-note">Smart practice prioritizes unanswered questions, weaker topics, and overdue reviews. Questions from the UNEB 2027 core syllabus receive greater weight; supplementary topics remain available without taking the same share of the main practice session.</p>
     </section>
     ${renderCoverageMatrix()}
@@ -1622,13 +1685,13 @@ function formatSimTime(ms){
 function renderSimSetup(){
   const draft=readSimDraft();
   let saved="";
-  if(!draft&&hasSimDraft())saved='<div class="card" role="alert"><h3>Saved exam needs attention</h3><p>The saved exam is incompatible with the current question bank or could not be read. Your original draft has been preserved. Export a study backup before discarding it.</p><div class="row"><button onclick="downloadStudyBackup()">Download backup</button><button onclick="discardSimDraft()">Discard attempt</button></div></div>';
+  if(!draft&&hasSimDraft())saved='<div class="card" role="alert"><h3>Simulado salvo requer atenção</h3><p>The saved exam is incompatible with the current question bank or could not be read. Your original draft has been preserved. Export a study backup before discarding it.</p><div class="row"><button onclick="downloadStudyBackup()">Baixar backup</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
   if(draft){
     const answered=draft.items.filter(id=>Object.prototype.hasOwnProperty.call(draft.answers,id)).length;
     const remaining=draft.deadlineAt?Math.max(0,draft.deadlineAt-Date.now()):0;
-    saved='<div class="card"><h3>A mock exam is saved</h3><p>'+draft.items.length+' questions · '+answered+' answered · '+draft.marked.length+' flagged for review</p><p class="m">'+(draft.deadlineAt?'Saved time remaining: '+formatSimTime(remaining):'No time limit')+'</p><div class="row"><button class="p" onclick="resumeSim()">Resume mock exam</button><button onclick="discardSimDraft()">Discard attempt</button></div></div>';
+    saved='<div class="card"><h3>Há um simulado salvo</h3><p>'+draft.items.length+' questions · '+answered+' answered · '+draft.marked.length+' flagged for review</p><p class="m">'+(draft.deadlineAt?'Saved time remaining: '+formatSimTime(remaining):'Sem limite de tempo')+'</p><div class="row"><button class="p" onclick="resumeSim()">Retomar simulado</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
   }
-  shell('<div class="card"><h2>Mock exams</h2><p>Build a practice exam with questions distributed across the four subject areas, an optional timer, and free navigation.</p><p class="m">The current bank contains '+Q.length+' original questions. Custom mock exams are practice exercises. Below are also objective exam sessions arranged according to the UNEB 2027 format.</p><div class="card"><h3>UNEB 2027 exam format practice</h3><p><b>Day 1 · 13/12/2026</b> — 15 questions in Portuguese Language and Literature, 10 in English, and 20 in Humanities. Time: 4h30.</p><p><b>Day 2 · 14/12/2026</b> — 15 questions in Mathematics and 25 in Natural Sciences. Time: 4h.</p><p class="m">The bank identifies the source of each item. Questions are selected in proportion to the available bank composition; this internal distribution is a practice feature, not an official quota by subject. Currently, available questions are author-created; past official exams remain separate for reference. Essay writing is not included.</p><div class="row"><button class="p" onclick="startUnebSim(1)">Start Day 1 · 45 questions</button><button class="p" onclick="startUnebSim(2)">Start Day 2 · 40 questions</button><button onclick="startQuiz(&quot;uneb-style&quot;)">Practice UNEB-style · author-created questions</button></div></div><div class="card"><h3>Past exams and official sources</h3><p>Use past exam papers to become familiar with the exam board style. The platform does not reproduce those papers without permission; questions added to the bank must retain their institution, year, exam, and source reference.</p><ul><li><a href="https://vestibular2022.uneb.br/provas-vestibulares-anteriores/" target="_blank" rel="noopener noreferrer">Official archive of previous UNEB exams</a></li><li><a href="https://vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Official UNEB entrance exam portal and previous editions</a></li><li><a href="https://vestibular2024.uneb.br/2023/" target="_blank" rel="noopener noreferrer">UNEB 2024 — official answer-key publication</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — Day 1 exam booklet (English)</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — Day 2 exam booklet</a></li><li><a href="https://vestibular2025.uneb.br/?p=149" target="_blank" rel="noopener noreferrer">UNEB 2025 — final answer keys after appeals</a></li><li><a href="https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf" target="_blank" rel="noopener noreferrer">UNEB 2025 — caderno oficial in English and Humanas</a></li><li><a href="https://vestibular2026.uneb.br/?p=608" target="_blank" rel="noopener noreferrer">UNEB 2026 — final answer keys after appeals</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — Day 1 exam booklet</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — Day 2 exam booklet</a></li><li><a href="https://www.fuvest.br/acervo-vestibular/" target="_blank" rel="noopener noreferrer">FUVEST — acervo oficial de provas e gabaritos</a></li><li><a href="https://vestibular.unesp.br/index.php" target="_blank" rel="noopener noreferrer">UNESP/VUNESP — arquivo oficial de vestibulares</a></li><li><a href="https://www.revista.vestibular.uerj.br/questao/" target="_blank" rel="noopener noreferrer">UERJ — official commented questions</a></li></ul><p class="m">UNESP/VUNESP, FUVEST e UERJ são referências complementares. A seleção deve respeitar o conteúdo do edital da UNEB e o nível de dificuldade: questions muito específicas ou significativamente mais difíceis não entram automaticamente no treino principal.</p></div><div class="card"><h3>Exam patterns to practice</h3><p>This initial analysis uses examples from official 2024 and 2026 exam papers. It identifies qualitative patterns, not a statistical ranking across all editions. The audit matrix is recorded in <code>analise_uneb_historico.json</code>.</p><ul><li><b>Portuguese and English:</b> understand texts, locate information, infer meaning, recognize relationships between sections, and interpret language in context.</li><li><b>History:</b> place processes in time, compare movements, and connect causes, actors, interests, and consequences, with attention to the history of Bahia.</li><li><b>Geography and Current Affairs:</b> interpret maps, scales, charts, and socio-environmental issues; connect territory, population, economy, politics, and the environment.</li><li><b>Mathematics:</b> translate problem statements into mathematical relationships, interpret data, and justify methods rather than applying formulas in isolation.</li><li><b>Natural Sciences:</b> apply concepts to phenomena, interpret representations, and connect principles from Physics, Chemistry, and Biology.</li></ul><p><b>Patterns observed in 2025 and 2026:</b> reading and inference; English questions combining reading comprehension, vocabulary, and grammar in context; interpretation of maps, images, and historical sources; mathematical modeling; and applying Natural Sciences concepts to real-world situations.</p><p class="m">The “Exam patterns” practice set selects only original questions designed to train these formats, using five answer choices when matching the recent exam format.</p></div><label for="sim-quantity">Number of questions</label><select id="sim-quantity"><option value="10">10 questions</option><option value="20">20 questions</option><option value="40">40 questions</option><option value="60">60 questions</option><option value="'+Q.length+'">Entire bank ('+Q.length+')</option></select><label for="sim-duration">Time available</label><select id="sim-duration"><option value="0">No time limit</option><option value="30">30 minutes</option><option value="60" selected>60 minutes</option><option value="90">90 minutes</option><option value="120">120 minutes</option></select><p class="m">For exams with fewer than '+Q.length+' questions, questions, selection is balanced across Mathematics, Languages, Natural Sciences, and Humanities, without repeating questions.</p><button class="p" onclick="startSim()">Start mock exam</button></div>'+saved+'<div class="card"><h3>How it works</h3><p>You can change answers, return to previous questions, flag items for review, and submit when ready. Answers count toward your progress when you submit the exam or when time runs out.</p><p class="m">Your current attempt is saved in this browser and can be resumed from your account on this device.</p></div>');
+  shell('<div class="card"><h2>Simulados</h2><p>Monte um simulado com questões das quatro áreas, cronômetro opcional e navegação livre.</p><p class="m">The current bank contains '+Q.length+' original questions. Custom mock exams are practice exercises. Below are also objective exam sessions arranged according to the UNEB 2027 format.</p><div class="card"><h3>Treino no formato UNEB 2027</h3><p><b>Dia 1 · 13/12/2026</b> — 15 questions in Portuguese Language and Literature, 10 in English, and 20 in Humanities. Time: 4h30.</p><p><b>Dia 2 · 14/12/2026</b> — 15 questions in Mathematics and 25 in Natural Sciences. Time: 4h.</p><p class="m">The bank identifies the source of each item. Questions are selected in proportion to the available bank composition; this internal distribution is a practice feature, not an official quota by subject. Currently, available questions are author-created; past official exams remain separate for reference. Essay writing is not included.</p><div class="row"><button class="p" onclick="startUnebSim(1)">Iniciar dia 1 · 45 questões</button><button class="p" onclick="startUnebSim(2)">Iniciar dia 2 · 40 questões</button><button onclick="startQuiz(&quot;uneb-style&quot;)">Treinar estilo UNEB · questões autorais</button></div></div><div class="card"><h3>Provas anteriores e fontes oficiais</h3><p>Use past exam papers to become familiar with the exam board style. The platform does not reproduce those papers without permission; questions added to the bank must retain their institution, year, exam, and source reference.</p><ul><li><a href="https://vestibular2022.uneb.br/provas-vestibulares-anteriores/" target="_blank" rel="noopener noreferrer">Acervo oficial de provas anteriores da UNEB</a></li><li><a href="https://vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Oficiais da UNEB entrance exam portal and previous editions</a></li><li><a href="https://vestibular2024.uneb.br/2023/" target="_blank" rel="noopener noreferrer">UNEB 2024 — official answer-key publication</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — Day 1 exam booklet (English)</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — Day 2 exam booklet</a></li><li><a href="https://vestibular2025.uneb.br/?p=149" target="_blank" rel="noopener noreferrer">UNEB 2025 — final answer keys after appeals</a></li><li><a href="https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf" target="_blank" rel="noopener noreferrer">UNEB 2025 — caderno oficial in English and Humanas</a></li><li><a href="https://vestibular2026.uneb.br/?p=608" target="_blank" rel="noopener noreferrer">UNEB 2026 — final answer keys after appeals</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — Day 1 exam booklet</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — Day 2 exam booklet</a></li><li><a href="https://www.fuvest.br/acervo-vestibular/" target="_blank" rel="noopener noreferrer">FUVEST — acervo oficial de provas e gabaritos</a></li><li><a href="https://vestibular.unesp.br/index.php" target="_blank" rel="noopener noreferrer">UNESP/VUNESP — arquivo oficial de vestibulares</a></li><li><a href="https://www.revista.vestibular.uerj.br/questao/" target="_blank" rel="noopener noreferrer">UERJ — official commented questions</a></li></ul><p class="m">UNESP/VUNESP, FUVEST e UERJ são referências complementares. A seleção deve respeitar o conteúdo do edital da UNEB e o nível de dificuldade: questions muito específicas ou significativamente mais difíceis não entram automaticamente no treino principal.</p></div><div class="card"><h3>Padrões de cobrança para treinar</h3><p>This initial analysis uses examples from official 2024 and 2026 exam papers. It identifies qualitative patterns, not a statistical ranking across all editions. The audit matrix is recorded in <code>analise_uneb_historico.json</code>.</p><ul><li><b>Portuguese and English:</b> understand texts, locate information, infer meaning, recognize relationships between sections, and interpret language in context.</li><li><b>History:</b> place processes in time, compare movements, and connect causes, actors, interests, and consequences, with attention to the history of Bahia.</li><li><b>Geography and Current Affairs:</b> interpret maps, scales, charts, and socio-environmental issues; connect territory, population, economy, politics, and the environment.</li><li><b>Mathematics:</b> translate problem statements into mathematical relationships, interpret data, and justify methods rather than applying formulas in isolation.</li><li><b>Natural Sciences:</b> apply concepts to phenomena, interpret representations, and connect principles from Physics, Chemistry, and Biology.</li></ul><p><b>Patterns observed in 2025 and 2026:</b> reading and inference; English questions combining reading comprehension, vocabulary, and grammar in context; interpretation of maps, images, and historical sources; mathematical modeling; and applying Natural Sciences concepts to real-world situations.</p><p class="m">The “Exam patterns” practice set selects only original questions designed to train these formats, using five answer choices when matching the recent exam format.</p></div><label for="sim-quantity">Número de questões</label><select id="sim-quantity"><option value="10">10 questions</option><option value="20">20 questions</option><option value="40">40 questions</option><option value="60">60 questions</option><option value="'+Q.length+'">Entire bank ('+Q.length+')</option></select><label for="sim-duration">Tempo disponível</label><select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutes</option><option value="60" selected>60 minutes</option><option value="90">90 minutes</option><option value="120">120 minutes</option></select><p class="m">For exams with fewer than '+Q.length+' questions, questions, selection is balanced across Mathematics, Languages, Natural Sciences, and Humanities, without repeating questions.</p><button class="p" onclick="startSim()">Iniciar simulado</button></div>'+saved+'<div class="card"><h3>Como funciona</h3><p>You can change answers, return to previous questions, flag items for review, and submit when ready. Answers count toward your progress when you submit the exam or when time runs out.</p><p class="m">A tentativa atual é salva neste navegador e pode ser retomada nesta conta e dispositivo.</p></div>');
 }
 function pickExamGroup(pool,count,label){
   if(pool.length<count)throw new Error("Not enough questions for "+label+": required: "+count+" questions, but only "+pool.length+".");
@@ -1653,7 +1716,7 @@ function unebExamItems(day){
   if(day===1){
     return shuffleList([
       ...pickExamProportionalGroup(Q.filter(q=>["Língua Portuguesa","Literatura"].includes(q.disciplina)),15,["Língua Portuguesa","Literatura"],"Portuguese Language and Literature"),
-      ...pickExamGroup(Q.filter(q=>q.disciplina==="Inglês"),10,"English as a Foreign Language"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Inglês"),10,"Inglês como língua estrangeira"),
       ...pickExamProportionalGroup(Q.filter(q=>["História","Geografia","Atualidades"].includes(q.disciplina)),20,["História","Geografia","Atualidades"],"Humanities — History, Geography, and Current Affairs")
     ]);
   }
@@ -1741,7 +1804,7 @@ function renderSimQuestion(){
     return '<button class="sim-nav '+(index===z.i?'current ':'')+(answered?'answered ':'')+(z.marked.includes(item.id)?'flagged':'')+'" aria-label="Go to question '+(index+1)+(answered?', answered':' unanswered')+(z.marked.includes(item.id)?', flagged for review':'')+'" onclick="simGo('+index+')">'+(index+1)+'</button>';
   }).join("");
   const options=q.o.map((option,index)=>'<button class="opt '+(selected===index?'selected':'')+'" aria-pressed="'+(selected===index)+'" onclick="simSelect('+index+')">'+("ABCDE"[index])+') '+esc(option)+'</button>').join("");
-  shell('<div class="card"><div class="row" style="justify-content:space-between"><b>'+(z.examLabel?esc(z.examLabel)+' · ':'Practice exam · ')+'question '+(z.i+1)+' of '+z.items.length+'</b><b id="sim-clock" aria-live="off"></b></div><div class="bar"><i style="width:'+Math.round(Object.keys(z.answers).length/z.items.length*100)+'%"></i></div><p class="m">'+esc(q.area)+' · '+esc(q.disciplina)+' · '+esc(q.topic)+'</p>'+(q.perfilCobranca?'<p class="m">Skill practiced: '+esc(q.perfilCobranca.join(" · "))+'</p>':'')+(q.apoio?'<div class="card"><b>Supporting text</b><p>'+esc(q.apoio)+'</p></div>':'')+(q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Supporting image for the question")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"></figure>':'')+'<h3>'+esc(q.q)+'</h3><div id="opts">'+options+'</div><div class="row"><button onclick="simGo(Math.max(0,S.quiz.i-1))" '+(z.i===0?'disabled':'')+'>Previous</button><button onclick="simToggleFlag()">'+(flagged?'Unflag question':'Flag for review')+'</button>'+(selected!==undefined?'<button onclick="simClearAnswer()">Clear answer</button>':'')+'<button class="p" onclick="simGo(Math.min(S.quiz.items.length-1,S.quiz.i+1))" '+(z.i===z.items.length-1?'disabled':'')+'>Next</button></div></div><div class="card"><h3>Exam navigation</h3><div class="sim-palette">'+palette+'</div><p class="m">Borda verde: answered · detalhe amarelo: flagged for review · azul: current question</p><div class="row"><button class="p" onclick="confirmFinishSim()" >Submit exam</button></div></div>');
+  shell('<div class="card"><div class="row" style="justify-content:space-between"><b>'+(z.examLabel?esc(z.examLabel)+' · ':'Practice exam · ')+'question '+(z.i+1)+' of '+z.items.length+'</b><b id="sim-clock" aria-live="off"></b></div><div class="bar"><i style="width:'+Math.round(Object.keys(z.answers).length/z.items.length*100)+'%"></i></div><p class="m">'+esc(q.area)+' · '+esc(q.disciplina)+' · '+esc(q.topic)+'</p>'+(q.perfilCobranca?'<p class="m">Skill practiced: '+esc(q.perfilCobranca.join(" · "))+'</p>':'')+(q.apoio?'<div class="card"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':'')+(q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Supporting image for the question")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"></figure>':'')+'<h3>'+esc(q.q)+'</h3><div id="opts">'+options+'</div><div class="row"><button onclick="simGo(Math.max(0,S.quiz.i-1))" '+(z.i===0?'disabled':'')+'>Anterior</button><button onclick="simToggleFlag()">'+(flagged?'Unflag question':'Flag for review')+'</button>'+(selected!==undefined?'<button onclick="simClearAnswer()">Limpar resposta</button>':'')+'<button class="p" onclick="simGo(Math.min(S.quiz.items.length-1,S.quiz.i+1))" '+(z.i===z.items.length-1?'disabled':'')+'>Próxima</button></div></div><div class="card"><h3>Navegação da prova</h3><div class="sim-palette">'+palette+'</div><p class="m">Borda verde: answered · detalhe amarelo: flagged for review · azul: current question</p><div class="row"><button class="p" onclick="confirmFinishSim()" >Entregar simulado</button></div></div>');
 }
 function makeSimAttemptId(){return createAttemptId()}
 async function confirmFinishSim(){
@@ -1756,7 +1819,7 @@ async function finalizeSim(timeExpired){
   z.finalizing=true;trackSimTime();stopSimClock();
   if(!saveSimDraft()){
     z.finalizing=false;
-    shell('<div class="card" role="alert">Could not preserve this exam before submission. Free up browser storage and try again.<button onclick="renderSimQuestion();startSimClock()">Return to exam</button></div>');
+    shell('<div class="card" role="alert">Não foi possível preservar o simulado antes do envio. Libere espaço no navegador e tente novamente.<button onclick="renderSimQuestion();startSimClock()">Voltar ao simulado</button></div>');
     return;
   }
   const queue=readQueue();
@@ -1771,7 +1834,7 @@ async function finalizeSim(timeExpired){
   try{writeQueue(queue)}
   catch(error){
     z.finalizing=false;
-    shell('<div class="card"><h2>Could not save the submission</h2><p>'+esc(error.message||"Error saving answers.")+'</p><p>The attempt remains saved in this browser. Free up storage and try submitting again.</p><button class="p" onclick="renderSimQuestion();startSimClock()">Return to exam</button></div>');
+    shell('<div class="card"><h2>Não foi possível salvar o envio</h2><p>'+esc(error.message||"Error saving answers.")+'</p><p>A tentativa permanece salva neste navegador. Libere espaço e tente novamente.</p><button class="p" onclick="renderSimQuestion();startSimClock()">Voltar ao simulado</button></div>');
     return;
   }
   clearSimDraft();
@@ -1801,12 +1864,12 @@ async function finalizeSim(timeExpired){
   const pending=readQueue().length,marked=z.marked.length;
   const answerReview=z.items.map((q,index)=>{
     const has=Object.prototype.hasOwnProperty.call(z.answers,q.id),chosen=has?z.answers[q.id]:null;
-    const status=!has?"Blank":chosen===q.a?"Correct":"Incorrect";
-    const selectedText=has?("ABCDE"[chosen])+") "+esc(q.o[chosen]):"No option selected";
-    return '<details class="card"><summary>Question '+(index+1)+' · '+status+(z.marked.includes(q.id)?' · Flagged for review':'')+' · '+esc(q.topic)+'</summary><p>'+esc(q.q)+'</p><p><b>Your answer:</b> '+selectedText+'</p><p><b>Answer key:</b> '+("ABCDE"[q.a])+') '+esc(q.o[q.a])+'</p><div class="exp">'+esc(q.e)+'</div></details>';
+    const status=!has?"Em branco":chosen===q.a?"Correct":"Incorrect";
+    const selectedText=has?("ABCDE"[chosen])+") "+esc(q.o[chosen]):"Nenhuma alternativa selecionada";
+    return '<details class="card"><summary>Question '+(index+1)+' · '+status+(z.marked.includes(q.id)?' · Flagged for review':'')+' · '+esc(q.topic)+'</summary><p>'+esc(q.q)+'</p><p><b>Sua resposta:</b> '+selectedText+'</p><p><b>Gabarito:</b> '+("ABCDE"[q.a])+') '+esc(q.o[q.a])+'</p><div class="exp">'+esc(q.e)+'</div></details>';
   }).join("");
   S.view="sim";
-  shell('<div class="card"><h2>Results '+(z.examLabel?esc(z.examLabel) :"practice exam")+'</h2><div class="grid"><div><div class="n">'+correct+'/'+z.items.length+'</div><div class="m">correct answers</div></div><div><div class="n">'+Math.round(correct/z.items.length*100)+'%</div><div class="m">overall accuracy</div></div><div><div class="n">'+formatSimTime(elapsed)+'</div><div class="m">total time</div></div></div><p>'+answered+'/'+z.items.length+' answered(s) · '+(z.items.length-answered)+' unanswered · '+(answered?Math.round(correct/answered*100)+'% accuracy among answered questions':'no answers recorded')+' · '+marked+' flagged for review</p>'+(timeExpired?'<p class="m">Time is up. The exam was submitted automatically.</p>':'')+(pending?'<p class="m" role="status">'+pending+' answer(s) waiting to sync on this device.</p>':'')+'<h3>Performance by subject area</h3>'+areaRows+'<h3>Performance by subject</h3>'+disciplineRows+'<h3>Answer key and explanations</h3><p class="m">Open each question to review your answer, the answer key, and the explanation.</p>'+answerReview+'<div class="row"><button class="p" onclick="go(\'sim\')" >New practice exam</button><button onclick="go(\'prog\')">View my progress</button><button onclick="go(\'home\')">Home</button></div></div>');
+  shell('<div class="card"><h2>Results '+(z.examLabel?esc(z.examLabel) :"practice exam")+'</h2><div class="grid"><div><div class="n">'+correct+'/'+z.items.length+'</div><div class="m">acertos</div></div><div><div class="n">'+Math.round(correct/z.items.length*100)+'%</div><div class="m">aproveitamento geral</div></div><div><div class="n">'+formatSimTime(elapsed)+'</div><div class="m">tempo total</div></div></div><p>'+answered+'/'+z.items.length+' answered(s) · '+(z.items.length-answered)+' unanswered · '+(answered?Math.round(correct/answered*100)+'% accuracy among answered questions':'no answers recorded')+' · '+marked+' flagged for review</p>'+(timeExpired?'<p class="m">O tempo acabou. O simulado foi entregue automaticamente.</p>':'')+(pending?'<p class="m" role="status">'+pending+' answer(s) waiting to sync on this device.</p>':'')+'<h3>Desempenho por área</h3>'+areaRows+'<h3>Desempenho por disciplina</h3>'+disciplineRows+'<h3>Gabarito e explicações</h3><p class="m">Abra cada questão para revisar sua resposta, o gabarito e a explicação.</p>'+answerReview+'<div class="row"><button class="p" onclick="go(\'sim\')" >Novo simulado</button><button onclick="go(\'prog\')">Ver meu progresso</button><button onclick="go(\'home\')">Início</button></div></div>');
   S.quiz=null;
 }
 
@@ -1827,10 +1890,10 @@ function renderQ(){
   let q=z.items[z.i];
   if(!Array.isArray(q._optionOrder)){q=shuffleQuestionOptions(q);z.items[z.i]=q}
   z.qStart=Date.now();
-  shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${esc(q.area)} · ${esc(q.topic)} · ${q.origemTipo==="uneb"?"Official UNEB exam question":q.origemTipo==="vestibular"?"Official question from another entrance exam":q.estiloBanca&&q.estiloBanca.startsWith("uneb-")?"Original question · UNEB-style "+q.estiloBanca.slice(5):"Original question"}${q.instituicao?" · "+esc(q.instituicao):""}${q.ano?" · "+q.ano:""}</div>
-  ${q.apoio?'<div class="card" style="background:var(--bg)"><b>Supporting text</b><p>'+esc(q.apoio)+'</p></div>':""}
+  shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${esc(q.area)} · ${esc(q.topic)} · ${q.origemTipo==="uneb"?"Oficiais da UNEB exam question":q.origemTipo==="vestibular"?"Official question from another entrance exam":q.estiloBanca&&q.estiloBanca.startsWith("uneb-")?"Original question · Estilo UNEB "+q.estiloBanca.slice(5):"Original question"}${q.instituicao?" · "+esc(q.instituicao):""}${q.ano?" · "+q.ano:""}</div>
+  ${q.apoio?'<div class="card" style="background:var(--bg)"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':""}
   ${q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Supporting image for the question")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"><figcaption class="m">'+esc(q.imagemAlt||"Imagem de apoio")+'</figcaption></figure>':""}
-  <p class="m">Skill practiced: ${esc((q.perfilCobranca||[]).join(" · "))}</p><p class="m"><b>${q.prioridadeTreino==="nucleo"?"UNEB 2027 core content":"Supplementary content"}</b> · ${esc(q.justificativaPrioridade||"")}</p><h3>${esc(q.q)}</h3><div class="row">${favoriteButton("question",q.id)}</div>${noteEditor("question:"+q.id,"Notes about this question")}<div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCDE"[k]}) ${esc(o)}</button>`).join("")}</div>
+  <p class="m">Skill practiced: ${esc((q.perfilCobranca||[]).join(" · "))}</p><p class="m"><b>${q.prioridadeTreino==="nucleo"?"Conteúdo nuclear da UNEB 2027":"Conteúdo complementar"}</b> · ${esc(q.justificativaPrioridade||"")}</p><h3>${esc(q.q)}</h3><div class="row">${favoriteButton("question",q.id)}</div>${noteEditor("question:"+q.id,"Notes about this question")}<div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCDE"[k]}) ${esc(o)}</button>`).join("")}</div>
   <div id="fb"></div></div>`);
 }
 async function answer(k){
@@ -1843,8 +1906,8 @@ async function answer(k){
     if(ok)z.ok++;
     z.ans.push(ok);
     document.querySelectorAll(".opt").forEach((b,i)=>{if(i===q.a)b.classList.add("ok");else if(i===k)b.classList.add("no")});
-    $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correct! +10":"Incorrect. +2 for attempting"}</b><br>${esc(q.e)}${sync.rejected?`<p class="m" role="alert">The server rejected this answer. It was preserved in your local backup but was not added to your account statistics.</p>`:sync.synced?"":`<p class="m">Answer saved on this device; waiting to sync (${sync.pending} pending).</p>`}</div>
-    <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Next":"View results"}</button></p>`;
+    $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correct! +10":"Incorrect. +2 for attempting"}</b><br>${esc(q.e)}${sync.rejected?`<p class="m" role="alert">O servidor rejeitou esta resposta. Ela foi preservada no backup local, mas não entrou nas estatísticas da conta.</p>`:sync.synced?"":`<p class="m">Answer saved on this device; waiting to sync (${sync.pending} pending).</p>`}</div>
+    <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Próxima":"View results"}</button></p>`;
   }catch(error){
     z.locked=false;
     document.querySelectorAll(".opt").forEach(b=>b.disabled=false);
@@ -1858,7 +1921,7 @@ function finish(){
   const pending=readQueue().length;
   shell(`<div class="card"><h2>Result: ${z.ok} out of ${z.items.length}</h2><p class="m">Time: ${m||"<1"} min</p>${pending?`<p class="m" role="status">${pending} answer(s) waiting to sync. They are saved on this device.</p>`:""}
   ${Object.entries(por).map(([a,v])=>`<p>${a}: ${v[0]}/${v[1]}</p>`).join("")}
-  <div class="row"><button class="p" onclick="startQuiz('${z.mode==="sim"?"sim":"adapt"}')">Mais um</button><button onclick="go('home')">Home</button></div></div>`);
+  <div class="row"><button class="p" onclick="startQuiz('${z.mode==="sim"?"sim":"adapt"}')">Mais um</button><button onclick="go('home')">Início</button></div></div>`);
   S.view="done";
 }
 
@@ -1894,13 +1957,13 @@ function prog(){
   });
   const disciplineRows=Object.entries(disciplines).map(([key,v])=>({key,...v,acc:v.n?v.c/v.n:null,avgSeconds:v.timeAttempts?v.totalMs/v.timeAttempts/1000:null}))
     .sort((a,b)=>(a.acc==null?-1:a.acc)-(b.acc==null?-1:b.acc));
-  const disciplineHtml=`<div class="card"><h3>Performance by subject</h3>
+  const disciplineHtml=`<div class="card"><h3>Desempenho por disciplina</h3>
     <p class="m">The percentage includes all recorded attempts. “No data” means you have not answered any questions in this subject yet.</p>
     ${disciplineRows.map(v=>`<div style="padding:9px 0;border-bottom:1px solid var(--bd)">
       <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} vistas</span></div>
       <div class="m">${v.avgSeconds==null?"Average time unavailable":"Average time: "+(v.avgSeconds<60?Math.round(v.avgSeconds)+" s":Math.floor(v.avgSeconds/60)+" min "+Math.round(v.avgSeconds%60)+" s")+" per question"}</div>
       <div class="bar"><i style="width:${v.acc==null?0:Math.round(v.acc*100)}%"></i></div>
-      <button style="margin-top:7px" onclick='go("study");document.querySelector("#area").value=${JSON.stringify(v.area)};document.querySelector("#discipline").value=${JSON.stringify(v.discipline)};fillTopics();updatePoolCount()'>Practice this subject</button>
+      <button style="margin-top:7px" onclick='go("study");document.querySelector("#area").value=${JSON.stringify(v.area)};document.querySelector("#discipline").value=${JSON.stringify(v.discipline)};fillTopics();updatePoolCount()'>Praticar disciplina</button>
     </div>`).join("")}</div>`;
 
   const T={};
@@ -1915,17 +1978,17 @@ function prog(){
   const topicRows=Object.entries(T).map(([key,v])=>({key,...v,acc:v.n?v.c/v.n:0}))
     .sort((a,b)=>a.acc-b.acc||b.n-a.n);
   const mastered=topicRows.filter(v=>v.n>=5&&v.acc>=0.8);
-  const masteredHtml=mastered.length?`<div class="card"><h3>Topics with estimated mastery</h3>
+  const masteredHtml=mastered.length?`<div class="card"><h3>Assuntos com domínio estimado</h3>
     <p class="m">Indicative criterion: at least 5 attempts and 80% accuracy. Keep reviewing to retain what you have learned.</p>
-    ${mastered.slice(0,8).map(v=>`<div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--bd)"><b>${esc(v.key)}</b><span class="m">${Math.round(v.acc*100)}% · ${v.n} attempts</span></div>`).join("")}</div>`:`<div class="card"><h3>Building mastery</h3><p class="m">When a topic reaches at least 5 attempts and 80% accuracy, it will appear here as estimated mastery.</p></div>`;
+    ${mastered.slice(0,8).map(v=>`<div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--bd)"><b>${esc(v.key)}</b><span class="m">${Math.round(v.acc*100)}% · ${v.n} attempts</span></div>`).join("")}</div>`:`<div class="card"><h3>Construindo domínio</h3><p class="m">When a topic reaches at least 5 attempts and 80% accuracy, it will appear here as estimated mastery.</p></div>`;
   const weak=topicRows.slice(0,5);
-  const weakHtml=weak.length?`<div class="card"><h3>Topics that need attention</h3>
+  const weakHtml=weak.length?`<div class="card"><h3>Assuntos que precisam de atenção</h3>
     <p class="m">Sorted by lowest accuracy among practiced topics. A small number of attempts is only an early signal, not a definitive conclusion.</p>
     ${weak.map(v=>`<div style="padding:9px 0;border-bottom:1px solid var(--bd)">
       <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${Math.round(v.acc*100)}% · ${v.n} tentativa(s)</span></div>
       <div class="bar"><i style="width:${Math.round(v.acc*100)}%"></i></div>
-      <button style="margin-top:7px" onclick='startTopicQuiz(${JSON.stringify(v.area)},${JSON.stringify(v.topic)})'>Practice this topic</button>
-    </div>`).join("")}</div>`:`<div class="card"><h3>Your progress profile is just getting started</h3><p>Answer some questions to identify topics that need more work.</p><button class="p" onclick="go('study')">Choose questions</button></div>`;
+      <button style="margin-top:7px" onclick='startTopicQuiz(${JSON.stringify(v.area)},${JSON.stringify(v.topic)})'>Praticar este assunto</button>
+    </div>`).join("")}</div>`:`<div class="card"><h3>Seu perfil de desempenho está começando</h3><p>Responda questões para identificar assuntos que precisam de reforço.</p><button class="p" onclick="go('study')">Escolher questões</button></div>`;
 
   const lessonSuggestions=L.map(l=>{
     const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic);
@@ -1939,12 +2002,12 @@ function prog(){
       const av=a.acc==null?-1:a.acc,bv=b.acc==null?-1:b.acc;
       return av-bv||a.seen-b.seen;
     }).slice(0,4);
-  const lessonHtml=lessonSuggestions.length?`<div class="card"><h3>Recommended lessons</h3>
+  const lessonHtml=lessonSuggestions.length?`<div class="card"><h3>Aulas recomendadas</h3>
     <p class="m">Suggestions are based on topics with low accuracy or no attempts yet. Completing a lesson removes it from this list.</p>
     ${lessonSuggestions.map(x=>`<div style="padding:10px 0;border-bottom:1px solid var(--bd)">
       <b>${esc(x.lesson.title)}</b><div class="m">${esc(x.lesson.area)} · ${esc(x.lesson.disciplina)} · ${x.acc==null?"No attempts yet":Math.round(x.acc*100)+"% correct"} · ${x.related} related question(s)</div>
-      <button class="p" style="margin-top:7px" onclick='openLesson(${JSON.stringify(x.lesson.id)})'>Study this lesson</button>
-    </div>`).join("")}</div>`:`<div class="card"><h3>Library completed</h3><p>You have marked all available lessons as complete. Keep practicing and reviewing topics.</p><button onclick="go('learn')">Review library</button></div>`;
+      <button class="p" style="margin-top:7px" onclick='openLesson(${JSON.stringify(x.lesson.id)})'>Estudar esta aula</button>
+    </div>`).join("")}</div>`:`<div class="card"><h3>Biblioteca concluída</h3><p>You have marked all available lessons as complete. Keep practicing and reviewing topics.</p><button onclick="go('learn')">Revisar biblioteca</button></div>`;
 
   const untouched=Q.length-answered.length;
   const due=dueList().length;
@@ -1956,27 +2019,27 @@ function prog(){
   const recentTotal=dias.reduce((sum,d)=>sum+d.count,0);
   const recentActive=dias.filter(d=>d.count>0).length;
   const chart=`<div role="img" aria-label="Daily activity over the last 30 days: ${recentTotal} questions across ${recentActive} active days" style="display:flex;align-items:flex-end;gap:3px;height:100px;margin-top:12px">${dias.map((d,i)=>`<div title="${d.date}: ${d.count} question(s)" style="flex:1;min-width:2px;height:${Math.max(3,d.count/mx*72)}px;background:var(--az);opacity:${d.count?1:.22};border-radius:3px 3px 0 0"></div>`).join("")}</div>
-  <div class="row" style="justify-content:space-between"><span class="m">${dias[0].date.slice(5)}</span><span class="m">${dias[14].date.slice(5)}</span><span class="m">Today</span></div>`;
-  shell(`<h2>Progress overview</h2>
+  <div class="row" style="justify-content:space-between"><span class="m">${dias[0].date.slice(5)}</span><span class="m">${dias[14].date.slice(5)}</span><span class="m">Hoje</span></div>`;
+  shell(`<h2>Visão geral do progresso</h2>
   <div class="grid">
     <div class="card"><div class="n">${attempts}</div><div class="m">recorded attempts</div></div>
-    <div class="card"><div class="n">${accuracy==null?"—":accuracy+"%"}</div><div class="m">overall accuracy</div></div>
+    <div class="card"><div class="n">${accuracy==null?"—":accuracy+"%"}</div><div class="m">aproveitamento geral</div></div>
     <div class="card"><div class="n">${coverage}%</div><div class="m">of the question bank explored</div></div>
     <div class="card"><div class="n">${mastered.length}</div><div class="m">topics with estimated mastery</div></div>
   </div>
-  <div class="card"><h3>Your next step</h3><p>${next}</p>
+  <div class="card"><h3>Seu próximo passo</h3><p>${next}</p>
     <p class="m">${untouched} question(s) still unanswered · ${due} overdue review(s).</p>
-    <div class="row"><button class="p" onclick="startQuiz('adapt')">Smart practice</button><button onclick="go('review')">Open reviews</button></div>
+    <div class="row"><button class="p" onclick="startQuiz('adapt')">Treino adaptativo</button><button onclick="go('review')">Abrir revisõess</button></div>
   </div>
-  <div class="card"><h3>Performance by subject area</h3><p class="m">Compare your accuracy and the number of questions you have attempted in each subject area.</p></div>
+  <div class="card"><h3>Desempenho por área</h3><p class="m">Compare your accuracy and the number of questions you have attempted in each subject area.</p></div>
   ${rows}
   ${disciplineHtml}
-  <section class="card" id="official-diagnosis"><h3>Performance on official UNEB exams</h3><p role="status">Loading official exam progress…</p></section>
+  <section class="card" id="official-diagnosis"><h3>Desempenho nas provas oficiais da UNEB</h3><p role="status">Carregando progresso nas provas oficiais…</p></section>
   ${weakHtml}
   ${masteredHtml}
   ${lessonHtml}
-  <div class="card"><h3>Activity over the last 30 days</h3><p class="m">${recentTotal} questions answered across ${recentActive} active days. Each bar represents one day; hover over it to see the number of questions.</p>${chart}</div>
-  <div class="card"><b>How to interpret this diagnosis</b><p class="m">Recommendations are automatic rules based on your answer history, questions already seen, and completed lessons. The system cannot yet determine on its own whether an error comes from a content gap, reading difficulty, a calculation mistake, or distraction.</p></div>`);
+  <div class="card"><h3>Atividade nos últimos 30 dias</h3><p class="m">${recentTotal} questions answered across ${recentActive} active days. Each bar represents one day; hover over it to see the number of questions.</p>${chart}</div>
+  <div class="card"><b>Como interpretar este diagnóstico</b><p class="m">Recommendations are automatic rules based on your answer history, questions already seen, and completed lessons. The system cannot yet determine on its own whether an error comes from a content gap, reading difficulty, a calculation mistake, or distraction.</p></div>`);
   void loadArchiveDiagnosis();
 }
 start();

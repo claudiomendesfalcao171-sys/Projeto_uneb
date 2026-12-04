@@ -70,7 +70,7 @@ test("falha ao preservar rascunho impede envio prematuro",async()=>{
   await ctx.submit(false);
   assert.equal(queue.length,0);
   assert.equal(ctx.S.quiz.finalizing,false);
-  assert.match(html[0],/Could not preserve/);
+  assert.match(html[0],/Não foi possível preservar/);
 });
 function draftHarness(){
   const storage=new Map();
