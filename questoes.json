@@ -1097,7 +1097,7 @@
       "Fui à escola ontem."
     ],
     "a": 3,
-    "e": "Fui (a) + a escola: há crase. Não se usa antes de verbo, pronome pessoal ou palavra masculina.",
+    "e": "A crase ocorre quando a preposição “a” exigida pelo verbo ou pelo nome se combina com o artigo feminino “a”. Em “Fui à escola”, o verbo “ir” exige a preposição “a” e “escola” admite o artigo: a + a = à. Não se usa crase antes de pronome pessoal (“a ele”), de verbo (“a falar”) nem de palavra masculina (“a pé”).",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -2059,7 +2059,7 @@
       "14 m"
     ],
     "a": 1,
-    "e": "Pelo teorema de Pitágoras, h² = 6² + 8² = 36 + 64 = 100. Logo, h = √100 = 10 m.",
+    "e": "Como o triângulo é retângulo, aplicamos o teorema de Pitágoras: h² = c₁² + c₂². Substituindo os catetos de 6 m e 8 m, temos h² = 36 + 64 = 100. A medida da hipotenusa é a raiz positiva, h = 10 m. A resposta não é 14 m, pois não somamos diretamente os catetos.",
     "id": "q66",
     "ano": null,
     "instituicao": null,
@@ -2152,7 +2152,7 @@
       "8,3"
     ],
     "a": 2,
-    "e": "A média ponderada é (6·2 + 8·3 + 9·5)/(2+3+5) = (12+24+45)/10 = 81/10 = 8,1.",
+    "e": "A média ponderada considera cada nota multiplicada pelo respectivo peso. Calculamos 6×2 = 12, 8×3 = 24 e 9×5 = 45; a soma ponderada é 81. A soma dos pesos é 2+3+5 = 10. Dividindo 81 por 10, obtemos média 8,1. Notas com maior peso influenciam mais o resultado.",
     "id": "q69",
     "ano": null,
     "instituicao": null,
@@ -2183,7 +2183,7 @@
       "34"
     ],
     "a": 2,
-    "e": "Usamos a fórmula aₙ = a₁ + (n−1)r. Assim, a₁₀ = 4 + (10−1)·3 = 4 + 27 = 31.",
+    "e": "Em uma progressão aritmética, cada termo é obtido somando a razão ao termo anterior. Para encontrar diretamente o termo de ordem n, usamos aₙ = a₁ + (n−1)r. Como a₁=4, r=3 e n=10, temos a₁₀ = 4 + 9×3 = 31. Subtrai-se 1 de n porque o primeiro termo já corresponde ao início da sequência.",
     "id": "q70",
     "ano": null,
     "instituicao": null,
@@ -2245,7 +2245,7 @@
       "20"
     ],
     "a": 2,
-    "e": "Como a ordem não importa, usamos combinação: C(5,2) = 5!/(2!·3!) = (5·4)/2 = 10 comissões.",
+    "e": "Como a ordem dos estudantes escolhidos não altera a comissão, usamos combinação, e não arranjo. Assim, C(5,2) = 5!/[2!·(5−2)!] = 5!/(2!·3!) = (5×4)/2 = 10. Cada grupo é contado uma única vez, independentemente da ordem em que seus integrantes sejam selecionados.",
     "id": "q72",
     "ano": null,
     "instituicao": null,
@@ -2710,7 +2710,7 @@
       "90 km/h"
     ],
     "a": 1,
-    "e": "A velocidade escalar média é a distância dividida pelo intervalo de tempo: v = 150/2,5 = 60 km/h.",
+    "e": "A velocidade escalar média é calculada pela razão entre a distância percorrida e o intervalo de tempo: vₘ = Δs/Δt. Substituindo os dados, vₘ = 150 km ÷ 2,5 h = 60 km/h. A unidade confirma a relação entre quilômetros e horas; não se deve multiplicar a distância pelo tempo.",
     "id": "q87",
     "ano": null,
     "instituicao": null,
@@ -2741,7 +2741,7 @@
       "100 J"
     ],
     "a": 3,
-    "e": "A energia potencial gravitacional é Epg = mgh. Substituindo: 2 · 10 · 5 = 100 J.",
+    "e": "A energia potencial gravitacional, tomando o solo como referência, é Epg = m·g·h. Com massa de 2 kg, gravidade de 10 m/s² e altura de 5 m, temos Epg = 2×10×5 = 100 J. A unidade é o joule, pois kg·m²/s² corresponde a uma unidade de energia.",
     "id": "q88",
     "ano": null,
     "instituicao": null,
@@ -2772,7 +2772,7 @@
       "40 V"
     ],
     "a": 1,
-    "e": "Pela primeira lei de Ohm, U = R·i. Logo, U = 20 · 0,5 = 10 V.",
+    "e": "Pela primeira lei de Ohm, a tensão nos terminais de um resistor ôhmico é U = R·i. Substituindo a resistência de 20 Ω e a corrente de 0,5 A, obtemos U = 20×0,5 = 10 V. A tensão é medida em volts; multiplicar resistência por corrente produz essa unidade.",
     "id": "q89",
     "ano": null,
     "instituicao": null,
@@ -3140,7 +3140,7 @@
       "Unusual."
     ],
     "a": 1,
-    "e": "Reliable means dependable or trustworthy. The context refers to information that can be trusted.",
+    "e": "“Reliable” means dependable: something or someone that can be trusted. In a reading question, the surrounding sentence helps narrow the meaning; here, the reference to information that can be trusted supports “trustworthy”. The other options describe price, duration or unusualness, none of which expresses reliability.",
     "apoio": "Before sharing a news story, readers should check whether the source is reliable. A careful reader looks for the author, the date and evidence that supports the information.",
     "origemTipo": "autoral",
     "perfilCobranca": [
@@ -3192,7 +3192,7 @@
       "The buildings."
     ],
     "a": 1,
-    "e": "The previous sentence identifies urban trees as the subject. Therefore, “They” refers to the trees.",
+    "e": "To identify a pronoun reference, look back for an antecedent that agrees in number and makes sense in the sentence. “They” is plural, and the previous sentence presents “urban trees” as the subject. The sentence says that these trees help protect local species, so “They” refers to the trees, not to the researchers, roads or buildings.",
     "apoio": "Urban trees provide shade and make streets more comfortable. They also help protect local species by offering food and shelter to birds and insects.",
     "origemTipo": "autoral",
     "perfilCobranca": [
@@ -3322,7 +3322,7 @@
       "Give instructions for preparing a meal."
     ],
     "a": 0,
-    "e": "The message gives the date, place and activity and directly invites residents to attend the event.",
+    "e": "The purpose of a message is identified by its communicative function, not merely by isolated words. The information about a date, a place and an activity, together with an invitation addressed to residents, indicates that the message encourages people to attend a local event. It is not reporting research, advertising a device or giving cooking instructions.",
     "apoio": "COMMUNITY CLEAN-UP DAY! Join us this Saturday at 8 a.m. in Central Square. Bring a reusable water bottle and comfortable clothes. Everyone is welcome!",
     "origemTipo": "autoral",
     "perfilCobranca": [
@@ -3348,7 +3348,7 @@
       "Replace."
     ],
     "a": 1,
-    "e": "Reduce means to make something smaller or lower; its closest option is decrease.",
+    "e": "In this context, “reduce” means to make the amount or level of something smaller. “Decrease” preserves that meaning: an initiative that reduces waste aims to generate or leave less waste. “Increase” expresses the opposite idea, while “collect” and “replace” describe different actions.",
     "apoio": "The initiative aims to reduce waste by encouraging people to repair objects, reuse materials and recycle products whenever possible.",
     "origemTipo": "autoral",
     "perfilCobranca": [
