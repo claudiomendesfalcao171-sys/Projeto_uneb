@@ -6293,5 +6293,145 @@
       "bacia hidrográfica e escoamento superficial",
       "planejamento territorial integrado"
     ]
+  },
+  {
+    "id": "q195",
+    "area": "Linguagens",
+    "topic": "Realismo brasileiro",
+    "fonte": "Autoral",
+    "q": "Leia o trecho autoral: “Ao receber a notícia da promoção do colega, Augusto apertou-lhe a mão e elogiou sua competência. Minutos depois, sozinho, releu a lista de classificação e concluiu que a comissão fora injusta. Não mencionou, porém, que havia faltado às duas etapas da seleção.” A construção do personagem produz uma crítica social principalmente por meio:",
+    "o": [
+      "da idealização de um indivíduo cuja conduta confirma valores morais absolutos.",
+      "da descrição sentimental da natureza como refúgio diante dos conflitos urbanos.",
+      "da ironia que expõe a distância entre a justificativa pública do personagem e sua responsabilidade pelos próprios resultados.",
+      "da defesa de que a posição social decorre exclusivamente de herança biológica.",
+      "da narração fantástica de acontecimentos que rompem com a realidade cotidiana."
+    ],
+    "a": 2,
+    "e": "O trecho apresenta Augusto elogiando o colega em público, mas atribuindo o resultado a uma suposta injustiça quando está sozinho. O narrador também informa um dado que o personagem omite: ele próprio faltou a duas etapas. A contradição entre discurso e comportamento constrói ironia e permite criticar a autopreservação e a dificuldade de reconhecer a própria responsabilidade. Esse procedimento é compatível com a observação crítica de comportamentos e relações sociais associada ao Realismo, sem transformar o personagem em modelo idealizado.",
+    "disciplina": "Literatura",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Trecho ficcional original, produzido para a questão, com foco em ironia narrativa, caracterização indireta e crítica de comportamento.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de texto literário",
+      "ironia e caracterização indireta",
+      "relação entre comportamento individual e crítica social"
+    ],
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão vinculada à matriz de Literatura Brasileira e centrada em leitura e interpretação de texto.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Trecho e questão inéditos, de autoria própria; não reproduzem obra literária, enunciado, alternativa ou material de prova oficial."
+  },
+  {
+    "id": "q196",
+    "area": "Linguagens",
+    "topic": "Variação linguística",
+    "fonte": "Autoral",
+    "q": "Em uma entrevista de emprego, uma candidata usa expressões regionais e construções próprias da variedade linguística de sua comunidade. O entrevistador compreende suas respostas, mas afirma que ela “não sabe falar português” porque não emprega todas as formas prescritas pela gramática normativa. Considerando os estudos sociolinguísticos, qual avaliação é mais adequada?",
+    "o": [
+      "A avaliação é correta, pois apenas a variedade formal constitui uma língua legítima.",
+      "A candidata deve abandonar sua variedade de origem em todas as situações, pois a variação indica desconhecimento da língua.",
+      "A fala regional só é adequada em ambientes familiares, mesmo quando é compreensível e pertinente à situação comunicativa.",
+      "A fala apresenta uma variedade legítima do português; a adequação depende do contexto, e associar diferenças linguísticas a incapacidade intelectual configura preconceito linguístico.",
+      "A existência de variedades regionais impede qualquer comunicação entre falantes de diferentes comunidades."
+    ],
+    "a": 3,
+    "e": "As línguas variam conforme região, grupo social, situação comunicativa e época. Uma variedade regional não é uma forma inferior ou uma língua incompleta: ela segue padrões próprios e permite comunicação. Em contextos formais, o domínio da norma-padrão pode ser exigido por convenções institucionais, mas isso não torna as demais variedades ilegítimas. O entrevistador confunde diferença linguística com incapacidade e transforma uma convenção social em julgamento sobre a inteligência da candidata, reproduzindo preconceito linguístico.",
+    "disciplina": "Língua Portuguesa",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Situação comunicativa ficcional criada para discutir variação linguística, adequação contextual e preconceito linguístico.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "variação linguística e adequação",
+      "inferência de posicionamento crítico",
+      "língua, identidade e preconceito social"
+    ],
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão vinculada à matriz de Língua Portuguesa e à interpretação crítica de situações de uso da língua.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Situação e questão inéditas, elaboradas para esta plataforma; não reproduzem texto, enunciado ou alternativas de prova oficial."
+  },
+  {
+    "id": "q197",
+    "area": "Natureza",
+    "topic": "Termologia e propagação de calor",
+    "fonte": "Autoral",
+    "q": "Uma parede plana é formada por duas camadas em série, de mesma área. Em regime estacionário, a diferença de temperatura entre suas faces externas é mantida constante. Ao acrescentar uma terceira camada isolante, a resistência térmica total da parede aumenta. Considerando a relação entre fluxo de calor, diferença de temperatura e resistência térmica, o que ocorre com a taxa de transferência de calor?",
+    "o": [
+      "Diminui, pois a mesma diferença de temperatura passa a atuar sobre uma resistência térmica maior.",
+      "Aumenta, pois a camada adicional cria uma nova superfície de contato para a condução.",
+      "Permanece igual, pois a taxa depende apenas da diferença de temperatura entre as faces externas.",
+      "Dobra necessariamente, independentemente da espessura e da condutividade da camada.",
+      "Torna-se nula, pois qualquer material isolante impede completamente a condução."
+    ],
+    "a": 0,
+    "e": "No regime estacionário, a taxa de transferência de calor pode ser expressa por Φ = ΔT/Rt, em que ΔT é a diferença de temperatura entre as faces e Rt é a resistência térmica equivalente. Como ΔT permanece constante e a camada adicional aumenta Rt, o quociente diminui. O isolamento não elimina totalmente a condução: ele dificulta a passagem de energia térmica. A conclusão decorre da comparação entre as resistências, sem supor que todo isolante seja um bloqueador perfeito.",
+    "disciplina": "Física",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Situação-problema autoral sobre condução térmica em camadas e comparação de resistência térmica em regime estacionário.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "condução de calor em paredes compostas",
+      "relação entre fluxo e resistência térmica",
+      "interpretação de alteração de variável em modelo físico"
+    ],
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão vinculada ao conteúdo de Termologia e propagação de calor previsto na matriz de Física.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Situação, dados conceituais e questão inéditos; não reproduzem enunciado, alternativa ou material de prova oficial."
+  },
+  {
+    "id": "q198",
+    "area": "Natureza",
+    "topic": "Cinética química e fatores que alteram a velocidade",
+    "fonte": "Autoral",
+    "q": "Em determinada reação, foram obtidos os seguintes resultados experimentais, mantendo-se constantes a temperatura e as demais condições: experimento I — [X] = 0,10 mol/L, [Y] = 0,10 mol/L e velocidade = 2 unidades; experimento II — [X] = 0,20 mol/L, [Y] = 0,10 mol/L e velocidade = 8 unidades; experimento III — [X] = 0,10 mol/L, [Y] = 0,20 mol/L e velocidade = 4 unidades. Admitindo uma lei de velocidade do tipo v = k[X]^m[Y]^n, qual previsão é compatível com os dados?",
+    "o": [
+      "A duplicação simultânea de X e Y mantém a velocidade inalterada.",
+      "A reação é de primeira ordem em X e de primeira ordem em Y; a duplicação de ambos quadruplica a velocidade.",
+      "A reação é de segunda ordem em X e ordem zero em Y; a duplicação de ambos quadruplica a velocidade.",
+      "A reação é de ordem zero em X e segunda ordem em Y; a duplicação de ambos quadruplica a velocidade.",
+      "A reação é de segunda ordem em X e primeira ordem em Y; a duplicação simultânea de X e Y aumenta a velocidade oito vezes."
+    ],
+    "a": 4,
+    "e": "Compare I e II: [X] dobra enquanto [Y] permanece constante, e a velocidade passa de 2 para 8, isto é, quadruplica. Logo, 2^m = 4 e m = 2. Compare I e III: [Y] dobra com [X] constante, e a velocidade dobra; portanto, 2^n = 2 e n = 1. Assim, v = k[X]^2[Y]. Se as duas concentrações dobrarem ao mesmo tempo, a velocidade será multiplicada por 2² × 2¹ = 8. O raciocínio depende de comparar experimentos nos quais apenas uma concentração varia de cada vez.",
+    "disciplina": "Química",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Conjunto de dados cinéticos autoral, com variação controlada das concentrações de dois reagentes.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "determinação de ordens de reação por dados experimentais",
+      "interpretação de tabela e lei de velocidade",
+      "relação entre concentração e rapidez de transformação"
+    ],
+    "prioridadeEdital": "alinhada",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão vinculada ao conteúdo de Cinética Química e análise de fatores que alteram a velocidade das reações.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Dados, situação e questão inéditos, elaborados para a plataforma; não reproduzem material de prova oficial."
   }
 ]
