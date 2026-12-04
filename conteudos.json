@@ -2692,5 +2692,31 @@
     ],
     "tip": "Diferencie as duas discussões: crítica à origem da desigualdade e fundamento legítimo da ordem política.",
     "matrixTopics": []
+  },
+  {
+    "id": "fil-cidadania",
+    "area": "Humanas",
+    "disciplina": "Filosofia",
+    "topic": "Cidadania",
+    "title": "Filosofia política: democracia, direitos e cidadania",
+    "summary": "A Filosofia política investiga a origem, a legitimidade e os limites do poder, além das relações entre indivíduo, sociedade e Estado. A cidadania envolve direitos, deveres e participação na vida pública. A reflexão filosófica permite comparar diferentes concepções de liberdade, igualdade, justiça e organização democrática.",
+    "concepts": [
+      "A democracia antiga ateniense era direta, mas a cidadania política era restrita a uma parcela da população.",
+      "Democracias modernas articulam representação política, direitos fundamentais, pluralismo e mecanismos de participação.",
+      "A liberdade pode ser discutida como ausência de interferência, autonomia ou participação na elaboração das leis.",
+      "A igualdade jurídica não elimina automaticamente desigualdades econômicas e sociais.",
+      "A legitimidade do poder exige razões e instituições que possam ser justificadas perante os cidadãos.",
+      "A Constituição Federal de 1988 é conhecida como Constituição Cidadã por consolidar direitos e garantias no processo de redemocratização.",
+      "A participação cidadã inclui voto, debate público, associação, fiscalização e atuação em espaços coletivos."
+    ],
+    "example": "Uma comunidade organiza uma audiência pública para discutir políticas de transporte e apresenta propostas ao poder público, exercendo participação democrática.",
+    "solution": [
+      "Identifique o conceito político central: democracia, liberdade, igualdade, justiça ou cidadania.",
+      "Diferencie a participação eleitoral de outras formas de atuação pública.",
+      "Observe se a situação envolve direitos formalmente reconhecidos e condições concretas para exercê-los.",
+      "Avalie a legitimidade das decisões considerando participação, pluralismo e proteção de direitos."
+    ],
+    "tip": "Não confunda democracia apenas com eleições: direitos, pluralismo, controle do poder e participação contínua também são fundamentais.",
+    "matrixTopics": []
   }
 ]
