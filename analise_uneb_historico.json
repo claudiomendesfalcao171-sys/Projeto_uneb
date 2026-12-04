@@ -972,7 +972,7 @@
         2012
       ],
       "tipo": "pagina-oficial-de-arquivo",
-      "status": "pagina-institucional-confirmada; PDFs individuais ainda precisam de conferência e classificação",
+      "status": "Arquivo oficial de provas anteriores localizado para 2018, 2017, 2016, 2014, 2013 e 2012; PDFs individuais e gabaritos ainda precisam de conferência integral, com documentos individuais parcialmente verificados registrados separadamente.",
       "observacoes": "A página oficial de provas anteriores lista cadernos e gabaritos das edições indicadas. O registro comprova a existência do acervo institucional, mas não afirma que todos os PDFs individuais foram baixados, conferidos ou analisados questão a questão.",
       "inventarioConfirmado": [
         {
@@ -1070,7 +1070,8 @@
         "Para 2018, foi localizada uma publicação oficial específica de 04/01/2018 intitulada Gabarito definitivo das provas do Processo Seletivo Vestibular 2018.",
         "As páginas oficiais dos portais 2018 e 2023 retornaram erro ao tentar abrir seus conteúdos completos nesta sessão. Portanto, os destinos diretos dos arquivos e os conteúdos dos PDFs permanecem pendentes de inspeção.",
         "Não usar espelhos de terceiros como substitutos do gabarito oficial quando houver divergência ou quando a versão/modelo não estiver claramente identificado.",
-        "Foi localizado diretamente um PDF oficial do UNEB 2016 — segundo dia, demais cursos, Caderno 2, código 49251. O índice recupera o início do caderno, questões de Matemática e a página 21 identificada como gabarito preliminar. O gabarito definitivo e a classificação integral ainda precisam ser confirmados."
+        "Foi localizado diretamente um PDF oficial do UNEB 2016 — segundo dia, demais cursos, Caderno 2, código 49251. O índice recupera o início do caderno, questões de Matemática e a página 21 identificada como gabarito preliminar. O gabarito definitivo e a classificação integral ainda precisam ser confirmados.",
+        "Foi localizado o PDF oficial do UNEB 2013, segundo dia, Caderno 2. O índice recupera páginas de Ciências da Natureza, referências dos blocos de questões e uma página identificada como GABARITO no próprio arquivo (Matemática 1–15 e Natureza 16–40). As respostas ainda não foram transcritas nem cotejadas, e o trecho não explicita se o gabarito é definitivo."
       ],
       "documentosIndividuaisLocalizados": [
         {
@@ -1102,6 +1103,45 @@
           },
           "status": "pdf-oficial-localizado-e-conteudo-parcial-indexado; revisao-integral-e-gabarito-definitivo-pendentes",
           "limites": "A indexação confirma páginas específicas e um gabarito preliminar no próprio PDF. Não foram transcritas letras do gabarito, nem confirmado gabarito definitivo pós-recursos, nem realizada classificação integral das 40 questões."
+        },
+        {
+          "ano": 2013,
+          "edicao": "Processo Seletivo UNEB 2013",
+          "dia": 2,
+          "versao": "Caderno 2",
+          "tipo": "caderno-oficial-pdf-com-gabarito-no-arquivo",
+          "url": "https://vestibular2017.uneb.br/wp-content/themes/vestibular/docs/UNEB2013_cad2.pdf",
+          "evidencias": [
+            {
+              "pagina": 8,
+              "descricao": "Página identificada como Ciências da Natureza, com questões numeradas e conteúdos de Biologia, Física e Química."
+            },
+            {
+              "pagina": 11,
+              "descricao": "Continuação de Ciências da Natureza; trecho indexado confirma questões 32 e 33."
+            },
+            {
+              "pagina": 16,
+              "descricao": "Seção de referências do caderno, com fontes associadas aos blocos de questões 1–40."
+            },
+            {
+              "pagina": 18,
+              "descricao": "Página identificada como GABARITO, referente ao caderno com sigla UNEB no rodapé; apresenta respostas para Matemática (1–15) e Ciências da Natureza (16–40)."
+            }
+          ],
+          "estruturaConfirmada": {
+            "matematica": "questões 1–15",
+            "cienciasDaNatureza": "questões 16–40",
+            "totalQuestoes": 40
+          },
+          "gabarito": {
+            "presenteNoMesmoPdf": true,
+            "tipo": "gabarito impresso no caderno",
+            "respostasTranscritas": false,
+            "statusDeDefinitividade": "não explicitado no trecho recuperado"
+          },
+          "status": "pdf-oficial-localizado-com-gabarito-no-arquivo-e-conteudo-parcial-indexado; revisao-integral-e-cotejo-de-respostas-pendentes",
+          "limites": "Os trechos indexados confirmam a existência do caderno e de uma página de gabarito no mesmo PDF. As letras/códigos de resposta não foram transcritos nem cotejados individualmente; não afirmar que o gabarito é definitivo ou pós-recursos. A classificação temática integral das 40 questões permanece pendente."
         }
       ]
     },
