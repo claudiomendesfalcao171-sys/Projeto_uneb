@@ -353,7 +353,8 @@
         {
           "label": "Termodinâmica e calor",
           "topics": [
-            "Termologia"
+            "Termologia",
+            "Termologia e propagação de calor"
           ],
           "pattern": "Analisar trocas de calor, mudanças de estado e eficiência."
         },
@@ -478,6 +479,13 @@
           "label": "Divisão celular, reprodução e desenvolvimento",
           "topics": [],
           "pattern": "Relacionar mitose, meiose, fecundação, reprodução e desenvolvimento dos organismos."
+        },
+        {
+          "label": "Fisiologia vegetal e regulação hormonal",
+          "topics": [
+            "Fisiologia vegetal e hormônios"
+          ],
+          "pattern": "Relacionar fitormônios, crescimento, amadurecimento e respostas fisiológicas das plantas."
         }
       ]
     }
