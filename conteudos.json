@@ -220,7 +220,10 @@
       "Relacione a ruptura estética às propostas modernistas.",
       "Considere o contexto de renovação artística associado ao início do século XX."
     ],
-    "tip": "Associe o Modernismo à experimentação, mas evite reduzir todo o movimento a uma única característica."
+    "tip": "Associe o Modernismo à experimentação, mas evite reduzir todo o movimento a uma única característica.",
+    "matrixTopics": [
+      "Modernismo brasileiro"
+    ]
   },
   {
     "id": "nat-genetica",
@@ -786,5 +789,115 @@
       "The suffix -ly is a useful clue, but the sentence function confirms the classification."
     ],
     "tip": "When you see an unfamiliar derived word, identify its base, inspect its prefix or suffix, and then test its grammatical role in the sentence."
+  },
+  {
+    "id": "lit-leitura-contexto",
+    "area": "Linguagens",
+    "disciplina": "Literatura",
+    "topic": "Literatura e contexto social",
+    "title": "Leitura literária e contexto histórico-cultural",
+    "summary": "A leitura literária considera a construção estética do texto e o diálogo que ele estabelece com seu tempo. Contextualizar uma obra não significa reduzir seu sentido à biografia do autor ou ao período histórico: significa relacionar escolhas de linguagem, temas, narrador, personagens e conflitos sociais.",
+    "concepts": [
+      "A literatura trabalha com linguagem elaborada, ambiguidade, imagens, ritmo, vozes narrativas e diferentes formas de representação.",
+      "O contexto histórico-cultural ajuda a compreender temas e tensões presentes na obra, mas não substitui a análise do texto.",
+      "É importante distinguir autor, narrador e personagem: são instâncias diferentes.",
+      "O gênero literário orienta expectativas de leitura: poesia, conto, romance, crônica e teatro possuem recursos próprios.",
+      "Uma interpretação consistente combina evidências textuais com conhecimento contextual, sem impor ao texto uma ideia que ele não sustenta.",
+      "Em questões de vestibular, observe como forma e conteúdo se relacionam: foco narrativo, construção de personagens, imagens, ironia e organização temporal."
+    ],
+    "example": "Um romance ambientado em uma cidade marcada por desigualdade apresenta personagens com oportunidades muito diferentes. A questão pergunta como o espaço social participa da construção do conflito.",
+    "solution": [
+      "Identifique o conflito central e quais personagens são afetados por ele.",
+      "Observe como o narrador descreve os espaços e as relações entre os grupos sociais.",
+      "Relacione os elementos do texto ao contexto histórico apenas quando houver pistas que sustentem essa aproximação.",
+      "Conclua explicando como a representação literária constrói uma visão da sociedade, sem confundir ficção com documento histórico."
+    ],
+    "tip": "Comece pela evidência textual. Contexto histórico é ferramenta de interpretação, não autorização para ignorar o que está escrito.",
+    "matrixTopics": [
+      "Literatura",
+      "Literatura e contexto social"
+    ]
+  },
+  {
+    "id": "lit-romantismo",
+    "area": "Linguagens",
+    "disciplina": "Literatura",
+    "topic": "Romantismo brasileiro",
+    "title": "Romantismo brasileiro: nacionalidade, subjetividade e sociedade",
+    "summary": "O Romantismo brasileiro desenvolveu-se no século XIX, em diálogo com a construção da identidade nacional após a Independência. Suas diferentes gerações exploraram a subjetividade, a natureza, o indianismo, o amor, a crítica social e a experiência urbana.",
+    "concepts": [
+      "A primeira geração romântica valorizou a natureza e a construção simbólica da nacionalidade; o indianismo transformou o indígena em figura literária idealizada.",
+      "A segunda geração, também chamada ultrarromântica, enfatizou melancolia, subjetividade, idealização amorosa e conflitos existenciais.",
+      "A terceira geração ampliou a dimensão social e abolicionista, com destaque para a poesia condoreira.",
+      "Na prosa, romances urbanos, regionalistas, históricos e indianistas representaram diferentes espaços e conflitos do Brasil oitocentista.",
+      "A idealização é um procedimento frequente: natureza, amor e personagens podem aparecer distantes das contradições da vida concreta.",
+      "É necessário reconhecer limites históricos do movimento, inclusive a representação idealizada de povos indígenas e a convivência com uma sociedade escravista."
+    ],
+    "example": "Um poema associa a paisagem brasileira à ideia de pátria e apresenta o indígena como símbolo heroico da formação nacional.",
+    "solution": [
+      "Observe a associação entre natureza, território e identidade coletiva.",
+      "Identifique a idealização do indígena e sua função simbólica no projeto nacional romântico.",
+      "Relacione esses elementos à primeira geração do Romantismo brasileiro.",
+      "Evite interpretar a representação literária como descrição fiel das sociedades indígenas."
+    ],
+    "tip": "Memorize as tendências das três gerações, mas confirme a classificação pelas características presentes no texto.",
+    "matrixTopics": [
+      "Romantismo brasileiro"
+    ]
+  },
+  {
+    "id": "lit-realismo",
+    "area": "Linguagens",
+    "disciplina": "Literatura",
+    "topic": "Realismo brasileiro",
+    "title": "Realismo brasileiro: crítica social, análise psicológica e ironia",
+    "summary": "O Realismo brasileiro, consolidado na segunda metade do século XIX, reagiu a idealizações românticas e aprofundou a observação crítica das relações sociais e da psicologia das personagens. Em Machado de Assis, ironia, ambiguidade e narradores pouco confiáveis exigem leitura atenta.",
+    "concepts": [
+      "O Realismo tende a questionar idealizações e a expor interesses, convenções e contradições sociais.",
+      "A análise psicológica investiga motivações, autoenganos, ciúmes, vaidade e disputas de poder.",
+      "A ironia pode criar distância entre o que o narrador afirma e o que o leitor percebe.",
+      "O narrador não deve ser confundido automaticamente com o autor; sua visão pode ser parcial ou interessada.",
+      "Machado de Assis é referência central do Realismo brasileiro, especialmente pela complexidade de seus narradores e pela crítica dos costumes.",
+      "Naturalismo e Realismo são próximos historicamente, mas o Naturalismo costuma enfatizar determinismos biológicos, sociais e ambientais."
+    ],
+    "example": "Um narrador descreve suas próprias atitudes como generosas, mas os acontecimentos revelam que ele age por interesse.",
+    "solution": [
+      "Separe as afirmações do narrador dos fatos apresentados na narrativa.",
+      "Procure contradições, omissões e justificativas que indiquem parcialidade.",
+      "Identifique o efeito de ironia produzido pela diferença entre discurso e comportamento.",
+      "Relacione a estratégia à crítica realista das relações sociais e da autoimagem das personagens."
+    ],
+    "tip": "Em Machado de Assis, desconfie de explicações muito convenientes dadas pelo narrador e procure as pistas que o próprio texto oferece.",
+    "matrixTopics": [
+      "Realismo brasileiro"
+    ]
+  },
+  {
+    "id": "lit-jorge-amado",
+    "area": "Linguagens",
+    "disciplina": "Literatura",
+    "topic": "Literatura brasileira: Jorge Amado e Capitães da Areia",
+    "title": "Jorge Amado e Capitães da Areia: infância, exclusão e espaço urbano",
+    "summary": "Em Capitães da Areia, Jorge Amado representa um grupo de meninos em situação de abandono que vive em Salvador. A narrativa articula infância, desigualdade, violência institucional, solidariedade e crítica às estruturas sociais, construindo uma representação literária da cidade e de seus contrastes.",
+    "concepts": [
+      "O romance foi publicado em 1937 e integra a produção de Jorge Amado associada à representação de conflitos sociais brasileiros.",
+      "Salvador não funciona apenas como cenário: seus espaços ajudam a revelar desigualdades, relações de poder e experiências das personagens.",
+      "Os meninos são construídos como sujeitos complexos, com vínculos, desejos, conflitos e diferentes trajetórias.",
+      "A crítica social emerge da oposição entre abandono, repressão e ausência de oportunidades, sem eliminar a individualidade das personagens.",
+      "A leitura deve observar narrador, caracterização, ambiente, linguagem e organização dos episódios.",
+      "Contextualizar a obra exige relacionar sua representação da infância marginalizada às condições sociais, sem tratar a ficção como levantamento estatístico."
+    ],
+    "example": "Uma questão apresenta um trecho em que o espaço urbano e a experiência de um personagem revelam formas de exclusão social.",
+    "solution": [
+      "Identifique as pistas do trecho sobre o espaço, as relações sociais e a experiência da personagem.",
+      "Observe se o narrador evidencia desigualdade, abandono, repressão ou solidariedade.",
+      "Relacione essas pistas ao projeto de crítica social presente no romance.",
+      "Evite resumir a obra a uma denúncia genérica: explique como a linguagem e a narrativa constroem esse sentido."
+    ],
+    "tip": "Associe a obra ao contexto social de Salvador, mas responda sempre a partir dos elementos efetivamente apresentados no trecho.",
+    "matrixTopics": [
+      "Literatura brasileira: Jorge Amado e Capitães da Areia",
+      "Literatura e contexto social"
+    ]
   }
 ]
