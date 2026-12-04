@@ -1006,8 +1006,8 @@
             "Caderno de Provas 1",
             "Caderno de Provas 2"
           ],
-          "gabaritos": "Portal oficial do Vestibular 2016 tem publicação específica intitulada 'Gabaritos das provas'; notícia de 09/03/2016 confirma divulgação dos gabaritos oficiais dos dois dias. Arquivos de resposta ainda não recuperados/cotejados nesta etapa.",
-          "status": "links oficiais dos dois cadernos listados; PDF do Caderno 2 localizado e classificado; reprodução secundária do Caderno 1 localizada (código 80169), mas destino e cópia oficial do PDF ainda pendentes"
+          "gabaritos": "Gabaritos definitivos dos códigos 80169 (1º dia) e 49251 (2º dia) localizados em reproduções secundárias que identificam expressamente a Consultec, a edição, as datas e os códigos. O portal oficial também mantém publicação específica sobre gabaritos. Arquivos oficiais diretamente hospedados pela UNEB ainda não recuperados.",
+          "status": "links oficiais dos dois cadernos listados; PDF institucional do Caderno 2 localizado e classificado; cópias secundárias dos Cadernos 1 e 2 localizadas por código (80169 e 49251); gabaritos definitivos dos dois códigos identificados em reproduções secundárias, ainda pendentes de cotejo com arquivos institucionais"
         },
         {
           "ano": 2014,
@@ -1263,6 +1263,14 @@
             ]
           },
           "limite": "Fonte hospedada fora do domínio da UNEB e da Consultec; o cabeçalho do documento identifica expressamente o código 49251 e o gabarito definitivo. Foi possível cotejar o código com o PDF institucional do Caderno 2 localizado anteriormente. Manter a origem como reprodução secundária e os códigos 01–05 sem conversão para letras. A questão anulada deve permanecer sem resposta."
+        },
+        {
+          "ano": 2016,
+          "tipo": "reproducao-secundaria-de-caderno-primeiro-dia",
+          "codigoCaderno": "80169",
+          "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/71918/uneb-2016-uneb-vestibular-portugues-ingles-ciencias-prova.pdf",
+          "evidencia": "PDF de prova reproduzido em repositório de terceiros, identificado como Processo Seletivo UNEB 2016, aplicação em 06/03/2016, código de caderno 80169. A indexação apresenta questões de Língua Portuguesa/Literatura, língua estrangeira e Ciências Humanas, correspondentes ao primeiro dia.",
+          "limite": "A hospedagem não é institucional. O código 80169 coincide com o gabarito definitivo localizado em reprodução secundária, mas o PDF ainda precisa de revisão visual integral e cotejo com a cópia oficial antes de classificar individualmente todas as questões ou disponibilizar enunciados."
         }
       ],
       "observacoesDeRecuperacao": [
