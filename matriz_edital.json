@@ -191,7 +191,8 @@
           "topics": [
             "Mudanças climáticas e vulnerabilidade socioambiental",
             "Mudanças climáticas e eventos extremos",
-            "Risco ambiental e urbanização"
+            "Risco ambiental e urbanização",
+            "Globalização e geopolítica"
           ],
           "pattern": "Relacionar acontecimentos e problemas atuais a processos históricos, sociais e ambientais."
         },
@@ -272,7 +273,6 @@
         {
           "label": "Lógica matemática",
           "topics": [
-            "Lógica matemática",
             "Lógica matemática"
           ],
           "pattern": "Proposições, operações lógicas e sentenças; ainda sem questão específica associada no banco."
@@ -392,7 +392,6 @@
         {
           "label": "Física moderna e nuclear",
           "topics": [
-            "Física moderna e nuclear",
             "Física moderna e nuclear"
           ],
           "pattern": "Radioatividade, meia-vida, fissão, fusão e natureza da luz."
