@@ -423,7 +423,9 @@
         "intermediaria": 64,
         "dificil": 7
       },
-      "observacao": "A cobertura temática é verificada pela correspondência entre cada questão nuclear e os tópicos da matriz; os itens complementares permanecem identificados separadamente. A distribuição de dificuldade é pedagógica e não representa estatística oficial da banca."
+      "observacao": "A cobertura temática é verificada pela correspondência entre disciplina e tópico de cada questão nuclear e os tópicos da matriz; os itens complementares permanecem identificados separadamente. Os 55 itens da matriz possuem ao menos uma questão associada. A distribuição de dificuldade é pedagógica e não representa estatística oficial da banca.",
+      "itensComQuestoesAssociadas": 55,
+      "itensSemQuestoesAssociadas": 0
     },
     "questoesAutoria": "Todas as questões do banco são autorais; as classificações históricas servem para orientar habilidades e temas, não para reproduzir provas oficiais.",
     "ultimaRevisaoBanco": {
