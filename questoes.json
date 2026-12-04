@@ -316,10 +316,11 @@
     "fonte": "Autoral",
     "q": "O Modernismo brasileiro de 1922 tem como marca central:",
     "o": [
-      "culto à forma perfeita",
-      "ruptura com padrões e valorização da identidade nacional",
-      "idealização do amor",
-      "retorno ao Arcadismo"
+      "manutenção dos modelos acadêmicos e das formas clássicas",
+      "ruptura estética e reelaboração crítica da identidade brasileira",
+      "idealização sentimental da natureza e do amor romântico",
+      "retomada dos princípios literários do Arcadismo",
+      "imitação fiel dos padrões europeus, sem experimentação formal"
     ],
     "a": 1,
     "e": "A Semana de Arte Moderna de 1922 tornou-se um marco da primeira fase modernista por questionar modelos acadêmicos e convenções estéticas. Os modernistas defenderam maior liberdade formal, experimentação da linguagem e diálogo crítico com a cultura brasileira. Isso não significa rejeitar toda influência estrangeira, mas reelaborá-la de modo próprio.",
@@ -626,10 +627,11 @@
     "fonte": "Autoral",
     "q": "Para Durkheim, os fatos sociais são caracterizados por serem:",
     "o": [
-      "individuais e privados",
-      "exteriores, coercitivos e gerais",
-      "apenas biológicos",
-      "aleatórios"
+      "individuais, voluntários e restritos à consciência pessoal",
+      "exteriores aos indivíduos, coercitivos e gerais em um grupo",
+      "determinados exclusivamente por fatores biológicos e hereditários",
+      "aleatórios, transitórios e independentes das instituições",
+      "criados por acordos conscientes que cada pessoa pode desfazer"
     ],
     "a": 1,
     "e": "Para Émile Durkheim, fatos sociais são maneiras coletivas de agir, pensar e sentir que existem fora dos indivíduos e exercem influência sobre eles. A exterioridade indica que não dependem de uma vontade individual; a coercitividade corresponde à pressão social; e a generalidade indica sua presença em determinado grupo. Esses elementos ajudam a distinguir fenômenos sociais de explicações puramente individuais.",
@@ -1215,10 +1217,11 @@
     "fonte": "Autoral",
     "q": "O texto que defende um ponto de vista com tese e argumentos é:",
     "o": [
-      "narrativo",
-      "injuntivo",
-      "descritivo",
-      "dissertativo-argumentativo"
+      "narrativo, que organiza acontecimentos em sequência temporal",
+      "injuntivo, que orienta o leitor por instruções e comandos",
+      "descritivo, que caracteriza pessoas, objetos ou ambientes",
+      "dissertativo-argumentativo, que defende uma tese com argumentos",
+      "expositivo, que apresenta informações sem defender uma tese"
     ],
     "a": 3,
     "e": "O texto dissertativo-argumentativo apresenta uma tese — o ponto de vista defendido — e desenvolve argumentos para sustentá-la. Pode mobilizar dados, exemplos, comparações e relações de causa e consequência, articulados por recursos de coesão. A narração organiza acontecimentos; a descrição caracteriza elementos; e a injunção orienta ações.",
@@ -1743,9 +1746,10 @@
     "q": "Em 1943, o governo Vargas criou a:",
     "o": [
       "Consolidação das Leis do Trabalho (CLT)",
-      "Lei de Terras",
-      "Constituição de 1988",
-      "Lei do Ventre Livre"
+      "Código Penal de 1940",
+      "Código Eleitoral de 1932",
+      "Constituição de 1934",
+      "Código Civil de 1916"
     ],
     "a": 0,
     "e": "Em 1943, durante o Estado Novo de Getúlio Vargas, foi promulgada a Consolidação das Leis do Trabalho (CLT), que reuniu e sistematizou normas trabalhistas existentes. Ela se tornou um marco da legislação do trabalho no país.",
@@ -1835,10 +1839,11 @@
     "fonte": "Autoral",
     "q": "Para Karl Marx, o capitalismo é marcado principalmente pela:",
     "o": [
-      "luta de classes",
-      "anomia",
-      "solidariedade orgânica",
-      "racionalização burocrática"
+      "conflito entre classes sociais com interesses econômicos distintos.",
+      "desorganização das normas coletivas e enfraquecimento da regulação social.",
+      "integração social pela divisão do trabalho e pela interdependência.",
+      "organização social por regras formais e estruturas burocráticas.",
+      "harmonia espontânea entre os interesses individuais no mercado."
     ],
     "a": 0,
     "e": "Para Karl Marx, a luta de classes é um elemento central da história das sociedades divididas em classes. No capitalismo, a burguesia controla os meios de produção, enquanto o proletariado depende da venda de sua força de trabalho. A oposição entre esses interesses ajuda a explicar conflitos e transformações sociais; anomia, solidariedade orgânica e burocracia pertencem a outros referenciais teóricos.",
@@ -1897,10 +1902,11 @@
     "fonte": "Autoral",
     "q": "Os climas quentes perto do Equador se explicam principalmente pela:",
     "o": [
-      "menor altitude",
-      "maior incidência de raios solares",
-      "relevo plano",
-      "proximidade de montanhas"
+      "pela menor altitude média das áreas próximas ao Equador",
+      "pela incidência mais direta da radiação solar ao longo do ano",
+      "pela predominância de relevo plano nas regiões equatoriais",
+      "pela proximidade de grandes cadeias montanhosas tropicais",
+      "pela influência exclusiva de correntes marítimas quentes"
     ],
     "a": 1,
     "e": "Nas proximidades do Equador, os raios solares incidem, em média, mais perpendicularmente ao longo do ano. A energia fica concentrada em uma área menor do que quando os raios chegam muito inclinados, favorecendo temperaturas médias elevadas.",
@@ -2301,10 +2307,11 @@
     "fonte": "Autoral",
     "q": "Em uma campanha de vacinação, a frase “Vacine-se. Proteja você e toda a comunidade!” busca principalmente orientar e influenciar o comportamento do leitor. Predomina, portanto, a função:",
     "o": [
-      "emotiva",
+      "emotiva ou expressiva",
       "metalinguística",
       "conativa ou apelativa",
-      "fática"
+      "fática ou de contato",
+      "referencial ou informativa"
     ],
     "a": 2,
     "e": "A função conativa, também chamada apelativa, é centrada no receptor e procura influenciar sua conduta. O imperativo “Vacine-se” reforça essa intenção.",
@@ -2831,7 +2838,8 @@
       "covalente apolar",
       "metálica",
       "iônica",
-      "ponte de hidrogênio"
+      "ponte de hidrogênio",
+      "covalente polar"
     ],
     "a": 2,
     "e": "O sódio tende a perder um elétron, formando Na⁺, enquanto o cloro tende a recebê-lo, formando Cl⁻. A atração eletrostática entre esses íons caracteriza a ligação iônica.",
@@ -2921,10 +2929,11 @@
     "fonte": "Autoral",
     "q": "A Lei Áurea, assinada em 1888, determinou:",
     "o": [
-      "a libertação dos escravizados no Brasil, sem estabelecer políticas amplas de inclusão social.",
-      "a criação de indenizações obrigatórias para todos os ex-escravizados.",
-      "a distribuição de terras aos libertos.",
-      "o fim imediato das desigualdades sociais e raciais no país."
+      "aboliu juridicamente a escravidão, sem prever ampla inclusão social dos libertos.",
+      "determinou indenizações públicas obrigatórias a todas as pessoas libertas.",
+      "distribuiu terras públicas aos ex-escravizados e reorganizou a produção agrícola.",
+      "encerrou de imediato as desigualdades sociais e raciais no país.",
+      "criou políticas amplas de reparação, educação e inclusão econômica."
     ],
     "a": 0,
     "e": "A Lei Áurea aboliu juridicamente a escravidão no Brasil. Entretanto, não estabeleceu políticas abrangentes de reparação, acesso à terra, educação ou inclusão econômica para a população liberta.",
@@ -3045,10 +3054,11 @@
     "fonte": "Autoral",
     "q": "A desigualdade social é considerada um fenômeno estrutural quando:",
     "o": [
-      "resulta apenas de escolhas individuais isoladas.",
-      "está relacionada a instituições, relações históricas e mecanismos persistentes de distribuição desigual de recursos e oportunidades.",
-      "ocorre somente em períodos de crise econômica.",
-      "afeta todas as pessoas da mesma maneira."
+      "decorre de escolhas individuais, sem relação com instituições ou história.",
+      "é reproduzida por instituições, relações históricas e acesso desigual a recursos e oportunidades.",
+      "surge apenas em crises econômicas e desaparece com o crescimento.",
+      "afeta os grupos de forma equivalente, independentemente de renda ou poder.",
+      "depende exclusivamente do esforço pessoal, sem influência do acesso à educação ou à riqueza."
     ],
     "a": 1,
     "e": "A desigualdade estrutural é reproduzida por mecanismos históricos, econômicos, políticos e institucionais. Por isso, não pode ser explicada apenas por decisões individuais.",
@@ -3213,9 +3223,10 @@
     "q": "The connector “although” expresses an idea of:",
     "o": [
       "Addition.",
-      "Cause.",
+      "Cause and effect.",
       "Contrast or concession.",
-      "Conclusion."
+      "Conclusion.",
+      "Condition."
     ],
     "a": 2,
     "e": "Although introduces a concession: the second statement contrasts with the expectation created by the first.",
