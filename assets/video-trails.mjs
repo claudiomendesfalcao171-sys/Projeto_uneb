@@ -2,6 +2,7 @@
 import {readVideoProgress,setVideoCompleted,videoCompletion,embedUrl} from "./video-progress.mjs";
 import {mountVideoSync} from "./video-sync.mjs";
 import {mountPriorities} from "./curricular-priorities.mjs";
+import {mountClassroom} from "./video-classroom.mjs";
 const idPattern=/^[a-z0-9][a-z0-9-]{0,160}$/;
 const youtubePattern=/^[A-Za-z0-9_-]{11}$/;
 const normalize=value=>String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
@@ -92,17 +93,19 @@ export function mountVideoTrails(root,catalog,options){
  const literary=literaryCoverage(catalog);
  const renderResources=videos=>videos.map(v=>'<article class="video-resource"><div><span class="m">'+roles[v.role]+' · '+(v.durationSeconds===null?'duração não confirmada':(v.durationApproximate?'aprox. ':'')+duration(v.durationSeconds))+'</span><h4>'+esc(v.title)+'</h4><p class="m">'+esc(v.channel)+' · metadados conferidos em '+esc(v.checkedAt)+'</p>'+(v.scopeNote?'<p class="m">'+esc(v.scopeNote)+'</p>':'')+'</div><div class="row"><button type="button" data-play="'+esc(v.youtubeId)+'">Reproduzir aqui</button><a href="https://www.youtube.com/watch?v='+esc(v.youtubeId)+'" target="_blank" rel="noopener noreferrer">Abrir no YouTube</a>'+playlistLink(v)+'<button type="button" data-complete="'+esc(v.youtubeId)+'" aria-pressed="'+String(progress[v.youtubeId]===true)+'" '+(progressError?'disabled':'')+'>'+(progress[v.youtubeId]===true?'Concluída · desmarcar':'Marcar como concluída')+'</button></div><div class="video-player" hidden></div></article>').join("");
  root.innerHTML='<div class="video-page"><div class="section-heading"><div><p class="eyebrow">TRILHAS DE APRENDIZAGEM</p><h1>Videoaulas</h1><p class="m">Estude por disciplina, eixo e assunto, com aulas gratuitas selecionadas.</p></div></div>'+
+ '<section class="card video-classroom" id="video-classroom"></section>'+
  '<div class="grid video-metrics">'+[["Módulos",counts.modules],["Assuntos catalogados",counts.topics],["Assuntos com aula inicial",counts.covered+"/"+counts.topics],["Vídeos com metadados conferidos",counts.videos]].map(([label,n])=>'<article class="card"><div class="n">'+n+'</div><div class="m">'+label+'</div></article>').join("")+'</div>'+
  '<section class="card"><h2>Meu progresso em videoaulas</h2><p id="video-completion" role="status"></p><div class="bar"><i id="video-progress-bar" style="width:0%"></i></div><p class="m">Marque a aula como concluída após estudar. Abrir um vídeo não registra conclusão. O progresso fica neste dispositivo, separado por conta e sem alterar XP.</p><p id="video-progress-status" class="m" role="status">'+esc(progressError)+'</p><details id="video-sync"><summary>Sincronizar entre dispositivos</summary><p class="m">Compare os registros antes de escolher qual manter. Nenhum dado é enviado ou substituído automaticamente.</p><button type="button" data-sync-load>Consultar progresso na nuvem</button><p class="m" data-sync-status role="status"></p><div data-sync-list></div></details></section>'+
  '<details class="card" id="video-curricular-priorities"><summary>Prioridades de estudo — incidência histórica da UNEB</summary></details>'+
- '<section class="card"><p class="m">Estrutura derivada da matriz curricular atual; a conferência integral do edital ainda está pendente. Só são exibidos vídeos gratuitos com metadados verificados. Isso não significa que toda a aula foi assistida ou todo o objetivo curricular foi coberto. Ausência de vídeo não significa ausência do assunto no edital.</p><div class="video-filters">'+
+ '<details class="card" id="video-catalog-browser"><summary>Explorar catálogo completo e buscar assuntos</summary><section><p class="m">Estrutura derivada da matriz curricular atual; a conferência integral do edital ainda está pendente. Só são exibidos vídeos gratuitos com metadados verificados. Isso não significa que toda a aula foi assistida ou todo o objetivo curricular foi coberto. Ausência de vídeo não significa ausência do assunto no edital.</p><div class="video-filters">'+
  '<label>Disciplina<select id="video-discipline"><option value="">Todas as disciplinas</option>'+disciplines.map(d=>'<option value="'+esc(d)+'">'+esc(d)+'</option>').join("")+'</select></label>'+
  '<label>Busca<input id="video-search" type="search" placeholder="Assunto, eixo ou título"></label>'+
- '<label>Disponibilidade<select id="video-status"><option value="">Todos os assuntos</option><option value="covered">Com aula principal</option><option value="gap">Aguardando aula principal</option></select></label></div></section>'+
- '<details class="card" id="literary-videos"><summary>Obras literárias indicadas — '+literary.works+'</summary><p class="m">Anexo III da republicação do edital. A leitura integral continua recomendada. Os vídeos são complementares; não equivalem à conclusão da leitura.</p><p class="m">'+literary.withVideo+' de '+literary.works+' obras com algum vídeo · '+literary.withPrimary+' com análise principal · '+literary.videos+' vídeos literários</p>'+catalog.literarySources.map(s=>'<aside class="video-topic"><h4>'+esc(s.title)+'</h4><p class="m">'+esc(s.note)+'</p><div class="row"><a href="'+esc(s.announcementUrl)+'" target="_blank" rel="noopener noreferrer">Informação institucional</a><a href="'+esc(s.channelUrl)+'" target="_blank" rel="noopener noreferrer">Canal oficial da PROGRAD</a></div></aside>').join("")+'<div class="video-topic-list">'+catalog.reading.map(w=>'<article class="video-topic"><h4>'+esc(w.title)+'</h4><p class="m">'+esc(w.author)+'</p>'+(!w.videos.some(v=>v.role==="principal")?'<p class="m">Análise principal aguardando curadoria.</p>':'')+renderResources(w.videos)+'</article>').join("")+'</div></details><p class="m" id="video-results-count" role="status" aria-live="polite"></p><div id="video-results"></div></div>';
+ '<label>Disponibilidade<select id="video-status"><option value="">Todos os assuntos</option><option value="covered">Com aula principal</option><option value="gap">Aguardando aula principal</option></select></label></div></section><p class="m" id="video-results-count" role="status" aria-live="polite"></p><div id="video-results"></div></details>'+ 
+ '<details class="card" id="literary-videos"><summary>Obras literárias indicadas — '+literary.works+'</summary><p class="m">Anexo III da republicação do edital. A leitura integral continua recomendada. Os vídeos são complementares; não equivalem à conclusão da leitura.</p><p class="m">'+literary.withVideo+' de '+literary.works+' obras com algum vídeo · '+literary.withPrimary+' com análise principal · '+literary.videos+' vídeos literários</p>'+catalog.literarySources.map(s=>'<aside class="video-topic"><h4>'+esc(s.title)+'</h4><p class="m">'+esc(s.note)+'</p><div class="row"><a href="'+esc(s.announcementUrl)+'" target="_blank" rel="noopener noreferrer">Informação institucional</a><a href="'+esc(s.channelUrl)+'" target="_blank" rel="noopener noreferrer">Canal oficial da PROGRAD</a></div></aside>').join("")+'<div class="video-topic-list">'+catalog.reading.map(w=>'<article class="video-topic"><h4>'+esc(w.title)+'</h4><p class="m">'+esc(w.author)+'</p>'+(!w.videos.some(v=>v.role==="principal")?'<p class="m">Análise principal aguardando curadoria.</p>':'')+renderResources(w.videos)+'</article>').join("")+'</div></details></div>';
  const select=root.querySelector("#video-discipline"),search=root.querySelector("#video-search"),status=root.querySelector("#video-status"),results=root.querySelector("#video-results"),counter=root.querySelector("#video-results-count");
  if(options.initial){if(disciplines.includes(options.initial.discipline))select.value=options.initial.discipline;search.value=String(options.initial.query||"").slice(0,160)}
- const openIds=new Set();
+ if(search.value.trim())root.querySelector("#video-catalog-browser").open=true;
+ const openIds=new Set();let classroom=null;
  const completionText=root.querySelector("#video-completion"),completionBar=root.querySelector("#video-progress-bar"),progressStatus=root.querySelector("#video-progress-status");
  const updateCompletion=()=>{const c=completion();completionText.textContent=c.completed+" de "+c.available+" vídeos disponíveis marcados como concluídos";completionBar.style.width=(c.available?Math.round(c.completed/c.available*100):0)+"%"};
  const refreshCompletion=next=>{
@@ -111,7 +114,7 @@ export function mountVideoTrails(root,catalog,options){
    const done=progress[toggle.dataset.complete]===true;
    toggle.textContent=done?"Concluída · desmarcar":"Marcar como concluída";toggle.setAttribute("aria-pressed",String(done));
   }
-  updateCompletion();
+  updateCompletion();classroom?.refresh();
  };
  updateCompletion();
  const titles=new Map([...catalog.topics.values(),...catalog.reading].flatMap(t=>t.videos.map(v=>[v.youtubeId,v.title])));
@@ -162,12 +165,8 @@ export function mountVideoTrails(root,catalog,options){
   if(button.dataset.practice){const t=catalog.topics.get(button.dataset.practice);if(!t)return;const r=topicResources(t,options.matrix,options.questions,options.lessons);if(r.questions.length)options.onPractice(r.questions[0]);}
  });
  redraw();
+ classroom=mountClassroom(root.querySelector("#video-classroom"),catalog,{user:options.user,storage:options.storage,initial:options.initial,getProgress:()=>progress,renderResources,topicResources:t=>topicResources(t,options.matrix,options.questions,options.lessons)});
  mountPriorities(root.querySelector("#video-curricular-priorities"),catalog,{active:options.isActive||(()=>true),onModule:id=>{
-  const m=catalog.modules.find(x=>x.id===id);
-  if(!m)return;
-  select.value=m.discipline;search.value="";status.value="";
-  redraw();
-  const node=[...results.querySelectorAll("details[data-module]")].find(n=>n.dataset.module===id);
-  if(node){node.open=true;openIds.add(id);node.querySelector("summary")?.focus();node.scrollIntoView?.({block:"start"});}
+  classroom?.openModule(id);
  }});
 }
