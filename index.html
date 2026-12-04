@@ -995,21 +995,54 @@ async function changeProfilePhoto(input){
 }
 
 let videoTrailModule=null,videoTrailCatalog=null;
+let videoTopicSelection=null;
+async function getVideoCatalog(){
+ const mod=videoTrailModule||await import("/assets/video-trails.mjs");
+ videoTrailModule=mod;
+ if(!videoTrailCatalog){
+  const response=await fetch("/catalogo_videoaulas.json",{cache:"no-store"});
+  if(!response.ok)throw Error("Catálogo indisponível.");
+  videoTrailCatalog=mod.prepareCatalog(await response.json());
+ }
+ return {mod,catalog:videoTrailCatalog};
+}
+async function loadVideoRecommendations(){
+ const owner=S.user,target=document.getElementById("video-recommendations");
+ if(!owner||!target)return;
+ const active=()=>S.user===owner&&S.view==="prog"&&document.getElementById("video-recommendations")===target;
+ try{
+  const {catalog}=await getVideoCatalog();
+  const [{recommendVideos},{readVideoProgress}]=await Promise.all([import("/assets/video-recommendations.mjs"),import("/assets/video-progress.mjs")]);
+  if(!active())return;
+  const progress=readVideoProgress(localStorage,owner);
+  const result=recommendVideos(catalog,{matrix:EDITAL_MATRIX,questions:Q,stats:S.d.s,completed:progress});
+  const label={weak:"Reforço prioritário",early:"Sinal inicial de dificuldade",exploration:"Explorar assunto sem tentativas"};
+  target.innerHTML='<h3>Videoaulas recomendadas</h3><p class="m">Sugestões com base nas questões do banco registradas na conta. Abaixo de 70% de acertos em pelo menos três questões distintas é um sinal de prioridade, não uma estimativa de domínio. As provas oficiais e o XP não entram neste cálculo.</p>'+
+   (result.items.length?result.items.map(row=>'<article class="video-topic"><b>'+esc(row.discipline+' · '+row.topic)+'</b><p class="m">'+label[row.reason]+(row.n?' · '+Math.round(row.accuracy*100)+'% de acertos em '+row.n+' tentativa(s) · '+row.distinct+' questão(ões) distinta(s)':'')+'</p><p>'+esc(row.video.title)+'</p><button data-video-topic="'+esc(row.topicId)+'">Estudar videoaula</button></article>').join(""):'<p>Nenhuma nova videoaula adequada às prioridades atuais. Explore o catálogo ou pratique mais questões.</p>')+
+   (result.gaps.length?'<details><summary>'+result.gaps.length+' assunto(s) prioritário(s) sem videoaula principal</summary><ul>'+result.gaps.map(g=>'<li>'+esc(g.discipline+' · '+g.topic)+'</li>').join("")+'</ul><p class="m">A curadoria ainda está pendente nesses assuntos.</p></details>':'')+
+   '<button type="button" data-video-all>Ver todas as videoaulas</button>';
+  target.addEventListener("click",event=>{
+   if(!active())return;
+   const button=event.target.closest("button");if(!button||!target.contains(button))return;
+   if(button.hasAttribute("data-video-all")){go("videos");return}
+   const topic=catalog.topics.get(button.dataset.videoTopic);
+   if(topic){videoTopicSelection={owner,discipline:topic.discipline,query:topic.topic};go("videos")}
+  });
+ }catch{
+  if(active())target.innerHTML='<h3>Videoaulas recomendadas</h3><p role="alert">Não foi possível carregar as recomendações. Seus dados de estudo foram preservados.</p><button onclick="go(\'videos\')">Abrir catálogo</button>';
+ }
+}
 async function renderVideoTrails(){
  const owner=S.user;
  shell('<section class="card" id="video-trails-root"><h1>Videoaulas</h1><p role="status">Carregando trilhas de aprendizagem…</p></section>');
  const root=document.getElementById("video-trails-root");
  const active=()=>S.user===owner&&S.view==="videos"&&document.getElementById("video-trails-root")===root;
  try{
-  const mod=videoTrailModule||await import("/assets/video-trails.mjs");
-  videoTrailModule=mod;
-  if(!videoTrailCatalog){
-   const response=await fetch("/catalogo_videoaulas.json",{cache:"no-store"});
-   if(!response.ok)throw Error("Catálogo indisponível.");
-   videoTrailCatalog=mod.prepareCatalog(await response.json());
-  }
+  const {mod,catalog}=await getVideoCatalog();
   if(!active())return;
-  mod.mountVideoTrails(root,videoTrailCatalog,{matrix:EDITAL_MATRIX,questions:Q,lessons:L,storage:localStorage,user:owner,isActive:active,
+  const initial=videoTopicSelection?.owner===owner?videoTopicSelection:null;
+  videoTopicSelection=null;
+  mod.mountVideoTrails(root,catalog,{matrix:EDITAL_MATRIX,questions:Q,lessons:L,storage:localStorage,user:owner,isActive:active,initial,
    onLesson:id=>{go("learn");openLesson(id)},
    onPractice:q=>{go("study");$("#area").value=q.area;$("#discipline").value=q.disciplina;fillTopics();$("#topic").value=q.topic;updatePoolCount()}
   });
@@ -2134,9 +2167,11 @@ function prog(){
   ${weakHtml}
   ${masteredHtml}
   ${lessonHtml}
+  <section class="card" id="video-recommendations"><h3>Videoaulas recomendadas</h3><p role="status">Carregando recomendações…</p></section>
   <div class="card"><h3>Atividade nos últimos 30 dias</h3><p class="m">${recentTotal} questões respondidas em ${recentActive} dias ativos. Cada barra representa um dia; passe o cursor para ver o número de questões.</p>${chart}</div>
   <div class="card"><b>Como interpretar este diagnóstico</b><p class="m">Recommendations are automatic rules based on your answer history, questions already seen, and completed lessons. The system cannot yet determine on its own whether an error comes from a content gap, reading difficulty, a calculation mistake, or distraction.</p></div>`);
   void loadArchiveDiagnosis();
+  void loadVideoRecommendations();
 }
 start();
 </script>

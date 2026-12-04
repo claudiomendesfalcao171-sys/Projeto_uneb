@@ -86,3 +86,7 @@ Em 04/12/2026, quatro videoaulas gratuitas tiveram páginas do YouTube identific
 ### Progresso audiovisual e reprodução opcional
 
 Implementados player oficial do YouTube com carregamento sob demanda, domínio de privacidade aprimorada, sem reprodução automática solicitada pela plataforma e alternativa de link externo; marcação manual reversível, contagem de vídeos distintos e armazenamento local isolado por conta. A conclusão não altera XP nem representa domínio curricular. O backup inclui o progresso audiovisual; registros de vídeos retirados do catálogo são preservados, sem contar como disponíveis. Sincronização na nuvem e validação do player em navegador real continuam pendentes. Testes de `3493fcb` aprovados antes da intervenção.
+
+### Recomendações audiovisuais por desempenho
+
+Implementadas recomendações no painel Desempenho: associação exata entre disciplina/assunto do catálogo e questões do banco, prioridade abaixo de 70% com pelo menos três questões distintas, sinal inicial para amostras menores e exploração sem tentativas. Aulas principais já concluídas localmente saem das sugestões; vídeos repetidos são deduplicados. Assuntos prioritários sem vídeo são listados como lacunas. As respostas oficiais e o XP permanecem fora deste algoritmo; não se atribui incidência histórica nem domínio. A recomendação abre a trilha já filtrada. A integração ao planejador, o catálogo mais amplo e a sincronização em nuvem seguem pendentes. Testes de `539f8b0` aprovados antes desta intervenção.
