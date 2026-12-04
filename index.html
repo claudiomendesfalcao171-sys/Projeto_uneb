@@ -900,7 +900,38 @@ function renderAccount(){
  <input id="profile-photo" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto de perfil" onchange="changeProfilePhoto(this)">
  <button onclick="removeProfilePhoto()">Remover foto</button><p id="profile-status" class="m" role="status" aria-live="polite"></p></section>
  <section class="card"><h2>Preferências</h2><p>Personalize o tema, tamanho do texto e modo foco na barra de configurações.</p><p class="m">Idioma da interface: português (Brasil). Língua estrangeira do vestibular: inglês.</p></section>
- <section class="card"><h2>Privacidade e dados</h2><p>O perfil local é separado por conta. Nome e objetivo podem ser enviados à nuvem apenas por sua escolha; a foto permanece neste navegador. Não são necessários CPF, endereço, telefone ou data de nascimento.</p><p>Seu usuário e progresso sincronizado são mantidos no servidor. Você pode exportar os dados de estudo.</p><div class="row"><button onclick="go('backup')">Exportar dados de estudo</button><button onclick="logout()">Sair da conta</button></div><p class="m">Alteração de senha e exclusão definitiva da conta ainda não estão disponíveis.</p></section></div>`);
+ <section class="card"><h2>Privacidade e dados</h2><p>O perfil local é separado por conta. Nome e objetivo podem ser enviados à nuvem apenas por sua escolha; a foto permanece neste navegador. Não são necessários CPF, endereço, telefone ou data de nascimento.</p><p>Seu usuário e progresso sincronizado são mantidos no servidor. Você pode exportar os dados de estudo.</p><div class="row"><button onclick="go('backup')">Exportar dados de estudo</button><button onclick="logout()">Sair da conta</button></div><p class="m">A exclusão definitiva da conta ainda não está disponível.</p></section>
+ <section class="card"><h2>Segurança da conta</h2><p class="m">Altere sua senha com a confirmação da senha atual. Ao concluir, todas as sessões serão encerradas e será necessário entrar novamente. O progresso salvo será mantido.</p>
+ <form id="password-form" onsubmit="event.preventDefault();changePassword()"><label for="current-password">Senha atual</label><input type="password" id="current-password" autocomplete="current-password" required maxlength="128"><label for="new-password">Nova senha</label><input type="password" id="new-password" autocomplete="new-password" required minlength="10" maxlength="128"><label for="confirm-password">Confirmar nova senha</label><input type="password" id="confirm-password" autocomplete="new-password" required minlength="10" maxlength="128"><div class="row"><button type="submit" class="p">Alterar senha</button></div></form><p id="password-status" role="status" aria-live="polite" class="m"></p>
+ <h3>Sessões ativas</h3><p class="m">Consulte as sessões autenticadas e encerre as demais mantendo a atual. A plataforma não identifica o aparelho nem sua localização.</p><div class="row"><button onclick="refreshAccountSessions(false)">Consultar sessões</button><button onclick="refreshAccountSessions(true)">Encerrar outras sessões</button></div><p id="sessions-status" role="status" aria-live="polite" class="m"></p><div id="session-list"></div></section></div>`);
+}
+async function changePassword(){
+ const owner=S.user,form=$("#password-form"),status=$("#password-status");
+ if(!owner||!form||!status)return;
+ const current=$("#current-password"),next=$("#new-password"),repeat=$("#confirm-password"),button=form.querySelector("button");
+ if(button.disabled)return;
+ if(next.value!==repeat.value){status.textContent="As novas senhas não coincidem.";return}
+ if(next.value.length<10||next.value.length>128||next.value===current.value){status.textContent="Escolha uma nova senha diferente, de 10 a 128 caracteres.";return}
+ if(!confirm("Alterar a senha e encerrar todas as sessões?"))return;
+ const body={expectedUser:owner,currentPassword:current.value,newPassword:next.value};
+ button.disabled=true;current.value=next.value=repeat.value="";status.textContent="Alterando senha…";
+ try{
+  const result=await API("password",body);
+  if(S.user!==owner)return;
+  if(result.ok&&result.changed===true&&result.user===owner){S.user=null;S.d=null;login("Senha alterada. Entre com a nova senha.");return}
+  if($("#password-status")===status)status.textContent=result.error||"Não foi possível alterar a senha.";
+ }finally{body.currentPassword=body.newPassword="";button.disabled=false}
+}
+async function refreshAccountSessions(revoke){
+ const owner=S.user,status=$("#sessions-status"),list=$("#session-list");
+ if(!owner||!status||!list)return;
+ if(revoke&&!confirm("Encerrar todas as outras sessões desta conta?"))return;
+ status.textContent="Consultando sessões…";
+ const result=await API("sessions",revoke?{expectedUser:owner}:undefined);
+ if(S.user!==owner||S.view!=="account"||$("#sessions-status")!==status)return;
+ if(!result.ok||result.user!==owner||!Array.isArray(result.sessions)){status.textContent=result.error||"Não foi possível consultar as sessões.";return}
+ status.textContent=result.sessions.length+" sessão(ões) ativa(s).";
+ list.innerHTML=result.sessions.map(s=>'<p><b>'+(s.current?"Sessão atual":"Outra sessão")+'</b> · expira em '+esc(new Date(s.expires).toLocaleString("pt-BR"))+'</p>').join("");
 }
 function profileMessage(message){const el=$("#profile-status");if(el)el.textContent=message}
 function saveProfileDetails(){

@@ -227,16 +227,22 @@ async function loadData(env, userId) {
   };
 }
 
-async function createSession(env, userId) {
+async function createSession(env, userId, credentials = null) {
   const token = randomHex(32);
   const now = Date.now();
 
-  await env.DB.batch([
-    env.DB.prepare("DELETE FROM sessions WHERE expires < ?").bind(now),
-    env.DB.prepare(`
+  const insert=credentials
+    ?env.DB.prepare(`
+      INSERT INTO sessions(token_hash,user_id,expires)
+      SELECT ?,id,? FROM users WHERE id=? AND salt=? AND pass_hash=?
+    `).bind(await sha256(token),now+SESSION_DAYS*DAY,userId,credentials.salt,credentials.pass_hash)
+    :env.DB.prepare(`
       INSERT INTO sessions(token_hash,user_id,expires)
       VALUES(?,?,?)
-    `).bind(await sha256(token), userId, now + SESSION_DAYS * DAY),
+    `).bind(await sha256(token), userId, now + SESSION_DAYS * DAY);
+  const [,created]=await env.DB.batch([
+    env.DB.prepare("DELETE FROM sessions WHERE expires < ?").bind(now),
+    insert,
     env.DB.prepare(`
       DELETE FROM sessions
       WHERE user_id = ?
@@ -249,6 +255,7 @@ async function createSession(env, userId) {
     `).bind(userId, userId)
   ]);
 
+  if(created.meta.changes!==1)return null;
   return cookie(token, SESSION_DAYS * 86400);
 }
 
@@ -350,7 +357,8 @@ async function handleLogin(env, request, body) {
     return json({ error: "Usuário ou senha incorretos." }, 401);
   }
 
-  const sessionCookie = await createSession(env, user.id);
+  const sessionCookie = await createSession(env, user.id, user);
+  if(!sessionCookie)return json({error:"A senha foi alterada. Entre novamente."},401);
   return json(
     { user: user.username, d: await loadData(env, user.id) },
     200,
@@ -536,6 +544,47 @@ async function saveAccountProfile(env,user,body) {
   return json({saved:true,user:user.username,profile});
 }
 
+async function changeAccountPassword(env,request,user,body) {
+  if(body.expectedUser!==user.username)return json({code:"ACCOUNT_MISMATCH",error:"A sessão mudou. Entre novamente."},409);
+  if(typeof body.currentPassword!=="string"||body.currentPassword.length<1||body.currentPassword.length>128||!validPassword(body.newPassword)||body.currentPassword===body.newPassword)return json({error:"Informe a senha atual e uma senha nova diferente, de 10 a 128 caracteres."},400);
+  const limit=await rateLimit(env,request,"password-change-"+user.id,5,15*60*1000);
+  if(!limit.allowed)return json({error:"Muitas tentativas. Tente novamente mais tarde."},429,{"Retry-After":String(limit.retryAfter)});
+  const old=await env.DB.prepare("SELECT salt,pass_hash FROM users WHERE id=?").bind(user.id).first();
+  if(!old||!safeEqual(await passwordHash(body.currentPassword,old.salt),old.pass_hash))return json({error:"Senha atual incorreta."},403);
+  const token=getCookie(request,"rt");
+  if(!token)return json({error:"Sessão expirada."},401);
+  const salt=randomHex(16),hash=await passwordHash(body.newPassword,salt),now=Date.now();
+  const [changed]=await env.DB.batch([
+    env.DB.prepare(`
+      UPDATE users SET salt=?,pass_hash=? WHERE id=? AND salt=? AND pass_hash=?
+      AND EXISTS(SELECT 1 FROM sessions WHERE user_id=? AND token_hash=? AND expires>?)
+    `).bind(salt,hash,user.id,old.salt,old.pass_hash,user.id,await sha256(token),now),
+    env.DB.prepare(`
+      DELETE FROM sessions WHERE user_id=?
+      AND EXISTS(SELECT 1 FROM users WHERE id=? AND salt=? AND pass_hash=?)
+    `).bind(user.id,user.id,salt,hash)
+  ]);
+  if(changed.meta.changes!==1)return json({error:"A sessão ou senha mudou. Entre novamente e tente outra vez."},409);
+  return json({changed:true,user:user.username},200,{"Set-Cookie":clearCookie()});
+}
+async function accountSessionSummary(env,request,user) {
+  const token=getCookie(request,"rt");
+  if(!token)return json({error:"Sessão expirada."},401);
+  const {results}=await env.DB.prepare("SELECT token_hash,expires FROM sessions WHERE user_id=? AND expires>? ORDER BY expires DESC").bind(user.id,Date.now()).all();
+  const current=await sha256(token);
+  return json({user:user.username,sessions:results.map(row=>({current:row.token_hash===current,expires:row.expires}))});
+}
+async function revokeOtherSessions(env,request,user,body) {
+  if(body.expectedUser!==user.username)return json({code:"ACCOUNT_MISMATCH",error:"A sessão mudou. Entre novamente."},409);
+  const token=getCookie(request,"rt");
+  if(!token)return json({error:"Sessão expirada."},401);
+  const current=await sha256(token),now=Date.now();
+  await env.DB.prepare(`
+    DELETE FROM sessions WHERE user_id=? AND token_hash<>?
+    AND EXISTS(SELECT 1 FROM sessions AS active WHERE active.user_id=? AND active.token_hash=? AND active.expires>?)
+  `).bind(user.id,current,user.id,current,now).run();
+  return await accountSessionSummary(env,request,user);
+}
 export async function onRequest({ request, env }) {
   if (!env.DB) return json({ error: "Banco D1 não conectado. Verifique o binding DB." }, 500);
 
@@ -602,6 +651,10 @@ export async function onRequest({ request, env }) {
         throw error;
       }
     }
+
+    if (route === "password" && method === "POST") return await changeAccountPassword(env,request,user,body);
+    if (route === "sessions" && method === "GET") return await accountSessionSummary(env,request,user);
+    if (route === "sessions" && method === "POST") return await revokeOtherSessions(env,request,user,body);
 
     if (route === "profile") {
       try {

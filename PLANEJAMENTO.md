@@ -54,3 +54,7 @@ Meta: uma resolução gratuita principal por questão oficial elegível, sem pro
 - Interface das trilhas, player e progresso audiovisual: pendentes.
 - Migrações 3 e 4 no D1: dependem de confirmação da aplicação no ambiente existente.
 - Últimos testes confirmados antes desta rodada: commit `0cf35902` aprovado; a nova execução deve ser verificada separadamente.
+
+### Segurança da conta — atualização
+
+Alteração de senha autenticada, revogação de todas as sessões ao alterar a senha e consulta/encerramento das demais sessões: código implementado, validação automatizada e implantação pendentes nesta rodada. Não requer migração adicional. A exclusão definitiva permanece pendente.
