@@ -1037,7 +1037,8 @@
       "6 dias",
       "24 dias",
       "8 dias",
-      "4 dias"
+      "4 dias",
+      "10 dias"
     ],
     "a": 0,
     "e": "O trabalho total pode ser medido em operário-dias: 5 operários × 12 dias = 60 operário-dias. Se o ritmo de trabalho e a quantidade de serviço permanecem iguais, 10 operários realizam esse trabalho em 60 ÷ 10 = 6 dias. O número de trabalhadores e o tempo são grandezas inversamente proporcionais.",
@@ -1056,7 +1057,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q33",
@@ -1068,7 +1070,8 @@
       "metalinguística",
       "referencial",
       "conativa",
-      "poética"
+      "poética",
+      "emotiva"
     ],
     "a": 2,
     "e": "A função conativa, também chamada apelativa, orienta a mensagem para o receptor e procura influenciar seu comportamento ou sua decisão. Por isso, aparece com frequência em propagandas, campanhas e convites, por meio de verbos no imperativo, vocativos e construções persuasivas. O objetivo descrito no enunciado é convencer o leitor.",
@@ -1087,7 +1090,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q34",
@@ -1099,7 +1103,8 @@
       "conclusão",
       "oposição",
       "explicação",
-      "adição"
+      "adição",
+      "causa"
     ],
     "a": 1,
     "e": "“Mas” é uma conjunção coordenativa adversativa. Ela introduz uma ideia de contraste: esperava-se que a chegada cedo ajudasse a encontrar alguém, porém isso não aconteceu.",
@@ -1118,7 +1123,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q35",
@@ -1161,7 +1167,8 @@
       "ironia",
       "eufemismo",
       "metáfora",
-      "pleonasmo"
+      "pleonasmo",
+      "hipérbole"
     ],
     "a": 2,
     "e": "A metáfora estabelece uma relação de sentido sem usar conectivo comparativo. Ao dizer que “o tempo é um rio”, o enunciado aproxima o fluxo contínuo do rio da passagem do tempo, sugerindo movimento e irreversibilidade.",
@@ -1180,7 +1187,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q37",
@@ -1223,7 +1231,8 @@
       "Vidas Secas",
       "Capitães da Areia",
       "Grande Sertão: Veredas",
-      "O Cortiço"
+      "O Cortiço",
+      "O Quinze"
     ],
     "a": 1,
     "e": "Capitães da Areia, publicado em 1937, é um romance de Jorge Amado ambientado em Salvador e centrado em meninos em situação de rua. A obra aborda desigualdade, exclusão social e relações de poder na cidade. As demais opções pertencem a outros escritores: Graciliano Ramos, Guimarães Rosa e Aluísio Azevedo, respectivamente.",
@@ -1242,7 +1251,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q39",
@@ -1350,7 +1360,8 @@
       "presente do subjuntivo",
       "futuro do pretérito",
       "pretérito imperfeito",
-      "futuro do presente"
+      "futuro do presente",
+      "pretérito perfeito do indicativo"
     ],
     "a": 1,
     "e": "“Pudesse” está no pretérito imperfeito do subjuntivo e apresenta uma condição hipotética. “Viajaria” está no futuro do pretérito do indicativo e expressa a consequência que ocorreria caso a condição fosse satisfeita. A combinação dos dois tempos é comum em construções condicionais hipotéticas.",
@@ -1369,7 +1380,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q43",
@@ -1381,7 +1393,8 @@
       "ribossomo",
       "lisossomo",
       "mitocôndria",
-      "complexo golgiense"
+      "complexo golgiense",
+      "centríolo"
     ],
     "a": 2,
     "e": "A mitocôndria é o local em que ocorrem etapas centrais da respiração celular aeróbia, incluindo o ciclo de Krebs e a cadeia transportadora de elétrons, associadas à produção de grande parte do ATP. A glicólise ocorre no citosol, portanto não se deve afirmar que todas as etapas da respiração acontecem na mitocôndria.",
@@ -1400,7 +1413,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q44",
@@ -1412,6 +1426,7 @@
       "25%",
       "0%",
       "75%",
+      "50%",
       "50%"
     ],
     "a": 0,
@@ -1431,7 +1446,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q45",
