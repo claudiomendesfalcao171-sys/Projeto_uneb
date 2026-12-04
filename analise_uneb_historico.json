@@ -407,7 +407,7 @@
     "questoesAutorais": 185,
     "questoesAutoraisComEstiloUNEB": 70,
     "observacao": "O banco contém questões autorais; nenhuma questão oficial da UNEB ou de outros vestibulares foi importada. O acervo histórico permite abrir os cadernos oficiais e registrar respostas sem reproduzir conteúdo protegido.",
-    "auditoriaTaxonomia": "11 etiquetas genéricas substituídas por temas específicos; matriz curricular atualizada para refletir esses conteúdos. As questões continuam autorais.",
+    "auditoriaTaxonomia": "Auditoria de taxonomia atualizada: 11 etiquetas genéricas substituídas por temas específicos; matriz curricular revisada, com duplicações internas removidas e cobertura de Atualidades alinhada ao banco. As questões continuam autorais.",
     "etiquetasGenericasPendentes": 0,
     "auditoriaCoberturaMatriz": {
       "totalQuestoes": 185,
@@ -423,7 +423,7 @@
         "intermediaria": 93,
         "dificil": 10
       },
-      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por área. Os nove itens complementares de Filosofia/Sociologia ficam fora da matriz nuclear; todos os 55 itens da matriz possuem agora ao menos uma etiqueta temática, mas isso não significa domínio integral de cada subtema."
+      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por disciplina. As 176 questões de núcleo possuem correspondência explícita na matriz; as nove complementares de Filosofia/Sociologia ficam fora da matriz nuclear. Foram removidas duplicações acidentais dentro de itens e incluída a etiqueta Globalização e geopolítica no eixo de Atualidades. Os 55 itens da matriz possuem ao menos uma etiqueta, mas isso não significa domínio integral de cada subtema."
     },
     "questoesAutoria": "Todas as questões do banco são autorais; as classificações históricas servem para orientar habilidades e temas, não para reproduzir provas oficiais.",
     "ultimaRevisaoBanco": {
