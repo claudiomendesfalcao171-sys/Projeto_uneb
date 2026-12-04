@@ -277,3 +277,48 @@ test("document language, sign-in screen, and primary navigation use English", ()
   }
   assert.doesNotMatch(app.slice(app.indexOf("function shell(inner)"), app.indexOf("function renderLearn()")), /Visão geral|Aprendizagem|Acompanhamento|Provas anteriores|Modo concentração|Sair do modo concentração/);
 });
+
+test("rejeição definitiva preserva a resposta e libera a próxima", async () => {
+  const {context,storage,queue}=makeQueueHarness();
+  const first={qid:"removed",selected:4,elapsedMs:500,attemptId:"123e4567-e89b-42d3-a456-426614174007",mode:"sim",createdAt:1};
+  const second={...first,qid:"valid",attemptId:"123e4567-e89b-42d3-a456-426614174008"};
+  queue.writeQueue([first,second],"alice");
+  const calls=[];
+  context.API=async(path,body)=>{
+    if(path==="answer"){
+      calls.push(body.qid);
+      if(body.qid==="removed")return {ok:false,status:400,code:"INVALID_ANSWER"};
+    }
+    return {ok:true,d:{owner:"alice"}};
+  };
+  await queue.flushPending();
+  assert.deepEqual(calls,["removed","valid"]);
+  assert.equal(queue.readQueue("alice").length,0);
+  const rejected=JSON.parse(storage.get("rota-uneb-rejected-v1:alice"));
+  assert.equal(rejected.length,1);
+  assert.equal(rejected[0].attemptId,first.attemptId);
+  assert.equal(rejected[0].selected,4);
+  assert.equal(storage.has("rota-uneb-rejected-v1:bob"),false);
+});
+test("erros temporários ou não classificados não descartam respostas", async () => {
+  for(const response of [{ok:false,status:400},{ok:false,status:401},{ok:false,status:429},{ok:false,status:503}]){
+    const {context,storage,queue}=makeQueueHarness();
+    const item={qid:"valid",selected:4,elapsedMs:500,attemptId:"123e4567-e89b-42d3-a456-426614174009",mode:"study",createdAt:1};
+    queue.writeQueue([item],"alice");
+    context.API=async()=>response;
+    await queue.flushPending();
+    assert.equal(queue.readQueue("alice").length,1);
+    assert.equal(storage.has("rota-uneb-rejected-v1:alice"),false);
+  }
+});
+test("falha ao arquivar rejeição mantém resposta na fila",async()=>{
+  const {context,queue}=makeQueueHarness();
+  const item={qid:"removed",selected:4,elapsedMs:500,attemptId:"123e4567-e89b-42d3-a456-426614174010",mode:"study",createdAt:1};
+  queue.writeQueue([item],"alice");
+  const original=context.localStorage.setItem;
+  context.localStorage.setItem=(key,value)=>{if(key.startsWith("rota-uneb-rejected-v1:"))throw Error("quota");original(key,value)};
+  context.API=async()=>({ok:false,status:400,code:"INVALID_ANSWER"});
+  await queue.flushPending();
+  assert.equal(queue.readQueue("alice").length,1);
+  assert.equal(context.S.syncError,true);
+});

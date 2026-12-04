@@ -375,7 +375,7 @@ async function handleAnswer(env, user, body) {
     typeof attemptId !== "string" ||
     !/^[a-f0-9-]{36}$/i.test(attemptId)
   ) {
-    return json({ error: "Resposta inválida. Atualize a página e tente novamente." }, 400);
+    return json({ code: "INVALID_ANSWER", error: "Resposta inválida. Atualize a página e tente novamente." }, 400);
   }
 
   const prior = await env.DB.prepare(

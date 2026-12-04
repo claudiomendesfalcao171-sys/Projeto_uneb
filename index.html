@@ -439,6 +439,21 @@ function createAttemptId(){
   return h.slice(0,8)+"-"+h.slice(8,12)+"-"+h.slice(12,16)+"-"+h.slice(16,20)+"-"+h.slice(20);
 }
 function queueKey(user=S.user){return QUEUE_PREFIX+encodeURIComponent(user||"anon")}
+function rejectedQueueKey(user=S.user){return "rota-uneb-rejected-v1:"+encodeURIComponent(user||"anon")}
+function readRejectedQueue(user=S.user){
+  const raw=localStorage.getItem(rejectedQueueKey(user));
+  const list=raw===null?[]:JSON.parse(raw);
+  if(!Array.isArray(list))throw new Error("Invalid rejected-answer archive. Export your data before continuing.");
+  return list;
+}
+function archiveRejectedAnswer(item,result,user){
+  const list=readRejectedQueue(user);
+  if(!list.some(entry=>entry.attemptId===item.attemptId)){
+    list.push({...item,rejectedAt:Date.now(),reason:result.code,status:result.status});
+    localStorage.setItem(rejectedQueueKey(user),JSON.stringify(list));
+  }
+  removeQueued(item.attemptId,user);
+}
 function normalizeQueueItem(item){
   if(!item||typeof item.qid!=="string"||!item.qid||!Number.isInteger(item.selected)||item.selected<0||item.selected>4||!Number.isInteger(item.elapsedMs)||item.elapsedMs<0||item.elapsedMs>3600000)return null;
   return {
@@ -474,9 +489,13 @@ function updateSyncStatus(){
   if(!el)return;
   const count=readQueue().length;
   const offline=!navigator.onLine;
-  const failed=!!S.syncError;
-  el.textContent=count?`${count} pending`:offline?"Offline":failed?"Sync failed":"Synced";
-  el.setAttribute("aria-label",count?`${count} answers awaiting synchronization`:offline?"Offline com a internet":failed?"The latest sync attempt failed":"All answers synced");
+  let rejected=0,archiveError=false;
+  try{rejected=readRejectedQueue().length}catch{archiveError=true}
+  const failed=!!S.syncError||archiveError||rejected>0;
+  const label=count?`${count} pending`:offline?"Offline":failed?"Sync needs attention":"Synced";
+  el.textContent=label+(rejected?` · ${rejected} rejected`:"");
+  el.setAttribute("aria-label",el.textContent+(rejected?". Rejected answers are preserved in the study backup.":""));
+  el.title=rejected?"Rejected answers were saved locally. Open Backup to export them.":archiveError?"Could not read the local rejected-answer archive.":"";
   el.dataset.pending=count?"true":"false";
   el.dataset.offline=String(offline);
   el.dataset.error=String(failed);
@@ -499,6 +518,11 @@ async function flushPending(){
         attemptId:item.attemptId,mode:item.mode
       });
       if(!result.ok){
+        if(result.status===400&&result.code==="INVALID_ANSWER"){
+          archiveRejectedAnswer(item,result,syncUser);
+          if(S.user===syncUser)S.syncError=true;
+          continue;
+        }
         if(S.user===syncUser)S.syncError=true;
         break;
       }
@@ -612,7 +636,9 @@ async function record(q,selected,elapsedMs,mode="study"){
   writeQueue(queue,owner); // Persistência local acontece antes de qualquer chamada de rede.
   await flushPending();
   const remaining=readQueue(owner);
-  return {synced:!remaining.some(x=>x.attemptId===attemptId),pending:remaining.length};
+  let rejected=false;
+  try{rejected=readRejectedQueue(owner).some(x=>x.attemptId===attemptId)}catch{}
+  return {synced:!rejected&&!remaining.some(x=>x.attemptId===attemptId),rejected,pending:remaining.length};
 }
 
 /* ===== TELAS ===== */
@@ -1262,6 +1288,8 @@ function buildStudyBackup(){
       favorites:readExportLocal(exportAccountKey("rota-uneb-favorites-v1"),[]),
       notes:readExportLocal(exportAccountKey("rota-uneb-notes-v1"),{}),
       pendingAnswers:readExportLocal(exportAccountKey("rota-uneb-outbox-v2"),[]),
+      rejectedAnswers:readExportLocal(exportAccountKey("rota-uneb-rejected-v1"),[]),
+      officialExamProgress:readExportLocal(exportAccountKey("rota-uneb-official-exams-v1"),{}),
       simulationDraft:readExportLocal(exportAccountKey("rota-uneb-sim-draft-v1"),null)
     }
   };
@@ -1289,6 +1317,8 @@ function downloadStudyBackup(){
 }
 function renderBackup(){
   const queue=readQueue().length;
+  const rejected=readExportLocal(exportAccountKey("rota-uneb-rejected-v1"),[]);
+  const rejectedCount=Array.isArray(rejected)?rejected.length:0;
   const notes=Object.keys(readNotes()).length;
   const favorites=readFavorites().length;
   const cards=readFlashData().customCards.length;
@@ -1300,6 +1330,7 @@ function renderBackup(){
       <div class="card"><b>${notes}</b><div class="m">saved notes</div></div>
       <div class="card"><b>${cards}</b><div class="m">personal flashcards</div></div>
       <div class="card"><b>${queue}</b><div class="m">pending answers</div></div>
+      <div class="card"><b>${rejectedCount}</b><div class="m">rejected answers preserved locally</div></div>
     </div>
     <button type="button" class="p" onclick="downloadStudyBackup()">Download study backup (.json)</button>
     <p id="backup-status" class="m" role="status" aria-live="polite"></p>
@@ -1310,6 +1341,7 @@ function renderBackup(){
       <li>This file contains personal study data. Keep it in a private location and do not share it publicly.</li>
       <li>The backup includes only data available in this browser and synced progress received by the app during this session.</li>
       <li>Answers still in the offline queue are included separately; connect to the internet and wait for synchronization to update your account progress.</li>
+      <li>Rejected answers and official exam progress are also included. Rejected answers do not count toward synchronized statistics.</li>
       <li>This feature creates a backup; it does not automatically restore one.</li>
       <li>Passwords, cookies, session tokens, and credentials are not exported.</li>
     </ul>
@@ -1659,7 +1691,7 @@ async function answer(k){
     if(ok)z.ok++;
     z.ans.push(ok);
     document.querySelectorAll(".opt").forEach((b,i)=>{if(i===q.a)b.classList.add("ok");else if(i===k)b.classList.add("no")});
-    $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correct! +10":"Incorrect. +2 for attempting"}</b><br>${esc(q.e)}${sync.synced?"":`<p class="m">Answer saved on this device; waiting to sync (${sync.pending} pending).</p>`}</div>
+    $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correct! +10":"Incorrect. +2 for attempting"}</b><br>${esc(q.e)}${sync.rejected?`<p class="m" role="alert">The server rejected this answer. It was preserved in your local backup but was not added to your account statistics.</p>`:sync.synced?"":`<p class="m">Answer saved on this device; waiting to sync (${sync.pending} pending).</p>`}</div>
     <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Next":"View results"}</button></p>`;
   }catch(error){
     z.locked=false;
