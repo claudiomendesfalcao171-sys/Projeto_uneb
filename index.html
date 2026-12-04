@@ -255,11 +255,20 @@ a:hover{text-decoration-thickness:2px}
   .quick-grid{gap:16px}
   .quick-card{min-height:178px;padding:20px}
   .dashboard-lower{gap:18px}
-  .study-page,.learn-page{gap:20px}
+  .study-page,.learn-page{gap:22px}
   .study-stats{gap:14px}
+  .study-stats>div{padding:16px 18px}
+  .study-filter-card,.learn-controls{padding:24px}
   .filter-grid,.learn-filters{gap:16px}
-  .lesson-grid{gap:16px}
-  .lesson-card{padding:22px}
+  .filter-grid label,.learn-filters label{font-size:13px}
+  .filter-grid select,.filter-grid input,.learn-filters select,.learn-filters input{min-height:46px}
+  .pool-summary{padding:16px 18px}
+  .lesson-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .lesson-card{padding:22px;min-height:245px}
+  .lesson-card-footer{align-items:flex-start;flex-wrap:wrap}
+  .opt{min-height:58px;padding:16px 18px;font-size:15px}
+  .sim-palette{grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px}
+  .sim-nav{min-height:42px}
 }
 @media(min-width:681px) and (max-width:1279px){
   #app{width:100%;max-width:100%;grid-template-columns:205px minmax(0,1fr);column-gap:18px;padding:18px}
