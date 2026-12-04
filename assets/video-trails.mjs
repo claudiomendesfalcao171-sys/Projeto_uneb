@@ -172,7 +172,7 @@ export function mountVideoTrails(root,catalog,options){
   if(button.dataset.practice){const t=catalog.topics.get(button.dataset.practice);if(!t)return;const r=topicResources(t,options.matrix,options.questions,options.lessons);if(r.questions.length)options.onPractice(r.questions[0]);}
  });
  redraw();
- classroom=mountClassroom(root.querySelector("#video-classroom"),catalog,{user:options.user,storage:options.storage,initial:options.initial,getProgress:()=>progress,renderResources,topicResources:t=>topicResources(t,options.matrix,options.questions,options.lessons)});
+ classroom=mountClassroom(root.querySelector("#video-classroom"),catalog,{user:options.user,storage:options.storage,active:options.isActive,initial:options.initial,getProgress:()=>progress,renderResources,topicResources:t=>topicResources(t,options.matrix,options.questions,options.lessons)});
  const openCourseModule=id=>{
   if(options.isActive&&!options.isActive())return;
   const m=catalog.modules.find(x=>x.id===id);
