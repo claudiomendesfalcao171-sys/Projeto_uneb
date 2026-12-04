@@ -5067,6 +5067,36 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=N_K3kIx88Nc",
           "scopeNote": "Primeira parte da série sobre misturas e separação; cobertura parcial do tema."
+        },
+        {
+          "youtubeId": "crUYW3QBqr8",
+          "title": "Introdução ao estudo das soluções — Química II, aula 1",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://videohighlight.com/v/crUYW3QBqr8?language=pt",
+          "scopeNote": "Candidato sobre soluções e solubilidade; consulta direta indisponível.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "XCZyx2IHdxA",
+          "title": "Introdução à Química — Química I, aula 1",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://videohighlight.com/v/XCZyx2IHdxA",
+          "scopeNote": "Candidato de fundamentos da matéria; consulta direta indisponível.",
+          "playbackVerified": false
         }
       ]
     },
@@ -5133,36 +5163,6 @@
       "topic": "Estequiometria e termoquímica",
       "videos": [
         {
-          "youtubeId": "FrP6Z2N0X44",
-          "title": "Introdução à termoquímica",
-          "channel": "Plataforma Fábrica D — Marcelão da Química",
-          "role": "principal",
-          "durationSeconds": null,
-          "durationApproximate": false,
-          "status": "verified",
-          "free": true,
-          "checkedAt": "2026-12-04",
-          "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://www.youtube.com/watch?v=FrP6Z2N0X44",
-          "scopeNote": "Entalpia e lei de Hess conforme descrição; não cobre toda a estequiometria.",
-          "playbackVerified": false
-        },
-        {
-          "youtubeId": "UfQ60Kw6MxQ",
-          "title": "Estequiometria: reagente em excesso e limitante",
-          "channel": "Marcelão da Química",
-          "role": "reforco",
-          "durationSeconds": null,
-          "durationApproximate": false,
-          "status": "verified",
-          "free": true,
-          "checkedAt": "2026-12-04",
-          "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://www.youtube.com/watch?v=UfQ60Kw6MxQ",
-          "scopeNote": "Cálculos estequiométricos com reagente limitante; complementar fundamentos de mol e proporções.",
-          "playbackVerified": false
-        },
-        {
           "youtubeId": "n-U31bpF31Q",
           "title": "Número de Avogadro, mol e massa molar",
           "channel": "Prof. Lucas Fagundes Bizu da Química",
@@ -5193,6 +5193,51 @@
           "scopeNote": "Descrição confirma conservação de átomos, coeficientes e exercícios de balanceamento em contexto de ensino médio. Estudar antes de cálculos estequiométricos.",
           "playbackVerified": false,
           "publishedAt": "2026-06-08"
+        },
+        {
+          "youtubeId": "0S7yfvQzYg8",
+          "title": "Balanceamento de equações — Química IV, aula 1",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://videohighlight.com/v/0S7yfvQzYg8?language=pt",
+          "scopeNote": "Candidato da série Química IV, anterior à aula 5 já cadastrada. Consulta direta indisponível.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "UfQ60Kw6MxQ",
+          "title": "Estequiometria: reagente em excesso e limitante",
+          "channel": "Marcelão da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=UfQ60Kw6MxQ",
+          "scopeNote": "Cálculos estequiométricos com reagente limitante; complementar fundamentos de mol e proporções.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "FrP6Z2N0X44",
+          "title": "Introdução à termoquímica",
+          "channel": "Plataforma Fábrica D — Marcelão da Química",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=FrP6Z2N0X44",
+          "scopeNote": "Entalpia e lei de Hess conforme descrição; não cobre toda a estequiometria.",
+          "playbackVerified": false
         }
       ]
     },
@@ -5401,23 +5446,9 @@
           "checkedAt": "2026-12-04",
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
-          "scopeNote": "Fundamentos da célula; não cobre todos os mecanismos celulares."
-        },
-        {
-          "youtubeId": "V_hAOq5iWvA",
-          "title": "Organelas citoplasmáticas — JubiResumo",
-          "channel": "Paulo Jubilut",
-          "role": "revisao",
-          "durationSeconds": null,
-          "durationApproximate": false,
-          "status": "verified",
-          "free": true,
-          "checkedAt": "2026-12-04",
-          "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://www.youtube.com/watch?v=V_hAOq5iWvA",
-          "scopeNote": "Revisão breve das organelas, incluindo retículos endoplasmáticos e mitocôndrias; não substitui o estudo detalhado.",
-          "playbackVerified": false,
-          "publishedAt": "2017-04-26"
+          "scopeNote": "Fundamentos da célula; não cobre todos os mecanismos celulares.",
+          "playlistUrl": "https://www.youtube.com/playlist?list=PLj4yVuRqCKGHGdCoUgLXuQvXWgMJDAdWG",
+          "playlistMetadataSourceUrl": "https://videohighlight.com/playlist/PLj4yVuRqCKGHGdCoUgLXuQvXWgMJDAdWG"
         },
         {
           "youtubeId": "0F-cI7n-1Og",
@@ -5434,6 +5465,90 @@
           "scopeNote": "Descrição e capítulos indicam comparação celular, organelas, endossimbiose e distinção de vírus; revisão integral pendente.",
           "playbackVerified": false,
           "publishedAt": "2026-09-11"
+        },
+        {
+          "youtubeId": "9Nf0EJtwxn0",
+          "title": "Membrana plasmática — Citologia",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=9Nf0EJtwxn0",
+          "scopeNote": "Estrutura da membrana e introdução ao transporte celular.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-16",
+          "playlistUrl": "https://www.youtube.com/playlist?list=PLj4yVuRqCKGHGdCoUgLXuQvXWgMJDAdWG",
+          "playlistMetadataSourceUrl": "https://videohighlight.com/playlist/PLj4yVuRqCKGHGdCoUgLXuQvXWgMJDAdWG"
+        },
+        {
+          "youtubeId": "0DceyvhL-yY",
+          "title": "Transporte passivo — difusão simples, facilitada e osmose",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=0DceyvhL-yY",
+          "scopeNote": "Difusão e osmose; edição anterior da aula, adequada à sequência de membranas. Não é uma confirmação de pertencimento à playlist atual.",
+          "playbackVerified": false,
+          "publishedAt": "2015-09-01"
+        },
+        {
+          "youtubeId": "qw0nCGTXEOM",
+          "title": "Organelas citoplasmáticas — resumo",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=qw0nCGTXEOM",
+          "scopeNote": "Resumo de estruturas e funções das organelas. Título corroborado por índice da playlist e transcrição pública.",
+          "playbackVerified": false,
+          "playlistUrl": "https://www.youtube.com/playlist?list=PLj4yVuRqCKGHGdCoUgLXuQvXWgMJDAdWG",
+          "playlistMetadataSourceUrl": "https://videohighlight.com/playlist/PLj4yVuRqCKGHGdCoUgLXuQvXWgMJDAdWG",
+          "corroboratingSourceUrl": "https://pickscribe.com/v/qw0nCGTXEOM"
+        },
+        {
+          "youtubeId": "7Azal8mQjmk",
+          "title": "Núcleo celular",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=7Azal8mQjmk",
+          "scopeNote": "Núcleo, cromatina e cromossomos; título corroborado por transcrição indexada.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://pickscribe.com/pt/v/7Azal8mQjmk"
+        },
+        {
+          "youtubeId": "V_hAOq5iWvA",
+          "title": "Organelas citoplasmáticas — JubiResumo",
+          "channel": "Paulo Jubilut",
+          "role": "revisao",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=V_hAOq5iWvA",
+          "scopeNote": "Revisão breve das organelas, incluindo retículos endoplasmáticos e mitocôndrias; não substitui o estudo detalhado.",
+          "playbackVerified": false,
+          "publishedAt": "2017-04-26"
         }
       ]
     },
@@ -5493,6 +5608,21 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://videohighlight.com/v/fHC6M7xncds?language=pt",
           "scopeNote": "Revisão complementar; identificação corroborada por fonte secundária.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "exX6EtKL6PU",
+          "title": "Respiração celular — aula completa",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://glasp.co/youtube/exX6EtKL6PU",
+          "scopeNote": "Candidato de bioenergética; consulta direta indisponível.",
           "playbackVerified": false
         }
       ]
@@ -5593,6 +5723,21 @@
           "verificationLevel": "candidate",
           "metadataSourceUrl": "https://glasp.co/youtube/LFqaBPFXAh0",
           "scopeNote": "Título e autoria corroborados por fontes secundárias; consulta direta ao YouTube falhou. Manter oculto até revalidação.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "EN8srOjtQpw",
+          "title": "Primeira e segunda leis de Mendel — comparação",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://glasp.co/youtube/EN8srOjtQpw",
+          "scopeNote": "Candidato identificado por índice de conteúdo. Consulta direta indisponível.",
           "playbackVerified": false
         }
       ]
