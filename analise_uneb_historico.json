@@ -723,17 +723,8 @@
       }
     ],
     "baixaConfianca": [],
-    "confiancaMedia": 16,
+    "confiancaMedia": 7,
     "pendencias": [
-      "2026, 1º dia, Q7: Língua Portuguesa e Literatura — Conjunção adversativa e relação de oposição (requer conferência individual no PDF oficial).",
-      "2026, 1º dia, Q8: Língua Portuguesa e Literatura — Pobreza extrema, exclusão social e precariedade do cuidado (requer conferência individual no PDF oficial).",
-      "2026, 1º dia, Q9: Língua Portuguesa e Literatura — Tradição cultural como justificativa para a poligamia em Niketche (requer conferência individual no PDF oficial).",
-      "2026, 1º dia, Q10: Língua Portuguesa e Literatura — Repetição de motivo narrativo e construção do desfecho em Maria (requer conferência individual no PDF oficial).",
-      "2026, 1º dia, Q11: Língua Portuguesa e Literatura — Construção da personagem e inferência narrativa em Maria (requer conferência individual no PDF oficial).",
-      "2026, 1º dia, Q12: Língua Portuguesa e Literatura — Processos de formação de palavras: composição (requer conferência individual no PDF oficial).",
-      "2026, 1º dia, Q13: Língua Portuguesa e Literatura — Racismo estrutural e violência racial no conto Maria (requer conferência individual no PDF oficial).",
-      "2026, 1º dia, Q14: Língua Portuguesa e Literatura — Função sintática: objeto direto (requer conferência individual no PDF oficial).",
-      "2026, 1º dia, Q15: Língua Portuguesa e Literatura — Pobreza, infância vulnerabilizada e abandono estatal em Capitães da Areia (requer conferência individual no PDF oficial).",
       "2026, 2º dia, Q25: Química — Modelo atômico de Bohr e espectros de emissão (requer conferência individual no PDF oficial).",
       "2026, 2º dia, Q26: Química — Funções orgânicas: ácido carboxílico e éster (requer conferência individual no PDF oficial).",
       "2026, 2º dia, Q27: Química — Estados físicos e mudanças de estado (requer conferência individual no PDF oficial).",
@@ -747,6 +738,6 @@
       "UNEB 2026, 2º dia: Q19 é Cinemática (deslocamento de carreta); Q20 é Eletrodinâmica (lâmpadas em série); Q22 é propagação do calor; Q23 é equilíbrio de alavancas; Q36 é herança autossômica recessiva.",
       "UNEB 2025, 1º dia, Q45: corrigida para Mata Atlântica no Recôncavo Baiano; não é uma questão geral de territorialidade religiosa."
     ],
-    "proximaPrioridadeTecnica": "Conferir as 16 classificações ainda em confiança média: Q7–15 do primeiro dia de 2026 e Q25–31 do segundo dia de 2026. Priorizar o PDF oficial em inglês para o primeiro dia e trechos do PDF oficial para Química 2026; manter confiança média enquanto não houver evidência direta suficiente."
+    "proximaPrioridadeTecnica": "Revisar Q25–31 de Química do segundo dia de 2026, conferindo a sequência de numeração e a correspondência entre cada enunciado e seu tema antes de elevar a confiança. Em seguida, auditar as comparações de incidência e as evidências das seis provas."
   }
 }
