@@ -6,9 +6,22 @@
     "url": "https://blog.pensarcursos.com.br/wp-content/uploads/2026/10/edital-082-2026-Republicacao.pdf",
     "kind": "mirror",
     "physicalPages": [
+      67,
+      68,
+      69,
+      72,
+      73,
+      74,
+      75,
+      76,
       77,
       78,
-      79
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
     ],
     "officialAnnouncementUrl": "https://portal.uneb.br/2026/10/05/uneb-divulga-edital-do-vestibular-2027-inscricoes-comecam-em-15-de-setembro/",
     "primaryPdfVerified": false
@@ -19,7 +32,7 @@
     "modules": 55,
     "objectives": 146
   },
-  "scope": "Triagem inicial de Matemática e Física por confronto visual das páginas físicas 77–79 e títulos/metadados do catálogo. Não é auditoria exaustiva nem revisão integral dos vídeos. As lacunas indicam necessidade de conferência ou curadoria específica, não ausência absoluta de conteúdo.",
+  "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
     {
       "discipline": "Matemática",
@@ -32,6 +45,11 @@
       "item": "6",
       "page": 79,
       "note": "Título de relatividade seguido de itens de física nuclear; não inferir detalhamento ausente."
+    },
+    {
+      "discipline": "Biologia",
+      "page": 83,
+      "note": "Fitormônios não confirmados explicitamente no objetivo mapeado; verificar fonte primária."
     }
   ],
   "entries": [
@@ -276,12 +294,861 @@
       "assessment": "Aula de efeito fotoelétrico cobre apenas parte; tratar aplicações civis e conceitos gerais",
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-23",
+      "discipline": "Língua Portuguesa",
+      "moduleId": "mod-lingua-portuguesa-01",
+      "objectiveIds": [
+        "mod-lingua-portuguesa-01-obj-01",
+        "mod-lingua-portuguesa-01-obj-02"
+      ],
+      "sourcePage": 67,
+      "sourcePages": [
+        67
+      ],
+      "topic": "Gêneros, suportes, finalidade e textos orais/visuais",
+      "assessment": "Conferir exemplos específicos, além da tipologia e interpretação gerais.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-24",
+      "discipline": "Língua Portuguesa",
+      "moduleId": "mod-lingua-portuguesa-02",
+      "objectiveIds": [
+        "mod-lingua-portuguesa-02-obj-01",
+        "mod-lingua-portuguesa-02-obj-02",
+        "mod-lingua-portuguesa-02-obj-03"
+      ],
+      "sourcePage": 67,
+      "sourcePages": [
+        67
+      ],
+      "topic": "Dêixis, elipse, substituição e coerência",
+      "assessment": "Anáfora, catáfora e conjunções representam apenas parte.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-25",
+      "discipline": "Língua Portuguesa",
+      "moduleId": "mod-lingua-portuguesa-03",
+      "objectiveIds": [
+        "mod-lingua-portuguesa-03-obj-01"
+      ],
+      "sourcePage": 67,
+      "sourcePages": [
+        67
+      ],
+      "topic": "Ortografia, formação e flexão de palavras",
+      "assessment": "Aulas de verbos e sintaxe não demonstram cobertura completa.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-26",
+      "discipline": "Língua Portuguesa",
+      "moduleId": "mod-lingua-portuguesa-03",
+      "objectiveIds": [
+        "mod-lingua-portuguesa-03-obj-02",
+        "mod-lingua-portuguesa-03-obj-03"
+      ],
+      "sourcePage": 67,
+      "sourcePages": [
+        67
+      ],
+      "topic": "Sintaxe do período, concordância, regência, colocação e pontuação",
+      "assessment": "Aulas de termos sintáticos e crase são parciais.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-27",
+      "discipline": "Língua Portuguesa",
+      "moduleId": "mod-lingua-portuguesa-05",
+      "objectiveIds": [
+        "mod-lingua-portuguesa-05-obj-01",
+        "mod-lingua-portuguesa-05-obj-02"
+      ],
+      "sourcePage": 67,
+      "sourcePages": [
+        67
+      ],
+      "topic": "Paráfrase, citação e discurso direto, indireto e indireto livre",
+      "assessment": "Conferir alcance da aula de intertextualidade.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-28",
+      "discipline": "Literatura Brasileira",
+      "moduleId": "mod-literatura-brasileira-01",
+      "objectiveIds": [
+        "mod-literatura-brasileira-01-obj-01"
+      ],
+      "sourcePage": 67,
+      "sourcePages": [
+        67
+      ],
+      "topic": "Literatura colonial brasileira",
+      "assessment": "Sem aula específica identificada.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-29",
+      "discipline": "Literatura Brasileira",
+      "moduleId": "mod-literatura-brasileira-02",
+      "objectiveIds": [
+        "mod-literatura-brasileira-02-obj-01",
+        "mod-literatura-brasileira-02-obj-02"
+      ],
+      "sourcePage": 67,
+      "sourcePages": [
+        67
+      ],
+      "topic": "Poesia romântica e aprofundamento da produção oitocentista",
+      "assessment": "Aula romântica atual é de prosa.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-30",
+      "discipline": "Literatura Brasileira",
+      "moduleId": "mod-literatura-brasileira-03",
+      "objectiveIds": [
+        "mod-literatura-brasileira-03-obj-02",
+        "mod-literatura-brasileira-03-obj-03"
+      ],
+      "sourcePage": 67,
+      "sourcePages": [
+        67
+      ],
+      "topic": "Literatura de meados do século XX, pós-1964 e contemporânea",
+      "assessment": "Aulas atuais concentram-se nas duas primeiras gerações modernistas.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-31",
+      "discipline": "Inglês",
+      "moduleId": "mod-ingles-01",
+      "objectiveIds": [
+        "mod-ingles-01-obj-01"
+      ],
+      "sourcePage": 68,
+      "sourcePages": [
+        68,
+        69
+      ],
+      "topic": "Gêneros e intenção comunicativa em textos ingleses",
+      "assessment": "A aula de tipos textuais é genérica; selecionar aplicação em inglês.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-32",
+      "discipline": "Inglês",
+      "moduleId": "mod-ingles-03",
+      "objectiveIds": [
+        "mod-ingles-03-obj-01",
+        "mod-ingles-03-obj-02"
+      ],
+      "sourcePage": 68,
+      "sourcePages": [
+        68,
+        69
+      ],
+      "topic": "Pronomes pessoais, possessivos, reflexivos, indefinidos e interrogativos; demais preposições",
+      "assessment": "Aulas atuais priorizam relativos, conectivos e in/on/at.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-33",
+      "discipline": "Inglês",
+      "moduleId": "mod-ingles-04",
+      "objectiveIds": [
+        "mod-ingles-04-obj-01",
+        "mod-ingles-04-obj-02"
+      ],
+      "sourcePage": 68,
+      "sourcePages": [
+        68,
+        69
+      ],
+      "topic": "Verbos modais e auxiliares, formas impessoais e gerúndio",
+      "assessment": "Aulas atuais abrangem parte dos tempos, voz passiva e verbos frasais.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-34",
+      "discipline": "Inglês",
+      "moduleId": "mod-ingles-04",
+      "objectiveIds": [
+        "mod-ingles-04-obj-03"
+      ],
+      "sourcePage": 68,
+      "sourcePages": [
+        68,
+        69
+      ],
+      "topic": "Discurso indireto e demais condicionais",
+      "assessment": "Aula atual cobre apenas segunda condicional.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-35",
+      "discipline": "Inglês",
+      "moduleId": "mod-ingles-05",
+      "objectiveIds": [
+        "mod-ingles-05-obj-01",
+        "mod-ingles-05-obj-02",
+        "mod-ingles-05-obj-03"
+      ],
+      "sourcePage": 68,
+      "sourcePages": [
+        68,
+        69
+      ],
+      "topic": "Substantivos contáveis e incontáveis, posse, artigos, determinantes, comparativos e advérbios",
+      "assessment": "Aula geral de classes não confirma esses componentes.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-36",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-01",
+      "objectiveIds": [
+        "mod-historia-atualidades-01-obj-01"
+      ],
+      "sourcePage": 72,
+      "sourcePages": [
+        72
+      ],
+      "topic": "Sociedades antigas orientais e ocidentais",
+      "assessment": "Revisão geral não confirma tratamento específico.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-37",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-02",
+      "objectiveIds": [
+        "mod-historia-atualidades-02-obj-01",
+        "mod-historia-atualidades-02-obj-02"
+      ],
+      "sourcePage": 72,
+      "sourcePages": [
+        72,
+        73
+      ],
+      "topic": "Expansão comercial, Estados nacionais e colonização; presença francesa e neerlandesa",
+      "assessment": "Acervo atual concentra-se na conquista espanhola e administração portuguesa.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-38",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-02",
+      "objectiveIds": [
+        "mod-historia-atualidades-02-obj-03"
+      ],
+      "sourcePage": 72,
+      "sourcePages": [
+        72,
+        73
+      ],
+      "topic": "Emancipações americanas, revoltas coloniais e transferência da corte",
+      "assessment": "Independência da Bahia não contempla todo o conjunto.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-39",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-03",
+      "objectiveIds": [
+        "mod-historia-atualidades-03-obj-01"
+      ],
+      "sourcePage": 72,
+      "sourcePages": [
+        72,
+        73
+      ],
+      "topic": "Iluminismo, revoluções inglesa e francesa",
+      "assessment": "Sem aulas específicas identificadas.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-40",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-03",
+      "objectiveIds": [
+        "mod-historia-atualidades-03-obj-02"
+      ],
+      "sourcePage": 72,
+      "sourcePages": [
+        72,
+        73
+      ],
+      "topic": "Liberalismo, socialismo, organização trabalhista e imperialismo",
+      "assessment": "Aula introdutória de Revolução Industrial é parcial.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-41",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-04",
+      "objectiveIds": [
+        "mod-historia-atualidades-04-obj-02"
+      ],
+      "sourcePage": 73,
+      "sourcePages": [
+        73
+      ],
+      "topic": "Guerra do Paraguai, imigração e transição republicana",
+      "assessment": "Aulas atuais tratam principalmente de abolição e revoltas republicanas.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-42",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-05",
+      "objectiveIds": [
+        "mod-historia-atualidades-05-obj-01"
+      ],
+      "sourcePage": 73,
+      "sourcePages": [
+        73,
+        74
+      ],
+      "topic": "Guerras mundiais, Revolução Russa, crise de 1929 e totalitarismos",
+      "assessment": "Aula atual do Governo Provisório de Vargas não cobre o conjunto.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-43",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-05",
+      "objectiveIds": [
+        "mod-historia-atualidades-05-obj-02",
+        "mod-historia-atualidades-05-obj-03"
+      ],
+      "sourcePage": 73,
+      "sourcePages": [
+        73,
+        74
+      ],
+      "topic": "Guerra Fria, descolonização, ditaduras latino-americanas, Oriente Médio e redemocratização",
+      "assessment": "Sem aulas específicas identificadas.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-44",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-05",
+      "objectiveIds": [
+        "mod-historia-atualidades-05-obj-04"
+      ],
+      "sourcePage": 73,
+      "sourcePages": [
+        73,
+        74
+      ],
+      "topic": "Transformações soviéticas e chinesas e integração regional",
+      "assessment": "Sem aulas específicas identificadas.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-45",
+      "discipline": "História / Atualidades",
+      "moduleId": "mod-historia-atualidades-06",
+      "objectiveIds": [
+        "mod-historia-atualidades-06-obj-01",
+        "mod-historia-atualidades-06-obj-02"
+      ],
+      "sourcePage": 73,
+      "sourcePages": [
+        73,
+        74
+      ],
+      "topic": "Movimentos sociais, desigualdades, identidades e circulação da informação",
+      "assessment": "Aulas ambientais e de globalização são parciais.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-46",
+      "discipline": "Geografia",
+      "moduleId": "mod-geografia-01",
+      "objectiveIds": [
+        "mod-geografia-01-obj-02"
+      ],
+      "sourcePage": 74,
+      "sourcePages": [
+        74
+      ],
+      "topic": "Movimentos da Terra, estrutura e subsistemas terrestres",
+      "assessment": "Cartografia não cobre integralmente o objetivo.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-47",
+      "discipline": "Geografia",
+      "moduleId": "mod-geografia-02",
+      "objectiveIds": [
+        "mod-geografia-02-obj-01"
+      ],
+      "sourcePage": 74,
+      "sourcePages": [
+        74,
+        76
+      ],
+      "topic": "Geologia, relevo, solos, hidrografia e vegetação",
+      "assessment": "Acervo concentra-se em clima e Caatinga.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-48",
+      "discipline": "Geografia",
+      "moduleId": "mod-geografia-03",
+      "objectiveIds": [
+        "mod-geografia-03-obj-01"
+      ],
+      "sourcePage": 74,
+      "sourcePages": [
+        74,
+        75
+      ],
+      "topic": "Demografia, migrações e emprego",
+      "assessment": "Sem aula específica identificada.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-49",
+      "discipline": "Geografia",
+      "moduleId": "mod-geografia-04",
+      "objectiveIds": [
+        "mod-geografia-04-obj-01",
+        "mod-geografia-04-obj-02"
+      ],
+      "sourcePage": 75,
+      "sourcePages": [
+        75
+      ],
+      "topic": "Blocos econômicos, divisão internacional do trabalho, comércio e capitais",
+      "assessment": "Conferir alcance da aula geral de globalização.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-50",
+      "discipline": "Geografia",
+      "moduleId": "mod-geografia-05",
+      "objectiveIds": [
+        "mod-geografia-05-obj-01",
+        "mod-geografia-05-obj-02"
+      ],
+      "sourcePage": 75,
+      "sourcePages": [
+        75,
+        76
+      ],
+      "topic": "Geografia regional do Nordeste e da Bahia",
+      "assessment": "Regionalização e Caatinga não bastam para economia e organização territorial.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-51",
+      "discipline": "Geografia",
+      "moduleId": "mod-geografia-06",
+      "objectiveIds": [
+        "mod-geografia-06-obj-01"
+      ],
+      "sourcePage": 74,
+      "sourcePages": [
+        74,
+        75
+      ],
+      "topic": "Agricultura, políticas agrícolas, biotecnologia e agricultura orgânica",
+      "assessment": "Estrutura fundiária é apenas parte.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-52",
+      "discipline": "Geografia",
+      "moduleId": "mod-geografia-06",
+      "objectiveIds": [
+        "mod-geografia-06-obj-02",
+        "mod-geografia-06-obj-03"
+      ],
+      "sourcePage": 74,
+      "sourcePages": [
+        74,
+        75
+      ],
+      "topic": "Indústria, fontes de energia e redes de comunicação",
+      "assessment": "Matriz de transportes não cobre todos os componentes.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-53",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-01",
+      "objectiveIds": [
+        "mod-quimica-01-obj-01",
+        "mod-quimica-01-obj-02"
+      ],
+      "sourcePage": 80,
+      "sourcePages": [
+        80
+      ],
+      "topic": "Propriedades da matéria, substâncias, alotropia e mudanças de estado",
+      "assessment": "Aula de separação de misturas é parcial.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-54",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-01",
+      "objectiveIds": [
+        "mod-quimica-01-obj-03",
+        "mod-quimica-01-obj-04"
+      ],
+      "sourcePage": 80,
+      "sourcePages": [
+        80
+      ],
+      "topic": "Modelos atômicos, isótopos, configuração eletrônica e propriedades periódicas",
+      "assessment": "Aula de organização da tabela não confirma os demais componentes.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-55",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-02",
+      "objectiveIds": [
+        "mod-quimica-02-obj-01",
+        "mod-quimica-02-obj-02"
+      ],
+      "sourcePage": 80,
+      "sourcePages": [
+        80,
+        81
+      ],
+      "topic": "Estruturas de Lewis, geometria, polaridade e forças intermoleculares",
+      "assessment": "Aulas de ligações não demonstram cobertura completa.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-56",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-02",
+      "objectiveIds": [
+        "mod-quimica-02-obj-03"
+      ],
+      "sourcePage": 80,
+      "sourcePages": [
+        80,
+        81
+      ],
+      "topic": "Funções inorgânicas e modelos ácido-base",
+      "assessment": "Aula de pH e pOH é parcial.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-57",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-03",
+      "objectiveIds": [
+        "mod-quimica-03-obj-01",
+        "mod-quimica-03-obj-02",
+        "mod-quimica-03-obj-03",
+        "mod-quimica-03-obj-04"
+      ],
+      "sourcePage": 81,
+      "sourcePages": [
+        81
+      ],
+      "topic": "Gases ideais, soluções, concentração, diluição, solubilidade e classificação de reações",
+      "assessment": "Sem aulas específicas suficientes.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-58",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-04",
+      "objectiveIds": [
+        "mod-quimica-04-obj-01",
+        "mod-quimica-04-obj-02"
+      ],
+      "sourcePage": 81,
+      "sourcePages": [
+        81,
+        82
+      ],
+      "topic": "Balanceamento, leis ponderais, mol, entalpia e lei de Hess",
+      "assessment": "Aulas introdutórias e de reagente limitante são parciais.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-59",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-04",
+      "objectiveIds": [
+        "mod-quimica-04-obj-04",
+        "mod-quimica-04-obj-05"
+      ],
+      "sourcePage": 81,
+      "sourcePages": [
+        81,
+        82
+      ],
+      "topic": "Constantes Kc e Kp, deslocamento do equilíbrio e equilíbrio ácido-base",
+      "assessment": "Conferir alcance das aulas introdutórias.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-60",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-05",
+      "objectiveIds": [
+        "mod-quimica-05-obj-01",
+        "mod-quimica-05-obj-02",
+        "mod-quimica-05-obj-03",
+        "mod-quimica-05-obj-04"
+      ],
+      "sourcePage": 81,
+      "sourcePages": [
+        81,
+        82
+      ],
+      "topic": "Pilhas e eletrólise em nível conceitual; aplicações civis da radioatividade e impactos industriais",
+      "assessment": "Complementar introdução à eletroquímica e polímeros com recursos educacionais conceituais.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-61",
+      "discipline": "Química",
+      "moduleId": "mod-quimica-06",
+      "objectiveIds": [
+        "mod-quimica-06-obj-01",
+        "mod-quimica-06-obj-02",
+        "mod-quimica-06-obj-03"
+      ],
+      "sourcePage": 80,
+      "sourcePages": [
+        80,
+        81,
+        82
+      ],
+      "topic": "Nomenclatura e funções orgânicas, propriedades e biomoléculas",
+      "assessment": "Ésteres são somente uma parte.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-62",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-01",
+      "objectiveIds": [
+        "mod-biologia-01-obj-01",
+        "mod-biologia-01-obj-02"
+      ],
+      "sourcePage": 82,
+      "sourcePages": [
+        82,
+        83
+      ],
+      "topic": "Composição celular, organelas, procariontes, eucariontes e vírus",
+      "assessment": "Introdução à citologia exige conferência de escopo.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-63",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-01",
+      "objectiveIds": [
+        "mod-biologia-01-obj-03"
+      ],
+      "sourcePage": 82,
+      "sourcePages": [
+        82,
+        83
+      ],
+      "topic": "Respiração celular e fermentação",
+      "assessment": "Aulas atuais priorizam fotossíntese.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-64",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-02",
+      "objectiveIds": [
+        "mod-biologia-02-obj-01",
+        "mod-biologia-02-obj-02",
+        "mod-biologia-02-obj-03"
+      ],
+      "sourcePage": 83,
+      "sourcePages": [
+        83,
+        84
+      ],
+      "topic": "DNA, RNA, síntese proteica, heranças mendelianas e não mendelianas",
+      "assessment": "Introdução à genética e Hardy-Weinberg não cobrem o conjunto.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-65",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-03",
+      "objectiveIds": [
+        "mod-biologia-03-obj-01",
+        "mod-biologia-03-obj-02"
+      ],
+      "sourcePage": 83,
+      "sourcePages": [
+        83,
+        84
+      ],
+      "topic": "Taxonomia, domínios, reinos e diversidade biológica",
+      "assessment": "Aula de seleção natural não cobre classificação.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-66",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-03",
+      "objectiveIds": [
+        "mod-biologia-03-obj-03"
+      ],
+      "sourcePage": 83,
+      "sourcePages": [
+        83,
+        84
+      ],
+      "topic": "Mutação, recombinação e especiação",
+      "assessment": "Aula de tipos de seleção é parcial.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-67",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-04",
+      "objectiveIds": [
+        "mod-biologia-04-obj-01",
+        "mod-biologia-04-obj-02",
+        "mod-biologia-04-obj-03",
+        "mod-biologia-04-obj-04"
+      ],
+      "sourcePage": 84,
+      "sourcePages": [
+        84
+      ],
+      "topic": "Relações ecológicas, cadeias, ciclos, impactos e ética da biotecnologia",
+      "assessment": "Aula de incidência no ENEM não confirma domínio dos subitens.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-68",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-05",
+      "objectiveIds": [
+        "mod-biologia-05-obj-01",
+        "mod-biologia-05-obj-02"
+      ],
+      "sourcePage": 84,
+      "sourcePages": [
+        84
+      ],
+      "topic": "Doenças, prevenção em saúde pública e origem da vida",
+      "assessment": "Saneamento e introdução à Biologia são insuficientes.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-69",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-06",
+      "objectiveIds": [
+        "mod-biologia-06-obj-01",
+        "mod-biologia-06-obj-02",
+        "mod-biologia-06-obj-03"
+      ],
+      "sourcePage": 83,
+      "sourcePages": [
+        83
+      ],
+      "topic": "Interfase, reprodução animal, embriologia e reprodução humana educativa",
+      "assessment": "Aulas atuais concentram-se em mitose, meiose e angiospermas.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
+    },
+    {
+      "id": "lacuna-70",
+      "discipline": "Biologia",
+      "moduleId": "mod-biologia-07",
+      "objectiveIds": [
+        "mod-biologia-07-obj-01"
+      ],
+      "sourcePage": 83,
+      "sourcePages": [
+        83
+      ],
+      "topic": "Fisiologia vegetal: transporte, trocas gasosas e regulação",
+      "assessment": "Conferir escopo da aula de fisiologia vegetal; fitormônios não são explicitamente confirmados no texto mapeado.",
+      "status": "pending-specific-resource",
+      "reviewLevel": "catalog-metadata"
     }
   ],
   "nextSteps": [
-    "Revisar demais sete grupos curriculares",
-    "Confirmar PDF em fonte primária",
+    "Confirmar PDF em fonte primária e revisar numeração dos itens anteriormente registrada",
+    "Conferir escopo real das aulas e priorizar lacunas por incidência oficial documentada",
     "Selecionar aulas adequadas e mapear objetivos individualmente",
     "Integrar lacunas verificadas à interface sem alterar IDs de questões e progresso"
+  ],
+  "reviewedDisciplines": [
+    "Língua Portuguesa",
+    "Literatura Brasileira",
+    "Inglês",
+    "História / Atualidades",
+    "Geografia",
+    "Matemática",
+    "Física",
+    "Química",
+    "Biologia"
   ]
 }
