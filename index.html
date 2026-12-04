@@ -351,38 +351,105 @@ async function loadHistoricalQuestionAnalysis(){
 }
 function archiveStorageKey(){return "rota-uneb-official-exams-v1:"+encodeURIComponent(S.user||"anon")}
 function readArchiveProgress(){try{const d=JSON.parse(localStorage.getItem(archiveStorageKey())||"{}");return d&&typeof d==="object"&&!Array.isArray(d)?d:{}}catch{return {}}}
+function archiveEditions(){
+ const historical=HISTORICAL_QUESTION_DATA;
+ const sources=[...(historical?.editions||[]),...(historical?.pendingSources||[])];
+ const older=[2023,2022].map(year=>{
+  const papers=sources.filter(s=>s.year===year&&[1,2].includes(s.day)&&Array.isArray(s.questions)&&s.sourceUrl&&s.answerKeyUrl).sort((a,b)=>a.day-b.day);
+  if(papers.length!==2)return null;
+  return {id:"uneb-"+(year===2022?"2022-2":year),year,title:"UNEB Entrance Exam "+(year===2022?"2022.2":year),source:papers[0].archiveUrl||papers[0].officialMirrorPage||papers[0].sourceUrl,days:papers.map(p=>({id:"day"+p.day,label:(p.day===1?"Day 1 — Languages and Humanities":"Day 2 — Mathematics and Natural Sciences")+" · Test "+p.sourceVersion,questions:p.totalQuestions,pdf:p.sourceUrl,answerUrl:p.answerKeyUrl,answerInfo:"Final answer key for Test "+p.sourceVersion+". Use the exact linked booklet."}))};
+ }).filter(Boolean);
+ return [...EXAM_ARCHIVE,...older];
+}
+function archivePaper(examId,dayId){
+ const exam=archiveEditions().find(x=>x.id===examId),day=exam?.days.find(x=>x.id===dayId);
+ if(!day)return null;
+ const sources=[...(HISTORICAL_QUESTION_DATA?.editions||[]),...(HISTORICAL_QUESTION_DATA?.pendingSources||[])];
+ // Match the exact booklet, not only the year or question number.
+ const catalogue=sources.find(x=>x.sourceUrl===day.pdf&&x.totalQuestions===day.questions);
+ const questions=new Map((catalogue?.questions||[]).map(q=>[q.number,q]));
+ return {exam,day,questions};
+}
+function archiveKey(q,x){
+ if(q?.status==="anulada")return {kind:"annulled",key:null};
+ if(/^[A-E]$/.test(q?.officialAnswer||""))return {kind:"verified",key:q.officialAnswer};
+ if(/^[A-E]$/.test(x?.key||""))return {kind:"manual",key:x.key};
+ return {kind:"unverified",key:null};
+}
+function archiveScore(paper,data){
+ const result={valid:0,annulled:0,answered:0,verifiedAvailable:0,verifiedChecked:0,verifiedCorrect:0,manualChecked:0,manualCorrect:0,ungraded:0};
+ for(let n=1;n<=paper.day.questions;n++){
+  const x=data[n]||{},k=archiveKey(paper.questions.get(n),x);
+  if(k.kind==="annulled"){result.annulled++;continue}
+  result.valid++;
+  if(k.kind==="verified")result.verifiedAvailable++;
+  if(!/^[A-E]$/.test(x.answer||""))continue;
+  result.answered++;
+  if(k.kind==="verified"){result.verifiedChecked++;if(x.answer===k.key)result.verifiedCorrect++}
+  else if(k.kind==="manual"){result.manualChecked++;if(x.answer===k.key)result.manualCorrect++}
+  else result.ungraded++;
+ }
+ return result;
+}
 function saveArchiveField(examId,dayId,number,field,value){
+ const paper=archivePaper(examId,dayId);
+ if(!paper||!Number.isInteger(number)||number<1||number>paper.day.questions||!["answer","key"].includes(field)||!["","A","B","C","D","E"].includes(value))return;
  const data=readArchiveProgress(),key=examId+":"+dayId;
  if(!data[key]||typeof data[key]!=="object")data[key]={};
  if(!data[key][number]||typeof data[key][number]!=="object")data[key][number]={};
- data[key][number][field]=["","A","B","C","D","E"].includes(value)?value:"";
- try{localStorage.setItem(archiveStorageKey(),JSON.stringify(data))}catch{}
+ const row=data[key][number],kind=archiveKey(paper.questions.get(number),row).kind;
+ if(kind==="annulled"||(field==="key"&&kind==="verified"))return;
+ row[field]=value;
+ try{localStorage.setItem(archiveStorageKey(),JSON.stringify(data))}catch{alert("Could not save your answer. Check browser storage.");renderArchive();return}
  updateArchiveScore(examId,dayId);
+ const status=document.getElementById("archive-status-"+number);
+ if(status)status.textContent=archiveRowStatus(paper.questions.get(number),row);
+}
+function archiveRowStatus(q,x){
+ const k=archiveKey(q,x);
+ if(k.kind==="annulled")return "Annulled — excluded from scoring";
+ if(!x?.answer)return k.kind==="verified"?"Verified key available":"";
+ if(!k.key)return "Awaiting answer key";
+ return (x.answer===k.key?"Correct":"Incorrect")+" · "+(k.kind==="verified"?"Verified key: ":"Manual key: ")+k.key;
 }
 function updateArchiveScore(examId,dayId){
- const exam=EXAM_ARCHIVE.find(x=>x.id===examId),day=exam&&exam.days.find(x=>x.id===dayId);
- if(!day)return;
- const data=readArchiveProgress()[examId+":"+dayId]||{};
- let checked=0,correct=0,answered=0;
- for(let n=1;n<=day.questions;n++){const x=data[n]||{};if(x.answer)answered++;if(x.answer&&x.key){checked++;if(x.answer===x.key)correct++}}
+ const paper=archivePaper(examId,dayId);if(!paper)return;
+ const data=readArchiveProgress()[examId+":"+dayId]||{},s=archiveScore(paper,data);
  const el=document.getElementById("archive-score");
- if(el)el.textContent=checked?correct+"/"+checked+" correct out of "+checked+" questions with an answer key · "+answered+"/"+day.questions+" answered":answered+"/"+day.questions+" answered · enter the answer key to calculate your score";
+ if(el)el.textContent=s.answered+"/"+s.valid+" valid questions answered · "+s.verifiedCorrect+"/"+s.verifiedChecked+" correct with verified keys ("+s.verifiedAvailable+" verified keys available) · "+s.manualCorrect+"/"+s.manualChecked+" correct with manual keys · "+s.ungraded+" awaiting key · "+s.annulled+" annulled (excluded)";
 }
-function renderArchive(){
+async function renderArchive(){
+ if(!HISTORICAL_QUESTION_DATA){
+  const owner=S.user;
+  shell('<section class="card"><h2>Official exam archive</h2><p role="status">Loading the official exam catalogue…</p></section>');
+  try{const response=await fetch("/historico_questoes.json",{cache:"no-store"});if(!response.ok)throw new Error("catalogue unavailable");const data=await response.json();if(!Array.isArray(data.editions))throw new Error("invalid catalogue");HISTORICAL_QUESTION_DATA=data}catch{}
+  if(S.view!=="archive"||S.user!==owner)return;
+ }
+ const editions=archiveEditions();
  const previousExam=document.getElementById("archive-exam")?.value,previousDay=document.getElementById("archive-day")?.value;
- const exam=EXAM_ARCHIVE.find(x=>x.id===previousExam)||EXAM_ARCHIVE[0];
+ const exam=editions.find(x=>x.id===previousExam)||editions[0];
  const day=exam.days.find(x=>x.id===previousDay)||exam.days[0];
+ const paper=archivePaper(exam.id,day.id);
  const data=readArchiveProgress()[exam.id+":"+day.id]||{};
  const html='<section class="card"><h2>Official exam archive</h2>'+
  '<p>Use the original UNEB exam booklet and record your answers here. The PDFs and pages are official external sources; this platform does not reproduce protected exam content.</p>'+
- '<div class="row"><label for="archive-exam" >Edition</label><select id="archive-exam" onchange="renderArchive()">'+EXAM_ARCHIVE.map(x=>'<option value="'+x.id+'" '+(x.id===exam.id?'selected':'')+'>'+x.title+'</option>').join('')+'</select>'+
- '<label for="archive-day">Day</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+x.id+'" '+(x.id===day.id?'selected':'')+'>'+x.label+'</option>').join('')+'</select></div>'+
- '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">'+esc(day.pdfLabel||"Open official exam booklet (PDF)")+'</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">View the official answer-key publication</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Edition website</a></div>'+
+ (!HISTORICAL_QUESTION_DATA?'<p role="alert">The catalogue could not be loaded. Manual answer sheets remain available; reopen this page to retry.</p>':'')+
+ '<div class="row"><label for="archive-exam">Edition</label><select id="archive-exam" onchange="renderArchive()">'+editions.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===exam.id?'selected':'')+'>'+esc(x.title)+'</option>').join("")+'</select>'+
+ '<label for="archive-day">Day</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===day.id?'selected':'')+'>'+esc(x.label)+'</option>').join("")+'</select></div>'+
+ '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Open official exam booklet (PDF)</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">View the official answer-key publication</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Edition website</a></div>'+
  '<p class="m">'+esc(day.answerInfo)+' The official portal may require authentication to display the individual answer key. This platform does not store or request your credentials.</p>'+
- '<p class="m">The official exam includes an essay, but this platform does not provide grading or recording for that section. The sheet below covers objective questions only.</p>'+
+ '<p class="m">Objective questions only. Verified keys are drawn from the catalogue for the exact linked booklet. Manual keys are reported separately. Annulled questions are excluded from the practice score.</p>'+
  '<h3>Answer sheet</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
- Array.from({length:day.questions},(_,i)=>{const n=i+1,x=data[n]||{};return '<div class="card" style="padding:9px;margin:0"><b>Question '+n+'</b><label class="m" for="archive-a-'+n+'">Your answer</label><select id="archive-a-'+n+'" aria-label="Your answer to question '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'answer\',this.value)"><option value="">Blank</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.answer===v?'selected':'')+'>'+v+'</option>').join('')+'</select><label class="m" for="archive-k-'+n+'">Official answer key</label><select id="archive-k-'+n+'" aria-label="Answer key for question '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'key\',this.value)"><option value="">Not provided</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.key===v?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'}).join('')+
- '</div><p class="m">Answers are saved in this browser and the local app account. Enter the answer key only after checking the final version that matches your booklet.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
+ Array.from({length:day.questions},(_,i)=>{
+  const n=i+1,x=data[n]||{},q=paper.questions.get(n),k=archiveKey(q,x);
+  const opts=(field)=>["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x[field]===v?'selected':'')+'>'+v+'</option>').join("");
+  const handler=field=>'saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\''+field+'\',this.value)';
+  return '<div class="card" style="padding:9px;margin:0"><b>Question '+n+'</b>'+(q?'<p class="m">'+esc(q.discipline)+' · '+esc(q.topic)+'</p>':'')+
+   (k.kind==="annulled"?'<p>Annulled</p>':'<label class="m" for="archive-a-'+n+'">Your answer</label><select id="archive-a-'+n+'" aria-label="Your answer to question '+n+'" onchange="'+handler("answer")+'"><option value="">Blank</option>'+opts("answer")+'</select>'+
+   (k.kind==="verified"?'<p class="m">Verified official key</p>':'<label class="m" for="archive-k-'+n+'">Manual answer key</label><select id="archive-k-'+n+'" aria-label="Manual key for question '+n+'" onchange="'+handler("key")+'"><option value="">Not provided</option>'+opts("key")+'</select>'))+
+   '<p class="m" id="archive-status-'+n+'" aria-live="polite">'+esc(archiveRowStatus(q,x))+'</p></div>';
+ }).join("")+
+ '</div><p class="m">Answers are saved on this device for the signed-in account. They are included in study backups but are not yet synced to the cloud.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
  shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();
 }
 
