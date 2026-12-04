@@ -22,8 +22,7 @@
     ],
     "tip": "Atenção: aumentar 20% e depois diminuir 20% não retorna ao valor inicial, pois o segundo percentual é calculado sobre uma base diferente.",
     "matrixTopics": [
-      "Porcentagem",
-      "Porcentagem sucessiva e crescimento"
+      "Porcentagem"
     ]
   },
   {
@@ -128,8 +127,7 @@
     ],
     "tip": "Em gráficos, use o teste da reta vertical: se uma reta vertical cruzar o gráfico em mais de um ponto, ele não representa uma função de x.",
     "matrixTopics": [
-      "Funções",
-      "Função quadrática e valor máximo"
+      "Funções"
     ]
   },
   {
@@ -154,8 +152,7 @@
     ],
     "tip": "Área usa unidades quadradas (cm², m²); perímetro usa unidades lineares (cm, m).",
     "matrixTopics": [
-      "Geometria",
-      "Plano cartesiano e distância"
+      "Geometria"
     ]
   },
   {
@@ -2480,6 +2477,90 @@
     "matrixTopics": [
       "Trigonometria",
       "Trigonometria no triângulo retângulo"
+    ]
+  },
+  {
+    "id": "mat-funcao-quadratica-maximo",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Função quadrática e valor máximo",
+    "title": "Função quadrática: parábola, vértice e valor máximo",
+    "summary": "A função quadrática tem a forma f(x)=ax²+bx+c, com a diferente de zero, e seu gráfico é uma parábola. O sinal de a determina a concavidade, enquanto o vértice identifica o ponto de máximo ou mínimo, muito usado em problemas de otimização.",
+    "concepts": [
+      "O gráfico de uma função quadrática é uma parábola; se a>0, a concavidade é voltada para cima; se a<0, para baixo.",
+      "As raízes são os valores de x para os quais f(x)=0 e correspondem às interseções com o eixo horizontal.",
+      "O vértice possui abscissa xv = −b/(2a) e ordenada yv = f(xv) = −Δ/(4a).",
+      "Quando a<0, o vértice é ponto de máximo; quando a>0, é ponto de mínimo.",
+      "O discriminante Δ = b²−4ac indica o número de raízes reais: positivo, duas; zero, uma raiz real dupla; negativo, nenhuma raiz real.",
+      "O eixo de simetria da parábola é a reta x = xv.",
+      "Em problemas contextualizados, o domínio pode ser limitado por condições físicas, como tempo não negativo ou dimensões positivas."
+    ],
+    "example": "Para f(x)=−x²+6x+2, xv=−6/[2(−1)]=3 e f(3)=11. Como a<0, o valor máximo é 11.",
+    "solution": [
+      "Identifique os coeficientes a, b e c e verifique o sinal de a.",
+      "Calcule a abscissa do vértice por xv=−b/(2a).",
+      "Substitua xv na função para encontrar o valor máximo ou mínimo.",
+      "Interprete o resultado no contexto e confira se o valor de x pertence ao domínio permitido."
+    ],
+    "tip": "O valor máximo ou mínimo é a ordenada do vértice, não a abscissa. A abscissa informa onde esse valor ocorre.",
+    "matrixTopics": [
+      "Função quadrática e valor máximo"
+    ]
+  },
+  {
+    "id": "mat-plano-cartesiano-distancia",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Plano cartesiano e distância",
+    "title": "Plano cartesiano: coordenadas e distância entre pontos",
+    "summary": "O plano cartesiano permite localizar pontos por pares ordenados e representar relações geométricas e algébricas. A distância entre dois pontos pode ser obtida pelo teorema de Pitágoras, considerando as diferenças horizontal e vertical entre suas coordenadas.",
+    "concepts": [
+      "O eixo x é horizontal e o eixo y é vertical; a origem é o ponto (0,0).",
+      "Um ponto é representado por um par ordenado (x,y), em que a primeira coordenada indica deslocamento horizontal e a segunda, vertical.",
+      "Os sinais das coordenadas identificam os quadrantes: (+,+), (−,+), (−,−) e (+,−).",
+      "A distância entre A(x₁,y₁) e B(x₂,y₂) é d = √[(x₂−x₁)²+(y₂−y₁)²].",
+      "A fórmula da distância decorre do teorema de Pitágoras aplicado a um triângulo retângulo formado pelas diferenças das coordenadas.",
+      "O ponto médio de um segmento tem coordenadas ((x₁+x₂)/2, (y₁+y₂)/2).",
+      "Em mapas e problemas aplicados, a escala pode ser necessária para converter uma distância no plano em uma distância real."
+    ],
+    "example": "Entre A(1,2) e B(4,6), d=√[(4−1)²+(6−2)²]=√(9+16)=5.",
+    "solution": [
+      "Identifique as coordenadas dos dois pontos e mantenha a ordem x,y.",
+      "Calcule separadamente as diferenças horizontal e vertical.",
+      "Eleve as diferenças ao quadrado, some e extraia a raiz quadrada.",
+      "Se o problema envolver escala, converta a distância obtida para a unidade solicitada."
+    ],
+    "tip": "Subtrair as coordenadas em ordem invertida não altera a distância, pois as diferenças são elevadas ao quadrado; ainda assim, mantenha consistência nos cálculos.",
+    "matrixTopics": [
+      "Plano cartesiano e distância"
+    ]
+  },
+  {
+    "id": "mat-porcentagem-sucessiva",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Porcentagem sucessiva e crescimento",
+    "title": "Porcentagem sucessiva e crescimento percentual",
+    "summary": "Variações percentuais sucessivas devem ser calculadas multiplicando fatores de crescimento ou redução. Como a segunda variação incide sobre o valor já alterado, aumentos e descontos sucessivos não podem ser somados diretamente, salvo em situações específicas.",
+    "concepts": [
+      "Aumentar um valor em r% equivale a multiplicá-lo por 1+r/100.",
+      "Reduzir um valor em r% equivale a multiplicá-lo por 1−r/100.",
+      "Variações sucessivas são compostas: o fator total é o produto dos fatores de cada etapa.",
+      "Um aumento de 20% seguido de redução de 20% não retorna ao valor inicial, pois as porcentagens incidem sobre bases diferentes.",
+      "A taxa percentual total pode ser calculada por (fator total−1)×100%.",
+      "Crescimento composto ao longo de períodos segue a forma Vₙ=V₀(1+i)ⁿ, quando a taxa por período é constante.",
+      "Em contextos de inflação, juros ou população, é essencial identificar a base e o intervalo de cada taxa."
+    ],
+    "example": "Um produto de R$ 100 recebe aumento de 10% e depois desconto de 10%: 100×1,10×0,90 = R$ 99.",
+    "solution": [
+      "Identifique o valor inicial e a sequência de aumentos ou descontos.",
+      "Converta cada taxa em fator multiplicativo, respeitando o sinal.",
+      "Multiplique os fatores na ordem das etapas.",
+      "Compare o valor final com o inicial e converta a variação líquida em porcentagem."
+    ],
+    "tip": "Não some percentuais sucessivos quando cada um incide sobre um valor já modificado; use fatores multiplicativos.",
+    "matrixTopics": [
+      "Porcentagem sucessiva e crescimento"
     ]
   }
 ]
