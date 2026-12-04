@@ -416,32 +416,34 @@
       "nucleoComCorrespondenciaTematica": 168,
       "complementaresForaDaMatrizNuclear": 9,
       "itensMatriz": 55,
-      "itensComEtiquetasTematicas": 51,
-      "itensSemEtiquetasTematicas": 4,
+      "itensComEtiquetasTematicas": 55,
+      "itensSemEtiquetasTematicas": 0,
       "dificuldade": {
         "facil": 82,
         "intermediaria": 85,
         "dificil": 10
       },
-      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por área. As questões complementares de Filosofia/Sociologia ficam fora da matriz nuclear; itens da matriz sem etiquetas representam lacunas que ainda precisam de questões."
+      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por área. Os nove itens complementares de Filosofia/Sociologia ficam fora da matriz nuclear; todos os 55 itens da matriz possuem agora ao menos uma etiqueta temática, mas isso não significa domínio integral de cada subtema."
     },
     "questoesAutoria": "Todas as questões do banco são autorais; as classificações históricas servem para orientar habilidades e temas, não para reproduzir provas oficiais.",
     "ultimaRevisaoBanco": {
       "data": "2026-12-03",
       "questoesAdicionadas": [
-        "q164",
-        "q165",
-        "q166",
-        "q167",
-        "q168",
-        "q169"
+        "q170",
+        "q171",
+        "q172",
+        "q173",
+        "q174",
+        "q175",
+        "q176",
+        "q177"
       ],
       "quantidadeTotal": 177,
       "questoesNucleo": 168,
       "questoesComplementares": 9,
       "questoesDificeis": 10,
       "alternativasDeCincoOpcoes": 62,
-      "nota": "Seis questões autorais novas foram adicionadas em geometria, análise combinatória, cinemática, tabela periódica, ecologia e compreensão leitora em inglês. Todas têm cinco alternativas, explicação e vínculo com a matriz; os temas seguem famílias recorrentes nas provas UNEB 2024–2026."
+      "nota": "Oito questões autorais foram adicionadas para preencher eixos antes sem questões específicas: lógica matemática, trigonometria, Europa medieval, formação de palavras em inglês, Física nuclear, eletroquímica, meiose e reprodução das angiospermas. Todas têm cinco alternativas, explicação e correspondência temática na matriz. A inclusão corrige lacunas de cobertura, sem alegar incidência histórica."
     }
   },
   "proximaPrioridadeTecnica": "Com a auditoria temática das seis provas concluída e o banco ampliado para 169 questões, a próxima etapa é preencher lacunas específicas da matriz: trigonometria e resolução de triângulos, divisão celular/reprodução/desenvolvimento, história medieval e formação do mundo islâmico, além de ampliar leitura e vocabulário contextual em Inglês. Manter a autoria explícita e não importar texto de provas protegidas.",
