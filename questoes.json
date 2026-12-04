@@ -339,7 +339,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar reconhecimento crítico das rupturas estéticas do Modernismo; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "id": "q11",
