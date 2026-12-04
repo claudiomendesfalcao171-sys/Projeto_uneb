@@ -365,9 +365,10 @@ function pick(pool,n){
 async function record(q,selected,elapsedMs,mode="study"){
   const owner=S.user;
   const attemptId=createAttemptId();
+  const canonicalSelected=Array.isArray(q._optionOrder)?q._optionOrder[selected]:selected;
   const item={
     qid:q.id,
-    selected,
+    selected:canonicalSelected,
     elapsedMs:Math.max(0,Math.min(3600000,Math.round(elapsedMs))),
     attemptId,
     mode,
@@ -1122,16 +1123,26 @@ function readSimDraft(){
   try{
     const d=JSON.parse(localStorage.getItem(simStorageKey())||"null");
     if(!d||d.version!==1||!Array.isArray(d.items)||!d.items.length||!Number.isFinite(d.startedAt)||!Number.isInteger(d.currentIndex))return null;
-    const ids=new Set(Q.map(q=>q.id));
-    if(d.items.some(id=>typeof id!=="string"||!ids.has(id)))return null;
+    const byId=new Map(Q.map(q=>[q.id,q]));
+    if(d.items.some(id=>typeof id!=="string"||!byId.has(id)))return null;
     const itemSet=new Set(d.items),answers={};
-    if(d.answers&&typeof d.answers==="object")Object.entries(d.answers).forEach(([id,value])=>{if(itemSet.has(id)&&Number.isInteger(value)&&value>=0&&value<5)answers[id]=value});
-    return {version:1,items:d.items,answers,marked:Array.isArray(d.marked)?d.marked.filter(id=>itemSet.has(id)):[],currentIndex:Math.max(0,Math.min(d.items.length-1,d.currentIndex)),startedAt:d.startedAt,durationMinutes:Number.isInteger(d.durationMinutes)&&d.durationMinutes>=0?d.durationMinutes:0,deadlineAt:Number.isFinite(d.deadlineAt)?d.deadlineAt:0,timeSpent:d.timeSpent&&typeof d.timeSpent==="object"?d.timeSpent:{},examLabel:typeof d.examLabel==="string"?d.examLabel:"",examDay:Number.isInteger(d.examDay)?d.examDay:null};
+    if(d.answers&&typeof d.answers==="object")Object.entries(d.answers).forEach(([id,value])=>{if(itemSet.has(id)&&Number.isInteger(value)&&value>=0&&value<byId.get(id).o.length)answers[id]=value});
+    const optionShuffleVersion=d.optionShuffleVersion===1?1:0,optionOrders={};
+    if(optionShuffleVersion===1){
+      if(!d.optionOrders||typeof d.optionOrders!=="object")return null;
+      for(const id of d.items){
+        const order=d.optionOrders[id],length=byId.get(id).o.length;
+        if(!Array.isArray(order)||order.length!==length||order.some(x=>!Number.isInteger(x)||x<0||x>=length)||new Set(order).size!==length)return null;
+        optionOrders[id]=order;
+      }
+    }
+    return {version:1,items:d.items,answers,optionShuffleVersion,optionOrders,marked:Array.isArray(d.marked)?d.marked.filter(id=>itemSet.has(id)):[],currentIndex:Math.max(0,Math.min(d.items.length-1,d.currentIndex)),startedAt:d.startedAt,durationMinutes:Number.isInteger(d.durationMinutes)&&d.durationMinutes>=0?d.durationMinutes:0,deadlineAt:Number.isFinite(d.deadlineAt)?d.deadlineAt:0,timeSpent:d.timeSpent&&typeof d.timeSpent==="object"?d.timeSpent:{},examLabel:typeof d.examLabel==="string"?d.examLabel:"",examDay:Number.isInteger(d.examDay)?d.examDay:null};
   }catch{return null}
 }
 function saveSimDraft(){
   const z=S.quiz;if(!z||z.mode!=="sim")return true;
-  const data={version:1,items:z.items.map(q=>q.id),answers:z.answers,marked:z.marked,currentIndex:z.i,startedAt:z.startedAt,durationMinutes:z.durationMinutes,deadlineAt:z.deadlineAt,timeSpent:z.timeSpent,examLabel:z.examLabel||"",examDay:z.examDay||null};
+  const optionOrders=Object.fromEntries(z.items.map(q=>[q.id,q._optionOrder||q.o.map((_,i)=>i)]));
+  const data={version:1,optionShuffleVersion:1,optionOrders,items:z.items.map(q=>q.id),answers:z.answers,marked:z.marked,currentIndex:z.i,startedAt:z.startedAt,durationMinutes:z.durationMinutes,deadlineAt:z.deadlineAt,timeSpent:z.timeSpent,examLabel:z.examLabel||"",examDay:z.examDay||null};
   try{localStorage.setItem(simStorageKey(),JSON.stringify(data));return true}catch{return false}
 }
 function clearSimDraft(){try{localStorage.removeItem(simStorageKey())}catch{}}
@@ -1139,6 +1150,16 @@ function shuffleList(list){
   const out=[...list];
   for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}
   return out;
+}
+function shuffleQuestionOptions(q){
+  const order=shuffleList(q.o.map((_,i)=>i));
+  return {...q,o:order.map(i=>q.o[i]),a:order.indexOf(q.a),_optionOrder:order};
+}
+function shuffleQuestionListOptions(items){return items.map(shuffleQuestionOptions)}
+function restoreQuestionOptions(q,order){
+  const valid=Array.isArray(order)&&order.length===q.o.length&&order.every((x,i)=>Number.isInteger(x)&&x>=0&&x<q.o.length)&&new Set(order).size===q.o.length;
+  const fixed=valid?order:q.o.map((_,i)=>i);
+  return {...q,o:fixed.map(i=>q.o[i]),a:fixed.indexOf(q.a),_optionOrder:fixed};
 }
 function balancedSimItems(quantity){
   if(quantity>=Q.length)return shuffleList(Q);
@@ -1206,7 +1227,7 @@ function startUnebSim(day){
   let items;
   try{items=unebExamItems(day)}catch(error){alert(error.message);renderSimSetup();return}
   const now=Date.now(),duration=day===1?270:240;
-  S.quiz={mode:"sim",examLabel:"Vestibular UNEB 2027 · Dia "+day,examDay:day,items,answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:now+duration*60000,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
+  S.quiz={mode:"sim",examLabel:"Vestibular UNEB 2027 · Dia "+day,examDay:day,items:shuffleQuestionListOptions(items),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:now+duration*60000,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
   if(!saveSimDraft()){S.quiz=null;alert("Não foi possível salvar esta tentativa neste navegador. Verifique o espaço disponível e tente novamente.");renderSimSetup();return}
   S.view="quiz";renderSimQuestion();startSimClock();
 }
@@ -1216,14 +1237,14 @@ function startSim(){
   if(saved)clearSimDraft();
   const quantity=Math.max(1,Math.min(Q.length,Number($("#sim-quantity")?.value)||10));
   const duration=Math.max(0,Number($("#sim-duration")?.value)||0),now=Date.now();
-  S.quiz={mode:"sim",items:balancedSimItems(quantity),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:duration?now+duration*60000:0,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
+  S.quiz={mode:"sim",items:shuffleQuestionListOptions(balancedSimItems(quantity)),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:duration?now+duration*60000:0,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
   if(!saveSimDraft()){S.quiz=null;alert("Não foi possível salvar esta tentativa neste navegador. Verifique o espaço disponível e tente novamente.");renderSimSetup();return}
   S.view="quiz";renderSimQuestion();startSimClock();
 }
 function resumeSim(){
   const d=readSimDraft();if(!d){clearSimDraft();renderSimSetup();return}
   const byId=new Map(Q.map(q=>[q.id,q])),now=Date.now();
-  S.quiz={mode:"sim",items:d.items.map(id=>byId.get(id)),answers:d.answers,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,examLabel:d.examLabel||"",examDay:d.examDay||null,currentEnteredAt:now,done:false,finalizing:false};
+  S.quiz={mode:"sim",items:d.items.map(id=>restoreQuestionOptions(byId.get(id),d.optionShuffleVersion===1?d.optionOrders[id]:byId.get(id).o.map((_,i)=>i))),answers:d.answers,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,examLabel:d.examLabel||"",examDay:d.examDay||null,currentEnteredAt:now,done:false,finalizing:false};
   S.view="quiz";
   if(S.quiz.deadlineAt&&S.quiz.deadlineAt<=now){finalizeSim(true);return}
   renderSimQuestion();startSimClock();
@@ -1351,7 +1372,8 @@ function startQuiz(mode){
 function renderQ(){
   const z=S.quiz;
   if(z.i>=z.items.length)return finish();
-  const q=z.items[z.i];
+  let q=z.items[z.i];
+  if(!Array.isArray(q._optionOrder)){q=shuffleQuestionOptions(q);z.items[z.i]=q}
   z.qStart=Date.now();
   shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${esc(q.area)} · ${esc(q.topic)} · ${q.origemTipo==="uneb"?"Prova oficial da UNEB":q.origemTipo==="vestibular"?"Questão oficial de outro vestibular":q.estiloBanca&&q.estiloBanca.startsWith("uneb-")?"Questão autoral · padrão UNEB "+q.estiloBanca.slice(5):"Questão autoral"}${q.instituicao?" · "+esc(q.instituicao):""}${q.ano?" · "+q.ano:""}</div>
   ${q.apoio?'<div class="card" style="background:var(--bg)"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':""}
