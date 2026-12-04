@@ -406,7 +406,7 @@
     "questoesOficiaisOutrosVestibulares": 0,
     "questoesAutorais": 226,
     "questoesAutoraisComEstiloUNEB": 123,
-    "observacao": "O banco contém questões autorais; nenhuma questão oficial da UNEB ou de outros vestibulares foi importada. O acervo histórico permite abrir os cadernos oficiais e registrar respostas sem reproduzir conteúdo protegido.",
+    "observacao": "O banco de treino contém 226 questões autorais. O catálogo histórico separado registra metadados e classificações de questões oficiais da UNEB 2022.2, 2023 e 2024–2026, com gabaritos definitivos mapeados onde a fonte pública permitiu; essas entradas históricas ainda não são questões interativas importadas para o banco.",
     "auditoriaTaxonomia": "Auditoria de taxonomia atualizada: 11 etiquetas genéricas substituídas por temas específicos; matriz curricular revisada, com duplicações internas removidas e cobertura de Atualidades alinhada ao banco. As questões continuam autorais.",
     "etiquetasGenericasPendentes": 0,
     "auditoriaCoberturaMatriz": {
@@ -880,6 +880,40 @@
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
       {
+        "ano": 2023,
+        "fonte": "https://vestibular2023.uneb.br/2023/01/13/espelhos-das-provas-do-1o-e-2o-dias/",
+        "gabaritos": {
+          "dia1": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/GAB_DEFINITIVO-UNEB_1_DIA.pdf",
+          "dia2": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/GAB_DEFINITIVO-UNEB_2_DIA.pdf"
+        },
+        "cadernos": {
+          "dia1": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "dia2": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf"
+        },
+        "versoesCotejadas": {
+          "dia1": 3,
+          "dia2": 2
+        },
+        "confianca": "cadernos oficiais e gabaritos definitivos pós-recursos conferidos por código de identificação; questões classificadas individualmente; Q19 e Q33 do primeiro dia e Q3, Q12, Q14 e Q38 do segundo dia anuladas"
+      },
+      {
+        "ano": "2022.2",
+        "fonte": "https://vestibular2022.uneb.br/2022/08/01/gabaritos-e-espelhos-das-provas-do-1o-e-2o-dias/",
+        "gabaritos": {
+          "dia1": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/Gabarito-UNEB-primeiro-dia-Pos-recursos.pdf",
+          "dia2": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/Gabarito-UNEB-segundo-dia.pdf"
+        },
+        "cadernos": {
+          "dia1": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "dia2": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf"
+        },
+        "versoesCotejadas": {
+          "dia1": 1,
+          "dia2": 3
+        },
+        "confianca": "cadernos oficiais e gabaritos definitivos pós-recursos cotejados por versão; 85 questões classificadas tematicamente; interface mantém Inglês como único idioma de treino"
+      },
+      {
         "ano": 2024,
         "fonte": "https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",
         "gabaritos": {
@@ -944,6 +978,8 @@
   },
   "comparacaoSegundosDias": {
     "edicoes": [
+      "2022.2",
+      2023,
       2024,
       2025,
       2026
@@ -954,12 +990,16 @@
         "counts": [
           15,
           15,
+          15,
+          15,
           15
         ]
       },
       {
         "discipline": "Física",
         "counts": [
+          9,
+          8,
           8,
           8,
           8
@@ -969,6 +1009,8 @@
         "discipline": "Química",
         "counts": [
           8,
+          7,
+          8,
           8,
           8
         ]
@@ -976,6 +1018,8 @@
       {
         "discipline": "Biologia",
         "counts": [
+          8,
+          10,
           9,
           9,
           9
@@ -987,6 +1031,8 @@
         "discipline": "Matemática",
         "counts": [
           15,
+          12,
+          15,
           15,
           12
         ]
@@ -994,6 +1040,8 @@
       {
         "discipline": "Física",
         "counts": [
+          9,
+          8,
           8,
           8,
           8
@@ -1004,20 +1052,24 @@
         "counts": [
           8,
           7,
+          8,
+          7,
           8
         ]
       },
       {
         "discipline": "Biologia",
         "counts": [
+          8,
+          9,
           9,
           9,
           9
         ]
       }
     ],
-    "observacao": "As contagens válidas excluem Q26 (2025) e Q4, Q10 e Q11 (2026); em 2024, nenhuma questão do segundo dia foi registrada como anulada. As classificações do caderno de 2025 foram confrontadas com trechos indexados do PDF oficial. Na edição de 2026, Q19 foi confirmada como Cinemática e Q20 como Eletrodinâmica; as evidências comparativas foram ajustadas.",
-    "limite": "A amostra contém apenas três edições e os temas são agrupamentos amplos, não previsão estatística."
+    "observacao": "A comparação inclui UNEB 2022.2 (Prova 3), 2023 (Prova 2) e 2024–2026. As contagens válidas excluem as questões anuladas: nenhuma identificada nas duas versões de 2022.2; Q3, Q12, Q14 e Q38 em 2023; Q26 em 2025; Q4, Q10 e Q11 em 2026. A classificação de cada caderno foi cotejada com a fonte oficial correspondente.",
+    "limite": "A amostra contém cinco edições, mas os temas são agrupamentos amplos e não constituem previsão estatística. A composição disciplinar pode variar em edições futuras."
   },
   "progressoPrimeiroDia2026": {
     "status": "completa",
@@ -1040,22 +1092,46 @@
   "comparacaoPrimeirosDias": {
     "status": "comparação descritiva com exemplos de questões válidas auditáveis por edição",
     "edicoesComparadas": [
+      "2022.2",
+      2023,
       2024,
       2025,
       2026
     ],
     "estrutura": "15 questões de Português/Literatura, 10 de Língua Estrangeira e 20 de Ciências Humanas",
     "observacoes": [
-      "Nas três edições, Português/Literatura e Inglês combinam leitura contextualizada, inferência, análise linguística aplicada e interpretação.",
-      "Em Ciências Humanas, as famílias temáticas amplas incluem desigualdade e estruturas sociais, história do Brasil, geografia econômica, espaço urbano e relações socioambientais.",
-      "A distribuição classificada de 2025 foi: 11 itens de História, 8 de Geografia e 1 de Filosofia; em 2024 foram 8 de História e 12 de Geografia; em 2026, 12 de História e 8 de Geografia."
+      "Nas cinco edições, Português/Literatura e Inglês combinam leitura contextualizada, inferência e análise linguística aplicada.",
+      "Em Ciências Humanas, as famílias temáticas incluem desigualdade e estruturas sociais, história do Brasil, geografia econômica, espaço urbano, conflitos políticos e relações socioambientais.",
+      "A edição 2023 foi classificada a partir do caderno oficial Prova 3, considerando exclusivamente a seção de Inglês; o gabarito definitivo do código 3 foi cotejado.",
+      "A edição 2022.2 foi classificada a partir da Prova 1 do primeiro dia, considerando exclusivamente Inglês; os demais idiomas não entram no fluxo da plataforma.",
+      "As distribuições são contagens de questões válidas por área; não devem ser interpretadas como frequência de assuntos nem como previsão."
     ],
     "limites": [
-      "A comparação reúne três edições consecutivas, mas os agrupamentos temáticos são amplos e não constituem previsão estatística de incidência.",
-      "A tabela bruta inclui questões anuladas; a distribuição válida exclui Q3 e Q32 (2024), Q18 (2025) e Q42 (2026).",
-      "As famílias temáticas são sustentadas por exemplos numerados no histórico; a lista não representa incidência estatística nem garante repetição."
+      "A comparação reúne cinco edições, mas os agrupamentos temáticos são amplos e não constituem previsão estatística de incidência.",
+      "A tabela válida exclui questões anuladas: Q19 e Q33 (2023), Q3 e Q32 (2024), Q18 (2025) e Q42 (2026). Em 2022.2 não foram identificadas anulações nas versões cotejadas.",
+      "As famílias temáticas são sustentadas por questões numeradas no histórico; a lista não representa garantia de repetição."
     ],
     "distribuicaoValida": [
+      {
+        "year": "2022.2",
+        "portuguesLiteratura": 15,
+        "ingles": 10,
+        "geografia": 12,
+        "historia": 8,
+        "filosofia": 0,
+        "sociologia": 0,
+        "validTotal": 45
+      },
+      {
+        "year": 2023,
+        "portuguesLiteratura": 15,
+        "ingles": 9,
+        "geografia": 9,
+        "historia": 9,
+        "filosofia": 0,
+        "sociologia": 1,
+        "validTotal": 43
+      },
       {
         "year": 2024,
         "portuguesLiteratura": 14,
@@ -1113,10 +1189,42 @@
     "regra": "Não contabilizar estas pistas na comparação histórica, na incidência de assuntos nem na priorização quantitativa do banco."
   },
   "auditoriaQualidadeHistorica": {
-    "escopo": "Seis cadernos do primeiro e segundo dias da UNEB 2024–2026",
-    "cobertura": "Todos os 6 cadernos têm sequência numérica completa, sem duplicatas, e cada questão possui disciplina, tema, subtema, habilidade e fonte. As classificações foram confrontadas com os PDFs oficiais ou trechos indexados desses documentos; não restam classificações de confiança média ou baixa.",
+    "escopo": "Dez cadernos oficiais catalogados: UNEB 2022.2 (dois dias), 2023 (dois dias) e UNEB 2024–2026 (seis cadernos).",
+    "cobertura": "Os dez cadernos têm sequência numérica completa e classificação temática por questão. Os cadernos de 2022.2 e 2023 também têm gabaritos definitivos mapeados para as versões cotejadas. Nas edições 2024–2026, permanecem pendentes as letras dos gabaritos de 2024 (1º dia), 2025 (dois dias) e 2026 (dois dias), pois as rotas oficiais individuais podem exigir autenticação.",
     "statusPadronizados": "classificada ou anulada",
     "questoesAnuladas": [
+      {
+        "ano": "2022.2",
+        "dia": 1,
+        "questoes": [],
+        "validas": 45
+      },
+      {
+        "ano": "2022.2",
+        "dia": 2,
+        "questoes": [],
+        "validas": 40
+      },
+      {
+        "ano": 2023,
+        "dia": 1,
+        "questoes": [
+          19,
+          33
+        ],
+        "validas": 43
+      },
+      {
+        "ano": 2023,
+        "dia": 2,
+        "questoes": [
+          3,
+          12,
+          14,
+          38
+        ],
+        "validas": 36
+      },
       {
         "ano": 2024,
         "dia": 1,
@@ -1169,13 +1277,41 @@
     ],
     "baixaConfianca": [],
     "confiancaMedia": 0,
-    "pendencias": [],
+    "pendencias": [
+      {
+        "ano": 2024,
+        "dia": 1,
+        "pendencia": "Letras do gabarito definitivo ainda não registradas; acesso oficial individual pode exigir autenticação."
+      },
+      {
+        "ano": 2025,
+        "dia": 1,
+        "pendencia": "Letras do gabarito definitivo ainda não registradas; acesso oficial individual pode exigir autenticação."
+      },
+      {
+        "ano": 2025,
+        "dia": 2,
+        "pendencia": "Letras do gabarito definitivo ainda não registradas; acesso oficial individual pode exigir autenticação."
+      },
+      {
+        "ano": 2026,
+        "dia": 1,
+        "pendencia": "Letras do gabarito definitivo ainda não registradas; acesso oficial individual pode exigir autenticação."
+      },
+      {
+        "ano": 2026,
+        "dia": 2,
+        "pendencia": "Letras do gabarito definitivo ainda não registradas; acesso oficial individual pode exigir autenticação."
+      }
+    ],
     "observacoesRevisao": [
       "UNEB 2024, 2º dia, Q32: corrigida a classificação para propriedades físicas da matéria (temperaturas de fusão/ebulição, volatilidade e pressão de vapor). O espelho pós-recursos indica alternativa E; a versão inicial indexada apresentava B.",
       "UNEB 2026, 2º dia: Q19 é Cinemática (deslocamento de carreta); Q20 é Eletrodinâmica (lâmpadas em série); Q22 é propagação do calor; Q23 é equilíbrio de alavancas; Q36 é herança autossômica recessiva.",
       "UNEB 2025, 1º dia, Q45: corrigida para Mata Atlântica no Recôncavo Baiano; não é uma questão geral de territorialidade religiosa.",
-      "UNEB 2026, 2º dia, Q25–31: as classificações de Química foram conferidas em trechos indexados oficiais das páginas 10–12 do PDF."
+      "UNEB 2026, 2º dia, Q25–31: as classificações de Química foram conferidas em trechos indexados oficiais das páginas 10–12 do PDF.",
+      "UNEB 2023: 85 questões das duas provas foram classificadas individualmente a partir dos cadernos oficiais Prova 3 (dia 1, Inglês) e Prova 2 (dia 2), com gabaritos definitivos cotejados por código. Q19 e Q33 (dia 1) e Q3, Q12, Q14 e Q38 (dia 2) estão anuladas. Q8 do segundo dia teve gabarito alterado para D.",
+      "UNEB 2022.2: 85 questões classificadas a partir da Prova 1 (dia 1, Inglês) e Prova 3 (dia 2), com gabaritos definitivos cotejados por versão."
     ],
-    "proximaPrioridadeTecnica": "Com as seis provas conferidas em nível de alta confiança por meio dos PDFs oficiais e sem pendências classificatórias, a próxima etapa é auditar novamente as evidências das famílias temáticas comparativas, cruzando todos os números de questão com disciplina e status; depois, orientar a expansão autoral com base nesses padrões."
+    "proximaPrioridadeTecnica": "Com 2022.2 e 2023 classificados, priorizar a conferência dos gabaritos individuais de 2024–2026 quando houver acesso legítimo, depois classificar provas históricas de 2018, 2017, 2016, 2014, 2013 e 2012. Manter o texto integral de questões oficiais fora do banco até haver base de reprodução adequada."
   }
 }
