@@ -280,7 +280,7 @@ async function loadHistoricalQuestionAnalysis(){
    for(const q of questions){byDiscipline[q.discipline]=(byDiscipline[q.discipline]||0)+1;const key=q.discipline+" — "+q.topic;byTopic[key]=(byTopic[key]||0)+1;}
    const disciplineRows=Object.entries(byDiscipline).sort((a,b)=>b[1]-a[1]).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
    const topicRows=Object.entries(byTopic).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"pt-BR")).map(([name,count])=>'<li>'+esc(name)+': <b>'+count+'</b></li>').join("");
-   const questionRows=questions.map(q=>'<li><b>Q'+q.number+' · '+esc(q.discipline)+'</b> — '+esc(q.topic)+' <span class="m">('+esc(q.subtopic)+')</span>'+(q.officialAnswer?' <b>· Official key: '+esc(q.officialAnswer)+'</b>':'')+(q.status==="anulada"?' <b>· annulled</b>':'')+'</li>').join("");
+   const questionRows=questions.map(q=>'<li><b>Q'+q.number+' · '+esc(q.discipline)+'</b> — '+esc(q.topic)+' <span class="m">('+esc(q.subtopic)+')</span>'+(q.officialAnswer?' <b>· Official key: '+esc(q.officialAnswer)+'</b>':' <span class="m">· Answer key not verified</span>')+(q.status==="anulada"?' <b>· annulled</b>':'')+'</li>').join("");
    const pct=Math.round(questions.length/edition.totalQuestions*100),complete=edition.coverageStatus==="completa";
    return '<details '+(edition.year===2025?'open':'')+'><summary><b>'+esc(edition.edition)+'</b> — '+questions.length+'/'+edition.totalQuestions+' ('+pct+'%)</summary>'+
     '<p><b>'+questions.length+' de '+edition.totalQuestions+' questões classificadas.</b> '+(complete?'Cobertura integral deste caderno objetivo.':'Classificação parcial; as questões não listadas continuam sem classificação.')+'</p>'+
