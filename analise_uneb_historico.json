@@ -1056,8 +1056,8 @@
             "Caderno 1 — 1º dia — código 1A9",
             "Caderno 2 — 2º dia — código 2B4"
           ],
-          "gabaritos": "Gabaritos reproduzidos identificam os mesmos códigos e datas dos cadernos. Respostas registradas em códigos numéricos 01–05, separadas por área e idioma; PDFs de acervo independente.",
-          "status": "Cadernos e gabaritos secundários localizados para os dois dias; correspondência por código e data identificada; arquivos oficiais institucionais ainda não recuperados"
+          "gabaritos": "Gabaritos reproduzidos identificam os mesmos códigos 1A9 e 2B4 e as datas efetivas de aplicação 20 e 21/12/2009. O edital original consultado ainda exibe o calendário inicial de 06 e 07/12/2009, mas a remarcação foi confirmada por notícia institucional da SECOM/BA em 13/10/2009 e por notícia contemporânea de 03/12/2009. Respostas registradas em códigos numéricos 01–05, separadas por área e idioma; PDFs de acervo independente.",
+          "status": "Cadernos e gabaritos secundários localizados para os dois dias; correspondência por código e data confirmada; datas efetivas de aplicação 20 e 21/12/2009 corroboradas por fontes institucionais e contemporâneas após remarcação do calendário inicial; arquivos oficiais institucionais dos cadernos ainda não recuperados"
         },
         {
           "ano": 2009,
@@ -1442,9 +1442,9 @@
           "tipo": "reproducao-secundaria-de-caderno-e-gabarito-segundo-dia",
           "codigoCaderno": "2B4",
           "dia": 2,
-          "url": "https://www.acheprovas.com.br/arquivos/academicas/272a2e83-05cf-461a-ba8b-7ebff81f46ee/gabarito.pdf",
-          "urlGabarito": "https://www.acheprovas.com.br/arquivos/academicas/272a2e83-05cf-461a-ba8b-7ebff81f46ee/prova.pdf",
-          "evidencia": "Caderno reproduzido com identificação textual Processo Seletivo 2010 UNEB, 2º dia, código 2B4, aplicação em 21/12/2009; gabarito reproduzido identifica o mesmo código e data. A tabela separa Matemática (1–15) e Ciências da Natureza (16–40). Os nomes dos arquivos no site são inconsistentes com o conteúdo textual; a identificação foi feita pelo cabeçalho interno dos PDFs.",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/272a2e83-05cf-461a-ba8b-7ebff81f46ee/prova.pdf",
+          "urlGabarito": "https://www.acheprovas.com.br/arquivos/academicas/272a2e83-05cf-461a-ba8b-7ebff81f46ee/gabarito.pdf",
+          "evidencia": "Caderno reproduzido com identificação textual Processo Seletivo 2010 UNEB, 2º dia, código 2B4, aplicação em 21/12/2009; gabarito reproduzido identifica o mesmo código e data. A tabela separa Matemática (1–15) e Ciências da Natureza (16–40). A associação dos arquivos foi corrigida para que url aponte ao caderno (/prova.pdf) e urlGabarito ao gabarito (/gabarito.pdf), conforme os cabeçalhos internos.",
           "gabarito": {
             "matematica": [
               "04",
@@ -1491,7 +1491,7 @@
               "05"
             ]
           },
-          "limite": "Reproduções de acervo independente, não hospedadas em domínio institucional. Há inversão/inconsistência entre os rótulos dos links e o conteúdo dos PDFs; a identificação de prova e gabarito foi baseada nos cabeçalhos internos e na correspondência do código 2B4 e da data. Manter alerta de revisão visual e não copiar enunciados integrais sem autorização."
+          "limite": "Reproduções de acervo independente, não hospedadas em domínio institucional. O código 2B4 e a data 21/12/2009 coincidem entre os cabeçalhos internos. A URL foi corrigida para refletir o conteúdo dos arquivos, em vez da associação invertida anterior. Manter alerta de revisão visual e não copiar enunciados integrais sem autorização."
         },
         {
           "ano": 2011,
@@ -1761,6 +1761,20 @@
           "url": "https://download.uol.com.br/vestibular2/gabarito/uneb_dia1_cad1-b59.pdf",
           "evidencia": "PDF no domínio UOL reproduz documento da Consultec, identifica o Caderno de Provas número 1, código B-59, aplicado em 01/02/2009, e apresenta as respostas por área e idioma.",
           "limite": "Não hospedado no domínio institucional da UNEB. A transcrição foi vinculada apenas ao código B-59; não transferir respostas a outros códigos do Caderno 1."
+        },
+        {
+          "ano": 2010,
+          "tipo": "confirmacao-institucional-de-remarcacao-das-provas",
+          "url": "https://www.ba.gov.br/comunicacao/2009/10/noticias/uneb-prorroga-inscricoes-para-o-vestibular",
+          "evidencia": "Notícia da SECOM/BA publicada em 13/10/2009 informa que a data das provas do Vestibular 2010 foi alterada para 20 e 21/12/2009 em função da remarcação do ENEM.",
+          "limite": "A cópia do edital original ainda exibe o calendário inicial de 06 e 07/12/2009. A notícia institucional posterior registra a remarcação; por isso, as datas efetivas dos cadernos e gabaritos são 20 e 21/12/2009."
+        },
+        {
+          "ano": 2010,
+          "tipo": "confirmacao-contemporanea-de-aplicacao-e-divulgacao-dos-gabaritos",
+          "url": "https://www.ba.gov.br/comunicacao/2009/12/noticias/inscricoes-para-vestibular-de-2010-da-uneb-bate-recorde-de-candidatos",
+          "evidencia": "Notícia da SECOM/BA publicada em 03/12/2009 confirma que as provas ocorreriam nos dias 20 e 21 de dezembro, após a alteração do calendário.",
+          "limite": "Fonte institucional de notícia, não é o caderno nem o gabarito; serve para validar as datas efetivas de aplicação."
         }
       ],
       "observacoesDeRecuperacao": [
