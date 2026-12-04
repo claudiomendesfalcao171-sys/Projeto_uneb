@@ -31,8 +31,8 @@
     "topicsWithInitialLesson": 123,
     "modules": 55,
     "objectives": 146,
-    "uniqueVerifiedVideoIds": 200,
-    "uniqueRegisteredVideoIds": 232
+    "uniqueVerifiedVideoIds": 204,
+    "uniqueRegisteredVideoIds": 236
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -1363,9 +1363,10 @@
         "reviewedAt": "2026-12-04",
         "youtubeIds": [
           "KtiEiMBpso8",
-          "yliBypW94j8"
+          "yliBypW94j8",
+          "d-b3W5ELkzw"
         ],
-        "note": "Soluções, solubilidade e concentração; diluição, gases e demais componentes ainda exigem curadoria. Vínculo por metadados; reprodução e cobertura integral não confirmadas."
+        "note": "Soluções, solubilidade e concentração; diluição, gases e demais componentes ainda exigem curadoria. Vínculo por metadados; reprodução e cobertura integral não confirmadas. Diluição e mistura de soluções: título e canal de Paulo Valim identificados no índice do YouTube. Gases e propriedades coligativas ainda pendentes. Reprodução não testada."
       }
     },
     {
@@ -1391,9 +1392,11 @@
         "reviewedAt": "2026-12-04",
         "youtubeIds": [
           "n-U31bpF31Q",
-          "tvBTdngh-tI"
+          "tvBTdngh-tI",
+          "cQUfUtHpuos",
+          "W6_yFulL4cs"
         ],
-        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+        "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada. Duas aulas introdutórias de Paulo Valim; descrições públicas corroboram balanceamento e proporções estequiométricas. Reprodução não testada."
       }
     },
     {
