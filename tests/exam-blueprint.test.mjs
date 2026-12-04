@@ -125,4 +125,4 @@ test("questões difíceis q186–q188 têm correspondência explícita na matriz
 test("calibração de dificuldade e totais do banco estão atualizados",()=>{const qs=JSON.parse(readFileSync(new URL("../questoes.json",import.meta.url),"utf8"));const counts=qs.reduce((o,q)=>(o[q.dificuldade]=(o[q.dificuldade]||0)+1,o),{});assert.equal(qs.length,188);assert.deepEqual(counts,{"Fácil":84,"Intermediária":101,"Difícil":3});});
 
 test("resultado dos simulados discrimina desempenho por área e disciplina",()=>{assert.ok(app.includes("const elapsed=Math.max(0,Date.now()-z.startedAt),byArea={},byDiscipline={}"));assert.ok(app.includes("Desempenho por disciplina"));assert.ok(app.includes("disciplineRows"));assert.ok(app.includes("row.correct+'/'+row.answered"));});
-test("seleção proporcional não transforma distribuição interna em quota oficial",()=>{assert.ok(app.includes("pickExamProportionalGroup"));assert.ok(app.includes("não é uma quota oficial por disciplina"));});
+test("seleção proporcional não transforma distribuição interna em quota oficial",()=>{assert.ok(app.includes("pickExamProportionalGroup"));assert.ok(app.includes("não uma quota oficial por disciplina"));});
