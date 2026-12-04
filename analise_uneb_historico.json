@@ -1040,6 +1040,16 @@
           "status": "links oficiais dos dois dias listados; divulgação institucional confirmada; URLs diretas secundárias dos dois gabaritos identificadas, mas os PDFs não foram recuperados nem validados; reprodução secundária do Edital 048/2011 localizada"
         },
         {
+          "ano": 2011,
+          "cadernos": 2,
+          "variantes": [
+            "Caderno 1 — 1º dia — código 15D — Verde",
+            "Caderno 2 — 2º dia — código 24C — Verde"
+          ],
+          "gabaritos": "Gabaritos republicados da Consultec localizados para os códigos 15D e 24C, coincidentes com os cadernos reproduzidos; os documentos também incluem outros códigos e cores que não foram associados a estes dois cadernos.",
+          "status": "Cadernos e gabaritos secundários localizados para os dois dias; códigos 15D e 24C cotejados nos cabeçalhos; fontes institucionais diretas ainda não recuperadas"
+        },
+        {
           "ano": 2010,
           "cadernos": 2,
           "variantes": [
@@ -1050,17 +1060,17 @@
           "status": "Cadernos e gabaritos secundários localizados para os dois dias; correspondência por código e data identificada; arquivos oficiais institucionais ainda não recuperados"
         },
         {
-          "ano": 2011,
+          "ano": 2009,
           "cadernos": 2,
           "variantes": [
-            "Caderno 1 — 1º dia — código 15D — Verde",
-            "Caderno 2 — 2º dia — código 24C — Verde"
+            "1º dia — Caderno 1 — código B-59 — 01/02/2009",
+            "2º dia — Caderno 3 — código E-26 — 02/02/2009"
           ],
-          "gabaritos": "Gabaritos republicados da Consultec localizados para os códigos 15D e 24C, coincidentes com os cadernos reproduzidos; os documentos também incluem outros códigos e cores que não foram associados a estes dois cadernos.",
-          "status": "Cadernos e gabaritos secundários localizados para os dois dias; códigos 15D e 24C cotejados nos cabeçalhos; fontes institucionais diretas ainda não recuperadas"
+          "gabaritos": "Dois gabaritos reproduzidos localizados, com correspondência explícita aos códigos B-59 e E-26. A notícia contemporânea de 04/02/2009 confirma a divulgação dos gabaritos e lista os códigos dos cadernos do primeiro e segundo dias. Respostas ainda não transcritas neste inventário.",
+          "status": "Cadernos e gabaritos secundários localizados para os dois dias; códigos e identificação de caderno conferidos nos cabeçalhos; divulgação dos gabaritos confirmada por notícia contemporânea; arquivos institucionais diretos não recuperados"
         }
       ],
-      "totalCadernosListados": 20,
+      "totalCadernosListados": 22,
       "observacaoInventario": "Total de cadernos listados no inventário de edições documentadas. O total mistura links institucionais e reproduções secundárias; não significa que todos os cadernos tenham sido visualmente revisados ou que todos os gabaritos sejam definitivos.",
       "referenciasComplementares": [
         {
@@ -1627,6 +1637,30 @@
             ]
           },
           "limite": "Reprodução secundária de documento da Consultec em acervo independente. O gabarito está identificado como republicado e coincide com o código 24C/cor Verde do caderno; não equivale a hospedagem oficial. Códigos numéricos preservados, sem conversão para letras. Não copiar enunciados integrais sem autorização."
+        },
+        {
+          "ano": 2009,
+          "tipo": "reproducao-secundaria-de-caderno-e-gabarito-primeiro-dia",
+          "dia": 1,
+          "caderno": 1,
+          "codigoCaderno": "B-59",
+          "dataAplicacao": "01/02/2009",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/ea42eb33-936d-4351-9c3d-3b1147fdd5a6/prova.pdf",
+          "urlGabarito": "https://www.acheprovas.com.br/arquivos/academicas/ea42eb33-936d-4351-9c3d-3b1147fdd5a6/gabarito.pdf",
+          "evidencia": "Caderno e gabarito reproduzidos em acervo independente. Cabeçalho do caderno identifica UNEB/PM 1 B-59, 2009, 1º dia, 01/02/2009. O gabarito corresponde ao Caderno 1, código B-59. A prova contém Português/Literatura (1–15), Língua Estrangeira (16–25, por idioma) e Ciências Humanas (26–45).",
+          "limite": "Fonte secundária, não hospedada em domínio institucional. O código B-59 aparece no caderno e no gabarito; manter a correspondência explícita. A notícia contemporânea da UNEB/Correio confirma divulgação de gabaritos por códigos. Respostas ainda não transcritas no inventário; verificar visualmente a página única do gabarito antes de importar."
+        },
+        {
+          "ano": 2009,
+          "tipo": "reproducao-secundaria-de-caderno-e-gabarito-segundo-dia",
+          "dia": 2,
+          "caderno": 3,
+          "codigoCaderno": "E-26",
+          "dataAplicacao": "02/02/2009",
+          "url": "https://www.acheprovas.com.br/arquivos/academicas/ba41be39-f5e1-40bf-a8f0-9e7d3301f5f1/prova.pdf",
+          "urlGabarito": "https://www.acheprovas.com.br/arquivos/academicas/ba41be39-f5e1-40bf-a8f0-9e7d3301f5f1/gabarito.pdf",
+          "evidencia": "Caderno reproduzido identifica UNEB 3 E 26 2009, 2º dia, Caderno 3, código E-26. Gabarito reproduzido tem título Segundo Dia/Caderno 3 - E 26. A notícia contemporânea da UNEB/Correio confirma a existência de cadernos 2 e 3 no segundo dia e que o Caderno 3 era válido somente para o vestibular UNEB. A prova contém Matemática e Ciências da Natureza.",
+          "limite": "Fonte secundária, não hospedada em domínio institucional. A correspondência do código E-26 e do Caderno 3 é explícita nos cabeçalhos. Respostas ainda não transcritas no inventário; verificar visualmente a página única do gabarito antes de importar."
         }
       ],
       "observacoesDeRecuperacao": [
