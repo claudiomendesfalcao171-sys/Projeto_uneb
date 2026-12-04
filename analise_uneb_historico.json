@@ -1124,8 +1124,250 @@
             "cienciasDaNatureza": "questões 16–40",
             "totalQuestoes": 40
           },
-          "status": "pdf-oficial-localizado-e-conteudo-parcial-indexado; revisao-integral-e-gabarito-definitivo-pendentes",
-          "limites": "A indexação confirma páginas específicas e um gabarito preliminar no próprio PDF. Não foram transcritas letras do gabarito, nem confirmado gabarito definitivo pós-recursos, nem realizada classificação integral das 40 questões."
+          "status": "pdf-oficial-localizado-com-conteudo-textual-indexado-e-40-questoes-classificadas-tematicamente; gabarito-preliminar-identificado-mas-respostas-nao-transcritas",
+          "limites": "A classificação temática individual foi elaborada a partir dos enunciados indexados no PDF oficial, sem reproduzir os textos das questões. Não foi possível validar visualmente a tabela de respostas do gabarito preliminar, cuja extração textual não expõe as alternativas corretas. Não há confirmação de gabarito definitivo pós-recursos nem revisão integral das figuras e fórmulas presentes no PDF.",
+          "classificacaoTematicaIndividual": [
+            {
+              "questao": 1,
+              "disciplina": "Matemática",
+              "assunto": "Lógica e conjuntos",
+              "recorte": "princípio das casas dos pombos e restrições"
+            },
+            {
+              "questao": 2,
+              "disciplina": "Matemática",
+              "assunto": "Estatística e análise de dados",
+              "recorte": "leitura de frequências e contagem"
+            },
+            {
+              "questao": 3,
+              "disciplina": "Matemática",
+              "assunto": "Matemática financeira",
+              "recorte": "porcentagem e variação percentual"
+            },
+            {
+              "questao": 4,
+              "disciplina": "Matemática",
+              "assunto": "Sequências e números",
+              "recorte": "soma de páginas e progressão aritmética"
+            },
+            {
+              "questao": 5,
+              "disciplina": "Matemática",
+              "assunto": "Sistemas e inequações",
+              "recorte": "contagem sob restrições e limite de tempo"
+            },
+            {
+              "questao": 6,
+              "disciplina": "Matemática",
+              "assunto": "Análise combinatória",
+              "recorte": "distribuição de elementos distintos"
+            },
+            {
+              "questao": 7,
+              "disciplina": "Matemática",
+              "assunto": "Estatística",
+              "recorte": "média, mediana e moda"
+            },
+            {
+              "questao": 8,
+              "disciplina": "Matemática",
+              "assunto": "Probabilidade",
+              "recorte": "probabilidade condicional"
+            },
+            {
+              "questao": 9,
+              "disciplina": "Matemática",
+              "assunto": "Funções e matemática financeira",
+              "recorte": "média ponderada e região de aprovação"
+            },
+            {
+              "questao": 10,
+              "disciplina": "Matemática",
+              "assunto": "Polinômios",
+              "recorte": "relações entre coeficientes e raízes"
+            },
+            {
+              "questao": 11,
+              "disciplina": "Matemática",
+              "assunto": "Função exponencial e logaritmos",
+              "recorte": "modelo de crescimento e estimativa temporal"
+            },
+            {
+              "questao": 12,
+              "disciplina": "Matemática",
+              "assunto": "Trigonometria e funções periódicas",
+              "recorte": "função cosseno e variação periódica"
+            },
+            {
+              "questao": 13,
+              "disciplina": "Matemática",
+              "assunto": "Geometria analítica",
+              "recorte": "ângulos e coordenadas no plano"
+            },
+            {
+              "questao": 14,
+              "disciplina": "Matemática",
+              "assunto": "Geometria espacial",
+              "recorte": "volume de cilindro e comparação de capacidades"
+            },
+            {
+              "questao": 15,
+              "disciplina": "Matemática",
+              "assunto": "Geometria analítica",
+              "recorte": "lugar geométrico e circunferência"
+            },
+            {
+              "questao": 16,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Química geral",
+              "recorte": "ligas metálicas e propriedades de materiais; relações quantitativas"
+            },
+            {
+              "questao": 17,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Biologia celular",
+              "recorte": "osmose, desidratação e conservação de tecidos"
+            },
+            {
+              "questao": 18,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Mecânica",
+              "recorte": "máquinas simples, plano inclinado e trabalho"
+            },
+            {
+              "questao": 19,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Biologia celular",
+              "recorte": "neurônios, potencial de membrana e transmissão nervosa"
+            },
+            {
+              "questao": 20,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Química",
+              "recorte": "reações químicas, estequiometria e termoquímica"
+            },
+            {
+              "questao": 21,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Química",
+              "recorte": "estrutura atômica, geometria molecular e propriedades periódicas"
+            },
+            {
+              "questao": 22,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Eletrodinâmica",
+              "recorte": "geradores elétricos e potência"
+            },
+            {
+              "questao": 23,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Biologia",
+              "recorte": "metabolismo e hipóteses sobre origem da vida"
+            },
+            {
+              "questao": 24,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Eletrostática",
+              "recorte": "condutores, distribuição de cargas e campo elétrico"
+            },
+            {
+              "questao": 25,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Biotecnologia",
+              "recorte": "DNA recombinante e genética"
+            },
+            {
+              "questao": 26,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Química",
+              "recorte": "tabela periódica e propriedades periódicas"
+            },
+            {
+              "questao": 27,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Radioatividade",
+              "recorte": "meia-vida e datação por carbono-14"
+            },
+            {
+              "questao": 28,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Biologia",
+              "recorte": "origem da vida e evolução química"
+            },
+            {
+              "questao": 29,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Química orgânica",
+              "recorte": "funções orgânicas, solubilidade e concentração"
+            },
+            {
+              "questao": 30,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Biologia",
+              "recorte": "virologia, vetores e interação patógeno-hospedeiro"
+            },
+            {
+              "questao": 31,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Eletromagnetismo",
+              "recorte": "ressonância magnética e propriedades magnéticas"
+            },
+            {
+              "questao": 32,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Óptica geométrica",
+              "recorte": "lentes e microscópios"
+            },
+            {
+              "questao": 33,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Biologia molecular",
+              "recorte": "síntese proteica e ação de antibióticos"
+            },
+            {
+              "questao": 34,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Ondulatória",
+              "recorte": "ondas sísmicas, propagação e fenômenos ondulatórios"
+            },
+            {
+              "questao": 35,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Radioatividade",
+              "recorte": "reações nucleares e conceitos de física nuclear"
+            },
+            {
+              "questao": 36,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Química orgânica",
+              "recorte": "alotropia do carbono, estrutura e propriedades dos fulerenos"
+            },
+            {
+              "questao": 37,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Físico-química",
+              "recorte": "equilíbrio ácido-base e acidificação dos oceanos"
+            },
+            {
+              "questao": 38,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Ecologia",
+              "recorte": "níveis tróficos, nutrientes e relações ecológicas"
+            },
+            {
+              "questao": 39,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Matemática aplicada",
+              "recorte": "ordem de grandeza e notação científica"
+            },
+            {
+              "questao": 40,
+              "disciplina": "Ciências da Natureza",
+              "assunto": "Fisiologia humana",
+              "recorte": "fígado, metabolismo e ciclo da ureia"
+            }
+          ]
         },
         {
           "ano": 2013,
