@@ -113,5 +113,5 @@ export function mountClassroom(root,catalog,options){
  discipline.field.addEventListener("change",()=>{const m=modules.find(x=>x.discipline===discipline.field.value);if(m)showModule(m.id)});
  moduleSelect.field.addEventListener("change",()=>showModule(moduleSelect.field.value));
  if(module)showModule(module.id,{restore:!initial,persist:false});
- return {refresh,openModule(id){if(showModule(id)){root.scrollIntoView?.({block:"start"});discipline.field.focus();}}};
+ return {refresh,openModule(id){if(showModule(id)){root.scrollIntoView?.({block:"start"});discipline.field.focus();}},resume(){root.scrollIntoView?.({block:"start"});discipline.field.focus();}};
 }
