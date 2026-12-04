@@ -58,3 +58,7 @@ Meta: uma resolução gratuita principal por questão oficial elegível, sem pro
 ### Segurança da conta — atualização
 
 Alteração de senha autenticada, revogação de todas as sessões ao alterar a senha e consulta/encerramento das demais sessões: código implementado, validação automatizada e implantação pendentes nesta rodada. Não requer migração adicional. A exclusão definitiva permanece pendente.
+
+### Trilhas audiovisuais — interface inicial
+
+A página Videoaulas e seu módulo JavaScript independente (`assets/video-trails.mjs`) foram implementados, com carregamento sob demanda, pesquisa, filtros, indicadores de cobertura, links de aula escrita e de treino por assunto. Somente vídeos com estado verificado e metadados válidos serão exibidos. O catálogo continua sem vídeos; conferência do edital, curadoria, progresso audiovisual e player incorporado permanecem pendentes. Testes da segurança da conta (`54f5b16`) aprovados antes desta rodada.

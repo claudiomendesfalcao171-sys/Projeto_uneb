@@ -1,0 +1,84 @@
+// Rota UNEB — interface de trilhas de vídeo, carregada somente ao abrir a seção.
+const idPattern=/^[a-z0-9][a-z0-9-]{0,160}$/;
+const youtubePattern=/^[A-Za-z0-9_-]{11}$/;
+const normalize=value=>String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+export function isVerifiedVideo(v){
+ return !!v&&youtubePattern.test(v.youtubeId||"")&&v.status==="verified"&&v.free===true&&typeof v.title==="string"&&!!v.title.trim()&&typeof v.channel==="string"&&!!v.channel.trim()&&Number.isInteger(v.durationSeconds)&&v.durationSeconds>0&&/^\d{4}-\d{2}-\d{2}$/.test(v.checkedAt||"")&&["principal","reforco","revisao","exercicios"].includes(v.role);
+}
+export function prepareCatalog(raw){
+ if(raw?.schemaVersion!==1||!Array.isArray(raw.modules)||!Array.isArray(raw.topics))throw Error("Catálogo inválido.");
+ const topics=new Map(),ids=new Set();
+ for(const t of raw.topics){
+  if(!t||!idPattern.test(t.id||"")||topics.has(t.id)||typeof t.discipline!=="string"||typeof t.topic!=="string"||!Array.isArray(t.videos))throw Error("Assunto inválido.");
+  const videos=t.videos.filter(isVerifiedVideo);
+  if(new Set(videos.map(v=>v.youtubeId)).size!==videos.length||videos.filter(v=>v.role==="principal").length>1)throw Error("Vídeos duplicados.");
+  topics.set(t.id,{id:t.id,discipline:t.discipline,topic:t.topic,videos});
+ }
+ const referenced=new Set();
+ const modules=raw.modules.map(m=>{
+  if(!m||!idPattern.test(m.id||"")||ids.has(m.id)||typeof m.discipline!=="string"||typeof m.axis!=="string"||!Number.isInteger(m.order)||!Array.isArray(m.topicIds)||!m.topicIds.length||new Set(m.topicIds).size!==m.topicIds.length)throw Error("Módulo inválido.");
+  ids.add(m.id);
+  const items=m.topicIds.map(id=>{const t=topics.get(id);if(!t||t.discipline!==m.discipline)throw Error("Vínculo curricular inválido.");referenced.add(id);return t});
+  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items};
+ });
+ if(referenced.size!==topics.size)throw Error("Assuntos sem módulo.");
+ return {modules,topics};
+}
+export function coverage(catalog){
+ const all=[...catalog.topics.values()];
+ return {modules:catalog.modules.length,topics:all.length,covered:all.filter(t=>t.videos.some(v=>v.role==="principal")).length,videos:new Set(all.flatMap(t=>t.videos.map(v=>v.youtubeId))).size};
+}
+export function filterTrails(catalog,{discipline="",query="",status=""}={}){
+ const term=normalize(query);
+ return catalog.modules.filter(m=>!discipline||m.discipline===discipline).map(m=>{
+  const full=normalize(m.axis+" "+m.discipline).includes(term);
+  const topics=m.topics.filter(t=>{
+   const available=t.videos.some(v=>v.role==="principal");
+   return (!status||(status==="covered"?available:!available))&&(full||normalize(t.topic+" "+t.videos.map(v=>v.title+" "+v.channel).join(" ")).includes(term));
+  });
+  return {...m,topics};
+ }).filter(m=>m.topics.length);
+}
+export function topicResources(topic,matrix,questions,lessons){
+ const group=matrix?.disciplines?.find(d=>d.name===topic.discipline);
+ const allowed=group?.disciplines||[topic.discipline];
+ const match=x=>allowed.includes(x.disciplina)&&x.topic===topic.topic;
+ return {questions:questions.filter(match),lessons:lessons.filter(match)};
+}
+function duration(seconds){const m=Math.ceil(seconds/60);return m<60?m+" min":Math.floor(m/60)+" h "+m%60+" min"}
+const roles={principal:"Aula principal",reforco:"Reforço",revisao:"Revisão",exercicios:"Exercícios"};
+
+export function mountVideoTrails(root,catalog,options){
+ const counts=coverage(catalog),disciplines=[...new Set(catalog.modules.map(m=>m.discipline))];
+ root.innerHTML='<div class="video-page"><div class="section-heading"><div><p class="eyebrow">TRILHAS DE APRENDIZAGEM</p><h1>Videoaulas</h1><p class="m">Estude por disciplina, eixo e assunto, com aulas gratuitas selecionadas.</p></div></div>'+
+ '<div class="grid video-metrics">'+[["Módulos",counts.modules],["Assuntos catalogados",counts.topics],["Assuntos com aula principal",counts.covered+"/"+counts.topics],["Vídeos verificados",counts.videos]].map(([label,n])=>'<article class="card"><div class="n">'+n+'</div><div class="m">'+label+'</div></article>').join("")+'</div>'+
+ '<section class="card"><p class="m">Estrutura derivada da matriz curricular atual; a conferência integral do edital ainda está pendente. Só são exibidos vídeos gratuitos com metadados verificados. Ausência de vídeo não significa ausência do assunto no edital.</p><div class="video-filters">'+
+ '<label>Disciplina<select id="video-discipline"><option value="">Todas as disciplinas</option>'+disciplines.map(d=>'<option value="'+esc(d)+'">'+esc(d)+'</option>').join("")+'</select></label>'+
+ '<label>Busca<input id="video-search" type="search" placeholder="Assunto, eixo ou título"></label>'+
+ '<label>Disponibilidade<select id="video-status"><option value="">Todos os assuntos</option><option value="covered">Com aula principal</option><option value="gap">Aguardando aula principal</option></select></label></div></section>'+
+ '<p class="m" id="video-results-count" role="status" aria-live="polite"></p><div id="video-results"></div></div>';
+ const select=root.querySelector("#video-discipline"),search=root.querySelector("#video-search"),status=root.querySelector("#video-status"),results=root.querySelector("#video-results"),counter=root.querySelector("#video-results-count");
+ const openIds=new Set();
+ const redraw=()=>{
+  for(const node of results.querySelectorAll("details[data-module]")){if(node.open)openIds.add(node.dataset.module);else openIds.delete(node.dataset.module)}
+  const filtered=filterTrails(catalog,{discipline:select.value,query:search.value,status:status.value});
+  const unique=new Set(filtered.flatMap(m=>m.topics.map(t=>t.id)));
+  counter.textContent=filtered.length+" módulo(s) · "+unique.size+" assunto(s)";
+  if(!filtered.length){results.innerHTML='<div class="card"><h3>Nenhum resultado</h3><p>Altere os filtros ou a busca.</p></div>';return}
+  results.innerHTML=filtered.map(m=>'<details class="card video-module" data-module="'+esc(m.id)+'" '+(openIds.has(m.id)||search.value.trim()?'open':'')+'><summary><div><span class="m">'+esc(m.discipline)+'</span><h3>'+esc(m.axis)+'</h3></div><span class="m">'+m.topics.filter(t=>t.videos.some(v=>v.role==="principal")).length+'/'+m.topics.length+' assuntos com aula</span></summary><div class="video-topic-list">'+m.topics.map(t=>{
+   const r=topicResources(t,options.matrix,options.questions,options.lessons);
+   const videos=t.videos.map(v=>'<article class="video-resource"><div><span class="m">'+roles[v.role]+' · '+duration(v.durationSeconds)+'</span><h4>'+esc(v.title)+'</h4><p class="m">'+esc(v.channel)+' · verificado em '+esc(v.checkedAt)+'</p></div><a href="https://www.youtube.com/watch?v='+esc(v.youtubeId)+'" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></article>').join("");
+   return '<article class="video-topic"><h4>'+esc(t.topic)+'</h4>'+(!t.videos.some(v=>v.role==="principal")?'<p class="m">Aula principal aguardando curadoria.</p>':'')+videos+
+    '<div class="row">'+(r.lessons.length?'<button data-lesson="'+esc(r.lessons[0].id)+'">Estudar aula escrita</button>':'')+(r.questions.length?'<button data-practice="'+esc(t.id)+'">Praticar '+r.questions.length+' questão(ões)</button>':'')+'</div>'+(!r.lessons.length&&!r.questions.length?'<p class="m">Ainda não há aula escrita nem questões vinculadas a este assunto.</p>':'')+'</article>';
+  }).join("")+'</div></details>').join("");
+ };
+ for(const element of [select,search,status])element.addEventListener(element===search?"input":"change",redraw);
+ results.addEventListener("click",event=>{
+  const button=event.target.closest("button");if(!button||!results.contains(button))return;
+  if(button.dataset.lesson&&options.lessons.some(l=>l.id===button.dataset.lesson))options.onLesson(button.dataset.lesson);
+  if(button.dataset.practice){const t=catalog.topics.get(button.dataset.practice);if(!t)return;const r=topicResources(t,options.matrix,options.questions,options.lessons);if(r.questions.length)options.onPractice(r.questions[0]);}
+ });
+ redraw();
+}
