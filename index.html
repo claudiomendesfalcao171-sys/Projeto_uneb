@@ -391,6 +391,58 @@ function archiveScore(paper,data){
  }
  return result;
 }
+function archiveDiagnosis(progress=readArchiveProgress()){
+ const totals={valid:0,annulled:0,answered:0,verifiedAvailable:0,verifiedChecked:0,verifiedCorrect:0,manualChecked:0,manualCorrect:0,ungraded:0},subjects=new Map(),topics=new Map(),papers=[];
+ function add(map,key,correct,metadata){
+  const row=map.get(key)||{...metadata,n:0,c:0};
+  row.n++;row.c+=correct?1:0;map.set(key,row);
+ }
+ for(const exam of archiveEditions())for(const day of exam.days){
+  const paper=archivePaper(exam.id,day.id),data=progress[exam.id+":"+day.id]||{};
+  if(!paper)continue;
+  const score=archiveScore(paper,data);
+  for(const key of Object.keys(totals))totals[key]+=score[key];
+  papers.push({edition:exam.title,day:day.label,...score});
+  for(let n=1;n<=day.questions;n++){
+   const q=paper.questions.get(n),x=data[n]||{},key=archiveKey(q,x);
+   if(key.kind!=="verified"||!/^[A-E]$/.test(x.answer||"")||!q?.discipline)continue;
+   const correct=x.answer===key.key;
+   add(subjects,q.discipline,correct,{discipline:q.discipline});
+   if(q.topic&&q.topic!=="Topic classification pending")add(topics,q.discipline+" — "+q.topic,correct,{discipline:q.discipline,topic:q.topic});
+  }
+ }
+ const byAccuracy=(a,b)=>a.c/a.n-b.c/b.n||b.n-a.n||a.discipline.localeCompare(b.discipline,"pt-BR");
+ const subjectRows=[...subjects.values()].sort(byAccuracy),topicRows=[...topics.values()].sort(byAccuracy);
+ // Distinct questions, not repeated attempts. Small samples are not mastery estimates.
+ const priorities=topicRows.filter(row=>row.n>=3&&row.c/row.n<0.7).slice(0,5);
+ return {totals,papers,subjects:subjectRows,topics:topicRows,priorities};
+}
+async function loadArchiveDiagnosis(){
+ const target=document.getElementById("official-diagnosis");if(!target)return;
+ const owner=S.user;
+ try{
+  if(!HISTORICAL_QUESTION_DATA){
+   const response=await fetch("/historico_questoes.json",{cache:"no-store"});
+   if(!response.ok)throw new Error("catalogue unavailable");
+   const data=await response.json();if(!Array.isArray(data.editions))throw new Error("invalid catalogue");
+   HISTORICAL_QUESTION_DATA=data;
+  }
+  if(S.user!==owner||S.view!=="prog"||document.getElementById("official-diagnosis")!==target)return;
+  const d=archiveDiagnosis(),s=d.totals;
+  const ratio=(c,n)=>n?Math.round(c/n*100)+"% ("+c+"/"+n+")":"No graded answers";
+  const rows=d.subjects.map(row=>'<li><b>'+esc(row.discipline)+'</b> — '+ratio(row.c,row.n)+(row.n<3?' · small sample':'')+'</li>').join("");
+  const priorities=d.priorities.map(row=>'<li><b>'+esc(row.discipline+' — '+row.topic)+'</b> · '+ratio(row.c,row.n)+'</li>').join("");
+  const papers=d.papers.filter(p=>p.answered).map(p=>'<li>'+esc(p.edition+' · '+p.day)+' — '+p.answered+'/'+p.valid+' answered · '+ratio(p.verifiedCorrect,p.verifiedChecked)+'</li>').join("");
+  target.innerHTML='<h3>Performance on official UNEB exams</h3><p class="m">Separate from original-question attempts and XP. These are current answers saved on this device, not a record of repeated attempts. Annulled questions are excluded.</p>'+
+   '<div class="grid"><div><b>'+s.answered+'/'+s.valid+'</b><p class="m">Valid questions answered</p></div><div><b>'+ratio(s.verifiedCorrect,s.verifiedChecked)+'</b><p class="m">Verified official keys</p></div><div><b>'+ratio(s.manualCorrect,s.manualChecked)+'</b><p class="m">Manual keys (not used in diagnosis)</p></div><div><b>'+s.ungraded+'</b><p class="m">Awaiting a key</p></div></div>'+
+   (rows?'<h4>Performance by historical subject</h4><ul>'+rows+'</ul>':'<p>No answers with verified keys yet.</p>')+
+   (priorities?'<h4>Topics to revisit based on official questions</h4><p class="m">At least three distinct graded questions and less than 70% accuracy. This is an early signal, not an official cutoff or a mastery estimate.</p><ul>'+priorities+'</ul>':'<p class="m">More verified answers are needed to identify weak topics reliably.</p>')+
+   (papers?'<details><summary>Progress by booklet</summary><ul>'+papers+'</ul></details>':'')+
+   '<button class="p" onclick="go(\'archive\')">Practice official exams</button>';
+ }catch{
+  if(S.user===owner&&S.view==="prog"&&document.getElementById("official-diagnosis")===target)target.innerHTML='<h3>Performance on official UNEB exams</h3><p role="alert">Catalogue unavailable. Reopen progress to retry.</p>';
+ }
+}
 function saveArchiveField(examId,dayId,number,field,value){
  const paper=archivePaper(examId,dayId);
  if(!paper||!Number.isInteger(number)||number<1||number>paper.day.questions||!["answer","key"].includes(field)||!["","A","B","C","D","E"].includes(value))return;
@@ -446,7 +498,7 @@ async function renderArchive(){
   const handler=field=>'saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\''+field+'\',this.value)';
   return '<div class="card" style="padding:9px;margin:0"><b>Question '+n+'</b>'+(q?'<p class="m">'+esc(q.discipline)+' · '+esc(q.topic)+'</p>':'')+
    (k.kind==="annulled"?'<p>Annulled</p>':'<label class="m" for="archive-a-'+n+'">Your answer</label><select id="archive-a-'+n+'" aria-label="Your answer to question '+n+'" onchange="'+handler("answer")+'"><option value="">Blank</option>'+opts("answer")+'</select>'+
-   (k.kind==="verified"?'<p class="m">Verified official key</p>':'<label class="m" for="archive-k-'+n+'">Manual answer key</label><select id="archive-k-'+n+'" aria-label="Manual key for question '+n+'" onchange="'+handler("key")+'"><option value="">Not provided</option>'+opts("key")+'</select>'))+
+   (k.kind==="verified"?'<p class="m">Official answer key (verified)</p>':'<label class="m" for="archive-k-'+n+'">Manual answer key</label><select id="archive-k-'+n+'" aria-label="Manual key for question '+n+'" onchange="'+handler("key")+'"><option value="">Not provided</option>'+opts("key")+'</select>'))+
    '<p class="m" id="archive-status-'+n+'" aria-live="polite">'+esc(archiveRowStatus(q,x))+'</p></div>';
  }).join("")+
  '</div><p class="m">Answers are saved on this device for the signed-in account. They are included in study backups but are not yet synced to the cloud.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
@@ -1919,11 +1971,13 @@ function prog(){
   <div class="card"><h3>Performance by subject area</h3><p class="m">Compare your accuracy and the number of questions you have attempted in each subject area.</p></div>
   ${rows}
   ${disciplineHtml}
+  <section class="card" id="official-diagnosis"><h3>Performance on official UNEB exams</h3><p role="status">Loading official exam progress…</p></section>
   ${weakHtml}
   ${masteredHtml}
   ${lessonHtml}
   <div class="card"><h3>Activity over the last 30 days</h3><p class="m">${recentTotal} questions answered across ${recentActive} active days. Each bar represents one day; hover over it to see the number of questions.</p>${chart}</div>
   <div class="card"><b>How to interpret this diagnosis</b><p class="m">Recommendations are automatic rules based on your answer history, questions already seen, and completed lessons. The system cannot yet determine on its own whether an error comes from a content gap, reading difficulty, a calculation mistake, or distraction.</p></div>`);
+  void loadArchiveDiagnosis();
 }
 start();
 </script>
