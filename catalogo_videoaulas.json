@@ -1989,6 +1989,10 @@
           "stage": "study"
         },
         {
+          "videoId": "NuIKXgcBBnY",
+          "stage": "study"
+        },
+        {
           "videoId": "8Odjs6gmMRA",
           "stage": "study"
         },
@@ -2872,6 +2876,10 @@
         {
           "videoId": "JbzM3wtWOUU",
           "stage": "review"
+        },
+        {
+          "videoId": "LVrX8vYrODU",
+          "stage": "practice"
         }
       ]
     },
@@ -6128,6 +6136,22 @@
           "metadataSourceUrl": "https://glasp.co/youtube/izGN-6VrBM8",
           "scopeNote": "Transcrição indexada indica exercícios de MCU. Página direta indisponível.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "NuIKXgcBBnY",
+          "title": "Gráficos do movimento uniforme e do MUV — teoria e exercícios",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=NuIKXgcBBnY",
+          "scopeNote": "Metadados identificados em resultado público do YouTube. Complementa a interpretação de gráficos de MU e MUV; reprodução não testada.",
+          "playbackVerified": false,
+          "publishedAt": "2020-08-29"
         }
       ]
     },
@@ -6879,6 +6903,21 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=FrP6Z2N0X44",
           "scopeNote": "Entalpia e lei de Hess conforme descrição; não cobre toda a estequiometria.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "HRiAwJJ_nfU",
+          "title": "Estequiometria: resolução de exercícios",
+          "channel": "Curso Enem Gratuito",
+          "role": "exercicios",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://blogdoenem.com.br/estequiometria-quimica-enem/",
+          "scopeNote": "Página do Blog do Enem identifica a professora Larissa Santos e vincula este vídeo. A abertura direta falhou; manter pendente.",
+          "playbackVerified": false
         }
       ]
     },
@@ -7489,6 +7528,22 @@
           "metadataSourceUrl": "https://glasp.co/youtube/EN8srOjtQpw",
           "scopeNote": "Candidato identificado por índice de conteúdo. Consulta direta indisponível.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "LVrX8vYrODU",
+          "title": "Primeira lei de Mendel: como resolver exercícios",
+          "channel": "Paulo Jubilut",
+          "role": "exercicios",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=LVrX8vYrODU",
+          "scopeNote": "Descrição indexada apresenta resolução de problema de herança recessiva e quadro de Punnett. Reprodução não testada.",
+          "playbackVerified": false,
+          "publishedAt": "2021-10-18"
         }
       ]
     },
