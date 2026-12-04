@@ -53,6 +53,47 @@ body.focus-mode .focus-exit{display:block}
 @media(max-width:520px){header{align-items:flex-start;flex-direction:column}header #who{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:5px}main{padding:10px}nav button{flex:1 1 auto}.settings-toolbar button{flex:1 1 auto}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+
+.dashboard{display:flex;flex-direction:column;gap:18px}
+.dashboard-heading,.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.dashboard-heading h1{margin:.1em 0;font-size:clamp(1.7rem,3vw,2.35rem);letter-spacing:-.05em}
+.eyebrow{margin:0 0 5px;color:var(--az);font-size:10px;font-weight:850;letter-spacing:.13em}
+.dashboard-date{padding:7px 11px;border:1px solid var(--bd);border-radius:999px;background:var(--card);color:var(--mut);font-size:12px;white-space:nowrap}
+.dashboard-hero{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow:hidden;min-height:218px;padding:28px 32px;border:1px solid color-mix(in srgb,var(--az) 28%,var(--bd));border-radius:22px;background:linear-gradient(115deg,color-mix(in srgb,var(--az) 13%,var(--card)),var(--card) 72%);box-shadow:var(--shadow)}
+.hero-copy{position:relative;z-index:1;max-width:650px}
+.hero-kicker{font-size:10px;font-weight:850;letter-spacing:.14em;color:var(--az)}
+.dashboard-hero h2{margin:7px 0;font-size:clamp(1.4rem,2.8vw,2rem);letter-spacing:-.04em}
+.dashboard-hero p{max-width:620px;color:var(--mut)}
+.hero-primary,.hero-secondary{margin-top:8px;padding:11px 16px;font-weight:750}
+.hero-primary{background:var(--az);color:white;border-color:var(--az)}
+.hero-secondary{background:var(--card)}
+.hero-mark{position:relative;flex:0 0 150px;width:150px;height:150px;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--az) 25%,transparent);border-radius:50%;background:color-mix(in srgb,var(--az) 8%,transparent)}
+.hero-mark span{font-size:82px;font-weight:850;letter-spacing:-.1em;color:color-mix(in srgb,var(--az) 35%,var(--card))}
+.hero-mark i,.hero-mark b{position:absolute;display:block;border-radius:50%;border:2px solid var(--de);width:105px;height:105px;transform:rotate(-28deg) scaleY(.45)}
+.hero-mark b{width:128px;height:128px;border-color:var(--az);transform:rotate(48deg) scaleY(.45)}
+.dashboard-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.metric-card{position:relative;min-width:0;padding:16px;border:1px solid var(--bd);border-radius:15px;background:var(--card);box-shadow:var(--shadow)}
+.metric-icon{display:inline-grid;place-items:center;width:28px;height:28px;margin-bottom:8px;border-radius:9px;background:var(--surface);color:var(--az);font-weight:800}
+.metric-card .n{font-size:28px}.metric-card .n small{font-size:14px;color:var(--mut)}
+.section-heading{margin:6px 0 10px}.section-heading h2{margin:0;font-size:1.3rem}
+.quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.quick-card{display:flex;flex-direction:column;align-items:flex-start;min-height:165px;padding:17px;text-align:left;border:1px solid var(--bd);border-radius:15px;background:var(--card);box-shadow:var(--shadow)}
+.quick-card:hover{border-color:var(--az);transform:translateY(-2px);box-shadow:0 12px 25px rgba(28,48,82,.1)}
+.quick-icon{display:grid;place-items:center;width:34px;height:34px;margin-bottom:10px;border-radius:10px;background:color-mix(in srgb,var(--az) 10%,var(--card));color:var(--az);font-size:18px;font-weight:800}
+.quick-title{font-size:15px;font-weight:800;color:var(--ink)}
+.quick-description{margin-top:4px;color:var(--mut);font-size:12px;line-height:1.45}
+.quick-link{display:flex;gap:7px;align-items:center;margin-top:auto;padding-top:12px;color:var(--az);font-size:12px;font-weight:800}
+.dashboard-lower{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr);gap:14px}
+.dashboard-lower>.card{margin:0}
+.area-progress{margin:15px 0}
+.area-progress>div:first-child{display:flex;justify-content:space-between;gap:10px;margin-bottom:6px;font-size:13px}
+.area-progress>div:first-child span{color:var(--mut);font-variant-numeric:tabular-nums}
+.next-card h2{font-size:1.25rem}
+.next-number{font-size:34px;font-weight:850;line-height:1.2;color:var(--az)}
+.next-divider{height:1px;margin:18px 0;background:var(--bd)}
+@media(max-width:850px){.dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-mark{flex-basis:110px;width:110px;height:110px}.hero-mark span{font-size:60px}}
+@media(max-width:560px){.dashboard-heading{align-items:flex-start;flex-direction:column;gap:6px}.dashboard-date{white-space:normal}.dashboard-hero{min-height:0;padding:20px}.hero-mark{display:none}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-card{min-height:155px;padding:13px}.dashboard-lower{grid-template-columns:1fr}.section-heading{align-items:flex-start;flex-direction:column;gap:8px}}
+@media(max-width:360px){.quick-grid{grid-template-columns:1fr}.dashboard-metrics{gap:8px}.metric-card{padding:12px}}
 /* ===== DESIGN SYSTEM / EXPERIÊNCIA DE NAVEGAÇÃO ===== */
 :root{--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff;--shadow:0 8px 24px rgba(28,48,82,.06);--radius:16px}
 :root[data-theme="light"]{color-scheme:light;--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff}
@@ -1160,13 +1201,27 @@ function go(v){
   if(v==="home"){
     const accs=AREAS.map(a=>[a,areaAcc(a)]).filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1]);
     const weak=accs[0],due=dueList().length,hoje=S.d.log[today()]||0;
-    shell(`<div class="card"><h2>Seu plano de hoje</h2>
-    <p>${due?`Você tem <b>${due}</b> questão(ões) para revisar agora.`:"Nenhuma revisão pendente."} ${weak?`Seu ponto mais fraco é <b>${weak[0]}</b> (${Math.round(weak[1]*100)}% de acertos).`:"Responda algumas questões para eu descobrir seus pontos fracos."}</p>
-    <div class="row"><button class="p" onclick="go('plan')">Ver planejamento</button><button onclick="startQuiz('adapt')">Treino inteligente (10)</button>
-    ${due?`<button onclick="go('review')">Revisar agora</button>`:""}</div></div>
-    <div class="grid"><div class="card"><div class="n">${S.d.streak}</div><div class="m">dias seguidos</div></div>
-    <div class="card"><div class="n">${S.d.xp}</div><div class="m">pontos</div></div>
-    <div class="card"><div class="n">${hoje}</div><div class="m">questões hoje</div></div></div>`);
+    const completedLessons=L.filter(l=>isLessonCompleted(l.id)).length;
+    const recommendation=due
+      ? `Você tem <b>${due}</b> questão(ões) aguardando revisão. Comece por elas para consolidar o que já estudou.`
+      : weak
+        ? `Seu menor aproveitamento registrado está em <b>${esc(weak[0])}</b> (${Math.round(weak[1]*100)}%). Um treino direcionado pode ajudar a fortalecer essa área.`
+        : "Faça seu primeiro treino para que a plataforma identifique seus pontos fortes e os assuntos que merecem mais atenção.";
+    const quick=[["learn","▤","Aprender","Teoria, exemplos e conteúdos organizados."],["study","✎","Banco de questões","Monte treinos por disciplina, assunto e dificuldade."],["sim","◷","Simulados","Pratique com estrutura e tempo de prova."],["review","↻","Revisão","Retome questões vencidas e seus erros."],["flash","▣","Flashcards","Revise conceitos com repetição espaçada."],["prog","▥","Meu desempenho","Acompanhe acertos e evolução por área."]];
+    shell(`<div class="dashboard">
+      <div class="dashboard-heading"><div><p class="eyebrow">ROTA UNEB · PAINEL DE ESTUDOS</p><h1>Organize sua próxima sessão</h1><p class="m">Um ponto de partida claro para estudar, praticar e acompanhar sua evolução.</p></div><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>
+      <section class="dashboard-hero"><div class="hero-copy"><span class="hero-kicker">PRÓXIMO PASSO</span><h2>${due?"Hora de revisar":weak?"Fortaleça sua área prioritária":"Comece pelo treino inteligente"}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${due?"go('review')":'startQuiz("adapt")'}">${due?"Revisar agora":"Iniciar treino inteligente"}</button><button class="hero-secondary" onclick="go('plan')">Ver planejamento</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
+      <div class="dashboard-metrics">
+        <article class="metric-card"><span class="metric-icon">✓</span><div class="n">${hoje}</div><div class="m">Questões hoje</div></article>
+        <article class="metric-card"><span class="metric-icon">↗</span><div class="n">${S.d.streak}</div><div class="m">Dias seguidos</div></article>
+        <article class="metric-card"><span class="metric-icon">✦</span><div class="n">${S.d.xp}</div><div class="m">Pontos acumulados</div></article>
+        <article class="metric-card"><span class="metric-icon">▤</span><div class="n">${completedLessons}<small> / ${L.length}</small></div><div class="m">Aulas concluídas</div></article>
+      </div>
+      <div class="section-heading"><div><p class="eyebrow">ACESSO RÁPIDO</p><h2>O que você quer fazer?</h2></div><span class="m">Escolha uma etapa para continuar</span></div>
+      <div class="quick-grid">${quick.map(([view,icon,title,description])=>`<button type="button" class="quick-card" onclick="go('${view}')"><span class="quick-icon" aria-hidden="true">${icon}</span><span class="quick-title">${title}</span><span class="quick-description">${description}</span><span class="quick-link">Abrir <span aria-hidden="true">→</span></span></button>`).join("")}</div>
+      <section class="dashboard-lower"><div class="card"><div class="section-heading"><div><p class="eyebrow">ACOMPANHAMENTO</p><h2>Áreas de estudo</h2></div><button onclick="go('prog')">Ver progresso</button></div>${accs.length?accs.map(([area,value])=>`<div class="area-progress"><div><b>${esc(area)}</b><span>${Math.round(value*100)}%</span></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,value*100))}%"></i></div></div>`).join(""):'<p class="m">Seu desempenho por área aparecerá aqui depois das primeiras respostas.</p>'}</div>
+      <div class="card next-card"><p class="eyebrow">SUA ROTINA</p><h2>Planejamento de estudos</h2><p>Distribua os conteúdos, acompanhe tarefas e mantenha uma rotina sustentável.</p><button class="p" onclick="go('plan')">Abrir planejamento</button><div class="next-divider"></div><p class="eyebrow">REVISÃO PENDENTE</p><div class="next-number">${due}</div><p class="m">${due?"questões prontas para revisar":"Nenhuma questão vencida no momento"}</p><button onclick="go('review')">Acessar revisão</button></div></section>
+    </div>`);
   }
   if(v==="plan")renderPlanner();
   if(v==="learn")renderLearn();
