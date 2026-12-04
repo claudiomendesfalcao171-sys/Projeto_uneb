@@ -461,6 +461,16 @@
       "order": 1,
       "topicIds": [
         "historia-atualidades--historia-geral"
+      ],
+      "objectives": [
+        {
+          "id": "mod-historia-atualidades-01-obj-01",
+          "label": "Comparar estruturas de poder, economia e cultura das sociedades antigas orientais e ocidentais.",
+          "sourcePages": [
+            72
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -475,6 +485,35 @@
         "historia-atualidades--economia-acucareira-colonial",
         "historia-atualidades--salvador-como-capital-colonial",
         "historia-atualidades--historia-da-bahia"
+      ],
+      "objectives": [
+        {
+          "id": "mod-historia-atualidades-02-obj-01",
+          "label": "Relacionar expansão comercial europeia, formação dos Estados nacionais e conquista colonial em três continentes.",
+          "sourcePages": [
+            72,
+            73
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-02-obj-02",
+          "label": "Analisar administração colonial portuguesa, fundação de Salvador e presença francesa e neerlandesa.",
+          "sourcePages": [
+            72,
+            73
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-02-obj-03",
+          "label": "Explicar emancipações americanas, revoltas coloniais brasileiras e efeitos da transferência da corte portuguesa.",
+          "sourcePages": [
+            72,
+            73
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -485,6 +524,26 @@
       "topicIds": [
         "historia-atualidades--revolucao-industrial",
         "historia-atualidades--revolucao-industrial-e-trabalho"
+      ],
+      "objectives": [
+        {
+          "id": "mod-historia-atualidades-03-obj-01",
+          "label": "Relacionar Iluminismo às revoluções inglesa e francesa.",
+          "sourcePages": [
+            72,
+            73
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-03-obj-02",
+          "label": "Explicar industrialização, liberalismo, socialismo, organização dos trabalhadores e expansão imperialista.",
+          "sourcePages": [
+            72,
+            73
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -496,6 +555,24 @@
         "historia-atualidades--brasil-imperio",
         "historia-atualidades--abolicao-e-interesses-economicos",
         "historia-atualidades--movimentos-sociais-da-primeira-republica"
+      ],
+      "objectives": [
+        {
+          "id": "mod-historia-atualidades-04-obj-01",
+          "label": "Comparar os períodos imperial e regencial brasileiros.",
+          "sourcePages": [
+            73
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-04-obj-02",
+          "label": "Analisar Guerra do Paraguai, abolição, imigração e conflitos sociais na transição republicana.",
+          "sourcePages": [
+            73
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -506,6 +583,44 @@
       "topicIds": [
         "historia-atualidades--era-vargas",
         "historia-atualidades--democracia-antiga-e-moderna"
+      ],
+      "objectives": [
+        {
+          "id": "mod-historia-atualidades-05-obj-01",
+          "label": "Relacionar guerras mundiais, Revolução Russa, crise de 1929, totalitarismos e transformações políticas brasileiras.",
+          "sourcePages": [
+            73,
+            74
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-05-obj-02",
+          "label": "Interpretar bipolaridade, descolonização, movimentos políticos latino-americanos e ditaduras.",
+          "sourcePages": [
+            73,
+            74
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-05-obj-03",
+          "label": "Contextualizar conflitos do Oriente Médio, contracultura e democratização.",
+          "sourcePages": [
+            73,
+            74
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-05-obj-04",
+          "label": "Analisar transformações do socialismo soviético e chinês e integração econômica regional.",
+          "sourcePages": [
+            73,
+            74
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -518,6 +633,26 @@
         "historia-atualidades--mudancas-climaticas-e-eventos-extremos",
         "historia-atualidades--risco-ambiental-e-urbanizacao",
         "historia-atualidades--globalizacao-e-geopolitica"
+      ],
+      "objectives": [
+        {
+          "id": "mod-historia-atualidades-06-obj-01",
+          "label": "Relacionar globalização, desigualdades internacionais, identidades religiosas, movimentos sociais e meio ambiente.",
+          "sourcePages": [
+            73,
+            74
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-06-obj-02",
+          "label": "Interpretar circulação de informação e mudanças na organização da sociedade contemporânea.",
+          "sourcePages": [
+            73,
+            74
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -527,6 +662,24 @@
       "order": 7,
       "topicIds": [
         "historia-atualidades--mundo-feudal-e-formacao-do-mundo-islamico"
+      ],
+      "objectives": [
+        {
+          "id": "mod-historia-atualidades-07-obj-01",
+          "label": "Comparar economia, hierarquias e instituições feudais.",
+          "sourcePages": [
+            72
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-historia-atualidades-07-obj-02",
+          "label": "Contextualizar formação e expansão histórica das sociedades islâmicas.",
+          "sourcePages": [
+            72
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -537,6 +690,24 @@
       "topicIds": [
         "geografia--cartografia-e-escala",
         "geografia--geopolitica-e-leitura-de-mapas"
+      ],
+      "objectives": [
+        {
+          "id": "mod-geografia-01-obj-01",
+          "label": "Interpretar coordenadas, escalas e projeções cartográficas.",
+          "sourcePages": [
+            74
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-geografia-01-obj-02",
+          "label": "Explicar movimentos terrestres, estrutura planetária e interação de subsistemas.",
+          "sourcePages": [
+            74
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -550,6 +721,26 @@
         "geografia--mudancas-climaticas-e-vulnerabilidade-socioambiental",
         "geografia--mudancas-climaticas-e-eventos-extremos",
         "geografia--bioma-caatinga-e-semiarido"
+      ],
+      "objectives": [
+        {
+          "id": "mod-geografia-02-obj-01",
+          "label": "Relacionar dinâmica geológica, relevo, clima, solos, vegetação e águas.",
+          "sourcePages": [
+            74,
+            76
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-geografia-02-obj-02",
+          "label": "Analisar apropriação de recursos naturais e impactos ambientais urbanos e rurais.",
+          "sourcePages": [
+            74,
+            76
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -561,6 +752,26 @@
         "geografia--geografia-urbana",
         "geografia--risco-ambiental-e-urbanizacao",
         "geografia--ilhas-de-calor-e-planejamento-urbano"
+      ],
+      "objectives": [
+        {
+          "id": "mod-geografia-03-obj-01",
+          "label": "Interpretar crescimento, composição, migrações e emprego no Brasil e no mundo.",
+          "sourcePages": [
+            74,
+            75
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-geografia-03-obj-02",
+          "label": "Analisar metropolização, redes urbanas e relações entre campo e cidade.",
+          "sourcePages": [
+            74,
+            75
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -572,6 +783,24 @@
         "geografia--globalizacao-e-geopolitica",
         "geografia--globalizacao-e-cultura",
         "geografia--geografia-do-brasil"
+      ],
+      "objectives": [
+        {
+          "id": "mod-geografia-04-obj-01",
+          "label": "Interpretar blocos econômicos, relações internacionais, divisão do trabalho e reorganização territorial.",
+          "sourcePages": [
+            75
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-geografia-04-obj-02",
+          "label": "Analisar comércio, serviços e circulação de capitais em diferentes escalas.",
+          "sourcePages": [
+            75
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -583,6 +812,26 @@
         "geografia--geografia-do-brasil",
         "geografia--geopolitica-e-leitura-de-mapas",
         "geografia--bioma-caatinga-e-semiarido"
+      ],
+      "objectives": [
+        {
+          "id": "mod-geografia-05-obj-01",
+          "label": "Relacionar planejamento territorial, desigualdades regionais e organização socioeconômica brasileira.",
+          "sourcePages": [
+            75,
+            76
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-geografia-05-obj-02",
+          "label": "Contextualizar ocupação, uso da terra, ambientes e economia do Nordeste e da Bahia.",
+          "sourcePages": [
+            75,
+            76
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -593,6 +842,35 @@
       "topicIds": [
         "geografia--logistica-transportes-e-producao-agropecuaria",
         "geografia--espaco-agrario-e-estrutura-fundiaria"
+      ],
+      "objectives": [
+        {
+          "id": "mod-geografia-06-obj-01",
+          "label": "Comparar agricultura mundial e brasileira, políticas agrícolas, biotecnologia, agricultura orgânica e estrutura fundiária.",
+          "sourcePages": [
+            74,
+            75
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-geografia-06-obj-02",
+          "label": "Explicar localização industrial, mudanças tecnológicas e distribuição territorial da produção.",
+          "sourcePages": [
+            74,
+            75
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-geografia-06-obj-03",
+          "label": "Comparar fontes energéticas, políticas de energia, transportes e comunicação.",
+          "sourcePages": [
+            74,
+            75
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -602,6 +880,16 @@
       "order": 1,
       "topicIds": [
         "matematica--logica-matematica"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-01-obj-01",
+          "label": "Analisar proposições, operações lógicas e suas propriedades.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -614,6 +902,24 @@
         "matematica--progressoes",
         "matematica--razao-e-proporcao",
         "matematica--minimo-multiplo-comum-em-contexto"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-02-obj-01",
+          "label": "Operar com conjuntos numéricos e números complexos nas formas algébrica e polar.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-02-obj-02",
+          "label": "Resolver problemas com propriedades operatórias e sequências numéricas.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -625,6 +931,32 @@
         "matematica--progressoes",
         "matematica--analise-combinatoria",
         "matematica--probabilidade"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-03-obj-01",
+          "label": "Resolver problemas com progressões aritméticas e geométricas.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-03-obj-02",
+          "label": "Aplicar princípios de contagem, arranjos, permutações, combinações e expansão binomial.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-03-obj-03",
+          "label": "Calcular probabilidades em espaços amostrais finitos.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -636,6 +968,32 @@
         "matematica--funcoes",
         "matematica--equacoes",
         "matematica--funcao-quadratica-e-valor-maximo"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-04-obj-01",
+          "label": "Operar com polinômios e resolver equações polinomiais.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-04-obj-02",
+          "label": "Interpretar funções afins, quadráticas, modulares, exponenciais e logarítmicas.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-04-obj-03",
+          "label": "Resolver equações e inequações associadas às funções e interpretar gráficos.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -646,6 +1004,32 @@
       "topicIds": [
         "matematica--geometria",
         "matematica--plano-cartesiano-e-distancia"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-05-obj-01",
+          "label": "Aplicar congruência, semelhança, perímetros e áreas de figuras planas.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-05-obj-02",
+          "label": "Analisar relações entre retas e planos e calcular áreas e volumes de sólidos.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-05-obj-03",
+          "label": "Resolver problemas com retas, circunferências e distâncias no plano cartesiano.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -658,6 +1042,24 @@
         "matematica--razao-e-proporcao",
         "matematica--juros",
         "matematica--porcentagem-sucessiva-e-crescimento"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-06-obj-01",
+          "label": "Resolver problemas de porcentagem, aumentos e reduções.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-06-obj-02",
+          "label": "Comparar juros simples e compostos.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -667,6 +1069,16 @@
       "order": 7,
       "topicIds": [
         "matematica--estatistica"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-07-obj-01",
+          "label": "Interpretar tabelas e gráficos e calcular medidas de posição e dispersão.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -676,6 +1088,16 @@
       "order": 8,
       "topicIds": [
         "matematica--sistemas-lineares-e-matrizes"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-08-obj-01",
+          "label": "Resolver sistemas lineares e aplicar operações matriciais e determinantes.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -686,6 +1108,24 @@
       "topicIds": [
         "matematica--trigonometria",
         "matematica--trigonometria-no-triangulo-retangulo"
+      ],
+      "objectives": [
+        {
+          "id": "mod-matematica-09-obj-01",
+          "label": "Aplicar razões, funções, identidades e equações trigonométricas.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-matematica-09-obj-02",
+          "label": "Resolver triângulos em situações contextualizadas.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1633,13 +2073,22 @@
     "reviewedDisciplines": [
       "Língua Portuguesa",
       "Literatura Brasileira",
-      "Inglês"
+      "Inglês",
+      "História / Atualidades",
+      "Geografia",
+      "Matemática"
     ],
     "sourcePages": [
       67,
       68,
-      69
+      69,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
     ],
-    "note": "Páginas físicas, iniciadas em 1. Objetivos didáticos sintetizados da cópia da republicação. PDF primário inacessível nesta consulta. Não equivale a validação integral; objetivos não alteram etiquetas nem contam como vídeos cobertos."
+    "note": "Páginas físicas, iniciadas em 1. Objetivos didáticos preliminares sintetizados da cópia da republicação. PDF primário ainda não validado. Não equivale a cobertura integral: objetivos não alteram etiquetas nem contam como vídeos cobertos. Em Matemática, a expressão truncada do item 1.3 não foi interpretada como conteúdo confirmado; conferir a fonte primária."
   }
 }

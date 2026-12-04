@@ -66,3 +66,7 @@ A página Videoaulas e seu módulo JavaScript independente (`assets/video-trails
 ### Auditoria curricular — primeira conferência documental
 
 Em 04/12/2026 foi localizada a confirmação institucional do Edital 082/2026 e a página do processo no sistema de seleção. O PDF primário não ficou acessível; foi inspecionada visualmente a cópia da republicação (páginas físicas 67–69). Os 13 módulos de Português, Literatura e Inglês receberam objetivos didáticos preliminares, rastreáveis às páginas. Etiquetas do banco permanecem intactas. Os seis grupos restantes e a lista de obras do Anexo III precisam de conferência. Objetivo não equivale a vídeo verificado. Testes da interface inicial (`b0bff77`) aprovados.
+
+### Auditoria curricular — Humanas e Matemática
+
+Conferência visual das páginas físicas 72–77 da cópia da republicação em 04/12/2026. Mais 22 módulos receberam objetivos de aprendizagem, totalizando 35 módulos e 80 objetivos preliminares em seis grupos. A numeração e os vínculos anteriores foram preservados. O item 1.3 de Lógica Matemática aparece truncado no PDF consultado e permanece pendente de confirmação. A cobertura audiovisual segue em zero; Física, Química, Biologia e as obras literárias ainda precisam de revisão. Testes do commit `13f5cc9` aprovados antes desta intervenção.

@@ -5,16 +5,22 @@ import {prepareCatalog,coverage,filterTrails} from "../assets/video-trails.mjs";
 const raw=JSON.parse(readFileSync(new URL("../catalogo_videoaulas.json",import.meta.url),"utf8"));
 test("auditoria parcial distingue objetivos de cobertura audiovisual",()=>{
  assert.equal(raw.curriculumAudit.status,"partial-mirror-review");
- assert.equal(raw.curriculumAudit.reviewedDisciplines.length,3);
+ assert.equal(raw.curriculumAudit.reviewedDisciplines.length,6);
  const modules=raw.modules.filter(m=>m.objectives?.length);
- assert.equal(modules.length,13);
+ assert.equal(modules.length,35);
  const ids=modules.flatMap(m=>m.objectives.map(o=>o.id));
  assert.equal(new Set(ids).size,ids.length);
- assert.ok(modules.every(m=>m.objectives.every(o=>o.sourcePages.every(p=>[67,68,69].includes(p)))));
+ assert.ok(modules.every(m=>m.objectives.every(o=>o.sourcePages.every(p=>raw.curriculumAudit.sourcePages.includes(p)))));
  assert.equal(coverage(prepareCatalog(raw)).topics,123);
 });
 test("busca encontra objetivos ainda ausentes como etiquetas no banco",()=>{
  const c=prepareCatalog(raw);
  assert.ok(filterTrails(c,{discipline:"Literatura Brasileira",query:"colonial"}).some(m=>m.objectives.length));
  assert.ok(filterTrails(c,{discipline:"Inglês",query:"gerúndio"}).some(m=>m.objectives.length));
+});
+
+test("Humanas e Matemática têm objetivos específicos localizáveis sem alterar etiquetas",()=>{
+ const c=prepareCatalog(raw);
+ for(const [discipline,query] of [["História / Atualidades","descolonização"],["Geografia","projeções cartográficas"],["Matemática","números complexos"],["Matemática","expansão binomial"]])assert.ok(filterTrails(c,{discipline,query}).length>0,discipline+" / "+query);
+ assert.equal(coverage(c).covered,0);
 });
