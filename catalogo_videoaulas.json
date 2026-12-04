@@ -2950,6 +2950,21 @@
           "verificationLevel": "candidate",
           "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
           "scopeNote": "Candidato de movimento uniforme; página do vídeo não pôde ser aberta. Revalidar antes de exibir."
+        },
+        {
+          "youtubeId": "a7RxDGo8Zks",
+          "title": "Conceitos iniciais de Cinemática — Aula 1",
+          "channel": "Professor Boaro",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=a7RxDGo8Zks",
+          "scopeNote": "Introdução ao movimento; requer complementação com MU, MUV e gráficos.",
+          "playbackVerified": false
         }
       ]
     },
@@ -3007,7 +3022,38 @@
       "id": "fisica--termologia-e-propagacao-de-calor",
       "discipline": "Física",
       "topic": "Termologia e propagação de calor",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "MOlgEed22Ok",
+          "title": "Propagação de calor — Convecção e irradiação",
+          "channel": "Professor Boaro",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=MOlgEed22Ok",
+          "scopeNote": "Convecção e radiação; estudar também a condução.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "To-x9-ZZrSQ",
+          "title": "Propagação de calor — Condução",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://glasp.co/youtube/To-x9-ZZrSQ",
+          "scopeNote": "Transferência térmica por condução; metadados de fonte secundária.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "fisica--optica-geometrica-e-lentes",
@@ -3066,17 +3112,18 @@
       "videos": [
         {
           "youtubeId": "0WeaGRPun94",
-          "title": "Ondulatória: conceitos iniciais",
+          "title": "Ondulatória — Conceitos iniciais",
           "channel": "Professor Boaro",
-          "durationSeconds": 1440,
-          "durationApproximate": true,
+          "durationSeconds": 1425,
+          "durationApproximate": false,
           "role": "principal",
-          "status": "pending",
-          "free": false,
+          "status": "verified",
+          "free": true,
           "checkedAt": "2026-12-04",
-          "verificationLevel": "candidate",
-          "metadataSourceUrl": "https://www.todoestudo.com.br/fisica/ondulatoria",
-          "scopeNote": "Candidato introdutório; página do vídeo não pôde ser aberta. Revalidar antes de exibir."
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://summarizeyou.com/pt/video-21864-ondulatoria-conceitos-iniciais-professor-boaro-aula-1",
+          "scopeNote": "Metadados corroborados por duas fontes secundárias; classificação das ondas e conceitos introdutórios. Reprodução direta não testada.",
+          "playbackVerified": false
         }
       ]
     },
@@ -3161,7 +3208,23 @@
       "id": "quimica--ph-e-carater-acido-base",
       "discipline": "Química",
       "topic": "pH e caráter ácido-base",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "ydsWBNtbDSI",
+          "title": "pH, pOH e produto iônico da água",
+          "channel": "Marcelão da Química",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=ydsWBNtbDSI",
+          "scopeNote": "Descrição pública indica teoria, classificação de meios ácido-base e cálculos; duração total não confirmada.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "quimica--estequiometria-e-termoquimica",
@@ -3173,7 +3236,23 @@
       "id": "quimica--equilibrio-quimico",
       "discipline": "Química",
       "topic": "Equilíbrio químico",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "wCUJQGv9rr8",
+          "title": "Introdução ao equilíbrio químico",
+          "channel": "Marcelão da Química",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=wCUJQGv9rr8",
+          "scopeNote": "Reversibilidade, equilíbrio dinâmico e interpretação de gráficos; complementar com constantes e deslocamento.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "quimica--cinetica-quimica-e-fatores-que-alteram-a-velocidade",
@@ -3230,7 +3309,38 @@
       "id": "biologia--organismos-autotroficos-e-fotossintese",
       "discipline": "Biologia",
       "topic": "Organismos autotróficos e fotossíntese",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "SDNc_5qXa0Q",
+          "title": "Fotossíntese — Fase clara e escura",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://pickscribe.com/v/SDNc_5qXa0Q/",
+          "scopeNote": "Identificação por fonte secundária com transcrição indexada; aborda etapas da fotossíntese.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "fHC6M7xncds",
+          "title": "Resumo sobre fotossíntese",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "revisao",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://videohighlight.com/v/fHC6M7xncds?language=pt",
+          "scopeNote": "Revisão complementar; identificação corroborada por fonte secundária.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "biologia--genetica",
@@ -3296,7 +3406,23 @@
       "id": "biologia--divisao-celular-e-meiose",
       "discipline": "Biologia",
       "topic": "Divisão celular e meiose",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "f5B5sZZ4vuQ",
+          "title": "Mitose e meiose — Diferenças",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://site.seduc.se.gov.br/redeEstadual/escolaDisciplinaDetalhes.asp?cdComponente=184&cdTurma=137618",
+          "scopeNote": "Referência explícita em plano de ensino da rede estadual de Sergipe e índice de vídeo; aprofundar fases da divisão celular.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "biologia--reproducao-das-angiospermas",
@@ -3308,7 +3434,23 @@
       "id": "biologia--fisiologia-vegetal-e-hormonios",
       "discipline": "Biologia",
       "topic": "Fisiologia vegetal e hormônios",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "uN7ZjHVLQMs",
+          "title": "Fisiologia vegetal — Botânica",
+          "channel": "Biologia com Samuel Cunha",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://pickscribe.com/v/uN7ZjHVLQMs/",
+          "scopeNote": "Metadados e trecho indexado confirmam fisiologia e hormônios vegetais; disponibilidade de reprodução não verificada.",
+          "playbackVerified": false
+        }
+      ]
     }
   ],
   "officialQuestionResolutions": [
