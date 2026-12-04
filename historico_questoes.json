@@ -515,7 +515,12 @@
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
           "status": "classificada"
         }
-      ]
+      ],
+      "annulledQuestions": [
+        3,
+        32
+      ],
+      "validQuestions": 43
     },
     {
       "year": 2024,
@@ -1008,7 +1013,9 @@
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
           "status": "classificada"
         }
-      ]
+      ],
+      "annulledQuestions": [],
+      "validQuestions": 40
     },
     {
       "year": 2025,
@@ -1569,7 +1576,11 @@
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
           "sourceEvidence": "turn319416search3"
         }
-      ]
+      ],
+      "annulledQuestions": [
+        18
+      ],
+      "validQuestions": 44
     },
     {
       "year": 2025,
@@ -2066,7 +2077,11 @@
       "sourceNotes": [
         "Página oficial da UNEB com publicação dos espelhos pós-recursos e indicação do acesso individual ao gabarito definitivo.",
         "Indexação temática complementar: Quanta Aulas (UNEB 2025, 2º dia) e Estuda.com (questões UNEB Dia 2 2025)."
-      ]
+      ],
+      "annulledQuestions": [
+        26
+      ],
+      "validQuestions": 39
     },
     {
       "year": 2026,
@@ -2579,7 +2594,11 @@
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
           "status": "classificada"
         }
-      ]
+      ],
+      "annulledQuestions": [
+        42
+      ],
+      "validQuestions": 44
     },
     {
       "year": 2026,
@@ -3038,7 +3057,11 @@
           "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
           "status": "classificada"
         }
-      ]
+      ],
+      "annulledQuestions": [
+        4
+      ],
+      "validQuestions": 39
     }
   ],
   "comparativeAnalysis": {
