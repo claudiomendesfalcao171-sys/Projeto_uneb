@@ -1,0 +1,929 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-04",
+  "auditFile": "auditoria_lacunas_curriculares.json",
+  "historicalFile": "historico_questoes.json",
+  "methodology": {
+    "description": "Triagem manual conservadora de temas e subtemas já classificados no acervo histórico. A associação indica que pelo menos um componente da lacuna foi cobrado, não que todos os seus componentes tenham sido cobrados. Sem nova conferência do PDF. Uma questão pode contribuir para mais de uma lacuna; não somar contagens como total de questões distintas. Sem letra de gabarito não implica exclusão da análise temática. Não inferir probabilidade futura nem usar itens autorais.",
+    "eligibleStatus": "classificada",
+    "eligibleConfidence": "alta",
+    "excludedStatus": "anulada",
+    "priorityRule": "Ordenar por número de edições com evidência, depois quantidade de vínculos; usar pré-requisitos pedagógicos para desempate e manter todos os demais objetivos do edital no plano.",
+    "limitations": "Amostra de cinco edições, incluindo UNEB 2022.2. Mapeamento de Matemática e Física parcial; ausência de vínculo não significa ausência histórica. As sete disciplinas restantes aguardam mapeamento."
+  },
+  "sample": {
+    "paperCount": 10,
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "totalRecords": 425,
+    "eligibleRecords": 409,
+    "excludedAnnulled": 16,
+    "eligibleByDiscipline": {
+      "Língua Portuguesa e Literatura": 60,
+      "Inglês": 48,
+      "Geografia": 47,
+      "História": 48,
+      "Matemática": 67,
+      "Biologia": 35,
+      "Química": 31,
+      "Física": 33,
+      "Filosofia": 1,
+      "Literatura": 14,
+      "Sociologia": 1,
+      "Ciências da Natureza": 24
+    },
+    "sourcePapers": [
+      {
+        "year": 2024,
+        "day": 1,
+        "bookletVersion": "matriz",
+        "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+        "eligibleRecords": 43
+      },
+      {
+        "year": 2024,
+        "day": 2,
+        "bookletVersion": "matriz",
+        "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+        "eligibleRecords": 38
+      },
+      {
+        "year": 2025,
+        "day": 1,
+        "bookletVersion": "matriz",
+        "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+        "eligibleRecords": 44
+      },
+      {
+        "year": 2025,
+        "day": 2,
+        "bookletVersion": "matriz",
+        "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+        "eligibleRecords": 39
+      },
+      {
+        "year": 2026,
+        "day": 1,
+        "bookletVersion": "matriz",
+        "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+        "eligibleRecords": 44
+      },
+      {
+        "year": 2026,
+        "day": 2,
+        "bookletVersion": "matriz",
+        "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+        "eligibleRecords": 37
+      },
+      {
+        "year": 2022,
+        "day": 1,
+        "bookletVersion": "1",
+        "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+        "eligibleRecords": 45
+      },
+      {
+        "year": 2022,
+        "day": 2,
+        "bookletVersion": "3",
+        "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+        "eligibleRecords": 40
+      },
+      {
+        "year": 2023,
+        "day": 1,
+        "bookletVersion": "3",
+        "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+        "eligibleRecords": 43
+      },
+      {
+        "year": 2023,
+        "day": 2,
+        "bookletVersion": "2",
+        "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+        "eligibleRecords": 36
+      }
+    ]
+  },
+  "coverage": {
+    "mappedGaps": 22,
+    "totalGaps": 70,
+    "withEvidence": 21,
+    "uniqueLinkedQuestions": 46,
+    "unreviewedGaps": [
+      "lacuna-23",
+      "lacuna-24",
+      "lacuna-25",
+      "lacuna-26",
+      "lacuna-27",
+      "lacuna-28",
+      "lacuna-29",
+      "lacuna-30",
+      "lacuna-31",
+      "lacuna-32",
+      "lacuna-33",
+      "lacuna-34",
+      "lacuna-35",
+      "lacuna-36",
+      "lacuna-37",
+      "lacuna-38",
+      "lacuna-39",
+      "lacuna-40",
+      "lacuna-41",
+      "lacuna-42",
+      "lacuna-43",
+      "lacuna-44",
+      "lacuna-45",
+      "lacuna-46",
+      "lacuna-47",
+      "lacuna-48",
+      "lacuna-49",
+      "lacuna-50",
+      "lacuna-51",
+      "lacuna-52",
+      "lacuna-53",
+      "lacuna-54",
+      "lacuna-55",
+      "lacuna-56",
+      "lacuna-57",
+      "lacuna-58",
+      "lacuna-59",
+      "lacuna-60",
+      "lacuna-61",
+      "lacuna-62",
+      "lacuna-63",
+      "lacuna-64",
+      "lacuna-65",
+      "lacuna-66",
+      "lacuna-67",
+      "lacuna-68",
+      "lacuna-69",
+      "lacuna-70"
+    ]
+  },
+  "entries": [
+    {
+      "gapId": "lacuna-02",
+      "discipline": "Matemática",
+      "topic": "Permutações, combinações e expansão binomial",
+      "evidenceCount": 5,
+      "editionCount": 4,
+      "editions": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 6,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Análise combinatória",
+          "subtopic": "Binômio de Newton e triângulo de Pascal"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 6,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Combinatória e probabilidade",
+          "subtopic": "Permutação com agrupamento"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 1,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Análise combinatória",
+          "subtopic": "Permutação com repetição e ordenação lexicográfica"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 12,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Probabilidade e análise combinatória",
+          "subtopic": "Probabilidade hipergeométrica e combinações"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 15,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Análise combinatória",
+          "subtopic": "Princípio fundamental da contagem e binômio"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-09",
+      "discipline": "Matemática",
+      "topic": "Funções, identidades, equações trigonométricas e triângulos quaisquer",
+      "evidenceCount": 4,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 6,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Trigonometria",
+          "subtopic": "Equações trigonométricas no ciclo"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 1,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Trigonometria",
+          "subtopic": "Identidades trigonométricas e relações no ciclo"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 15,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Trigonometria",
+          "subtopic": "Transformações de soma de cossenos"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 13,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Geometria",
+          "subtopic": "Trigonometria no ciclo"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-12",
+      "discipline": "Física",
+      "topic": "Equilíbrio, atrito, elasticidade e referenciais",
+      "evidenceCount": 4,
+      "editionCount": 3,
+      "editions": [
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 33,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Mecânica",
+          "subtopic": "Referencial e movimento relativo"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 36,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Mecânica",
+          "subtopic": "Energia mecânica e força elástica"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Ultrapassagem e velocidade relativa"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Estática e mecânica",
+          "subtopic": "Equilíbrio de alavancas e momento de força"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-06",
+      "discipline": "Matemática",
+      "topic": "Retas e circunferências no plano",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 8,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Geometria analítica",
+          "subtopic": "Retas paralelas e perpendiculares no plano cartesiano"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 9,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Geometria analítica",
+          "subtopic": "Circunferência e reta"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 5,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Geometria analítica",
+          "subtopic": "Pontos, retas e coordenadas cartesianas"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-20",
+      "discipline": "Física",
+      "topic": "Resistores, circuitos, geradores e receptores",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Circuitos elétricos e instrumentos de medida"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 18,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Gerador real e potência elétrica"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Circuitos em série, resistência e potência elétrica"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-05",
+      "discipline": "Matemática",
+      "topic": "Semelhança, congruência, relações entre retas e planos, áreas de sólidos",
+      "evidenceCount": 3,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 4,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Geometria",
+          "subtopic": "Planos e pontos no espaço"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 11,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Geometria",
+          "subtopic": "Semelhança e relações métricas"
+        },
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 7,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Geometria espacial",
+          "subtopic": "Área lateral e área da base do cilindro"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-22",
+      "discipline": "Física",
+      "topic": "Espectro, dualidade da luz e conceitos de física nuclear",
+      "evidenceCount": 3,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 18,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Física moderna",
+          "subtopic": "Radiação nuclear"
+        },
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 22,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Ondulatória",
+          "subtopic": "Espectro eletromagnético: infravermelho e luz visível"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 21,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Ondulatória",
+          "subtopic": "Espectro eletromagnético"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-03",
+      "discipline": "Matemática",
+      "topic": "Polinômios e equações polinomiais",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 11,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Polinômios",
+          "subtopic": "Grau e operações com polinômios"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 15,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Álgebra e funções",
+          "subtopic": "Equação polinomial e raízes"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-04",
+      "discipline": "Matemática",
+      "topic": "Funções modular, exponencial e logarítmica; inequações",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 15,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Logaritmos e matrizes",
+          "subtopic": "Determinante de matriz com expressões logarítmicas"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 4,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Exponenciais e logaritmos",
+          "subtopic": "Equações exponenciais e logarítmicas"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-08",
+      "discipline": "Matemática",
+      "topic": "Determinantes e operações matriciais",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 15,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Logaritmos e matrizes",
+          "subtopic": "Determinante de matriz com expressões logarítmicas"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 5,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Matrizes, determinantes e sistemas",
+          "subtopic": "Matriz inversa"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-10",
+      "discipline": "Física",
+      "topic": "Vetores, análise dimensional e interpretação gráfica",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Interpretação de gráfico de aceleração pelo tempo"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 19,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Movimento uniformemente variado e interpretação de gráfico velocidade-tempo"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-11",
+      "discipline": "Física",
+      "topic": "MRUV, lançamentos, queda livre e movimento circular",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2024,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 34,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Mecânica",
+          "subtopic": "Transmissão de movimento por engrenagens"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 19,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Movimento uniformemente variado e interpretação de gráfico velocidade-tempo"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-13",
+      "discipline": "Física",
+      "topic": "Impulso, conservação do momento e gravitação",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Dinâmica",
+          "subtopic": "Segunda lei de Newton e quantidade de movimento"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 22,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Mecânica",
+          "subtopic": "Impulso e quantidade de movimento"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-15",
+      "discipline": "Física",
+      "topic": "Dilatação, calorimetria e transições de fase",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2024,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Termologia",
+          "subtopic": "Calorimetria e mistura térmica"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 17,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Termologia",
+          "subtopic": "Calorimetria e mudanças de fase"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-17",
+      "discipline": "Física",
+      "topic": "Fenômenos ondulatórios, espelhos, prismas e refração",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 21,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Ondulatória",
+          "subtopic": "Difração, polarização e interferência"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 39,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Óptica",
+          "subtopic": "Reflexão total interna e fibra óptica"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-19",
+      "discipline": "Física",
+      "topic": "Força, campo e potencial elétricos, capacitância",
+      "evidenceCount": 2,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 17,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Eletrostática",
+          "subtopic": "Campo elétrico e poder das pontas"
+        },
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 19,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Eletrostática",
+          "subtopic": "Força elétrica resultante entre cargas puntiformes"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-01",
+      "discipline": "Matemática",
+      "topic": "Números complexos (representações algébrica e polar)",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 10,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Números complexos",
+          "subtopic": "Conjugado e operações algébricas"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-07",
+      "discipline": "Matemática",
+      "topic": "Dispersão e leitura de gráficos",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 10,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Estatística e funções",
+          "subtopic": "Leitura de gráfico e razão"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-16",
+      "discipline": "Física",
+      "topic": "Gases, primeira lei e rendimento de máquinas térmicas",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 16,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Termologia e gases",
+          "subtopic": "Transformações isotérmicas e lei de Boyle"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-18",
+      "discipline": "Física",
+      "topic": "MHS e acústica",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 16,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Ondulatória",
+          "subtopic": "Acústica e propriedades das ondas"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-21",
+      "discipline": "Física",
+      "topic": "Magnetismo e indução eletromagnética",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 16,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Eletromagnetismo",
+          "subtopic": "Indução eletromagnética e força magnética"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-14",
+      "discipline": "Física",
+      "topic": "Hidrostática",
+      "evidenceCount": 0,
+      "editionCount": 0,
+      "editions": [],
+      "evidence": [],
+      "priorityBand": "sem-vinculo-nesta-triagem",
+      "mappingStatus": "manual-partial"
+    }
+  ]
+}
