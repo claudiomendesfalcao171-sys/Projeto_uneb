@@ -391,6 +391,11 @@ async function handleAnswer(env, user, body) {
     return json({ saved: true, user: user.username, duplicate: true, d: await loadData(env, user.id) });
   }
 
+  // Legacy pending answers have no revision; keep their existing compatibility.
+  // New submissions must match the exact version presented to the student.
+  if (body.questionRevision !== undefined && body.questionRevision !== question.revision) {
+    return json({ code: "QUESTION_REVISION_MISMATCH", error: "A versão da questão mudou. A resposta foi preservada para revisão." }, 409);
+  }
   const now = Date.now();
   const day = localDay(new Date(now));
   const yesterday = previousDay(day);

@@ -20,14 +20,14 @@ function harness(){
     }
   }};
   const now=1800000000000;
-  const ctx={DAY,Date:{now:()=>now},questionById:id=>id==="q1"?{id,o:["a","b","c","d","e"],a:4}:null,localDay:()=>"2027-01-15",previousDay:()=>"2027-01-14",loadData:async()=>({}),json:(data,status=200)=>({data,status})};
+  const ctx={DAY,Date:{now:()=>now},questionById:id=>id==="q1"?{id,o:["a","b","c","d","e"],a:4,revision:"v1-test"}:null,localDay:()=>"2027-01-15",previousDay:()=>"2027-01-14",loadData:async()=>({}),json:(data,status=200)=>({data,status})};
   // handleAnswer also constructs a Date, so supply a real constructor with fixed now.
   ctx.Date=class extends Date{static now(){return now}};
   const start=api.indexOf("async function handleAnswer("),end=api.indexOf("export async function onRequest(",start);
   assert.ok(start>=0&&end>start);
   runInNewContext(api.slice(start,end)+";globalThis.handle=handleAnswer;",ctx);
   const user={id:1,username:"alice"};
-  const send=(n,selected=4)=>ctx.handle(env,user,{qid:"q1",selected,elapsedMs:100,attemptId:"123e4567-e89b-42d3-a456-"+String(n).padStart(12,"0"),mode:"study",expectedUser:"alice"});
+  const send=(n,selected=4,questionRevision)=>ctx.handle(env,user,{qid:"q1",selected,elapsedMs:100,attemptId:"123e4567-e89b-42d3-a456-"+String(n).padStart(12,"0"),mode:"study",expectedUser:"alice",questionRevision});
   const progress=()=>db.prepare("SELECT n,c,ease,iv,due FROM progress WHERE user_id=1 AND qid='q1'").get();
   const stats=()=>db.prepare("SELECT xp,streak FROM stats WHERE user_id=1").get();
   const count=()=>db.prepare("SELECT COUNT(*) AS n FROM answer_history").get().n;
@@ -67,5 +67,22 @@ test("reenvio simultâneo do mesmo identificador não duplica progresso ou XP",a
     assert.equal(results.filter(r=>r.data.duplicate===true).length,1);
     assert.equal(h.progress().n,1);assert.equal(h.stats().xp,10);assert.equal(h.count(),1);
     assert.equal(h.db.prepare("SELECT count FROM daily_log WHERE user_id=1").get().count,1);
+  }finally{h.db.close()}
+});
+
+test("versão antiga não é corrigida pelo gabarito de uma questão modificada",async()=>{
+  const h=harness();
+  try{
+    const rejected=await h.send(1,4,"v1-old");
+    assert.equal(rejected.status,409);
+    assert.equal(rejected.data.code,"QUESTION_REVISION_MISMATCH");
+    assert.equal(h.count(),0);
+    assert.equal(h.progress(),undefined);
+    const accepted=await h.send(2,4,"v1-test");
+    assert.equal(accepted.status,200);
+    assert.equal(h.count(),1);
+    const duplicate=await h.send(2,4,"v1-old");
+    assert.equal(duplicate.data.duplicate,true);
+    assert.equal(h.count(),1);
   }finally{h.db.close()}
 });

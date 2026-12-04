@@ -1,6 +1,7 @@
 [
   {
     "id": "q0",
+    "revision": "v1-36f70e1f37d25257",
     "area": "Matemática",
     "topic": "Porcentagem",
     "fonte": "Autoral",
@@ -34,6 +35,7 @@
   },
   {
     "id": "q1",
+    "revision": "v1-f3bb35fdbed1a53f",
     "area": "Matemática",
     "topic": "Porcentagem",
     "fonte": "Autoral",
@@ -67,6 +69,7 @@
   },
   {
     "id": "q2",
+    "revision": "v1-e7a0fa916794bcb1",
     "area": "Matemática",
     "topic": "Funções",
     "fonte": "Autoral",
@@ -100,6 +103,7 @@
   },
   {
     "id": "q3",
+    "revision": "v1-683a7636e1087c06",
     "area": "Matemática",
     "topic": "Geometria",
     "fonte": "Autoral",
@@ -133,6 +137,7 @@
   },
   {
     "id": "q4",
+    "revision": "v1-c68e8e7745fa942f",
     "area": "Matemática",
     "topic": "Probabilidade",
     "fonte": "Autoral",
@@ -166,6 +171,7 @@
   },
   {
     "id": "q5",
+    "revision": "v1-f7cd891104a00d4d",
     "area": "Matemática",
     "topic": "Razão e proporção",
     "fonte": "Autoral",
@@ -199,6 +205,7 @@
   },
   {
     "id": "q6",
+    "revision": "v1-5c147b194c39afe7",
     "area": "Matemática",
     "topic": "Estatística",
     "fonte": "Autoral",
@@ -232,6 +239,7 @@
   },
   {
     "id": "q7",
+    "revision": "v1-37dbf4dbc46fe293",
     "area": "Linguagens",
     "topic": "Interpretação",
     "fonte": "Autoral",
@@ -265,6 +273,7 @@
   },
   {
     "id": "q8",
+    "revision": "v1-5abe92e615eddcd8",
     "area": "Linguagens",
     "topic": "Gramática",
     "fonte": "Autoral",
@@ -298,6 +307,7 @@
   },
   {
     "id": "q9",
+    "revision": "v1-78f6422d6ce836ec",
     "area": "Linguagens",
     "topic": "Gramática",
     "fonte": "Autoral",
@@ -331,6 +341,7 @@
   },
   {
     "id": "q10",
+    "revision": "v1-c6fd6c7257e0948f",
     "area": "Linguagens",
     "topic": "Modernismo brasileiro",
     "fonte": "Autoral",
@@ -365,6 +376,7 @@
   },
   {
     "id": "q11",
+    "revision": "v1-fc40954f21dfaaa8",
     "area": "Linguagens",
     "topic": "Interpretação",
     "fonte": "Autoral",
@@ -398,6 +410,7 @@
   },
   {
     "id": "q12",
+    "revision": "v1-f98b02882ea69697",
     "area": "Natureza",
     "topic": "Organismos autotróficos e fotossíntese",
     "fonte": "Autoral",
@@ -431,6 +444,7 @@
   },
   {
     "id": "q13",
+    "revision": "v1-c905efe5031eae9f",
     "area": "Natureza",
     "topic": "Grandezas e unidades físicas",
     "fonte": "Autoral",
@@ -464,6 +478,7 @@
   },
   {
     "id": "q14",
+    "revision": "v1-4b7a2d9e3ef34e13",
     "area": "Natureza",
     "topic": "pH e caráter ácido-base",
     "fonte": "Autoral",
@@ -497,6 +512,7 @@
   },
   {
     "id": "q15",
+    "revision": "v1-521be216b9190d5b",
     "area": "Natureza",
     "topic": "Ecologia",
     "fonte": "Autoral",
@@ -530,6 +546,7 @@
   },
   {
     "id": "q16",
+    "revision": "v1-dc54167050d4905e",
     "area": "Natureza",
     "topic": "Dinâmica e leis de Newton",
     "fonte": "Autoral",
@@ -563,6 +580,7 @@
   },
   {
     "id": "q17",
+    "revision": "v1-5bbfadbd11acb38c",
     "area": "Humanas",
     "topic": "Economia açucareira colonial",
     "fonte": "Autoral",
@@ -596,6 +614,7 @@
   },
   {
     "id": "q18",
+    "revision": "v1-3995b6b8bd681d32",
     "area": "Humanas",
     "topic": "Salvador como capital colonial",
     "fonte": "Autoral",
@@ -629,6 +648,7 @@
   },
   {
     "id": "q19",
+    "revision": "v1-7a734f61c80e8161",
     "area": "Humanas",
     "topic": "Bioma Caatinga e semiárido",
     "fonte": "Autoral",
@@ -662,6 +682,7 @@
   },
   {
     "id": "q20",
+    "revision": "v1-467e4823a2f28800",
     "area": "Humanas",
     "topic": "Sociologia",
     "fonte": "Autoral",
@@ -696,6 +717,7 @@
   },
   {
     "id": "q21",
+    "revision": "v1-84a9651666561a34",
     "area": "Humanas",
     "topic": "Filosofia",
     "fonte": "Autoral",
@@ -729,6 +751,7 @@
   },
   {
     "id": "q22",
+    "revision": "v1-a9206dba245302d9",
     "area": "Humanas",
     "topic": "Independência da Bahia",
     "fonte": "Autoral",
@@ -762,6 +785,7 @@
   },
   {
     "id": "q23",
+    "revision": "v1-b18340ac05485785",
     "area": "Matemática",
     "topic": "Equações",
     "fonte": "Autoral",
@@ -795,6 +819,7 @@
   },
   {
     "id": "q24",
+    "revision": "v1-ea4e2adf3a0c397b",
     "area": "Matemática",
     "topic": "Equações",
     "fonte": "Autoral",
@@ -828,6 +853,7 @@
   },
   {
     "id": "q25",
+    "revision": "v1-c83cad2154a1325c",
     "area": "Matemática",
     "topic": "Geometria",
     "fonte": "Autoral",
@@ -861,6 +887,7 @@
   },
   {
     "id": "q26",
+    "revision": "v1-4dabd6cd99d7abc3",
     "area": "Matemática",
     "topic": "Geometria",
     "fonte": "Autoral",
@@ -894,6 +921,7 @@
   },
   {
     "id": "q27",
+    "revision": "v1-898eb85c542bc998",
     "area": "Matemática",
     "topic": "Análise combinatória",
     "fonte": "Autoral",
@@ -927,6 +955,7 @@
   },
   {
     "id": "q28",
+    "revision": "v1-e1d074aa260f57a2",
     "area": "Matemática",
     "topic": "Progressões",
     "fonte": "Autoral",
@@ -960,6 +989,7 @@
   },
   {
     "id": "q29",
+    "revision": "v1-4013af6bd31db4e2",
     "area": "Matemática",
     "topic": "Juros",
     "fonte": "Autoral",
@@ -993,6 +1023,7 @@
   },
   {
     "id": "q30",
+    "revision": "v1-db60c8cdebe12bd8",
     "area": "Matemática",
     "topic": "Funções",
     "fonte": "Autoral",
@@ -1026,6 +1057,7 @@
   },
   {
     "id": "q31",
+    "revision": "v1-076f16428303f182",
     "area": "Matemática",
     "topic": "Estatística",
     "fonte": "Autoral",
@@ -1059,6 +1091,7 @@
   },
   {
     "id": "q32",
+    "revision": "v1-4d5af9edbdab8135",
     "area": "Matemática",
     "topic": "Razão e proporção",
     "fonte": "Autoral",
@@ -1092,6 +1125,7 @@
   },
   {
     "id": "q33",
+    "revision": "v1-72f579cbb9f792e8",
     "area": "Linguagens",
     "topic": "Funções da linguagem",
     "fonte": "Autoral",
@@ -1125,6 +1159,7 @@
   },
   {
     "id": "q34",
+    "revision": "v1-7b8a6a1e57b2df0d",
     "area": "Linguagens",
     "topic": "Conjunções",
     "fonte": "Autoral",
@@ -1158,6 +1193,7 @@
   },
   {
     "id": "q35",
+    "revision": "v1-2691e888312650be",
     "area": "Linguagens",
     "topic": "Crase",
     "fonte": "Autoral",
@@ -1191,6 +1227,7 @@
   },
   {
     "id": "q36",
+    "revision": "v1-101eea68ddf8b971",
     "area": "Linguagens",
     "topic": "Figuras de linguagem",
     "fonte": "Autoral",
@@ -1224,6 +1261,7 @@
   },
   {
     "id": "q37",
+    "revision": "v1-8ec6fc708399ca86",
     "area": "Linguagens",
     "topic": "Romantismo brasileiro",
     "fonte": "Autoral",
@@ -1257,6 +1295,7 @@
   },
   {
     "id": "q38",
+    "revision": "v1-5df91c5da9f637ff",
     "area": "Linguagens",
     "topic": "Literatura brasileira: Jorge Amado e Capitães da Areia",
     "fonte": "Autoral",
@@ -1290,6 +1329,7 @@
   },
   {
     "id": "q39",
+    "revision": "v1-ae089622d4992cae",
     "area": "Linguagens",
     "topic": "Tipologia textual",
     "fonte": "Autoral",
@@ -1324,6 +1364,7 @@
   },
   {
     "id": "q40",
+    "revision": "v1-8ea00d82b11bcfeb",
     "area": "Linguagens",
     "topic": "Semântica",
     "fonte": "Autoral",
@@ -1357,6 +1398,7 @@
   },
   {
     "id": "q41",
+    "revision": "v1-8d334ee6fc4fecc9",
     "area": "Linguagens",
     "topic": "Variação linguística",
     "fonte": "Autoral",
@@ -1390,6 +1432,7 @@
   },
   {
     "id": "q42",
+    "revision": "v1-da8fbe7b05c425d2",
     "area": "Linguagens",
     "topic": "Verbos",
     "fonte": "Autoral",
@@ -1423,6 +1466,7 @@
   },
   {
     "id": "q43",
+    "revision": "v1-fecf22eedf5ee0d2",
     "area": "Natureza",
     "topic": "Citologia",
     "fonte": "Autoral",
@@ -1456,6 +1500,7 @@
   },
   {
     "id": "q44",
+    "revision": "v1-c3132b196a34384c",
     "area": "Natureza",
     "topic": "Genética",
     "fonte": "Autoral",
@@ -1489,6 +1534,7 @@
   },
   {
     "id": "q45",
+    "revision": "v1-0105663987325bdd",
     "area": "Natureza",
     "topic": "Saúde",
     "fonte": "Autoral",
@@ -1522,6 +1568,7 @@
   },
   {
     "id": "q46",
+    "revision": "v1-b6ba56ad9722f247",
     "area": "Natureza",
     "topic": "Tabela periódica",
     "fonte": "Autoral",
@@ -1555,6 +1602,7 @@
   },
   {
     "id": "q47",
+    "revision": "v1-5b6f14ed7e1660d4",
     "area": "Natureza",
     "topic": "Ligações e fórmulas",
     "fonte": "Autoral",
@@ -1588,6 +1636,7 @@
   },
   {
     "id": "q48",
+    "revision": "v1-423bcffaf06bfcda",
     "area": "Natureza",
     "topic": "Cinemática",
     "fonte": "Autoral",
@@ -1621,6 +1670,7 @@
   },
   {
     "id": "q49",
+    "revision": "v1-2a98abca6158cdd3",
     "area": "Natureza",
     "topic": "Energia",
     "fonte": "Autoral",
@@ -1654,6 +1704,7 @@
   },
   {
     "id": "q50",
+    "revision": "v1-7d6c8f247b4034a7",
     "area": "Natureza",
     "topic": "Ecologia",
     "fonte": "Autoral",
@@ -1687,6 +1738,7 @@
   },
   {
     "id": "q51",
+    "revision": "v1-308478df052af457",
     "area": "Natureza",
     "topic": "Eletricidade",
     "fonte": "Autoral",
@@ -1720,6 +1772,7 @@
   },
   {
     "id": "q52",
+    "revision": "v1-e3031060ed0764e3",
     "area": "Natureza",
     "topic": "Misturas",
     "fonte": "Autoral",
@@ -1753,6 +1806,7 @@
   },
   {
     "id": "q53",
+    "revision": "v1-cfc608a63c4286a3",
     "area": "Humanas",
     "topic": "História geral",
     "fonte": "Autoral",
@@ -1786,6 +1840,7 @@
   },
   {
     "id": "q54",
+    "revision": "v1-b0cd02f643b164f2",
     "area": "Humanas",
     "topic": "Brasil Império",
     "fonte": "Autoral",
@@ -1819,6 +1874,7 @@
   },
   {
     "id": "q55",
+    "revision": "v1-02c922def6261f42",
     "area": "Humanas",
     "topic": "História da Bahia",
     "fonte": "Autoral",
@@ -1852,6 +1908,7 @@
   },
   {
     "id": "q56",
+    "revision": "v1-26b015f40d7bea02",
     "area": "Humanas",
     "topic": "Era Vargas",
     "fonte": "Autoral",
@@ -1886,6 +1943,7 @@
   },
   {
     "id": "q57",
+    "revision": "v1-3830f4636ce85246",
     "area": "Humanas",
     "topic": "Geografia urbana",
     "fonte": "Autoral",
@@ -1919,6 +1977,7 @@
   },
   {
     "id": "q58",
+    "revision": "v1-09cdd8cb3e18372b",
     "area": "Humanas",
     "topic": "Geografia do Brasil",
     "fonte": "Autoral",
@@ -1952,6 +2011,7 @@
   },
   {
     "id": "q59",
+    "revision": "v1-9a38c54fc7303ed3",
     "area": "Humanas",
     "topic": "Sociologia",
     "fonte": "Autoral",
@@ -1986,6 +2046,7 @@
   },
   {
     "id": "q60",
+    "revision": "v1-2d7baec629de2f95",
     "area": "Humanas",
     "topic": "Filosofia",
     "fonte": "Autoral",
@@ -2019,6 +2080,7 @@
   },
   {
     "id": "q61",
+    "revision": "v1-8373d1db5cecd3fe",
     "area": "Humanas",
     "topic": "Climatologia",
     "fonte": "Autoral",
@@ -2053,6 +2115,7 @@
   },
   {
     "id": "q62",
+    "revision": "v1-23d43c6776638422",
     "area": "Humanas",
     "topic": "Cidadania",
     "fonte": "Autoral",
@@ -2101,6 +2164,7 @@
     "a": 1,
     "e": "Primeiro, calculamos o desconto: 20% de R$ 250,00 são R$ 50,00, então o preço do produto cai para R$ 200,00. A taxa de entrega corresponde a 10% desse novo valor, isto é, R$ 20,00. O total pago é R$ 200,00 + R$ 20,00 = R$ 220,00. A taxa incide sobre o preço após o desconto, e não sobre o preço original.",
     "id": "q63",
+    "revision": "v1-a791b86874577806",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2135,6 +2199,7 @@
     "a": 2,
     "e": "O custo pode ser representado por C(x) = 6 + 2,50x. Para x = 8: C(8) = 6 + 2,50 · 8 = 6 + 20 = R$ 26,00.",
     "id": "q64",
+    "revision": "v1-1540ce34a9853137",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2168,6 +2233,7 @@
     "a": 1,
     "e": "Procuramos dois números cujo produto seja 12 e cuja soma seja 7: 3 e 4. Assim, x² − 7x + 12 = (x − 3)(x − 4) = 0. Portanto, as soluções são x = 3 e x = 4.",
     "id": "q65",
+    "revision": "v1-3876edd5791aa4f2",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2201,6 +2267,7 @@
     "a": 1,
     "e": "Como o triângulo é retângulo, aplicamos o teorema de Pitágoras: h² = c₁² + c₂². Substituindo os catetos de 6 m e 8 m, temos h² = 36 + 64 = 100. A medida da hipotenusa é a raiz positiva, h = 10 m. A resposta não é 14 m, pois não somamos diretamente os catetos.",
     "id": "q66",
+    "revision": "v1-fb5affde3c3716a3",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2234,6 +2301,7 @@
     "a": 2,
     "e": "Na escala 1:50.000, cada centímetro no mapa representa 50.000 cm na realidade. Então, 3,2 × 50.000 = 160.000 cm, que equivalem a 1.600 m ou 1,6 km.",
     "id": "q67",
+    "revision": "v1-728238389ceb50e0",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2267,6 +2335,7 @@
     "a": 2,
     "e": "Na primeira retirada, a chance de sair vermelha é 3/5. Sem reposição, restam 2 vermelhas entre 4 bolas: a chance seguinte é 2/4. Multiplicando: (3/5) · (2/4) = 6/20 = 3/10.",
     "id": "q68",
+    "revision": "v1-bfbe04a24c661c2d",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2300,6 +2369,7 @@
     "a": 2,
     "e": "A média ponderada considera cada nota multiplicada pelo respectivo peso. Calculamos 6×2 = 12, 8×3 = 24 e 9×5 = 45; a soma ponderada é 81. A soma dos pesos é 2+3+5 = 10. Dividindo 81 por 10, obtemos média 8,1. Notas com maior peso influenciam mais o resultado.",
     "id": "q69",
+    "revision": "v1-88c7cd2c57cb3936",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2333,6 +2403,7 @@
     "a": 2,
     "e": "Em uma progressão aritmética, cada termo é obtido somando a razão ao termo anterior. Para encontrar diretamente o termo de ordem n, usamos aₙ = a₁ + (n−1)r. Como a₁=4, r=3 e n=10, temos a₁₀ = 4 + 9×3 = 31. Subtrai-se 1 de n porque o primeiro termo já corresponde ao início da sequência.",
     "id": "q70",
+    "revision": "v1-d06b29a47c1e6bf7",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2366,6 +2437,7 @@
     "a": 1,
     "e": "Nos juros simples, J = C·i·t. Logo, J = 1.200 · 0,02 · 5 = R$ 120,00. Esse é o valor dos juros, não o montante final.",
     "id": "q71",
+    "revision": "v1-dfc66e04a1e8c0e2",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2399,6 +2471,7 @@
     "a": 2,
     "e": "Como a ordem dos estudantes escolhidos não altera a comissão, usamos combinação, e não arranjo. Assim, C(5,2) = 5!/[2!·(5−2)!] = 5!/(2!·3!) = (5×4)/2 = 10. Cada grupo é contado uma única vez, independentemente da ordem em que seus integrantes sejam selecionados.",
     "id": "q72",
+    "revision": "v1-b04168a903877574",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2432,6 +2505,7 @@
     "a": 1,
     "e": "A conjunção “mas” é adversativa: introduz uma ideia que contrasta com a anterior. O crescimento da cidade não garantiu, necessariamente, benefícios a todos os moradores.",
     "id": "q73",
+    "revision": "v1-5b4a49d7cc806f5a",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2465,6 +2539,7 @@
     "a": 2,
     "e": "A função conativa, também chamada apelativa, é centrada no receptor e procura influenciar sua conduta. O imperativo “Vacine-se” reforça essa intenção.",
     "id": "q74",
+    "revision": "v1-9ba651e28c705fde",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2499,6 +2574,7 @@
     "a": 0,
     "e": "A personificação, ou prosopopeia, atribui características ou ações humanas — ou próprias de seres vivos — a elementos abstratos ou inanimados. A notícia é apresentada como se pudesse correr.",
     "id": "q75",
+    "revision": "v1-8bfba0e4224cafb4",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2532,6 +2608,7 @@
     "a": 1,
     "e": "Em “às oito horas”, ocorre a fusão da preposição “a” com o artigo feminino plural “as”, diante de indicação de horário. Não há crase antes de verbo ou pronome pessoal; diante de nome de cidade sem artigo, em regra, também não.",
     "id": "q76",
+    "revision": "v1-ec8ebf6f895ea7e3",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2565,6 +2642,7 @@
     "a": 2,
     "e": "“Embora” é uma conjunção subordinativa concessiva. Ela apresenta um fato que poderia dificultar a ação principal, mas não a impede: apesar do cansaço, a pesquisadora concluiu o relatório.",
     "id": "q77",
+    "revision": "v1-d6e9dca4033973a4",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2598,6 +2676,7 @@
     "a": 1,
     "e": "A língua apresenta variedades relacionadas à região, ao grupo social, ao tempo e à situação de comunicação. Adequar o registro ao contexto demonstra competência comunicativa, sem tornar uma variedade inferior à outra.",
     "id": "q78",
+    "revision": "v1-3a8d67135114b07d",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2631,6 +2710,7 @@
     "a": 1,
     "e": "No contexto, “consistente” caracteriza um argumento sólido, coerente e bem fundamentado. As demais alternativas expressam sentidos diferentes ou opostos.",
     "id": "q79",
+    "revision": "v1-8fcead186e6d4ee9",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2664,6 +2744,7 @@
     "a": 1,
     "e": "A primeira fase modernista buscou romper com padrões acadêmicos, experimentar formas e valorizar criticamente a cultura e a identidade brasileiras. A Semana de Arte Moderna de 1922 é um marco desse processo.",
     "id": "q80",
+    "revision": "v1-efe6dd5e48b653de",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2697,6 +2778,7 @@
     "a": 0,
     "e": "O indianismo romântico idealizou o indígena como símbolo de origem e identidade nacional. Essa representação literária não deve ser confundida com um retrato fiel da diversidade e da história dos povos indígenas.",
     "id": "q81",
+    "revision": "v1-3e6f4d9883be580c",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2730,6 +2812,7 @@
     "a": 1,
     "e": "O Realismo procurou observar e questionar a sociedade, explorando interesses, conflitos psicológicos e contradições humanas. No Brasil, Machado de Assis é um de seus principais representantes.",
     "id": "q82",
+    "revision": "v1-a2d2a807646c033f",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2763,6 +2846,7 @@
     "a": 2,
     "e": "O capim realiza fotossíntese e produz matéria orgânica a partir de substâncias inorgânicas. Por isso, é produtor e ocupa o primeiro nível trófico.",
     "id": "q83",
+    "revision": "v1-0e7c4d4b9b01805d",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2796,6 +2880,7 @@
     "a": 1,
     "e": "As mitocôndrias são organelas associadas à respiração celular aeróbia e à produção de ATP, molécula utilizada em diversos processos celulares.",
     "id": "q84",
+    "revision": "v1-0e46185b3f6d8b6b",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2829,6 +2914,7 @@
     "a": 1,
     "e": "O cruzamento Aa × Aa produz as combinações AA, Aa, Aa e aa, em proporções iguais. Portanto, a probabilidade de aa é 1/4, ou 25%.",
     "id": "q85",
+    "revision": "v1-2f9a564a938d233a",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2862,6 +2948,7 @@
     "a": 1,
     "e": "As vacinas apresentam antígenos ou instruções para produzi-los, estimulando uma resposta imune e a formação de memória imunológica. Isso reduz o risco de adoecimento e de transmissão, embora a proteção não seja absoluta.",
     "id": "q86",
+    "revision": "v1-597b001dff720500",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2895,6 +2982,7 @@
     "a": 1,
     "e": "A velocidade escalar média é calculada pela razão entre a distância percorrida e o intervalo de tempo: vₘ = Δs/Δt. Substituindo os dados, vₘ = 150 km ÷ 2,5 h = 60 km/h. A unidade confirma a relação entre quilômetros e horas; não se deve multiplicar a distância pelo tempo.",
     "id": "q87",
+    "revision": "v1-d7aa20bd81697222",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2928,6 +3016,7 @@
     "a": 3,
     "e": "A energia potencial gravitacional, tomando o solo como referência, é Epg = m·g·h. Com massa de 2 kg, gravidade de 10 m/s² e altura de 5 m, temos Epg = 2×10×5 = 100 J. A unidade é o joule, pois kg·m²/s² corresponde a uma unidade de energia.",
     "id": "q88",
+    "revision": "v1-a5ea56bf65033342",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2961,6 +3050,7 @@
     "a": 1,
     "e": "Pela primeira lei de Ohm, a tensão nos terminais de um resistor ôhmico é U = R·i. Substituindo a resistência de 20 Ω e a corrente de 0,5 A, obtemos U = 20×0,5 = 10 V. A tensão é medida em volts; multiplicar resistência por corrente produz essa unidade.",
     "id": "q89",
+    "revision": "v1-b1962a5da68f7aa2",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -2994,6 +3084,7 @@
     "a": 2,
     "e": "Elementos de um mesmo grupo apresentam, em geral, configurações semelhantes de elétrons na camada de valência, o que explica várias semelhanças em seu comportamento químico.",
     "id": "q90",
+    "revision": "v1-69e1e7fa24d79002",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3027,6 +3118,7 @@
     "a": 2,
     "e": "O sódio tende a perder um elétron, formando Na⁺, enquanto o cloro tende a recebê-lo, formando Cl⁻. A atração eletrostática entre esses íons caracteriza a ligação iônica.",
     "id": "q91",
+    "revision": "v1-25dcdc8211a1b85e",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3061,6 +3153,7 @@
     "a": 2,
     "e": "Água e óleo não formam uma única fase uniforme nas condições usuais. A presença de duas fases visíveis caracteriza uma mistura heterogênea.",
     "id": "q92",
+    "revision": "v1-8281e43e8aee4282",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3094,6 +3187,7 @@
     "a": 1,
     "e": "A Conjuração Baiana, também conhecida como Revolta dos Alfaiates, reuniu setores populares e difundiu ideias republicanas, igualitárias e abolicionistas, embora seus participantes tivessem diferentes posições e interesses.",
     "id": "q93",
+    "revision": "v1-ab05ecba24644c10",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3127,6 +3221,7 @@
     "a": 0,
     "e": "A Lei Áurea aboliu juridicamente a escravidão no Brasil. Entretanto, não estabeleceu políticas abrangentes de reparação, acesso à terra, educação ou inclusão econômica para a população liberta.",
     "id": "q94",
+    "revision": "v1-cec6defae6578d42",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3161,6 +3256,7 @@
     "a": 1,
     "e": "A segregação socioespacial expressa desigualdades na distribuição dos grupos sociais e no acesso a infraestrutura, serviços e oportunidades. A renda e as políticas urbanas influenciam a localização residencial.",
     "id": "q95",
+    "revision": "v1-591a0f779b148677",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3194,6 +3290,7 @@
     "a": 0,
     "e": "A formação histórica da estrutura fundiária brasileira foi marcada por concentração de terras, desde o período colonial. Essa concentração contribui para conflitos agrários e desigualdades no campo.",
     "id": "q96",
+    "revision": "v1-2392627312123555",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3227,6 +3324,7 @@
     "a": 1,
     "e": "A cidadania inclui direitos e responsabilidades que ultrapassam o processo eleitoral. Conselhos, associações, movimentos sociais, audiências públicas e outras formas de participação permitem acompanhar e influenciar decisões coletivas.",
     "id": "q97",
+    "revision": "v1-72a5f6542573a686",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3260,6 +3358,7 @@
     "a": 1,
     "e": "A desigualdade estrutural é reproduzida por mecanismos históricos, econômicos, políticos e institucionais. Por isso, não pode ser explicada apenas por decisões individuais.",
     "id": "q98",
+    "revision": "v1-820ade49a60ac5ee",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3294,6 +3393,7 @@
     "a": 1,
     "e": "Para Kant, o valor moral está ligado à ação por dever e à intenção de seguir uma máxima que possa ser universalizada. A moralidade não depende simplesmente de recompensas ou consequências favoráveis.",
     "id": "q99",
+    "revision": "v1-6e5469c4189592a5",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -3312,6 +3412,7 @@
   },
   {
     "id": "q101",
+    "revision": "v1-1ae2955740a02e1c",
     "area": "Linguagens",
     "topic": "Reading comprehension",
     "fonte": "Autoral",
@@ -3340,6 +3441,7 @@
   },
   {
     "id": "q102",
+    "revision": "v1-2bda822fdd4b590e",
     "area": "Linguagens",
     "topic": "Vocabulary in context",
     "fonte": "Autoral",
@@ -3368,6 +3470,7 @@
   },
   {
     "id": "q103",
+    "revision": "v1-c0c71cdbee30e573",
     "area": "Linguagens",
     "topic": "Main idea",
     "fonte": "Autoral",
@@ -3396,6 +3499,7 @@
   },
   {
     "id": "q104",
+    "revision": "v1-eadbfb927f4b5070",
     "area": "Linguagens",
     "topic": "Pronoun reference",
     "fonte": "Autoral",
@@ -3424,6 +3528,7 @@
   },
   {
     "id": "q105",
+    "revision": "v1-0d7f6abc582e1e4c",
     "area": "Linguagens",
     "topic": "Connectors",
     "fonte": "Autoral",
@@ -3453,6 +3558,7 @@
   },
   {
     "id": "q106",
+    "revision": "v1-9efd512f4aa7d793",
     "area": "Linguagens",
     "topic": "Verb tenses",
     "fonte": "Autoral",
@@ -3481,6 +3587,7 @@
   },
   {
     "id": "q107",
+    "revision": "v1-325642adda7543cf",
     "area": "Linguagens",
     "topic": "Inference",
     "fonte": "Autoral",
@@ -3509,6 +3616,7 @@
   },
   {
     "id": "q108",
+    "revision": "v1-a08966c691fe04a2",
     "area": "Linguagens",
     "topic": "Passive voice",
     "fonte": "Autoral",
@@ -3537,6 +3645,7 @@
   },
   {
     "id": "q109",
+    "revision": "v1-b4ea261412fc45ff",
     "area": "Linguagens",
     "topic": "Text genre and purpose",
     "fonte": "Autoral",
@@ -3565,6 +3674,7 @@
   },
   {
     "id": "q110",
+    "revision": "v1-1de1e21e0cb49c99",
     "area": "Linguagens",
     "topic": "Synonyms and antonyms",
     "fonte": "Autoral",
@@ -3593,6 +3703,7 @@
   },
   {
     "id": "q111",
+    "revision": "v1-e934acc226770d0f",
     "area": "Humanas",
     "topic": "Independência da Bahia",
     "fonte": "Autoral",
@@ -3626,6 +3737,7 @@
   },
   {
     "id": "q112",
+    "revision": "v1-8083d7fa13fe31a1",
     "area": "Humanas",
     "topic": "História da Bahia",
     "fonte": "Autoral",
@@ -3659,6 +3771,7 @@
   },
   {
     "id": "q113",
+    "revision": "v1-8d68eeba45d87ccd",
     "area": "Humanas",
     "topic": "Cartografia e escala",
     "fonte": "Autoral",
@@ -3692,6 +3805,7 @@
   },
   {
     "id": "q114",
+    "revision": "v1-c954c11ce30384a5",
     "area": "Humanas",
     "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
     "fonte": "Autoral",
@@ -3725,6 +3839,7 @@
   },
   {
     "id": "q115",
+    "revision": "v1-9af7c0df5833f777",
     "area": "Humanas",
     "topic": "Globalização e geopolítica",
     "fonte": "Autoral",
@@ -3758,6 +3873,7 @@
   },
   {
     "id": "q116",
+    "revision": "v1-da57ce99bf1860df",
     "area": "Linguagens",
     "topic": "Inferência e efeitos de sentido",
     "fonte": "Autoral",
@@ -3792,6 +3908,7 @@
   },
   {
     "id": "q117",
+    "revision": "v1-8819a9ddab597ad9",
     "area": "Linguagens",
     "topic": "Coesão e referência pronominal",
     "fonte": "Autoral",
@@ -3826,6 +3943,7 @@
   },
   {
     "id": "q118",
+    "revision": "v1-ec9982ad98f8cd2b",
     "area": "Linguagens",
     "topic": "Literatura e contexto social",
     "fonte": "Autoral",
@@ -3860,6 +3978,7 @@
   },
   {
     "id": "q119",
+    "revision": "v1-bb8dd8265e4349a2",
     "area": "Linguagens",
     "topic": "Reading comprehension — main idea",
     "fonte": "Autoral",
@@ -3894,6 +4013,7 @@
   },
   {
     "id": "q120",
+    "revision": "v1-248c7307253f936f",
     "area": "Linguagens",
     "topic": "Reference and inference",
     "fonte": "Autoral",
@@ -3928,6 +4048,7 @@
   },
   {
     "id": "q121",
+    "revision": "v1-fb760c06cd9d0491",
     "area": "Humanas",
     "topic": "Democracia antiga e moderna",
     "fonte": "Autoral",
@@ -3962,6 +4083,7 @@
   },
   {
     "id": "q122",
+    "revision": "v1-4feeaad5c68a3b6c",
     "area": "Humanas",
     "topic": "Abolição e interesses econômicos",
     "fonte": "Autoral",
@@ -3996,6 +4118,7 @@
   },
   {
     "id": "q123",
+    "revision": "v1-dbd6a981c6572478",
     "area": "Humanas",
     "topic": "Movimentos sociais da Primeira República",
     "fonte": "Autoral",
@@ -4030,6 +4153,7 @@
   },
   {
     "id": "q124",
+    "revision": "v1-50bb9131af71626e",
     "area": "Humanas",
     "topic": "Revolução Industrial e trabalho",
     "fonte": "Autoral",
@@ -4064,6 +4188,7 @@
   },
   {
     "id": "q125",
+    "revision": "v1-d051ce4e1b996bd2",
     "area": "Humanas",
     "topic": "Geopolítica e leitura de mapas",
     "fonte": "Autoral",
@@ -4098,6 +4223,7 @@
   },
   {
     "id": "q126",
+    "revision": "v1-300cd8cfa72ee4e3",
     "area": "Humanas",
     "topic": "Globalização e cultura",
     "fonte": "Autoral",
@@ -4132,6 +4258,7 @@
   },
   {
     "id": "q127",
+    "revision": "v1-9c113633fb86508c",
     "area": "Humanas",
     "topic": "Ilhas de calor e planejamento urbano",
     "fonte": "Autoral",
@@ -4166,6 +4293,7 @@
   },
   {
     "id": "q128",
+    "revision": "v1-3a8b3eab1d6c795f",
     "area": "Humanas",
     "topic": "Mudanças climáticas e eventos extremos",
     "fonte": "Autoral",
@@ -4200,6 +4328,7 @@
   },
   {
     "id": "q129",
+    "revision": "v1-455f103c4003dfa0",
     "area": "Matemática",
     "topic": "Mínimo múltiplo comum em contexto",
     "fonte": "Autoral",
@@ -4234,6 +4363,7 @@
   },
   {
     "id": "q130",
+    "revision": "v1-2b17227e520a9a65",
     "area": "Matemática",
     "topic": "Função quadrática e valor máximo",
     "fonte": "Autoral",
@@ -4268,6 +4398,7 @@
   },
   {
     "id": "q131",
+    "revision": "v1-7d4dee14e3942cac",
     "area": "Matemática",
     "topic": "Porcentagem sucessiva e crescimento",
     "fonte": "Autoral",
@@ -4302,6 +4433,7 @@
   },
   {
     "id": "q132",
+    "revision": "v1-cfd595113696359d",
     "area": "Matemática",
     "topic": "Plano cartesiano e distância",
     "fonte": "Autoral",
@@ -4336,6 +4468,7 @@
   },
   {
     "id": "q133",
+    "revision": "v1-95290992a02d7316",
     "area": "Natureza",
     "topic": "Termologia e propagação de calor",
     "fonte": "Autoral",
@@ -4370,6 +4503,7 @@
   },
   {
     "id": "q134",
+    "revision": "v1-ebaf4e362cf83de4",
     "area": "Natureza",
     "topic": "Óptica geométrica e lentes",
     "fonte": "Autoral",
@@ -4404,6 +4538,7 @@
   },
   {
     "id": "q135",
+    "revision": "v1-32b6894a9082dca3",
     "area": "Natureza",
     "topic": "pH e caráter ácido-base",
     "fonte": "Autoral",
@@ -4438,6 +4573,7 @@
   },
   {
     "id": "q136",
+    "revision": "v1-eb805303381121fc",
     "area": "Natureza",
     "topic": "Polímeros e materiais",
     "fonte": "Autoral",
@@ -4472,6 +4608,7 @@
   },
   {
     "id": "q137",
+    "revision": "v1-828a192f0beefdca",
     "area": "Natureza",
     "topic": "Fisiologia vegetal e hormônios",
     "fonte": "Autoral",
@@ -4506,6 +4643,7 @@
   },
   {
     "id": "q138",
+    "revision": "v1-9fe79a61787cae16",
     "area": "Natureza",
     "topic": "Evolução e seleção natural",
     "fonte": "Autoral",
@@ -4540,6 +4678,7 @@
   },
   {
     "id": "q139",
+    "revision": "v1-ce0b66e4d868100b",
     "area": "Linguagens",
     "topic": "False cognates",
     "fonte": "Autoral",
@@ -4575,6 +4714,7 @@
   },
   {
     "id": "q140",
+    "revision": "v1-2ecae4d8d93af68c",
     "area": "Linguagens",
     "topic": "Second conditional",
     "fonte": "Autoral",
@@ -4610,6 +4750,7 @@
   },
   {
     "id": "q141",
+    "revision": "v1-455fdefd44b22fd4",
     "area": "Linguagens",
     "topic": "Phrasal verbs",
     "fonte": "Autoral",
@@ -4644,6 +4785,7 @@
   },
   {
     "id": "q142",
+    "revision": "v1-24a199cf9eb950b1",
     "area": "Linguagens",
     "topic": "Prepositions of time and place",
     "fonte": "Autoral",
@@ -4678,6 +4820,7 @@
   },
   {
     "id": "q143",
+    "revision": "v1-2b80b19101bc6ea9",
     "area": "Linguagens",
     "topic": "Multimodal text and communicative purpose",
     "fonte": "Autoral",
@@ -4713,6 +4856,7 @@
   },
   {
     "id": "q144",
+    "revision": "v1-40cd978121014ad9",
     "area": "Humanas",
     "topic": "Conquista das Américas e alianças indígenas",
     "fonte": "Autoral",
@@ -4748,6 +4892,7 @@
   },
   {
     "id": "q145",
+    "revision": "v1-fa9051296139b1d7",
     "area": "Humanas",
     "topic": "Colonização portuguesa e Governo-Geral",
     "fonte": "Autoral",
@@ -4783,6 +4928,7 @@
   },
   {
     "id": "q146",
+    "revision": "v1-2fca4a6a46d208cb",
     "area": "Humanas",
     "topic": "Rousseau e propriedade privada",
     "fonte": "Autoral",
@@ -4818,6 +4964,7 @@
   },
   {
     "id": "q147",
+    "revision": "v1-ca199541c8a3cc9d",
     "area": "Humanas",
     "topic": "Revolução Industrial",
     "fonte": "Autoral",
@@ -4853,6 +5000,7 @@
   },
   {
     "id": "q148",
+    "revision": "v1-1cc6ee90443b71f6",
     "area": "Matemática",
     "topic": "Lógica matemática",
     "fonte": "Autoral",
@@ -4887,6 +5035,7 @@
   },
   {
     "id": "q149",
+    "revision": "v1-208d0ce99b12ba09",
     "area": "Matemática",
     "topic": "Conjuntos numéricos",
     "fonte": "Autoral",
@@ -4921,6 +5070,7 @@
   },
   {
     "id": "q150",
+    "revision": "v1-4e34ca0596adf1d6",
     "area": "Natureza",
     "topic": "Termologia",
     "fonte": "Autoral",
@@ -4956,6 +5106,7 @@
   },
   {
     "id": "q151",
+    "revision": "v1-71a1d61efc3de11b",
     "area": "Natureza",
     "topic": "Física moderna e nuclear",
     "fonte": "Autoral",
@@ -4991,6 +5142,7 @@
   },
   {
     "id": "q152",
+    "revision": "v1-f07c9bba71f42aab",
     "area": "Natureza",
     "topic": "Estequiometria e termoquímica",
     "fonte": "Autoral",
@@ -5026,6 +5178,7 @@
   },
   {
     "id": "q153",
+    "revision": "v1-c39bfc7f0a977956",
     "area": "Natureza",
     "topic": "Equilíbrio químico",
     "fonte": "Autoral",
@@ -5061,6 +5214,7 @@
   },
   {
     "id": "q154",
+    "revision": "v1-ddaf9229bc907a66",
     "area": "Natureza",
     "topic": "Evolução e seleção natural",
     "fonte": "Autoral",
@@ -5096,6 +5250,7 @@
   },
   {
     "id": "q155",
+    "revision": "v1-dc2be054b1082127",
     "area": "Humanas",
     "topic": "Geografia urbana",
     "fonte": "Autoral",
@@ -5131,6 +5286,7 @@
   },
   {
     "id": "q156",
+    "revision": "v1-12b78e629dc241e5",
     "area": "Linguagens",
     "topic": "Modernismo brasileiro",
     "fonte": "Autoral",
@@ -5166,6 +5322,7 @@
   },
   {
     "id": "q157",
+    "revision": "v1-deba0435a1b74f48",
     "area": "Linguagens",
     "topic": "Variação linguística",
     "fonte": "Autoral",
@@ -5201,6 +5358,7 @@
   },
   {
     "id": "q158",
+    "revision": "v1-465cdded1f985e4d",
     "area": "Matemática",
     "topic": "Sistemas lineares e matrizes",
     "fonte": "Autoral",
@@ -5236,6 +5394,7 @@
   },
   {
     "id": "q159",
+    "revision": "v1-5aead78e015a1746",
     "area": "Natureza",
     "topic": "Ondulatória e acústica",
     "fonte": "Autoral",
@@ -5271,6 +5430,7 @@
   },
   {
     "id": "q160",
+    "revision": "v1-a7b94ccf40a4d4c4",
     "area": "Natureza",
     "topic": "Funções orgânicas: ésteres e esterificação",
     "fonte": "Autoral",
@@ -5306,6 +5466,7 @@
   },
   {
     "id": "q161",
+    "revision": "v1-8322bce922957052",
     "area": "Natureza",
     "topic": "Equilíbrio de Hardy-Weinberg",
     "fonte": "Autoral",
@@ -5341,6 +5502,7 @@
   },
   {
     "id": "q162",
+    "revision": "v1-3e726acc061bd5ee",
     "area": "Humanas",
     "topic": "Logística, transportes e produção agropecuária",
     "fonte": "Autoral",
@@ -5376,6 +5538,7 @@
   },
   {
     "id": "q163",
+    "revision": "v1-f447a91d19388f06",
     "area": "Linguagens",
     "topic": "Intertextualidade e paródia",
     "fonte": "Autoral",
@@ -5411,6 +5574,7 @@
   },
   {
     "id": "q164",
+    "revision": "v1-c004bf934269752c",
     "area": "Matemática",
     "topic": "Geometria",
     "fonte": "Autoral",
@@ -5446,6 +5610,7 @@
   },
   {
     "id": "q165",
+    "revision": "v1-80c3185bbbf560f4",
     "area": "Matemática",
     "topic": "Análise combinatória",
     "fonte": "Autoral",
@@ -5481,6 +5646,7 @@
   },
   {
     "id": "q166",
+    "revision": "v1-9f2cb73c9ecc264d",
     "area": "Natureza",
     "topic": "Cinemática",
     "fonte": "Autoral",
@@ -5516,6 +5682,7 @@
   },
   {
     "id": "q167",
+    "revision": "v1-c8ccd16043bea10e",
     "area": "Natureza",
     "topic": "Tabela periódica",
     "fonte": "Autoral",
@@ -5551,6 +5718,7 @@
   },
   {
     "id": "q168",
+    "revision": "v1-0c7094363a089d16",
     "area": "Natureza",
     "topic": "Ecologia",
     "fonte": "Autoral",
@@ -5586,6 +5754,7 @@
   },
   {
     "id": "q169",
+    "revision": "v1-baee6a994826816c",
     "area": "Linguagens",
     "topic": "Reading comprehension",
     "fonte": "Autoral",
@@ -5621,6 +5790,7 @@
   },
   {
     "id": "q170",
+    "revision": "v1-59c776499b9356b1",
     "area": "Matemática",
     "topic": "Lógica matemática",
     "fonte": "Autoral",
@@ -5656,6 +5826,7 @@
   },
   {
     "id": "q171",
+    "revision": "v1-7a7c5f82024650d4",
     "area": "Matemática",
     "topic": "Trigonometria",
     "fonte": "Autoral",
@@ -5691,6 +5862,7 @@
   },
   {
     "id": "q172",
+    "revision": "v1-6686a7e161d84cc2",
     "area": "Humanas",
     "topic": "Mundo feudal e formação do mundo islâmico",
     "fonte": "Autoral",
@@ -5726,6 +5898,7 @@
   },
   {
     "id": "q173",
+    "revision": "v1-f3d0b7c1db1a4aa3",
     "area": "Linguagens",
     "topic": "Word formation and affixes",
     "fonte": "Autoral",
@@ -5761,6 +5934,7 @@
   },
   {
     "id": "q174",
+    "revision": "v1-37140342b4eb0453",
     "area": "Natureza",
     "topic": "Física moderna e nuclear",
     "fonte": "Autoral",
@@ -5796,6 +5970,7 @@
   },
   {
     "id": "q175",
+    "revision": "v1-251b2e7bad64690b",
     "area": "Natureza",
     "topic": "Eletroquímica",
     "fonte": "Autoral",
@@ -5831,6 +6006,7 @@
   },
   {
     "id": "q176",
+    "revision": "v1-569dacb9b7831eb1",
     "area": "Natureza",
     "topic": "Divisão celular e meiose",
     "fonte": "Autoral",
@@ -5866,6 +6042,7 @@
   },
   {
     "id": "q177",
+    "revision": "v1-e24a5a44a845ff55",
     "area": "Natureza",
     "topic": "Reprodução das angiospermas",
     "fonte": "Autoral",
@@ -5901,6 +6078,7 @@
   },
   {
     "id": "q178",
+    "revision": "v1-d55c58646d662ecc",
     "area": "Matemática",
     "topic": "Trigonometria no triângulo retângulo",
     "fonte": "Autoral",
@@ -5936,6 +6114,7 @@
   },
   {
     "id": "q179",
+    "revision": "v1-afdf9bbb6ada1ab0",
     "area": "Matemática",
     "topic": "Lógica matemática",
     "fonte": "Autoral",
@@ -5971,6 +6150,7 @@
   },
   {
     "id": "q180",
+    "revision": "v1-7b5ca09260d8d5fd",
     "area": "Humanas",
     "topic": "Espaço agrário e estrutura fundiária",
     "fonte": "Autoral",
@@ -6006,6 +6186,7 @@
   },
   {
     "id": "q181",
+    "revision": "v1-0a73dc1d99e51551",
     "area": "Natureza",
     "topic": "Ondulatória e acústica",
     "fonte": "Autoral",
@@ -6041,6 +6222,7 @@
   },
   {
     "id": "q182",
+    "revision": "v1-f54a618ecf1e5468",
     "area": "Natureza",
     "topic": "Cinética química e fatores que alteram a velocidade",
     "fonte": "Autoral",
@@ -6076,6 +6258,7 @@
   },
   {
     "id": "q183",
+    "revision": "v1-d42d436148b09f29",
     "area": "Linguagens",
     "topic": "Word classes and grammatical function",
     "fonte": "Autoral",
@@ -6111,6 +6294,7 @@
   },
   {
     "id": "q184",
+    "revision": "v1-1bbacdeb7917a8ce",
     "area": "Linguagens",
     "topic": "Connectors",
     "fonte": "Autoral",
@@ -6146,6 +6330,7 @@
   },
   {
     "id": "q185",
+    "revision": "v1-4719f021697ce1db",
     "area": "Linguagens",
     "topic": "Reading comprehension — inference",
     "fonte": "Autoral",
@@ -6193,6 +6378,7 @@
     "justificativaPrioridade": "Questão inédita de maior complexidade, alinhada a conteúdo previsto na matriz; a inclusão não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q186",
+    "revision": "v1-0afbb1320d3f8014",
     "area": "Matemática",
     "disciplina": "Matemática",
     "topic": "Probabilidade",
@@ -6228,6 +6414,7 @@
     "justificativaPrioridade": "Questão inédita de maior complexidade, alinhada a conteúdo previsto na matriz; a inclusão não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q187",
+    "revision": "v1-30ab0573afde1aa0",
     "area": "Natureza",
     "disciplina": "Física",
     "topic": "Eletricidade",
@@ -6263,6 +6450,7 @@
     "justificativaPrioridade": "Questão inédita de maior complexidade, alinhada a conteúdo previsto na matriz; a inclusão não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q188",
+    "revision": "v1-6c71cd8df0c47ff8",
     "area": "Natureza",
     "disciplina": "Química",
     "topic": "Estequiometria e termoquímica",
@@ -6298,6 +6486,7 @@
     "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e controle de condições; não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio integrado em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q189",
+    "revision": "v1-21664f328862eae4",
     "area": "Matemática",
     "disciplina": "Matemática",
     "topic": "Análise combinatória",
@@ -6334,6 +6523,7 @@
     "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e controle de condições; não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio integrado em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q190",
+    "revision": "v1-ff1156a65f6cd2af",
     "area": "Natureza",
     "disciplina": "Física",
     "topic": "Eletricidade",
@@ -6370,6 +6560,7 @@
     "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e controle de condições; não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio integrado em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q191",
+    "revision": "v1-cdf7ad22303e6e8e",
     "area": "Natureza",
     "disciplina": "Química",
     "topic": "Equilíbrio químico",
@@ -6406,6 +6597,7 @@
     "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e interpretação de evidências; não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada com estímulo e dados originais para avaliar raciocínio integrado; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q192",
+    "revision": "v1-ec2c4cef7b0fbacb",
     "area": "Natureza",
     "disciplina": "Biologia",
     "topic": "Genética",
@@ -6442,6 +6634,7 @@
     "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e interpretação de evidências; não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada com estímulo e dados originais para avaliar raciocínio integrado; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q193",
+    "revision": "v1-30950c15de2871d1",
     "area": "Humanas",
     "disciplina": "História",
     "topic": "Independência da Bahia",
@@ -6478,6 +6671,7 @@
     "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e interpretação de evidências; não representa alegação de incidência histórica.",
     "notaProveniencia": "Questão inédita e autoral, elaborada com estímulo e dados originais para avaliar raciocínio integrado; não reproduz enunciado, alternativa ou material de prova oficial.",
     "id": "q194",
+    "revision": "v1-f1875656f2c77951",
     "area": "Humanas",
     "disciplina": "Geografia",
     "topic": "Risco ambiental e urbanização",
@@ -6502,6 +6696,7 @@
   },
   {
     "id": "q195",
+    "revision": "v1-7c8187e6b81cdfcc",
     "area": "Linguagens",
     "topic": "Realismo brasileiro",
     "fonte": "Autoral",
@@ -6537,6 +6732,7 @@
   },
   {
     "id": "q196",
+    "revision": "v1-bddcefade54a294e",
     "area": "Linguagens",
     "topic": "Variação linguística",
     "fonte": "Autoral",
@@ -6572,6 +6768,7 @@
   },
   {
     "id": "q197",
+    "revision": "v1-1b8ffcb3e8bd21db",
     "area": "Natureza",
     "topic": "Termologia e propagação de calor",
     "fonte": "Autoral",
@@ -6607,6 +6804,7 @@
   },
   {
     "id": "q198",
+    "revision": "v1-ce969c8f669afa9b",
     "area": "Natureza",
     "topic": "Cinética química e fatores que alteram a velocidade",
     "fonte": "Autoral",
@@ -6652,6 +6850,7 @@
     "prioridadeTreino": "complementar",
     "estiloBanca": "uneb-2024-2026",
     "id": "q199",
+    "revision": "v1-2d760f02b6c572a2",
     "area": "Humanas",
     "disciplina": "Sociologia",
     "topic": "Trabalho, tecnologia e desigualdade",
@@ -6687,6 +6886,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q200",
+    "revision": "v1-ec39a246365d09d1",
     "area": "Natureza",
     "disciplina": "Biologia",
     "topic": "Divisão celular e meiose",
@@ -6722,6 +6922,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q201",
+    "revision": "v1-e045ceccb960ce38",
     "area": "Linguagens",
     "disciplina": "Inglês",
     "topic": "Reading comprehension — inference",
@@ -6757,6 +6958,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q202",
+    "revision": "v1-b007ce07d3827c39",
     "area": "Natureza",
     "disciplina": "Química",
     "topic": "Eletroquímica",
@@ -6792,6 +6994,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q203",
+    "revision": "v1-3e4d03f8bed8f2b5",
     "area": "Linguagens",
     "disciplina": "Literatura",
     "topic": "Modernismo brasileiro",
@@ -6827,6 +7030,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q204",
+    "revision": "v1-f6eb9dc610a8dd33",
     "area": "Linguagens",
     "disciplina": "Inglês",
     "topic": "Vocabulary in context",
@@ -6862,6 +7066,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q205",
+    "revision": "v1-a914718fca409043",
     "area": "Natureza",
     "disciplina": "Biologia",
     "topic": "Reprodução das angiospermas",
@@ -6897,6 +7102,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q206",
+    "revision": "v1-2f688db10f253064",
     "area": "Matemática",
     "disciplina": "Matemática",
     "topic": "Trigonometria no triângulo retângulo",
@@ -6932,6 +7138,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q207",
+    "revision": "v1-4d19a97a0da63dfd",
     "area": "Humanas",
     "disciplina": "História",
     "topic": "Mundo feudal e formação do mundo islâmico",
@@ -6967,6 +7174,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q208",
+    "revision": "v1-4330f26948423506",
     "area": "Humanas",
     "disciplina": "História",
     "topic": "Mundo feudal e formação do mundo islâmico",
@@ -7002,6 +7210,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q209",
+    "revision": "v1-a0a455f7696e4559",
     "area": "Linguagens",
     "disciplina": "Língua Portuguesa",
     "topic": "Intertextualidade e paródia",
@@ -7037,6 +7246,7 @@
     "prioridadeTreino": "nucleo",
     "estiloBanca": "uneb-2024-2026",
     "id": "q210",
+    "revision": "v1-4a1981fe2e54be9f",
     "area": "Natureza",
     "disciplina": "Biologia",
     "topic": "Equilíbrio de Hardy-Weinberg",
@@ -7063,6 +7273,7 @@
   },
   {
     "id": "q211",
+    "revision": "v1-978450fffed4c6b5",
     "area": "Humanas",
     "disciplina": "Geografia",
     "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
@@ -7098,6 +7309,7 @@
   },
   {
     "id": "q212",
+    "revision": "v1-ac9854446a4f9ecb",
     "area": "Humanas",
     "disciplina": "Geografia",
     "topic": "Risco ambiental e urbanização",
@@ -7133,6 +7345,7 @@
   },
   {
     "id": "q213",
+    "revision": "v1-231f6dddc1406865",
     "area": "Humanas",
     "disciplina": "História",
     "topic": "Globalização e geopolítica",
@@ -7168,6 +7381,7 @@
   },
   {
     "id": "q214",
+    "revision": "v1-22d65ac24a3b7e17",
     "area": "Humanas",
     "disciplina": "Geografia",
     "topic": "Globalização e cultura",
@@ -7203,6 +7417,7 @@
   },
   {
     "id": "q215",
+    "revision": "v1-81b28ba0f9af9ffb",
     "area": "Humanas",
     "topic": "Ecologia",
     "fonte": "Autoral",
@@ -7237,6 +7452,7 @@
   },
   {
     "id": "q216",
+    "revision": "v1-836b4f8bbd9b37fd",
     "area": "Humanas",
     "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
     "fonte": "Autoral",
@@ -7271,6 +7487,7 @@
   },
   {
     "id": "q217",
+    "revision": "v1-3268df48aa073d75",
     "area": "Humanas",
     "topic": "Globalização e geopolítica",
     "fonte": "Autoral",
@@ -7305,6 +7522,7 @@
   },
   {
     "id": "q218",
+    "revision": "v1-516521e208d63303",
     "area": "Natureza",
     "topic": "Cinemática",
     "fonte": "Autoral",
@@ -7339,6 +7557,7 @@
   },
   {
     "id": "q219",
+    "revision": "v1-fa27015d86ba70bb",
     "area": "Natureza",
     "topic": "Dinâmica e leis de Newton",
     "fonte": "Autoral",
@@ -7373,6 +7592,7 @@
   },
   {
     "id": "q220",
+    "revision": "v1-4a0148a3dec0d330",
     "area": "Natureza",
     "topic": "Óptica geométrica e lentes",
     "fonte": "Autoral",
@@ -7407,6 +7627,7 @@
   },
   {
     "id": "q221",
+    "revision": "v1-44df7f4c7652936a",
     "area": "Natureza",
     "topic": "Polímeros e materiais",
     "fonte": "Autoral",
@@ -7441,6 +7662,7 @@
   },
   {
     "id": "q222",
+    "revision": "v1-34768506cffd00f5",
     "area": "Natureza",
     "topic": "Funções orgânicas: ésteres e esterificação",
     "fonte": "Autoral",
@@ -7475,6 +7697,7 @@
   },
   {
     "id": "q223",
+    "revision": "v1-f91dd8d4f18bf024",
     "area": "Humanas",
     "topic": "Revolução Industrial e trabalho",
     "fonte": "Autoral",
@@ -7510,6 +7733,7 @@
   },
   {
     "id": "q224",
+    "revision": "v1-7cec08167f4d0fc3",
     "area": "Natureza",
     "topic": "Ecologia",
     "fonte": "Autoral",
@@ -7545,6 +7769,7 @@
   },
   {
     "id": "q225",
+    "revision": "v1-d61a8ab9976a3031",
     "area": "Natureza",
     "topic": "pH e caráter ácido-base",
     "fonte": "Autoral",
@@ -7580,6 +7805,7 @@
   },
   {
     "id": "q226",
+    "revision": "v1-027912a0ae127843",
     "area": "Matemática",
     "topic": "Sistemas lineares e matrizes",
     "fonte": "Autoral",

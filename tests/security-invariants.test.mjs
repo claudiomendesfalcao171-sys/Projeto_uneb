@@ -365,3 +365,22 @@ test("API rejeita identidade esperada diferente antes de tocar no banco",async()
     assert.equal(result.data.code,"ACCOUNT_MISMATCH");
   }
 });
+
+test("fila mantém revisão da questão e arquiva incompatibilidade definitiva",async()=>{
+  const {context,storage,queue}=makeQueueHarness();
+  const item={qid:"q1",questionRevision:"v1-old",selected:4,elapsedMs:500,attemptId:"123e4567-e89b-42d3-a456-426614174013",mode:"study",createdAt:1};
+  queue.writeQueue([item],"alice");
+  assert.equal(queue.readQueue("alice")[0].questionRevision,"v1-old");
+  context.API=async(path,body)=>{
+    if(path==="answer"){
+      assert.equal(body.questionRevision,"v1-old");
+      return {ok:false,status:409,code:"QUESTION_REVISION_MISMATCH"};
+    }
+    return {ok:true,user:"alice",d:{owner:"alice"}};
+  };
+  await queue.flushPending();
+  assert.equal(queue.readQueue("alice").length,0);
+  const rejected=JSON.parse(storage.get("rota-uneb-rejected-v1:alice"));
+  assert.equal(rejected[0].questionRevision,"v1-old");
+  assert.equal(rejected[0].reason,"QUESTION_REVISION_MISMATCH");
+});

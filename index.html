@@ -459,6 +459,7 @@ function normalizeQueueItem(item){
   return {
     qid:item.qid,
     selected:item.selected,
+    ...(typeof item.questionRevision==="string"?{questionRevision:item.questionRevision}:{}),
     elapsedMs:item.elapsedMs,
     attemptId:typeof item.attemptId==="string"&&UUID_PATTERN.test(item.attemptId)?item.attemptId:createAttemptId(),
     mode:["study","review","sim"].includes(item.mode)?item.mode:"study",
@@ -515,10 +516,10 @@ async function flushPending(){
       const item=queue[0];
       const result=await API("answer",{
         qid:item.qid,selected:item.selected,elapsedMs:item.elapsedMs,
-        attemptId:item.attemptId,mode:item.mode,expectedUser:syncUser
+        attemptId:item.attemptId,mode:item.mode,expectedUser:syncUser,questionRevision:item.questionRevision
       });
       if(!result.ok){
-        if(result.status===400&&result.code==="INVALID_ANSWER"){
+        if((result.status===400&&result.code==="INVALID_ANSWER")||(result.status===409&&result.code==="QUESTION_REVISION_MISMATCH")){
           archiveRejectedAnswer(item,result,syncUser);
           if(S.user===syncUser)S.syncError=true;
           continue;
@@ -629,6 +630,7 @@ async function record(q,selected,elapsedMs,mode="study"){
   const canonicalSelected=Array.isArray(q._optionOrder)?q._optionOrder[selected]:selected;
   const item={
     qid:q.id,
+    questionRevision:q.revision,
     selected:canonicalSelected,
     elapsedMs:Math.max(0,Math.min(3600000,Math.round(elapsedMs))),
     attemptId,
@@ -1618,7 +1620,7 @@ async function finalizeSim(timeExpired){
     if(!Object.prototype.hasOwnProperty.call(z.answers,q.id))return;
     const selected=z.answers[q.id];
     const canonicalSelected=Array.isArray(q._optionOrder)?q._optionOrder[selected]:selected;
-    queue.push({qid:q.id,selected:canonicalSelected,elapsedMs:Math.max(0,Math.min(3600000,Math.round(z.timeSpent[q.id]||0))),attemptId:makeSimAttemptId(),mode:"sim",createdAt:Date.now()});
+    queue.push({qid:q.id,questionRevision:q.revision,selected:canonicalSelected,elapsedMs:Math.max(0,Math.min(3600000,Math.round(z.timeSpent[q.id]||0))),attemptId:makeSimAttemptId(),mode:"sim",createdAt:Date.now()});
   });
   try{writeQueue(queue)}
   catch(error){
