@@ -557,7 +557,7 @@
     "observacao": "45/45 questões catalogadas a partir do espelho oficial matriz pós-recursos em Inglês. Q3 e Q32 aparecem anuladas no caderno consultado. A classificação temática não registra letras de gabarito."
   },
   "comparacaoPrimeirosDias": {
-    "status": "preliminar",
+    "status": "comparação descritiva com exemplos de questões válidas auditáveis por edição",
     "edicoesComparadas": [
       2024,
       2025,
@@ -571,7 +571,8 @@
     ],
     "limites": [
       "A comparação reúne três edições consecutivas, mas os agrupamentos temáticos são amplos e não constituem previsão estatística de incidência.",
-      "A tabela bruta inclui questões anuladas; a distribuição válida exclui Q3 e Q32 (2024), Q18 (2025) e Q42 (2026)."
+      "A tabela bruta inclui questões anuladas; a distribuição válida exclui Q3 e Q32 (2024), Q18 (2025) e Q42 (2026).",
+      "As famílias temáticas são sustentadas por exemplos numerados no histórico; a lista não representa incidência estatística nem garante repetição."
     ],
     "distribuicaoValida": [
       {
@@ -687,6 +688,13 @@
     ],
     "baixaConfianca": [],
     "confiancaMedia": 69,
-    "pendencias": []
+    "pendencias": [
+      "2024, 1º dia: conferir Q30 de Geografia (confiança média).",
+      "2024, 2º dia: conferir Q32 de Química (confiança média).",
+      "2025, 1º dia: conferir Q6 de Português/Literatura, Q37 de História e Q38–45 de Geografia (confiança média).",
+      "2025, 2º dia: conferir Q1–11 e Q14 de Matemática (confiança média).",
+      "2026, 1º dia: conferir Q7–15 de Português/Literatura (confiança média).",
+      "2026, 2º dia: conferir Q1–2, Q5–9 e Q12–40 (confiança média)."
+    ]
   }
 }
