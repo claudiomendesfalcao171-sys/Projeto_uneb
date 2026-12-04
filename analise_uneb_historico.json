@@ -1817,6 +1817,13 @@
           "url": "https://www.acheprovas.com.br/provas-da-uneb-anos-anteriores",
           "evidencia": "Inventário independente consultado em 30/11/2026 informa que os arquivos de 2014 não estavam acessíveis nos servidores da UNEB naquela consulta, apesar de a página histórica de 2018 ainda listar links para Caderno 1 e Caderno 2.",
           "limite": "Há divergência entre a existência de links na página histórica e a disponibilidade efetiva dos arquivos. Não concluir que os PDFs foram recuperados ou que os links permanecem funcionais; manter a busca por cópias institucionais acessíveis e cotejo dos diagramas pendentes."
+        },
+        {
+          "ano": 2013,
+          "tipo": "manual-oficial-confirma-datas-de-aplicacao-e-publicacao-do-gabarito",
+          "url": "https://www.vestibular2013.uneb.br/wp-content/uploads/manual_candidato_vest_13..pdf",
+          "evidencia": "O manual oficial informa aplicação das provas escritas em 13 e 14/01/2013 e publicação do gabarito em 15/01/2013. A informação é coerente com o PDF oficial do Caderno 1, que identifica aplicação em 13/01/2013 e contém uma tabela de gabarito no próprio arquivo.",
+          "limite": "O cronograma confirma as datas previstas, mas não certifica que a tabela impressa seja o gabarito definitivo após recursos. A associação das respostas continua condicionada à identificação da marcação do caderno e à conferência visual."
         }
       ],
       "observacoesDeRecuperacao": [
