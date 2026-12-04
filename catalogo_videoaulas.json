@@ -59,6 +59,28 @@
           "videoId": "9ll9c9LuTqA",
           "stage": "practice"
         }
+      ],
+      "chapters": [
+        {
+          "id": "mod-lingua-portuguesa-01-cap-01",
+          "title": "Leitura e interpretação",
+          "stage": "study",
+          "videoIds": [
+            "6t3lnCNCB6Q",
+            "ibwf_X3498c",
+            "RMQp0U8NI7E",
+            "IRe1duamo0M"
+          ]
+        },
+        {
+          "id": "mod-lingua-portuguesa-01-cap-02",
+          "title": "Exercícios de interpretação e linguagem",
+          "stage": "practice",
+          "videoIds": [
+            "MR6zpz88fYI",
+            "9ll9c9LuTqA"
+          ]
+        }
       ]
     },
     {
@@ -199,6 +221,38 @@
         {
           "videoId": "n0e75nRstcU",
           "stage": "study"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-lingua-portuguesa-03-cap-01",
+          "title": "Formação de palavras e verbos",
+          "stage": "study",
+          "videoIds": [
+            "Gjv44CgF68Y",
+            "T8MB4vzTAv4",
+            "SSWbcOQS9hc"
+          ]
+        },
+        {
+          "id": "mod-lingua-portuguesa-03-cap-02",
+          "title": "Sintaxe, concordância e crase",
+          "stage": "study",
+          "videoIds": [
+            "bLg5Ug8SBYw",
+            "4ZJnTqTk4_Y",
+            "iZ7Ryffdoc0",
+            "yUpRa62vcSI"
+          ]
+        },
+        {
+          "id": "mod-lingua-portuguesa-03-cap-03",
+          "title": "Semântica e figuras de linguagem",
+          "stage": "study",
+          "videoIds": [
+            "l1HOqhpsLZE",
+            "n0e75nRstcU"
+          ]
         }
       ]
     },
@@ -349,6 +403,46 @@
           "videoId": "O4xTa2aPLpY",
           "stage": "review"
         }
+      ],
+      "chapters": [
+        {
+          "id": "mod-literatura-brasileira-01-cap-01",
+          "title": "Romantismo e Realismo",
+          "stage": "study",
+          "videoIds": [
+            "HoaCn9VnY2w",
+            "iCXp_ic4p_E"
+          ]
+        },
+        {
+          "id": "mod-literatura-brasileira-01-cap-02",
+          "title": "Modernismo e leitura de obras",
+          "stage": "study",
+          "videoIds": [
+            "WmOICqpg4Rg",
+            "YlqUollEjyo",
+            "bQiS0HlnuX4",
+            "qBFXWIeI3pU"
+          ]
+        },
+        {
+          "id": "mod-literatura-brasileira-01-cap-03",
+          "title": "Literatura contemporânea",
+          "stage": "study",
+          "videoIds": [
+            "dWmGwQCl32s"
+          ]
+        },
+        {
+          "id": "mod-literatura-brasileira-01-cap-04",
+          "title": "Revisão literária",
+          "stage": "review",
+          "videoIds": [
+            "IrpO7h-ER7g",
+            "oVwPRq1y2vU",
+            "O4xTa2aPLpY"
+          ]
+        }
       ]
     },
     {
@@ -464,6 +558,37 @@
         {
           "videoId": "O4xTa2aPLpY",
           "stage": "review"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-literatura-brasileira-03-cap-01",
+          "title": "Modernismo e leitura de obras",
+          "stage": "study",
+          "videoIds": [
+            "WmOICqpg4Rg",
+            "YlqUollEjyo",
+            "qBFXWIeI3pU",
+            "bQiS0HlnuX4"
+          ]
+        },
+        {
+          "id": "mod-literatura-brasileira-03-cap-02",
+          "title": "Literatura contemporânea",
+          "stage": "study",
+          "videoIds": [
+            "dWmGwQCl32s"
+          ]
+        },
+        {
+          "id": "mod-literatura-brasileira-03-cap-03",
+          "title": "Revisão literária",
+          "stage": "review",
+          "videoIds": [
+            "oVwPRq1y2vU",
+            "IrpO7h-ER7g",
+            "O4xTa2aPLpY"
+          ]
         }
       ]
     },
@@ -1216,6 +1341,35 @@
           "videoId": "KKELP-3_Dlk",
           "stage": "review"
         }
+      ],
+      "chapters": [
+        {
+          "id": "mod-geografia-02-cap-01",
+          "title": "Relevo, clima e biomas",
+          "stage": "study",
+          "videoIds": [
+            "E3lOxx6e_D8",
+            "gEkiek-X1ac",
+            "A2OzBH-PKcA"
+          ]
+        },
+        {
+          "id": "mod-geografia-02-cap-02",
+          "title": "Mudanças climáticas",
+          "stage": "study",
+          "videoIds": [
+            "1Y5WgGjUKdo",
+            "FctjKQqWu8s"
+          ]
+        },
+        {
+          "id": "mod-geografia-02-cap-03",
+          "title": "Revisão de ecologia",
+          "stage": "review",
+          "videoIds": [
+            "KKELP-3_Dlk"
+          ]
+        }
       ]
     },
     {
@@ -1275,6 +1429,28 @@
         {
           "videoId": "QGYh6-i15-o",
           "stage": "study"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-geografia-03-cap-01",
+          "title": "População e migrações",
+          "stage": "study",
+          "videoIds": [
+            "0K3t7Kfo7RY",
+            "uEXhfeA44W4",
+            "8eX1EkICOf8"
+          ]
+        },
+        {
+          "id": "mod-geografia-03-cap-02",
+          "title": "Urbanização e ambiente urbano",
+          "stage": "study",
+          "videoIds": [
+            "jPZyKuMrAj4",
+            "Em_BZp8cuNQ",
+            "QGYh6-i15-o"
+          ]
         }
       ]
     },
@@ -1599,6 +1775,44 @@
           "videoId": "bDXW5rjQjh8",
           "stage": "review"
         }
+      ],
+      "chapters": [
+        {
+          "id": "mod-matematica-03-cap-01",
+          "title": "Progressões",
+          "stage": "study",
+          "videoIds": [
+            "TMbTqx8lM4c"
+          ]
+        },
+        {
+          "id": "mod-matematica-03-cap-02",
+          "title": "Análise combinatória",
+          "stage": "study",
+          "videoIds": [
+            "xC9RNdce-mg",
+            "imVRJaTp4lg",
+            "Wr8y4tW3SUs",
+            "0USK4yzPQ_M",
+            "epS6Si2eaBs"
+          ]
+        },
+        {
+          "id": "mod-matematica-03-cap-03",
+          "title": "Probabilidade",
+          "stage": "study",
+          "videoIds": [
+            "AZH67sWDW5w"
+          ]
+        },
+        {
+          "id": "mod-matematica-03-cap-04",
+          "title": "Revisão de progressões",
+          "stage": "review",
+          "videoIds": [
+            "bDXW5rjQjh8"
+          ]
+        }
       ]
     },
     {
@@ -1717,6 +1931,28 @@
         {
           "videoId": "_WAQOcSU2Co",
           "stage": "study"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-matematica-05-cap-01",
+          "title": "Geometria plana e espacial",
+          "stage": "study",
+          "videoIds": [
+            "WiiX6pcfVUc",
+            "oQtjuoApc7c",
+            "rtdk7K8Won8"
+          ]
+        },
+        {
+          "id": "mod-matematica-05-cap-02",
+          "title": "Geometria analítica",
+          "stage": "study",
+          "videoIds": [
+            "C2vQ9pMkvpU",
+            "5WeIHwhyDJA",
+            "_WAQOcSU2Co"
+          ]
         }
       ]
     },
@@ -2027,6 +2263,55 @@
         {
           "videoId": "jQ131Wc8E1I",
           "stage": "review"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-fisica-02-cap-01",
+          "title": "Cinemática",
+          "stage": "study",
+          "videoIds": [
+            "a7RxDGo8Zks",
+            "o347WMyy4aE",
+            "NuIKXgcBBnY"
+          ]
+        },
+        {
+          "id": "mod-fisica-02-cap-02",
+          "title": "Dinâmica e equilíbrio",
+          "stage": "study",
+          "videoIds": [
+            "8Odjs6gmMRA",
+            "FFh9VYVvifs",
+            "46CYw-ZYI40"
+          ]
+        },
+        {
+          "id": "mod-fisica-02-cap-03",
+          "title": "Trabalho e energia",
+          "stage": "study",
+          "videoIds": [
+            "NWRAAqRnUHs",
+            "cyRn0Hla-TM"
+          ]
+        },
+        {
+          "id": "mod-fisica-02-cap-04",
+          "title": "Impulso e momento linear",
+          "stage": "study",
+          "videoIds": [
+            "qXfu31IC8Q4",
+            "PaAT6t99zYE"
+          ]
+        },
+        {
+          "id": "mod-fisica-02-cap-05",
+          "title": "Revisão de forças e equilíbrio",
+          "stage": "review",
+          "videoIds": [
+            "F2EPLymC_h4",
+            "jQ131Wc8E1I"
+          ]
         }
       ]
     },
@@ -2367,7 +2652,29 @@
           "stage": "study"
         }
       ],
-      "curriculumNote": "Fundamentos: estude matéria, modelos atômicos e tabela periódica; as aulas de soluções ao final antecipam o módulo 3 e não precisam ser repetidas."
+      "curriculumNote": "Fundamentos: estude matéria, modelos atômicos e tabela periódica; as aulas de soluções ao final antecipam o módulo 3 e não precisam ser repetidas.",
+      "chapters": [
+        {
+          "id": "mod-quimica-01-cap-01",
+          "title": "Matéria, estrutura atômica e tabela periódica",
+          "stage": "study",
+          "videoIds": [
+            "N_K3kIx88Nc",
+            "FRtMMJuUMGY",
+            "mfObV_CKrYo"
+          ]
+        },
+        {
+          "id": "mod-quimica-01-cap-02",
+          "title": "Introdução às soluções (antecipação do módulo 3)",
+          "stage": "study",
+          "videoIds": [
+            "KtiEiMBpso8",
+            "yliBypW94j8",
+            "d-b3W5ELkzw"
+          ]
+        }
+      ]
     },
     {
       "id": "mod-quimica-02",
@@ -2436,7 +2743,36 @@
           "stage": "study"
         }
       ],
-      "curriculumNote": "Estude ligações e interações antes das funções inorgânicas. pH é uma introdução aos conceitos ácido-base; os cálculos serão retomados após equilíbrio químico."
+      "curriculumNote": "Estude ligações e interações antes das funções inorgânicas. pH é uma introdução aos conceitos ácido-base; os cálculos serão retomados após equilíbrio químico.",
+      "chapters": [
+        {
+          "id": "mod-quimica-02-cap-01",
+          "title": "Ligações químicas",
+          "stage": "study",
+          "videoIds": [
+            "sfSzO-IWn3g",
+            "yzWYsZdZThA"
+          ]
+        },
+        {
+          "id": "mod-quimica-02-cap-02",
+          "title": "Interações intermoleculares",
+          "stage": "study",
+          "videoIds": [
+            "d5CLSyeoJDU",
+            "B-WrBSyCKE8"
+          ]
+        },
+        {
+          "id": "mod-quimica-02-cap-03",
+          "title": "Funções inorgânicas e pH",
+          "stage": "study",
+          "videoIds": [
+            "rApxBwP_ZnA",
+            "ydsWBNtbDSI"
+          ]
+        }
+      ]
     },
     {
       "id": "mod-quimica-03",
@@ -2511,7 +2847,29 @@
           "stage": "study"
         }
       ],
-      "curriculumNote": "Siga introdução às soluções, concentração e diluição/mistura com Paulo Valim. Retome as aulas compartilhadas se necessário. Gases e propriedades coligativas ainda exigem curadoria."
+      "curriculumNote": "Siga introdução às soluções, concentração e diluição/mistura com Paulo Valim. Retome as aulas compartilhadas se necessário. Gases e propriedades coligativas ainda exigem curadoria.",
+      "chapters": [
+        {
+          "id": "mod-quimica-03-cap-01",
+          "title": "Misturas e soluções",
+          "stage": "study",
+          "videoIds": [
+            "N_K3kIx88Nc",
+            "KtiEiMBpso8",
+            "yliBypW94j8",
+            "d-b3W5ELkzw"
+          ]
+        },
+        {
+          "id": "mod-quimica-03-cap-02",
+          "title": "Retomada de funções inorgânicas e pH",
+          "stage": "study",
+          "videoIds": [
+            "rApxBwP_ZnA",
+            "ydsWBNtbDSI"
+          ]
+        }
+      ]
     },
     {
       "id": "mod-quimica-04",
@@ -2624,7 +2982,56 @@
           "stage": "study"
         }
       ],
-      "curriculumNote": "Estude mol e balanceamento, as duas aulas introdutórias de Paulo Valim, excesso/limitante e rendimento, antes de termoquímica, cinética e equilíbrio. Aulas exclusivamente de resolução ainda precisam de curadoria."
+      "curriculumNote": "Estude mol e balanceamento, as duas aulas introdutórias de Paulo Valim, excesso/limitante e rendimento, antes de termoquímica, cinética e equilíbrio. Aulas exclusivamente de resolução ainda precisam de curadoria.",
+      "chapters": [
+        {
+          "id": "mod-quimica-04-cap-01",
+          "title": "Fundamentos dos cálculos químicos",
+          "stage": "study",
+          "videoIds": [
+            "n-U31bpF31Q",
+            "tvBTdngh-tI"
+          ]
+        },
+        {
+          "id": "mod-quimica-04-cap-02",
+          "title": "Estequiometria",
+          "stage": "study",
+          "videoIds": [
+            "cQUfUtHpuos",
+            "W6_yFulL4cs",
+            "UfQ60Kw6MxQ",
+            "zk3Jlw7Fdbs"
+          ]
+        },
+        {
+          "id": "mod-quimica-04-cap-03",
+          "title": "Termoquímica",
+          "stage": "study",
+          "videoIds": [
+            "FrP6Z2N0X44"
+          ]
+        },
+        {
+          "id": "mod-quimica-04-cap-04",
+          "title": "Cinética química",
+          "stage": "study",
+          "videoIds": [
+            "qXEYZzMv3os",
+            "BPCGXNwjTwo"
+          ]
+        },
+        {
+          "id": "mod-quimica-04-cap-05",
+          "title": "Equilíbrio químico",
+          "stage": "study",
+          "videoIds": [
+            "wCUJQGv9rr8",
+            "mV7_RK-8t0U",
+            "y8_8CCbWsYU"
+          ]
+        }
+      ]
     },
     {
       "id": "mod-quimica-05",
@@ -2845,6 +3252,47 @@
           "videoId": "fHC6M7xncds",
           "stage": "review"
         }
+      ],
+      "chapters": [
+        {
+          "id": "mod-biologia-01-cap-01",
+          "title": "Introdução à Biologia e à célula",
+          "stage": "study",
+          "videoIds": [
+            "ofhodyprH4k",
+            "N33jWXzV8RU",
+            "0F-cI7n-1Og"
+          ]
+        },
+        {
+          "id": "mod-biologia-01-cap-02",
+          "title": "Membrana, transporte e estruturas celulares",
+          "stage": "study",
+          "videoIds": [
+            "9Nf0EJtwxn0",
+            "0DceyvhL-yY",
+            "qw0nCGTXEOM",
+            "7Azal8mQjmk"
+          ]
+        },
+        {
+          "id": "mod-biologia-01-cap-03",
+          "title": "Metabolismo energético",
+          "stage": "study",
+          "videoIds": [
+            "1jMu142iAzw",
+            "SDNc_5qXa0Q"
+          ]
+        },
+        {
+          "id": "mod-biologia-01-cap-04",
+          "title": "Revisão de citologia e fotossíntese",
+          "stage": "review",
+          "videoIds": [
+            "V_hAOq5iWvA",
+            "fHC6M7xncds"
+          ]
+        }
       ]
     },
     {
@@ -2921,6 +3369,44 @@
         {
           "videoId": "LVrX8vYrODU",
           "stage": "practice"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-biologia-02-cap-01",
+          "title": "Genética molecular",
+          "stage": "study",
+          "videoIds": [
+            "tUtj4HIg4Wo",
+            "Mz63cYySbc4",
+            "KAB-ZCP_ie8",
+            "Fgz9w0zGUxM"
+          ]
+        },
+        {
+          "id": "mod-biologia-02-cap-02",
+          "title": "Hereditariedade e genética de populações",
+          "stage": "study",
+          "videoIds": [
+            "4c3bEWWvA9c",
+            "LhfGI54koXI"
+          ]
+        },
+        {
+          "id": "mod-biologia-02-cap-03",
+          "title": "Revisão de síntese proteica",
+          "stage": "review",
+          "videoIds": [
+            "JbzM3wtWOUU"
+          ]
+        },
+        {
+          "id": "mod-biologia-02-cap-04",
+          "title": "Exercícios de Mendel",
+          "stage": "practice",
+          "videoIds": [
+            "LVrX8vYrODU"
+          ]
         }
       ]
     },
