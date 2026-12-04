@@ -1036,7 +1036,7 @@
             "Provas do 1º dia",
             "Provas do 2º dia"
           ],
-          "gabaritos": "Não informado no trecho indexado da página de arquivo.",
+          "gabaritos": "Notícia institucional estadual confirma divulgação de gabaritos separados para os dois dias; arquivos ainda não recuperados.",
           "status": "links oficiais dos dois dias listados; destinos diretos dos PDFs ainda pendentes"
         }
       ],
@@ -1084,6 +1084,13 @@
           "url": "https://vestibular2023.uneb.br/provas-de-vestibulares-anteriores/",
           "evidencia": "A página oficial agregadora do Vestibular UNEB 2023 lista explicitamente o Caderno de Provas 1 e o Caderno de Provas 2 do Vestibular 2016, além das provas do 1º e do 2º dia do Vestibular 2012. A listagem também mantém links para os cadernos de 2013 e 2014.",
           "limite": "A página confirma a existência dos links institucionais, mas a extração textual não expõe os destinos diretos dos PDFs de 2012 nem do Caderno 1 de 2016. Não registrar esses arquivos como baixados, nem transcrever questões ou gabaritos com base apenas na listagem."
+        },
+        {
+          "ano": 2012,
+          "tipo": "noticia-institucional-estadual-sobre-divulgacao-de-gabaritos",
+          "url": "https://www.ba.gov.br/comunicacao/2011/12/noticias/uneb-divulga-gabaritos-das-provas-do-vestibular-2012",
+          "evidencia": "Notícia publicada em 14/12/2011 pela Secretaria de Comunicação Social do Governo da Bahia informa que a UNEB divulgou os gabaritos das provas realizadas em 11 e 12/12/2011, com links separados para o primeiro e o segundo dia, e alerta que o candidato deve observar o código correspondente à prova realizada.",
+          "limite": "A notícia comprova a divulgação dos gabaritos, mas a página atualmente redireciona para aviso de conteúdo temporariamente indisponível. Os arquivos dos cadernos e dos gabaritos de 2012 não foram recuperados nem cotejados nesta etapa; não registrar respostas individuais."
         }
       ],
       "observacoesDeRecuperacao": [
@@ -1094,7 +1101,8 @@
         "Foi localizado diretamente um PDF oficial do UNEB 2016 — segundo dia, demais cursos, Caderno 2, código 49251. O índice recupera o início do caderno, questões de Matemática e a página 21 identificada como gabarito preliminar. O gabarito definitivo e a classificação integral ainda precisam ser confirmados.",
         "Foi localizado o PDF oficial do UNEB 2013, segundo dia, Caderno 2. O índice recupera páginas de Ciências da Natureza, referências dos blocos de questões e uma página identificada como GABARITO no próprio arquivo (Matemática 1–15 e Natureza 16–40). As respostas ainda não foram transcritas nem cotejadas, e o trecho não explicita se o gabarito é definitivo.",
         "Também foi localizado o PDF oficial do UNEB 2013, primeiro dia, Caderno 1. O trecho indexado da página 22 identifica o GABARITO da aplicação de 13/01/2013, incluindo Português/Literatura, versões de língua estrangeira e Ciências Humanas. As respostas ainda não foram transcritas nem cotejadas, e a definitividade não foi estabelecida.",
-        "A página agregadora oficial do Vestibular UNEB 2023 foi indexada com os itens de download do Caderno 1 e do Caderno 2 de 2016 e das provas do primeiro e do segundo dia de 2012. Isso confirma os links no arquivo institucional, mas os destinos diretos de 2012 e do Caderno 1 de 2016 ainda não foram recuperados."
+        "A página agregadora oficial do Vestibular UNEB 2023 foi indexada com os itens de download do Caderno 1 e do Caderno 2 de 2016 e das provas do primeiro e do segundo dia de 2012. Isso confirma os links no arquivo institucional, mas os destinos diretos de 2012 e do Caderno 1 de 2016 ainda não foram recuperados.",
+        "Para o Vestibular 2012, foi localizada uma notícia da SECOM do Governo da Bahia, publicada em 14/12/2011, que confirma a divulgação dos gabaritos do primeiro e do segundo dia e ressalta a necessidade de observar o código do caderno. A página hoje está temporariamente indisponível e os arquivos vinculados não foram recuperados."
       ],
       "documentosIndividuaisLocalizados": [
         {
