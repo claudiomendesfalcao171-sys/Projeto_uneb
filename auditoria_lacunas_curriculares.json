@@ -31,8 +31,8 @@
     "topicsWithInitialLesson": 123,
     "modules": 55,
     "objectives": 146,
-    "uniqueVerifiedVideoIds": 197,
-    "uniqueRegisteredVideoIds": 227
+    "uniqueVerifiedVideoIds": 200,
+    "uniqueRegisteredVideoIds": 232
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -1303,11 +1303,14 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "d5CLSyeoJDU",
+          "B-WrBSyCKE8"
+        ],
+        "note": "Interações intermoleculares e propriedades físicas identificadas na descrição indexada do YouTube. Geometria e polaridade permanecem candidatas. Reprodução não testada."
       }
     },
     {
@@ -1327,11 +1330,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "rApxBwP_ZnA"
+        ],
+        "note": "Introdução às funções inorgânicas, com classificação dos quatro grupos. Modelos ácido-base ainda exigem aprofundamento. Reprodução não testada."
       }
     },
     {
@@ -1738,8 +1743,8 @@
   ],
   "resourceReviewSummary": {
     "reviewedAt": "2026-12-04",
-    "groupsWithPartialLinks": 32,
-    "groupsAwaitingTargetedReview": 38,
+    "groupsWithPartialLinks": 34,
+    "groupsAwaitingTargetedReview": 36,
     "groupsConfirmedComplete": 0,
     "scope": "Revisão incremental dos lotes recentes; não substitui auditoria completa de objetivos. Status original das lacunas preservado."
   }
