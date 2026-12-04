@@ -615,7 +615,7 @@ function applyUiPrefs(){
 function cycleTheme(){
   const order=["system","light","dark"],next=order[(order.indexOf(UI_PREFS.theme)+1)%order.length];
   UI_PREFS.theme=next;saveUiPrefs();applyUiPrefs();
-  const button=document.querySelector(".settings-toolbar button[aria-label='Alternar tema']");
+  const button=document.querySelector(".settings-toolbar button[aria-label='Change theme']");
   if(button)button.textContent="Theme: "+(next==="system"?"System":next==="light"?"Light":"Dark");
 }
 function changeFont(delta){
