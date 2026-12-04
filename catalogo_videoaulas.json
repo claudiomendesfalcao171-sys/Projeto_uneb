@@ -2509,6 +2509,22 @@
           "metadataSourceUrl": "https://videohighlight.com/v/WmOICqpg4Rg",
           "scopeNote": "Metadados corroborados por índice secundário e curso de literatura; primeira geração, Semana de 1922 e ruptura estética; complementar segunda e terceira gerações.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "bQiS0HlnuX4",
+          "title": "Modernismo — terceira geração (poesia)",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=bQiS0HlnuX4",
+          "scopeNote": "Poesia de 1945 e João Cabral de Melo Neto; complementar prosa e tendências posteriores.",
+          "playbackVerified": false,
+          "publishedAt": "2019-10-21"
         }
       ]
     },
@@ -2531,6 +2547,22 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=YlqUollEjyo",
           "scopeNote": "Descrição pública confirma romances regionais e urbanos da década de 1930; estudar também literatura colonial e contemporânea.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "O4xTa2aPLpY",
+          "title": "Literatura contemporânea",
+          "channel": "Brasil Escola Oficial",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=O4xTa2aPLpY",
+          "scopeNote": "Características gerais, contexto e desdobramentos da literatura contemporânea; complementar autores e obras do edital.",
+          "playbackVerified": false,
+          "publishedAt": "2019-05-30"
         }
       ]
     },
@@ -5015,6 +5047,37 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=luamyKSoHq0",
           "scopeNote": "Descrição pública identifica aula conceitual de Química Orgânica.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "XDCV1tqBOgU",
+          "title": "Nomenclatura de hidrocarbonetos",
+          "channel": "Brasil Escola Oficial",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=XDCV1tqBOgU",
+          "scopeNote": "Identificação e nomenclatura escolar por cadeia carbônica e tipo de ligação.",
+          "playbackVerified": false,
+          "publishedAt": "2022-06-09"
+        },
+        {
+          "youtubeId": "fxowiXQNP1E",
+          "title": "Funções orgânicas — revisão para o ENEM",
+          "channel": "Umberto Mannarino",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=fxowiXQNP1E",
+          "scopeNote": "Descrição indica reconhecimento das funções oxigenadas e nitrogenadas; complementar halogenadas e biomoléculas.",
+          "playbackVerified": false
         }
       ]
     },
@@ -5149,6 +5212,38 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://summarizeyou.com/pt/video-14764-introducao-a-genetica-genetica-biologia-com-samuel-cunha",
           "scopeNote": "Conceitos iniciais de hereditariedade; exige complementação de genética molecular e padrões de herança."
+        },
+        {
+          "youtubeId": "4c3bEWWvA9c",
+          "title": "Primeira lei de Mendel",
+          "channel": "Paulo Jubilut",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=4c3bEWWvA9c",
+          "scopeNote": "Descrição e capítulos indicam segregação dos alelos, dominância, recessividade e quadro de Punnett. Complementar padrões não mendelianos.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-08"
+        },
+        {
+          "youtubeId": "JbzM3wtWOUU",
+          "title": "Síntese proteica — transcrição e tradução",
+          "channel": "Pandêmicos",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=JbzM3wtWOUU",
+          "scopeNote": "Aula de ensino médio sobre transcrição e tradução; complementar replicação do DNA.",
+          "playbackVerified": false,
+          "publishedAt": "2023-10-29"
         }
       ]
     },
