@@ -8,8 +8,8 @@
     "eligibleStatus": "classificada",
     "eligibleConfidence": "alta",
     "excludedStatus": "anulada",
-    "priorityRule": "Ordenar por número de edições com evidência, depois quantidade de vínculos; usar pré-requisitos pedagógicos para desempate e manter todos os demais objetivos do edital no plano.",
-    "limitations": "Amostra de cinco edições, incluindo UNEB 2022.2. Mapeamento de Matemática e Física parcial; ausência de vínculo não significa ausência histórica. As sete disciplinas restantes aguardam mapeamento."
+    "priorityRule": "Ordenar por número de edições com evidência, depois quantidade de vínculos. Desempate técnico pelo ID; ordem didática final deve considerar pré-requisitos. Manter todos os objetivos, inclusive lacunas sem evidência.",
+    "limitations": "Cinco edições incluindo 2022.2. Triagem temática manual parcial dos nove grupos, sem revisão dos PDFs ou verificação exaustiva de todos os vínculos. Em 2023 parte da Natureza aparece agrupada; a associação foi feita pelo tema/subtema, preservando a disciplina original. Algumas questões de Humanas foram associadas transversalmente. Ausência de vínculo não significa ausência histórica. A contagem por grupo de lacuna não mede a frequência de cada subassunto. Não comparar percentuais disciplinares diretamente com os totais de rótulos originais."
   },
   "sample": {
     "paperCount": 10,
@@ -111,62 +111,933 @@
     ]
   },
   "coverage": {
-    "mappedGaps": 22,
+    "mappedGaps": 70,
     "totalGaps": 70,
-    "withEvidence": 21,
-    "uniqueLinkedQuestions": 46,
-    "unreviewedGaps": [
-      "lacuna-23",
-      "lacuna-24",
-      "lacuna-25",
-      "lacuna-26",
-      "lacuna-27",
-      "lacuna-28",
-      "lacuna-29",
-      "lacuna-30",
-      "lacuna-31",
-      "lacuna-32",
-      "lacuna-33",
-      "lacuna-34",
-      "lacuna-35",
-      "lacuna-36",
-      "lacuna-37",
-      "lacuna-38",
-      "lacuna-39",
-      "lacuna-40",
-      "lacuna-41",
-      "lacuna-42",
-      "lacuna-43",
-      "lacuna-44",
-      "lacuna-45",
-      "lacuna-46",
-      "lacuna-47",
-      "lacuna-48",
-      "lacuna-49",
-      "lacuna-50",
-      "lacuna-51",
-      "lacuna-52",
-      "lacuna-53",
-      "lacuna-54",
-      "lacuna-55",
-      "lacuna-56",
-      "lacuna-57",
-      "lacuna-58",
-      "lacuna-59",
-      "lacuna-60",
-      "lacuna-61",
-      "lacuna-62",
-      "lacuna-63",
-      "lacuna-64",
-      "lacuna-65",
-      "lacuna-66",
-      "lacuna-67",
-      "lacuna-68",
-      "lacuna-69",
-      "lacuna-70"
-    ]
+    "withEvidence": 68,
+    "uniqueLinkedQuestions": 224,
+    "unreviewedGaps": []
   },
   "entries": [
+    {
+      "gapId": "lacuna-30",
+      "discipline": "Literatura Brasileira",
+      "topic": "Literatura de meados do século XX, pós-1964 e contemporânea",
+      "evidenceCount": 13,
+      "editionCount": 5,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 11,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Poesia moderna",
+          "subtopic": "Concretismo e poesia visual",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 14,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Literatura brasileira contemporânea",
+          "subtopic": "Tenda dos Milagres, de Jorge Amado, e crítica ao racismo",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 12,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Literatura brasileira",
+          "subtopic": "Tenda dos Milagres e A morte e a morte de Quincas Berro D’Água",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 13,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Literatura brasileira",
+          "subtopic": "Narrativa baiana e construção de personagens",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 14,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Literatura brasileira",
+          "subtopic": "O Largo da Palma e O desterro dos mortos",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 7,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Literatura brasileira e crítica social",
+          "subtopic": "Preconceito e injustiça social em Tenda dos Milagres",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 12,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Literatura brasileira e sociedade",
+          "subtopic": "Migração nordestina e consequências sociais em Essa Terra",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 2,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Literatura e crítica social",
+          "subtopic": "Desigualdade social e precariedade habitacional em Olhos d’Água",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 12,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Literatura brasileira contemporânea",
+          "subtopic": "Torto Arado: herança escravista, reforma agrária e intolerância religiosa",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 4,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Literatura brasileira contemporânea",
+          "subtopic": "Violência de gênero em Torto arado",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 9,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Literatura brasileira e racismo estrutural",
+          "subtopic": "Racismo estrutural e violência racial no conto Maria",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 10,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Literatura brasileira e conto",
+          "subtopic": "Inferência narrativa: distinção entre o pai do filho e o assaltante em Maria",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 11,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Literatura brasileira e conto",
+          "subtopic": "Repetição de motivo narrativo e construção do desfecho em Maria",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-62",
+      "discipline": "Biologia",
+      "topic": "Composição celular, organelas, procariontes, eucariontes e vírus",
+      "evidenceCount": 7,
+      "editionCount": 5,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 39,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Microbiologia",
+          "subtopic": "Vírus, viroides e príons",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Evolução celular",
+          "subtopic": "Teoria endossimbiótica",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 36,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Citologia",
+          "subtopic": "Organelas e estrutura celular eucariótica",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 17,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Citologia",
+          "subtopic": "Difusão simples e membrana",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Citologia",
+          "subtopic": "Organelas e funções celulares",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 35,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Citologia e biologia molecular",
+          "subtopic": "Ribossomos e síntese proteica",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Citologia e classificação celular",
+          "subtopic": "Células procarióticas e eucarióticas",
+          "sourceDiscipline": "Biologia"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-67",
+      "discipline": "Biologia",
+      "topic": "Relações ecológicas, cadeias, ciclos, impactos e ética da biotecnologia",
+      "evidenceCount": 7,
+      "editionCount": 5,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 36,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Biotecnologia",
+          "subtopic": "Terapia gênica",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 38,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Ecologia",
+          "subtopic": "Sucessão ecológica",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 32,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Ecologia",
+          "subtopic": "Pirâmides ecológicas",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 16,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Ecologia",
+          "subtopic": "Espécies bioindicadoras",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 38,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Ecologia",
+          "subtopic": "Efeito estufa e reflorestamento",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 38,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Ecologia",
+          "subtopic": "Relações ecológicas harmônicas: mutualismo",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 39,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Ecologia e impactos ambientais",
+          "subtopic": "Aquecimento global e gases de efeito estufa",
+          "sourceDiscipline": "Biologia"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-58",
+      "discipline": "Química",
+      "topic": "Balanceamento, leis ponderais, mol, entalpia e lei de Hess",
+      "evidenceCount": 6,
+      "editionCount": 5,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 25,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Estequiometria",
+          "subtopic": "Balanceamento de equações químicas",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 27,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Estequiometria",
+          "subtopic": "Relações entre massa e quantidade de matéria",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 29,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Estequiometria",
+          "subtopic": "Balanceamento e conservação da massa",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 26,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Reações químicas e cálculos",
+          "subtopic": "Estequiometria e neutralização",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Estequiometria e cálculos químicos",
+          "subtopic": "Combustão e relações molares",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 31,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Termoquímica e química ambiental",
+          "subtopic": "Poder calorífico de combustíveis",
+          "sourceDiscipline": "Química"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-41",
+      "discipline": "História / Atualidades",
+      "topic": "Guerra do Paraguai, imigração e transição republicana",
+      "evidenceCount": 5,
+      "editionCount": 5,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 32,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Brasil República",
+          "subtopic": "Revolta da Chibata",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 30,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Brasil República",
+          "subtopic": "Canudos, Contestado e conflitos rurais",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 42,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "História do Brasil republicano",
+          "subtopic": "Canudos e desigualdade social no sertão",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 32,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "República Velha",
+          "subtopic": "Revolta da Vacina e reformas urbanas",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "História do Brasil republicano",
+          "subtopic": "Canudos, Contestado, cangaço e concentração fundiária",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-61",
+      "discipline": "Química",
+      "topic": "Nomenclatura e funções orgânicas, propriedades e biomoléculas",
+      "evidenceCount": 5,
+      "editionCount": 5,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 29,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Funções orgânicas",
+          "subtopic": "Fenóis: propriedades e ligações intermoleculares",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 25,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Química orgânica",
+          "subtopic": "Classificação de cadeias carbônicas",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 27,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Química orgânica",
+          "subtopic": "Análise estrutural de composto orgânico",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 29,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Química orgânica",
+          "subtopic": "Funções orgânicas e estrutura molecular",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 26,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Química orgânica",
+          "subtopic": "Funções orgânicas: ácido carboxílico e éster",
+          "sourceDiscipline": "Química"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-48",
+      "discipline": "Geografia",
+      "topic": "Demografia, migrações e emprego",
+      "evidenceCount": 8,
+      "editionCount": 4,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Demografia",
+          "subtopic": "Pirâmide etária da Bahia",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 45,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Geografia econômica",
+          "subtopic": "Êxodo rural e desconcentração industrial",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 26,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Demografia",
+          "subtopic": "Transição demográfica brasileira",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 44,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Migrações internas",
+          "subtopic": "Migração do sertão baiano para centros urbanos",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 39,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "População e migrações",
+          "subtopic": "Migração internacional e busca por oportunidades",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "População e território",
+          "subtopic": "Emigração e migração de retorno",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 42,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Climatologia e população",
+          "subtopic": "Secas no semiárido e consequências demográficas",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 45,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Geopolítica",
+          "subtopic": "Guerra na Ucrânia e deslocamentos populacionais",
+          "sourceDiscipline": "Geografia"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-50",
+      "discipline": "Geografia",
+      "topic": "Geografia regional do Nordeste e da Bahia",
+      "evidenceCount": 8,
+      "editionCount": 4,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Demografia",
+          "subtopic": "Pirâmide etária da Bahia",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 41,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Geografia física e regional",
+          "subtopic": "Bacia do Rio São Francisco e aproveitamento hidrelétrico",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 36,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Geografia física do Brasil",
+          "subtopic": "Sertão nordestino, clima semiárido e Caatinga",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Geografia regional do Brasil",
+          "subtopic": "Identidade nordestina e desigualdades regionais",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 27,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Geografia econômica",
+          "subtopic": "Características geoeconômicas da Bahia",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 44,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Migrações internas",
+          "subtopic": "Migração do sertão baiano para centros urbanos",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 42,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Climatologia e população",
+          "subtopic": "Secas no semiárido e consequências demográficas",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 45,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Biomas brasileiros e vegetação",
+          "subtopic": "Mata Atlântica no Recôncavo Baiano",
+          "sourceDiscipline": "Geografia"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-31",
+      "discipline": "Inglês",
+      "topic": "Gêneros e intenção comunicativa em textos ingleses",
+      "evidenceCount": 7,
+      "editionCount": 4,
+      "editions": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 22,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Leitura multimodal",
+          "subtopic": "Humor e crítica ao consumo em charge",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Leitura multimodal",
+          "subtopic": "Consumo, estereótipos e intenção comunicativa",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Gêneros jornalísticos",
+          "subtopic": "Discurso direto e citação de entrevistado",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Leitura funcional",
+          "subtopic": "Receita culinária e alimentação",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Leitura multimodal e gramática",
+          "subtopic": "Interpretação de cartoon e uso do presente em generalizações",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 22,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Leitura multimodal",
+          "subtopic": "Tirinha, humor e intenção comunicativa",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Leitura multimodal e linguagem publicitária",
+          "subtopic": "Descrição de produto e demonstrativos",
+          "sourceDiscipline": "Inglês"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-64",
+      "discipline": "Biologia",
+      "topic": "DNA, RNA, síntese proteica, heranças mendelianas e não mendelianas",
+      "evidenceCount": 6,
+      "editionCount": 4,
+      "editions": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 31,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Genética",
+          "subtopic": "Herança mendeliana e análise de heredograma",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 34,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Biologia molecular",
+          "subtopic": "Transcrição e complementaridade entre DNA e RNA",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 19,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Genética",
+          "subtopic": "Herança autossômica recessiva",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Genética",
+          "subtopic": "Herança autossômica recessiva",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 35,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Citologia e biologia molecular",
+          "subtopic": "Ribossomos e síntese proteica",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 36,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Genética",
+          "subtopic": "Herança autossômica recessiva e probabilidade mendeliana",
+          "sourceDiscipline": "Biologia"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
     {
       "gapId": "lacuna-02",
       "discipline": "Matemática",
@@ -230,6 +1101,759 @@
       "mappingStatus": "manual-partial"
     },
     {
+      "gapId": "lacuna-12",
+      "discipline": "Física",
+      "topic": "Equilíbrio, atrito, elasticidade e referenciais",
+      "evidenceCount": 5,
+      "editionCount": 4,
+      "editions": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 33,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Mecânica",
+          "subtopic": "Referencial e movimento relativo"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 36,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Mecânica",
+          "subtopic": "Energia mecânica e força elástica"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Ultrapassagem e velocidade relativa"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Estática e mecânica",
+          "subtopic": "Equilíbrio de alavancas e momento de força"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 17,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Dinâmica",
+          "subtopic": "Referenciais não inerciais e força fictícia",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-54",
+      "discipline": "Química",
+      "topic": "Modelos atômicos, isótopos, configuração eletrônica e propriedades periódicas",
+      "evidenceCount": 5,
+      "editionCount": 4,
+      "editions": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 29,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Estrutura atômica",
+          "subtopic": "Isótopos, isóbaros e isótonos",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 27,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Matéria, átomo e tabela periódica",
+          "subtopic": "Modelos atômicos e números quânticos",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 25,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Matéria, átomo e tabela periódica",
+          "subtopic": "Modelo atômico de Bohr e espectros de emissão",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Tabela periódica",
+          "subtopic": "Períodos e grupos dos elementos",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 27,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Química geral",
+          "subtopic": "Modelo atômico de Bohr e espectros de emissão",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-59",
+      "discipline": "Química",
+      "topic": "Constantes Kc e Kp, deslocamento do equilíbrio e equilíbrio ácido-base",
+      "evidenceCount": 5,
+      "editionCount": 4,
+      "editions": [
+        2022,
+        2023,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 30,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Equilíbrio iônico",
+          "subtopic": "Soluções-tampão e pares ácido-base conjugados",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 31,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Equilíbrio químico",
+          "subtopic": "Princípio de Le Chatelier",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 24,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Equilíbrio iônico",
+          "subtopic": "pH e pOH",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 24,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Equilíbrio químico e iônico",
+          "subtopic": "Equilíbrio ácido-base e complexação",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 30,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Físico-química",
+          "subtopic": "pH e equilíbrio ácido-base",
+          "sourceDiscipline": "Química"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-20",
+      "discipline": "Física",
+      "topic": "Resistores, circuitos, geradores e receptores",
+      "evidenceCount": 4,
+      "editionCount": 4,
+      "editions": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Circuitos elétricos e instrumentos de medida"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 18,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Gerador real e potência elétrica"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Circuitos em série, resistência e potência elétrica"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 22,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Eletrodinâmica",
+          "subtopic": "Gerador real e resistência interna",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-25",
+      "discipline": "Língua Portuguesa",
+      "topic": "Ortografia, formação e flexão de palavras",
+      "evidenceCount": 4,
+      "editionCount": 4,
+      "editions": [
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 7,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Morfologia",
+          "subtopic": "Processos de formação de palavras",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 14,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Morfologia",
+          "subtopic": "Formação de palavras: parassíntese e sufixação",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 3,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Morfologia e formação de palavras",
+          "subtopic": "Neologismo e composição por justaposição",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 14,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Morfologia",
+          "subtopic": "Processos de formação de palavras: composição",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-39",
+      "discipline": "História / Atualidades",
+      "topic": "Iluminismo, revoluções inglesa e francesa",
+      "evidenceCount": 4,
+      "editionCount": 4,
+      "editions": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 27,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Iluminismo",
+          "subtopic": "Rousseau, liberdade e igualdade civil",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 29,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Revolução Francesa e Era Napoleônica",
+          "subtopic": "Reformas políticas, econômicas e administrativas de Napoleão",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 35,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Iluminismo",
+          "subtopic": "Tolerância religiosa",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Contratualismo",
+          "subtopic": "Rousseau e crítica à propriedade privada",
+          "sourceDiscipline": "Filosofia",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-70",
+      "discipline": "Biologia",
+      "topic": "Fisiologia vegetal: transporte, trocas gasosas e regulação",
+      "evidenceCount": 4,
+      "editionCount": 4,
+      "editions": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 35,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Fisiologia vegetal",
+          "subtopic": "Etileno e amadurecimento de frutos",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 22,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Botânica",
+          "subtopic": "Estômatos e fotossíntese",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 39,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Botânica",
+          "subtopic": "Estômatos e estresse hídrico",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 32,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Fisiologia vegetal",
+          "subtopic": "Fitormônios: etileno",
+          "sourceDiscipline": "Biologia"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-26",
+      "discipline": "Língua Portuguesa",
+      "topic": "Sintaxe do período, concordância, regência, colocação e pontuação",
+      "evidenceCount": 7,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 3,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Sintaxe e semântica",
+          "subtopic": "Relações lógico-semânticas entre orações",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 6,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Pontuação",
+          "subtopic": "Emprego de vírgulas, aspas e parênteses",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 8,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Morfologia",
+          "subtopic": "Pronome de tratamento e concordância",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 11,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Morfossintaxe e estilística",
+          "subtopic": "Concordância, pontuação e construção poética",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 15,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Sintaxe e estilística",
+          "subtopic": "Figuras de linguagem, tempos verbais e orações subordinadas",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 5,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Sintaxe",
+          "subtopic": "Oração subordinada substantiva objetiva direta",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 7,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Sintaxe",
+          "subtopic": "Sujeito em oração subordinada adjetiva",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-43",
+      "discipline": "História / Atualidades",
+      "topic": "Guerra Fria, descolonização, ditaduras latino-americanas, Oriente Médio e redemocratização",
+      "evidenceCount": 6,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 29,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "História contemporânea",
+          "subtopic": "Revolução Cubana",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 31,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Ditadura Civil-Militar brasileira",
+          "subtopic": "Propaganda política e Copa de 1970",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 35,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Redemocratização brasileira",
+          "subtopic": "Diretas Já e mobilização popular",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 31,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Ditadura e redemocratização no Brasil",
+          "subtopic": "Lei da Anistia de 1979 e impunidade",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 32,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "História contemporânea",
+          "subtopic": "Guerra do Vietnã e opinião pública",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 33,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Descolonização e Guerra Fria",
+          "subtopic": "Conferência de Bandung e libertação nacional",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-52",
+      "discipline": "Geografia",
+      "topic": "Indústria, fontes de energia e redes de comunicação",
+      "evidenceCount": 6,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 34,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Geografia da população e inclusão digital",
+          "subtopic": "Desigualdade regional de acesso à internet",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 41,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Geografia física e regional",
+          "subtopic": "Bacia do Rio São Francisco e aproveitamento hidrelétrico",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 45,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Geografia econômica",
+          "subtopic": "Êxodo rural e desconcentração industrial",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Geografia econômica",
+          "subtopic": "Matriz energética brasileira e impactos socioambientais",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 44,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Geografia econômica",
+          "subtopic": "Carvão mineral, matriz energética e impactos ambientais",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 38,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Energia e meio ambiente",
+          "subtopic": "Integração energética e impactos na Amazônia",
+          "sourceDiscipline": "Geografia"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-57",
+      "discipline": "Química",
+      "topic": "Gases ideais, soluções, concentração, diluição, solubilidade e classificação de reações",
+      "evidenceCount": 5,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 26,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Reações químicas",
+          "subtopic": "Reações de decomposição e oxirredução",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Soluções",
+          "subtopic": "Concentração percentual em massa",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Propriedades coligativas",
+          "subtopic": "Crioscopia",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 25,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Equilíbrio químico e iônico",
+          "subtopic": "Solubilidade de gases e pressão",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 30,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Soluções e propriedades coligativas",
+          "subtopic": "Concentração e diluição",
+          "sourceDiscipline": "Química"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
       "gapId": "lacuna-09",
       "discipline": "Matemática",
       "topic": "Funções, identidades, equações trigonométricas e triângulos quaisquer",
@@ -282,52 +1906,116 @@
       "mappingStatus": "manual-partial"
     },
     {
-      "gapId": "lacuna-12",
-      "discipline": "Física",
-      "topic": "Equilíbrio, atrito, elasticidade e referenciais",
+      "gapId": "lacuna-40",
+      "discipline": "História / Atualidades",
+      "topic": "Liberalismo, socialismo, organização trabalhista e imperialismo",
       "evidenceCount": 4,
       "editionCount": 3,
       "editions": [
-        2024,
+        2023,
         2025,
         2026
       ],
       "evidence": [
         {
-          "year": 2024,
-          "day": 2,
-          "bookletVersion": "matriz",
-          "questionNumber": 33,
-          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
-          "topic": "Mecânica",
-          "subtopic": "Referencial e movimento relativo"
-        },
-        {
-          "year": 2024,
-          "day": 2,
-          "bookletVersion": "matriz",
-          "questionNumber": 36,
-          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
-          "topic": "Mecânica",
-          "subtopic": "Energia mecânica e força elástica"
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Revolução Industrial",
+          "subtopic": "Revolução agrícola e transformações econômicas",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
         },
         {
           "year": 2025,
-          "day": 2,
+          "day": 1,
           "bookletVersion": "matriz",
-          "questionNumber": 20,
-          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
-          "topic": "Cinemática",
-          "subtopic": "Ultrapassagem e velocidade relativa"
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Imperialismo",
+          "subtopic": "Darwinismo social",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
         },
         {
           "year": 2026,
-          "day": 2,
+          "day": 1,
           "bookletVersion": "matriz",
-          "questionNumber": 23,
-          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "topic": "Estática e mecânica",
-          "subtopic": "Equilíbrio de alavancas e momento de força"
+          "questionNumber": 36,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Imperialismo e colonialismo",
+          "subtopic": "Conferência de Berlim e partilha da África",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Revolução Industrial",
+          "subtopic": "Trabalho infantil na industrialização inglesa",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-47",
+      "discipline": "Geografia",
+      "topic": "Geologia, relevo, solos, hidrografia e vegetação",
+      "evidenceCount": 4,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 41,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Geografia física e regional",
+          "subtopic": "Bacia do Rio São Francisco e aproveitamento hidrelétrico",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 43,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Geografia ambiental",
+          "subtopic": "Desertificação e degradação dos solos",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 41,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Cartografia e geomorfologia",
+          "subtopic": "Curvas de nível e declividade",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 45,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Biomas brasileiros e vegetação",
+          "subtopic": "Mata Atlântica no Recôncavo Baiano",
+          "sourceDiscipline": "Geografia"
         }
       ],
       "priorityBand": "recorrente-na-amostra",
@@ -377,46 +2065,500 @@
       "mappingStatus": "manual-partial"
     },
     {
-      "gapId": "lacuna-20",
+      "gapId": "lacuna-10",
       "discipline": "Física",
-      "topic": "Resistores, circuitos, geradores e receptores",
+      "topic": "Vetores, análise dimensional e interpretação gráfica",
       "evidenceCount": 3,
       "editionCount": 3,
       "editions": [
+        2022,
+        2023,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Interpretação de gráfico de aceleração pelo tempo"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 19,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Movimento uniformemente variado e interpretação de gráfico velocidade-tempo"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 16,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Deslocamento e velocidade vetorial média",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-11",
+      "discipline": "Física",
+      "topic": "MRUV, lançamentos, queda livre e movimento circular",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2023,
         2024,
-        2025,
-        2026
+        2025
       ],
       "evidence": [
         {
           "year": 2024,
           "day": 2,
           "bookletVersion": "matriz",
-          "questionNumber": 40,
+          "questionNumber": 34,
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
-          "topic": "Eletrodinâmica",
-          "subtopic": "Circuitos elétricos e instrumentos de medida"
+          "topic": "Mecânica",
+          "subtopic": "Transmissão de movimento por engrenagens"
         },
         {
           "year": 2025,
           "day": 2,
           "bookletVersion": "matriz",
-          "questionNumber": 18,
+          "questionNumber": 19,
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
-          "topic": "Eletrodinâmica",
-          "subtopic": "Gerador real e potência elétrica"
+          "topic": "Cinemática",
+          "subtopic": "Movimento uniformemente variado e interpretação de gráfico velocidade-tempo"
         },
         {
-          "year": 2026,
+          "year": 2023,
           "day": 2,
-          "bookletVersion": "matriz",
-          "questionNumber": 20,
-          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
-          "topic": "Eletrodinâmica",
-          "subtopic": "Circuitos em série, resistência e potência elétrica"
+          "bookletVersion": "2",
+          "questionNumber": 18,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Cinemática",
+          "subtopic": "Lançamento horizontal",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
         }
       ],
       "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-13",
+      "discipline": "Física",
+      "topic": "Impulso, conservação do momento e gravitação",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Dinâmica",
+          "subtopic": "Segunda lei de Newton e quantidade de movimento"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 22,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Mecânica",
+          "subtopic": "Impulso e quantidade de movimento"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 19,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Gravitação",
+          "subtopic": "Movimento orbital e velocidade linear de satélite",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-17",
+      "discipline": "Física",
+      "topic": "Fenômenos ondulatórios, espelhos, prismas e refração",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 21,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Ondulatória",
+          "subtopic": "Difração, polarização e interferência"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 39,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Óptica",
+          "subtopic": "Reflexão total interna e fibra óptica"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 21,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Óptica geométrica",
+          "subtopic": "Lentes convergentes e equação de Gauss",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-23",
+      "discipline": "Língua Portuguesa",
+      "topic": "Gêneros, suportes, finalidade e textos orais/visuais",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2025,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 4,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Gêneros textuais",
+          "subtopic": "Tipologia, gênero e linguagem de divulgação científica",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 11,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Pragmática e efeitos de sentido",
+          "subtopic": "Humor e quebra de expectativa em tira",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 3,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Gêneros e tipologias textuais",
+          "subtopic": "Sequência descritiva",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-42",
+      "discipline": "História / Atualidades",
+      "topic": "Guerras mundiais, Revolução Russa, crise de 1929 e totalitarismos",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Nazismo e Segunda Guerra Mundial",
+          "subtopic": "Campos de concentração e política de extermínio",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 31,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "História contemporânea",
+          "subtopic": "Crise do liberalismo e ascensão do fascismo",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 30,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "História contemporânea",
+          "subtopic": "Memória dos ataques nucleares e risco geopolítico",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-56",
+      "discipline": "Química",
+      "topic": "Funções inorgânicas e modelos ácido-base",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2024,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 30,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Equilíbrio iônico",
+          "subtopic": "Soluções-tampão e pares ácido-base conjugados",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 26,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Reações químicas e cálculos",
+          "subtopic": "Estequiometria e neutralização",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 31,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Funções inorgânicas e reações",
+          "subtopic": "Ácidos, bases, sais e óxidos",
+          "sourceDiscipline": "Química"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-69",
+      "discipline": "Biologia",
+      "topic": "Interfase, reprodução animal, embriologia e reprodução humana educativa",
+      "evidenceCount": 3,
+      "editionCount": 3,
+      "editions": [
+        2022,
+        2023,
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 33,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Citologia",
+          "subtopic": "Mitose e ciclo celular",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Genética e divisão celular",
+          "subtopic": "Cromossomos e quantidade de DNA na intérfase",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 21,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Citologia",
+          "subtopic": "Meiose e permuta gênica",
+          "sourceDiscipline": "Biologia"
+        }
+      ],
+      "priorityBand": "recorrente-na-amostra",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-45",
+      "discipline": "História / Atualidades",
+      "topic": "Movimentos sociais, desigualdades, identidades e circulação da informação",
+      "evidenceCount": 5,
+      "editionCount": 2,
+      "editions": [
+        2023,
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 34,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "História contemporânea",
+          "subtopic": "Primavera Árabe e movimentos populares",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 35,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Brasil contemporâneo",
+          "subtopic": "Manifestações de junho de 2013",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 38,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Relações étnico-raciais",
+          "subtopic": "Racismo estrutural e políticas de ações afirmativas",
+          "sourceDiscipline": "Sociologia",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Geografia da informação",
+          "subtopic": "Desinformação e senso crítico",
+          "sourceDiscipline": "Geografia",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 41,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "História contemporânea",
+          "subtopic": "Apartheid e luta por igualdade de direitos",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-60",
+      "discipline": "Química",
+      "topic": "Pilhas e eletrólise em nível conceitual; aplicações civis da radioatividade e impactos industriais",
+      "evidenceCount": 4,
+      "editionCount": 2,
+      "editions": [
+        2023,
+        2024
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 25,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Radioatividade e química nuclear",
+          "subtopic": "Datação por carbono-14",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 28,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Reações químicas e eletroquímica",
+          "subtopic": "Oxidação e corrosão",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 31,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Eletroquímica",
+          "subtopic": "Pilhas e potencial-padrão de redução",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 30,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Eletroquímica",
+          "subtopic": "Eletrólise aquosa do cloreto de sódio",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
       "mappingStatus": "manual-partial"
     },
     {
@@ -498,6 +2640,147 @@
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "topic": "Ondulatória",
           "subtopic": "Espectro eletromagnético"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-24",
+      "discipline": "Língua Portuguesa",
+      "topic": "Dêixis, elipse, substituição e coerência",
+      "evidenceCount": 3,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2023
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 1,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Coesão textual",
+          "subtopic": "Referência e retomada de informações",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 3,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Interpretação textual",
+          "subtopic": "Coerência argumentativa e relações de sentido",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 5,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Semântica e sintaxe",
+          "subtopic": "Recursos linguísticos, preposições e referenciação",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-35",
+      "discipline": "Inglês",
+      "topic": "Substantivos contáveis e incontáveis, posse, artigos, determinantes, comparativos e advérbios",
+      "evidenceCount": 3,
+      "editionCount": 2,
+      "editions": [
+        2024,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 18,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Semântica",
+          "subtopic": "Sentido contextual de comparativo",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 16,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Compreensão textual",
+          "subtopic": "Inferência contextual e formas comparativas/superlativas",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Leitura multimodal e linguagem publicitária",
+          "subtopic": "Descrição de produto e demonstrativos",
+          "sourceDiscipline": "Inglês"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-37",
+      "discipline": "História / Atualidades",
+      "topic": "Expansão comercial, Estados nacionais e colonização; presença francesa e neerlandesa",
+      "evidenceCount": 3,
+      "editionCount": 2,
+      "editions": [
+        2024,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Expansão marítima europeia",
+          "subtopic": "Deslocamento dos circuitos comerciais no século XVI",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 45,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "História econômica",
+          "subtopic": "Expansão marítima e transformação dos mercados europeus",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 33,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Absolutismo",
+          "subtopic": "Direito divino dos reis",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
         }
       ],
       "priorityBand": "presente-em-multiplas-edicoes",
@@ -603,105 +2886,6 @@
       "mappingStatus": "manual-partial"
     },
     {
-      "gapId": "lacuna-10",
-      "discipline": "Física",
-      "topic": "Vetores, análise dimensional e interpretação gráfica",
-      "evidenceCount": 2,
-      "editionCount": 2,
-      "editions": [
-        2022,
-        2025
-      ],
-      "evidence": [
-        {
-          "year": 2022,
-          "day": 2,
-          "bookletVersion": "3",
-          "questionNumber": 20,
-          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
-          "topic": "Cinemática",
-          "subtopic": "Interpretação de gráfico de aceleração pelo tempo"
-        },
-        {
-          "year": 2025,
-          "day": 2,
-          "bookletVersion": "matriz",
-          "questionNumber": 19,
-          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
-          "topic": "Cinemática",
-          "subtopic": "Movimento uniformemente variado e interpretação de gráfico velocidade-tempo"
-        }
-      ],
-      "priorityBand": "presente-em-multiplas-edicoes",
-      "mappingStatus": "manual-partial"
-    },
-    {
-      "gapId": "lacuna-11",
-      "discipline": "Física",
-      "topic": "MRUV, lançamentos, queda livre e movimento circular",
-      "evidenceCount": 2,
-      "editionCount": 2,
-      "editions": [
-        2024,
-        2025
-      ],
-      "evidence": [
-        {
-          "year": 2024,
-          "day": 2,
-          "bookletVersion": "matriz",
-          "questionNumber": 34,
-          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
-          "topic": "Mecânica",
-          "subtopic": "Transmissão de movimento por engrenagens"
-        },
-        {
-          "year": 2025,
-          "day": 2,
-          "bookletVersion": "matriz",
-          "questionNumber": 19,
-          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
-          "topic": "Cinemática",
-          "subtopic": "Movimento uniformemente variado e interpretação de gráfico velocidade-tempo"
-        }
-      ],
-      "priorityBand": "presente-em-multiplas-edicoes",
-      "mappingStatus": "manual-partial"
-    },
-    {
-      "gapId": "lacuna-13",
-      "discipline": "Física",
-      "topic": "Impulso, conservação do momento e gravitação",
-      "evidenceCount": 2,
-      "editionCount": 2,
-      "editions": [
-        2022,
-        2025
-      ],
-      "evidence": [
-        {
-          "year": 2022,
-          "day": 2,
-          "bookletVersion": "3",
-          "questionNumber": 23,
-          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
-          "topic": "Dinâmica",
-          "subtopic": "Segunda lei de Newton e quantidade de movimento"
-        },
-        {
-          "year": 2025,
-          "day": 2,
-          "bookletVersion": "matriz",
-          "questionNumber": 22,
-          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
-          "topic": "Mecânica",
-          "subtopic": "Impulso e quantidade de movimento"
-        }
-      ],
-      "priorityBand": "presente-em-multiplas-edicoes",
-      "mappingStatus": "manual-partial"
-    },
-    {
       "gapId": "lacuna-15",
       "discipline": "Física",
       "topic": "Dilatação, calorimetria e transições de fase",
@@ -735,36 +2919,375 @@
       "mappingStatus": "manual-partial"
     },
     {
-      "gapId": "lacuna-17",
+      "gapId": "lacuna-16",
       "discipline": "Física",
-      "topic": "Fenômenos ondulatórios, espelhos, prismas e refração",
+      "topic": "Gases, primeira lei e rendimento de máquinas térmicas",
       "evidenceCount": 2,
       "editionCount": 2,
       "editions": [
         2022,
-        2024
+        2023
       ],
       "evidence": [
         {
           "year": 2022,
           "day": 2,
           "bookletVersion": "3",
-          "questionNumber": 21,
+          "questionNumber": 16,
           "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
-          "topic": "Ondulatória",
-          "subtopic": "Difração, polarização e interferência"
+          "topic": "Termologia e gases",
+          "subtopic": "Transformações isotérmicas e lei de Boyle"
         },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Termodinâmica",
+          "subtopic": "Máquinas térmicas e diagrama pressão-volume",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-21",
+      "discipline": "Física",
+      "topic": "Magnetismo e indução eletromagnética",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2023,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 16,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Eletromagnetismo",
+          "subtopic": "Indução eletromagnética e força magnética"
+        },
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 23,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Eletromagnetismo",
+          "subtopic": "Indução eletromagnética e lei de Faraday",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-32",
+      "discipline": "Inglês",
+      "topic": "Pronomes pessoais, possessivos, reflexivos, indefinidos e interrogativos; demais preposições",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 17,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Gramática contextualizada",
+          "subtopic": "Referência pronominal",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 17,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Coesão e intenção comunicativa",
+          "subtopic": "Pronomes pessoais e possessivos em narrativa humorística",
+          "sourceDiscipline": "Inglês"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-34",
+      "discipline": "Inglês",
+      "topic": "Discurso indireto e demais condicionais",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2022,
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 21,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Orações condicionais",
+          "subtopic": "First and second conditionals",
+          "sourceDiscipline": "Inglês"
+        },
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 20,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Compreensão textual e gramática contextualizada",
+          "subtopic": "Cadeias globais de suprimento, causalidade e condicionais",
+          "sourceDiscipline": "Inglês"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-51",
+      "discipline": "Geografia",
+      "topic": "Agricultura, políticas agrícolas, biotecnologia e agricultura orgânica",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2024,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 33,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+          "topic": "Geografia agrária e ambiental",
+          "subtopic": "Produtividade da soja e expansão territorial",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2025,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 44,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Geografia agrária",
+          "subtopic": "Homestead Act e acesso à terra",
+          "sourceDiscipline": "Geografia"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-53",
+      "discipline": "Química",
+      "topic": "Propriedades da matéria, substâncias, alotropia e mudanças de estado",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2024,
+        2026
+      ],
+      "evidence": [
         {
           "year": 2024,
           "day": 2,
           "bookletVersion": "matriz",
-          "questionNumber": 39,
+          "questionNumber": 32,
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
-          "topic": "Óptica",
-          "subtopic": "Reflexão total interna e fibra óptica"
+          "topic": "Propriedades físicas da matéria",
+          "subtopic": "Temperaturas de fusão e ebulição, volatilidade e pressão de vapor",
+          "sourceDiscipline": "Química"
+        },
+        {
+          "year": 2026,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 27,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+          "topic": "Química geral",
+          "subtopic": "Estados físicos e mudanças de estado",
+          "sourceDiscipline": "Química"
         }
       ],
       "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-65",
+      "discipline": "Biologia",
+      "topic": "Taxonomia, domínios, reinos e diversidade biológica",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2023,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2023,
+          "day": 2,
+          "bookletVersion": "2",
+          "questionNumber": 40,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+          "topic": "Taxonomia",
+          "subtopic": "Categorias taxonômicas e classificação biológica",
+          "sourceDiscipline": "Ciências da Natureza",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 36,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Zoologia",
+          "subtopic": "Artrópodes e características do filo",
+          "sourceDiscipline": "Biologia"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-66",
+      "discipline": "Biologia",
+      "topic": "Mutação, recombinação e especiação",
+      "evidenceCount": 2,
+      "editionCount": 2,
+      "editions": [
+        2024,
+        2025
+      ],
+      "evidence": [
+        {
+          "year": 2024,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 21,
+          "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+          "topic": "Citologia",
+          "subtopic": "Meiose e permuta gênica",
+          "sourceDiscipline": "Biologia"
+        },
+        {
+          "year": 2025,
+          "day": 2,
+          "bookletVersion": "matriz",
+          "questionNumber": 34,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+          "topic": "Evolução biológica",
+          "subtopic": "Estruturas homólogas e evolução divergente",
+          "sourceDiscipline": "Biologia"
+        }
+      ],
+      "priorityBand": "presente-em-multiplas-edicoes",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-29",
+      "discipline": "Literatura Brasileira",
+      "topic": "Poesia romântica e aprofundamento da produção oitocentista",
+      "evidenceCount": 3,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 12,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Romantismo brasileiro",
+          "subtopic": "Indianismo em Iracema, de José de Alencar",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 13,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Realismo e Naturalismo",
+          "subtopic": "Objetividade, crítica social e representação da escravidão",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 15,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Parnasianismo",
+          "subtopic": "Forma poética, métrica e rimas em Vaso Chinês",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-49",
+      "discipline": "Geografia",
+      "topic": "Blocos econômicos, divisão internacional do trabalho, comércio e capitais",
+      "evidenceCount": 3,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 35,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Globalização",
+          "subtopic": "Desigualdade social e divisão do trabalho",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Regionalização mundial",
+          "subtopic": "Divisão Norte-Sul e desenvolvimento econômico",
+          "sourceDiscipline": "Geografia"
+        },
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 43,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Geopolítica",
+          "subtopic": "Nova Ordem Mundial e multipolaridade",
+          "sourceDiscipline": "Geografia"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
       "mappingStatus": "manual-partial"
     },
     {
@@ -846,29 +3369,6 @@
       "mappingStatus": "manual-partial"
     },
     {
-      "gapId": "lacuna-16",
-      "discipline": "Física",
-      "topic": "Gases, primeira lei e rendimento de máquinas térmicas",
-      "evidenceCount": 1,
-      "editionCount": 1,
-      "editions": [
-        2022
-      ],
-      "evidence": [
-        {
-          "year": 2022,
-          "day": 2,
-          "bookletVersion": "3",
-          "questionNumber": 16,
-          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
-          "topic": "Termologia e gases",
-          "subtopic": "Transformações isotérmicas e lei de Boyle"
-        }
-      ],
-      "priorityBand": "presente-em-uma-edicao",
-      "mappingStatus": "manual-partial"
-    },
-    {
       "gapId": "lacuna-18",
       "discipline": "Física",
       "topic": "MHS e acústica",
@@ -892,9 +3392,108 @@
       "mappingStatus": "manual-partial"
     },
     {
-      "gapId": "lacuna-21",
-      "discipline": "Física",
-      "topic": "Magnetismo e indução eletromagnética",
+      "gapId": "lacuna-27",
+      "discipline": "Língua Portuguesa",
+      "topic": "Paráfrase, citação e discurso direto, indireto e indireto livre",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2023
+      ],
+      "evidence": [
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 2,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Argumentação",
+          "subtopic": "Citações e discursos de autoridade",
+          "sourceDiscipline": "Língua Portuguesa e Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-28",
+      "discipline": "Literatura Brasileira",
+      "topic": "Literatura colonial brasileira",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 1,
+          "bookletVersion": "1",
+          "questionNumber": 9,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+          "topic": "Literatura brasileira",
+          "subtopic": "Quinhentismo, Barroco e Arcadismo",
+          "sourceDiscipline": "Literatura",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-33",
+      "discipline": "Inglês",
+      "topic": "Verbos modais e auxiliares, formas impessoais e gerúndio",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 18,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "Leitura crítica e mudanças climáticas",
+          "subtopic": "Verbos modais e responsabilidade climática",
+          "sourceDiscipline": "Inglês"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-36",
+      "discipline": "História / Atualidades",
+      "topic": "Sociedades antigas orientais e ocidentais",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2026
+      ],
+      "evidence": [
+        {
+          "year": 2026,
+          "day": 1,
+          "bookletVersion": "matriz",
+          "questionNumber": 26,
+          "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+          "topic": "História política",
+          "subtopic": "Democracia ateniense e democracia representativa",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-38",
+      "discipline": "História / Atualidades",
+      "topic": "Emancipações americanas, revoltas coloniais e transferência da corte",
       "evidenceCount": 1,
       "editionCount": 1,
       "editions": [
@@ -903,12 +3502,111 @@
       "evidence": [
         {
           "year": 2025,
-          "day": 2,
+          "day": 1,
           "bookletVersion": "matriz",
-          "questionNumber": 16,
-          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
-          "topic": "Eletromagnetismo",
-          "subtopic": "Indução eletromagnética e força magnética"
+          "questionNumber": 30,
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "topic": "Independências latino-americanas",
+          "subtopic": "Projeto político de Simón Bolívar",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-44",
+      "discipline": "História / Atualidades",
+      "topic": "Transformações soviéticas e chinesas e integração regional",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2023
+      ],
+      "evidence": [
+        {
+          "year": 2023,
+          "day": 1,
+          "bookletVersion": "3",
+          "questionNumber": 32,
+          "sourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+          "topic": "Guerra Fria e pós-Guerra Fria",
+          "subtopic": "Dissolução da União Soviética e transição econômica",
+          "sourceDiscipline": "História",
+          "mappingNote": "Classificação temática manual a partir da disciplina original e do subtema do acervo."
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-55",
+      "discipline": "Química",
+      "topic": "Estruturas de Lewis, geometria, polaridade e forças intermoleculares",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 29,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Funções orgânicas",
+          "subtopic": "Fenóis: propriedades e ligações intermoleculares",
+          "sourceDiscipline": "Química"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-63",
+      "discipline": "Biologia",
+      "topic": "Respiração celular e fermentação",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 37,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Metabolismo energético",
+          "subtopic": "Respiração celular aeróbia",
+          "sourceDiscipline": "Biologia"
+        }
+      ],
+      "priorityBand": "presente-em-uma-edicao",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-68",
+      "discipline": "Biologia",
+      "topic": "Doenças, prevenção em saúde pública e origem da vida",
+      "evidenceCount": 1,
+      "editionCount": 1,
+      "editions": [
+        2022
+      ],
+      "evidence": [
+        {
+          "year": 2022,
+          "day": 2,
+          "bookletVersion": "3",
+          "questionNumber": 34,
+          "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+          "topic": "Parasitologia",
+          "subtopic": "Protozooses e agentes etiológicos",
+          "sourceDiscipline": "Biologia"
         }
       ],
       "priorityBand": "presente-em-uma-edicao",
@@ -918,6 +3616,17 @@
       "gapId": "lacuna-14",
       "discipline": "Física",
       "topic": "Hidrostática",
+      "evidenceCount": 0,
+      "editionCount": 0,
+      "editions": [],
+      "evidence": [],
+      "priorityBand": "sem-vinculo-nesta-triagem",
+      "mappingStatus": "manual-partial"
+    },
+    {
+      "gapId": "lacuna-46",
+      "discipline": "Geografia",
+      "topic": "Movimentos da Terra, estrutura e subsistemas terrestres",
       "evidenceCount": 0,
       "editionCount": 0,
       "editions": [],
