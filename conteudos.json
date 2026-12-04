@@ -2562,5 +2562,135 @@
     "matrixTopics": [
       "Porcentagem sucessiva e crescimento"
     ]
+  },
+  {
+    "id": "soc-teorias-classicas",
+    "area": "Humanas",
+    "disciplina": "Sociologia",
+    "topic": "Sociologia",
+    "title": "Sociologia clássica: Durkheim, Marx e Weber",
+    "summary": "A Sociologia interpreta a vida coletiva e as instituições por meio de conceitos e métodos próprios. Durkheim, Marx e Weber formularam perspectivas diferentes para compreender a ordem social, os conflitos, a ação humana e as transformações históricas. Comparar seus referenciais ajuda a evitar explicações simplificadoras dos fenômenos sociais.",
+    "concepts": [
+      "Durkheim investigou os fatos sociais, caracterizados por exterioridade, coercitividade e generalidade em um grupo.",
+      "Para Durkheim, a solidariedade mecânica está associada a semelhanças e consciência coletiva forte; a orgânica, à diferenciação e interdependência social.",
+      "Marx analisou o capitalismo a partir das relações de produção, da propriedade dos meios de produção e dos conflitos entre classes.",
+      "A mais-valia, em Marx, relaciona-se à apropriação do valor produzido pelo trabalhador além do valor correspondente à reprodução de sua força de trabalho.",
+      "Weber destacou a ação social, isto é, a ação dotada de sentido para quem age e orientada pela conduta de outros.",
+      "A dominação legítima pode ser tradicional, carismática ou racional-legal, conforme o fundamento de sua legitimidade.",
+      "Os autores não apresentam uma teoria única: cada abordagem enfatiza dimensões distintas da vida social."
+    ],
+    "example": "Uma questão descreve regras coletivas que pressionam os indivíduos e pergunta qual conceito de Durkheim ajuda a interpretar o fenômeno.",
+    "solution": [
+      "Identifique o fenômeno central: norma coletiva, conflito de classes, ação orientada por sentido ou dominação.",
+      "Associe a descrição ao autor cujo conceito explica esse mecanismo.",
+      "Diferencie termos próximos, como fato social em Durkheim e ação social em Weber.",
+      "Justifique a resposta pelo conceito, não apenas pela memorização do nome do autor."
+    ],
+    "tip": "Compare o foco de cada autor: Durkheim investiga fatos sociais e integração; Marx, relações de produção e conflito; Weber, ação social e dominação.",
+    "matrixTopics": []
+  },
+  {
+    "id": "soc-cidadania-participacao",
+    "area": "Humanas",
+    "disciplina": "Sociologia",
+    "topic": "Cidadania",
+    "title": "Cidadania, direitos e participação democrática",
+    "summary": "A cidadania envolve o reconhecimento e o exercício de direitos civis, políticos e sociais, além da participação na vida coletiva. Ela não se resume ao voto: inclui formas de organização social, fiscalização das instituições e atuação em espaços públicos de deliberação.",
+    "concepts": [
+      "Direitos civis protegem liberdades individuais e igualdade perante a lei.",
+      "Direitos políticos incluem participação nas decisões coletivas, como votar, candidatar-se e organizar-se politicamente.",
+      "Direitos sociais abrangem condições para uma vida digna, como educação, saúde, trabalho e proteção social.",
+      "A Constituição Federal de 1988 é conhecida como Constituição Cidadã por reafirmar direitos e instituições democráticas após a ditadura militar.",
+      "Conselhos, associações, audiências públicas e movimentos sociais são formas de participação para além das eleições.",
+      "A cidadania é histórica: direitos podem ser conquistados, ampliados, restringidos e disputados por diferentes grupos sociais.",
+      "A democracia depende de instituições, pluralismo, liberdade de expressão, acesso à informação e participação social."
+    ],
+    "example": "Moradores participam de uma audiência pública e apresentam propostas sobre o orçamento municipal, exercendo participação cidadã para além do voto.",
+    "solution": [
+      "Identifique se o problema envolve direitos civis, políticos ou sociais.",
+      "Observe se a participação ocorre por meio de instituições representativas ou espaços diretos de deliberação.",
+      "Relacione a atuação coletiva ao controle e à influência sobre decisões públicas.",
+      "Evite reduzir cidadania a deveres individuais ou à participação eleitoral isolada."
+    ],
+    "tip": "Em questões de cidadania, procure a relação entre direitos, instituições e participação coletiva.",
+    "matrixTopics": []
+  },
+  {
+    "id": "soc-trabalho-digital",
+    "area": "Humanas",
+    "disciplina": "Sociologia",
+    "topic": "Trabalho, tecnologia e desigualdade",
+    "title": "Trabalho digital: plataformas, algoritmos e relações de poder",
+    "summary": "O trabalho mediado por plataformas digitais reorganiza a distribuição de tarefas, a avaliação de desempenho e a relação entre trabalhadores e empresas. A tecnologia pode oferecer flexibilidade em alguns aspectos, mas também pode intensificar o controle, transferir custos e ampliar incertezas sobre renda e proteção social.",
+    "concepts": [
+      "Plataformas digitais conectam usuários, clientes e trabalhadores por sistemas de intermediação e distribuição de tarefas.",
+      "Gestão algorítmica utiliza dados, avaliações e regras automatizadas para organizar atividades e monitorar desempenho.",
+      "Flexibilidade de horário não significa necessariamente autonomia sobre preços, critérios de distribuição, avaliação ou remuneração.",
+      "A transferência de custos de equipamentos, manutenção e deslocamento pode deslocar riscos econômicos para o trabalhador.",
+      "A classificação jurídica e as formas de proteção social variam conforme legislação, contrato e características concretas da relação de trabalho.",
+      "Tecnologias podem aumentar produtividade e acesso a mercados, mas seus efeitos dependem da distribuição de poder e dos direitos existentes.",
+      "A análise sociológica deve evitar tanto o determinismo tecnológico quanto a ideia de que toda inovação produz automaticamente igualdade."
+    ],
+    "example": "Um entregador escolhe quando se conectar, mas não controla o valor pago por entrega, o algoritmo de distribuição nem os critérios de pontuação.",
+    "solution": [
+      "Separe as dimensões de autonomia: horário, preço, organização das tarefas e avaliação.",
+      "Identifique quais decisões permanecem sob controle da plataforma.",
+      "Observe quem assume custos, riscos e períodos sem remuneração.",
+      "Explique a coexistência entre flexibilidade parcial e controle algorítmico, sem generalizar todas as plataformas."
+    ],
+    "tip": "Pergunte quem define as regras, controla os dados e assume os custos: isso revela relações de poder no trabalho digital.",
+    "matrixTopics": []
+  },
+  {
+    "id": "fil-conhecimento",
+    "area": "Humanas",
+    "disciplina": "Filosofia",
+    "topic": "Filosofia",
+    "title": "Filosofia: dúvida, conhecimento e argumentação",
+    "summary": "A Filosofia investiga problemas fundamentais por meio de conceitos, argumentos e exame crítico de pressupostos. Na teoria do conhecimento, questões centrais envolvem a origem, os limites e a justificação do que consideramos verdadeiro. Sócrates e Descartes são referências importantes para compreender a dúvida como instrumento de investigação.",
+    "concepts": [
+      "A atitude filosófica questiona explicações imediatas e examina conceitos, razões e pressupostos.",
+      "Sócrates utilizava o diálogo e a investigação de definições para expor contradições e estimular o exame das próprias crenças.",
+      "A maiêutica socrática é associada ao processo dialógico de investigação, não à simples transmissão de respostas prontas.",
+      "Descartes propôs a dúvida metódica como procedimento para encontrar uma certeza que resistisse à dúvida.",
+      "O cogito cartesiano expressa a certeza da existência do sujeito enquanto pensa.",
+      "Racionalismo atribui papel central à razão na fundamentação do conhecimento; empirismo destaca a experiência sensível.",
+      "Uma argumentação filosófica deve apresentar razões e conexões lógicas, não apenas opiniões ou apelos à autoridade."
+    ],
+    "example": "Ao questionar se os sentidos podem enganar, Descartes busca uma certeza que permaneça válida mesmo diante da dúvida.",
+    "solution": [
+      "Identifique o problema filosófico: origem, validade ou limite do conhecimento.",
+      "Localize o procedimento argumentativo do autor, como diálogo socrático ou dúvida metódica.",
+      "Diferencie a tese apresentada de exemplos e interpretações posteriores.",
+      "Avalie se a conclusão decorre das premissas expostas."
+    ],
+    "tip": "Em Filosofia, explique o caminho do argumento: uma frase famosa isolada raramente resume toda a teoria.",
+    "matrixTopics": []
+  },
+  {
+    "id": "fil-rousseau-propriedade",
+    "area": "Humanas",
+    "disciplina": "Filosofia",
+    "topic": "Rousseau e propriedade privada",
+    "title": "Rousseau: propriedade, desigualdade e contrato social",
+    "summary": "Jean-Jacques Rousseau investigou a origem das desigualdades e a legitimidade da organização política. Em sua reflexão sobre a propriedade, questionou como a apropriação e o reconhecimento social da posse poderiam consolidar relações de dependência e desigualdade. Em sua filosofia política, buscou compreender as condições de uma associação legítima entre cidadãos.",
+    "concepts": [
+      "Rousseau distingue desigualdades naturais ou físicas das desigualdades morais ou políticas, construídas socialmente.",
+      "No Discurso sobre a desigualdade, a instituição da propriedade privada aparece como marco importante na formação de desigualdades sociais.",
+      "A crítica de Rousseau não deve ser reduzida à afirmação de que qualquer posse individual produz automaticamente todos os males sociais.",
+      "No Contrato Social, a legitimidade política deve se apoiar em um pacto que preserve a liberdade dos associados.",
+      "A vontade geral busca o interesse comum e não equivale à simples soma de interesses particulares.",
+      "Soberania, para Rousseau, pertence ao povo e não pode ser alienada como propriedade de um governante.",
+      "A liberdade civil e política depende de participação na formação das leis às quais os cidadãos se submetem."
+    ],
+    "example": "Uma questão relaciona a concentração da propriedade à formação de hierarquias e pergunta como Rousseau interpreta esse processo.",
+    "solution": [
+      "Identifique se o enunciado trata da origem da desigualdade ou da legitimidade do Estado.",
+      "Relacione a propriedade à formação de relações sociais e políticas, conforme a obra discutida.",
+      "Se o foco for o Contrato Social, observe a vontade geral e a soberania popular.",
+      "Evite confundir vontade geral com vontade da maioria em qualquer circunstância ou com a soma de interesses privados."
+    ],
+    "tip": "Diferencie as duas discussões: crítica à origem da desigualdade e fundamento legítimo da ordem política.",
+    "matrixTopics": []
   }
 ]
