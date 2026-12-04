@@ -4779,6 +4779,38 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=UfQ60Kw6MxQ",
           "scopeNote": "Cálculos estequiométricos com reagente limitante; complementar fundamentos de mol e proporções.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "n-U31bpF31Q",
+          "title": "Número de Avogadro, mol e massa molar",
+          "channel": "Prof. Lucas Fagundes Bizu da Química",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=n-U31bpF31Q",
+          "scopeNote": "Fundamentos de quantidade de matéria e massa molar, com exercícios; estudar antes de cálculos estequiométricos.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-30"
+        },
+        {
+          "youtubeId": "tvBTdngh-tI",
+          "title": "Balanceamento de equações químicas",
+          "channel": "Aulas de Química - Professora Davana",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=tvBTdngh-tI",
+          "scopeNote": "Descrição confirma conservação de átomos, coeficientes e exercícios de balanceamento em contexto de ensino médio. Estudar antes de cálculos estequiométricos.",
+          "playbackVerified": false,
+          "publishedAt": "2026-06-08"
         }
       ]
     },
@@ -4941,6 +4973,38 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
           "scopeNote": "Fundamentos da célula; não cobre todos os mecanismos celulares."
+        },
+        {
+          "youtubeId": "V_hAOq5iWvA",
+          "title": "Organelas citoplasmáticas — JubiResumo",
+          "channel": "Paulo Jubilut",
+          "role": "revisao",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=V_hAOq5iWvA",
+          "scopeNote": "Revisão breve das organelas, incluindo retículos endoplasmáticos e mitocôndrias; não substitui o estudo detalhado.",
+          "playbackVerified": false,
+          "publishedAt": "2017-04-26"
+        },
+        {
+          "youtubeId": "0F-cI7n-1Og",
+          "title": "Células procariontes e eucariontes — aula e exercícios",
+          "channel": "Aulas de Biologia Oficial",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=0F-cI7n-1Og",
+          "scopeNote": "Descrição e capítulos indicam comparação celular, organelas, endossimbiose e distinção de vírus; revisão integral pendente.",
+          "playbackVerified": false,
+          "publishedAt": "2026-09-11"
         }
       ]
     },
@@ -5087,6 +5151,38 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://summarizeyou.com/pt/video-29268-como-ecologia-e-cobrada-no-enem-prof-paulo-jubilut",
           "scopeNote": "Revisão de ecologia aplicada a provas; os padrões do ENEM não equivalem à incidência na UNEB."
+        },
+        {
+          "youtubeId": "TPb-XICyc8U",
+          "title": "Relações ecológicas",
+          "channel": "Professor João Durbano",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=TPb-XICyc8U",
+          "scopeNote": "Aula de ensino médio sobre as principais relações ecológicas; escopo detalhado a conferir.",
+          "playbackVerified": false,
+          "publishedAt": "2020-10-03"
+        },
+        {
+          "youtubeId": "qQEFngqVaaA",
+          "title": "Cadeia e teia alimentar — animação",
+          "channel": "Biologia Ilustrada",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=qQEFngqVaaA",
+          "scopeNote": "Descrição e capítulos confirmam níveis tróficos, decompositores, cadeias, teias, fluxo de energia e matéria; não cobre todos os ciclos biogeoquímicos.",
+          "playbackVerified": false,
+          "publishedAt": "2020-02-13"
         }
       ]
     },
