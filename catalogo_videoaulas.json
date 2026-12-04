@@ -3392,6 +3392,38 @@
           "scopeNote": "Capítulos abrangem Primeiro Reinado, Regências e Segundo Reinado.",
           "playbackVerified": false,
           "publishedAt": "2023-02-23"
+        },
+        {
+          "youtubeId": "9xIx0rAEBAo",
+          "title": "Guerra do Paraguai",
+          "channel": "Brasil Escola Oficial",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=9xIx0rAEBAo",
+          "scopeNote": "Contexto político e econômico da Guerra do Paraguai e consequências para a monarquia brasileira.",
+          "playbackVerified": false,
+          "publishedAt": "2018-02-06"
+        },
+        {
+          "youtubeId": "KQp_IX5RNgY",
+          "title": "Segundo Reinado — Imigração europeia e política de branqueamento",
+          "channel": "HistoriAção & Mitologia",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=KQp_IX5RNgY",
+          "scopeNote": "Imigração, trabalho e políticas raciais no século XIX em perspectiva histórica.",
+          "playbackVerified": false,
+          "publishedAt": "2021-05-24"
         }
       ]
     },
@@ -3804,6 +3836,53 @@
           "scopeNote": "Descrição confirma metrópoles, hierarquia e redes urbanas.",
           "playbackVerified": false,
           "publishedAt": "2020-03-31"
+        },
+        {
+          "youtubeId": "0K3t7Kfo7RY",
+          "title": "População (demografia) — aula completa",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=0K3t7Kfo7RY",
+          "scopeNote": "Aula geral de demografia; conferir o escopo integral e complementar leitura de indicadores.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "8eX1EkICOf8",
+          "title": "Migrações no Brasil",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=8eX1EkICOf8",
+          "scopeNote": "Descrição confirma migrações internas e externas brasileiras.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-21"
+        },
+        {
+          "youtubeId": "uEXhfeA44W4",
+          "title": "Teorias demográficas",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=uEXhfeA44W4",
+          "scopeNote": "Teorias malthusiana, neomalthusiana e reformista.",
+          "playbackVerified": false,
+          "publishedAt": "2020-07-03"
         }
       ]
     },
@@ -3919,6 +3998,22 @@
           "scopeNote": "Descrição confirma divisões regionais, desigualdades e exercícios; entrada parcial em Geografia do Brasil.",
           "playbackVerified": false,
           "publishedAt": "2025-09-24"
+        },
+        {
+          "youtubeId": "JbsIuCFg7Ek",
+          "title": "Região Nordeste",
+          "channel": "Toda Matéria",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=JbsIuCFg7Ek",
+          "scopeNote": "Sub-regiões, características naturais e econômicas. O próprio canal sinaliza imprecisão cartográfica aos 6:25 para Imperatriz e Parnaíba. Complementar geografia específica da Bahia.",
+          "playbackVerified": false,
+          "publishedAt": "2020-11-19"
         }
       ]
     },
@@ -4127,6 +4222,22 @@
           "durationSourceUrl": "https://www.mindluster.com/certificate/18663/Princ%C3%ADpio-fundamental-da-contagem-video"
         },
         {
+          "youtubeId": "imVRJaTp4lg",
+          "title": "Permutação — análise combinatória",
+          "channel": "Professor Ferretto | ENEM e Vestibulares",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=imVRJaTp4lg",
+          "scopeNote": "Permutação simples e com repetição, com explicação de raciocínio.",
+          "playbackVerified": false,
+          "publishedAt": "2026-06-23"
+        },
+        {
           "youtubeId": "Wr8y4tW3SUs",
           "title": "Arranjo simples — análise combinatória",
           "channel": "Gis com Giz",
@@ -4141,6 +4252,37 @@
           "scopeNote": "Descrição e capítulos identificam arranjo simples; o título traduzido automaticamente na pesquisa diverge da descrição em português.",
           "playbackVerified": false,
           "durationSourceUrl": "https://www.mindluster.com/lesson/439072-video"
+        },
+        {
+          "youtubeId": "0USK4yzPQ_M",
+          "title": "Combinação simples",
+          "channel": "Gis com Giz Mathematics",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=0USK4yzPQ_M",
+          "scopeNote": "Definição, fórmula e exercícios de combinação simples.",
+          "playbackVerified": false,
+          "publishedAt": "2023-02-15"
+        },
+        {
+          "youtubeId": "epS6Si2eaBs",
+          "title": "Binômio de Newton e coeficientes binomiais",
+          "channel": "Prof. Altamir - Ensinando Matemática",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=epS6Si2eaBs",
+          "scopeNote": "Introdução ao binômio, coeficientes e relação com combinações; complementar termo geral e exercícios.",
+          "playbackVerified": false
         }
       ]
     },
