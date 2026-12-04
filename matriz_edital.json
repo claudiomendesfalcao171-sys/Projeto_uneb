@@ -2,7 +2,7 @@
   "version": 1,
   "edital": "UNEB Vestibular 2027 — Edital 082/2026, Anexo II",
   "sourceUrl": "https://blog.pensarcursos.com.br/wp-content/uploads/2026/10/edital-082-2026-Republicacao.pdf",
-  "note": "Matriz de cobertura curricular do banco. A quantidade de questões indica apenas quantas questões do banco foram associadas a cada eixo; não representa incidência histórica nem garante cobertura integral do conteúdo.",
+  "note": "Matriz de cobertura curricular do banco, baseada no Edital UNEB 082/2026, Anexo II. A prova de Ciências Humanas abrange História, Atualidades e Geografia; Filosofia e Sociologia não aparecem como disciplinas autônomas no edital e ficam registradas separadamente como conteúdos complementares. A quantidade de questões indica apenas quantas questões do banco foram associadas a cada eixo; não representa incidência histórica nem garante cobertura integral do conteúdo.",
   "disciplines": [
     {
       "name": "Língua Portuguesa",
@@ -516,17 +516,27 @@
           "pattern": "Relacionar fitormônios, crescimento, amadurecimento e respostas fisiológicas das plantas."
         }
       ]
-    },
+    }
+  ],
+  "complementares": [
     {
       "name": "Sociologia",
-      "items": [
-        {
-          "label": "Trabalho, tecnologia e desigualdade",
-          "topics": [
-            "Trabalho, tecnologia e desigualdade"
-          ],
-          "pattern": "Analisar como mudanças tecnológicas reorganizam o trabalho, as formas de controle, a autonomia e a distribuição de custos e riscos."
-        }
+      "status": "Conteúdo complementar; não constitui disciplina autônoma da prova de Ciências Humanas no Edital 082/2026.",
+      "topics": [
+        "Sociologia",
+        "Cidadania",
+        "Desigualdade social",
+        "Trabalho, tecnologia e desigualdade"
+      ]
+    },
+    {
+      "name": "Filosofia",
+      "status": "Conteúdo complementar; não constitui disciplina autônoma da prova de Ciências Humanas no Edital 082/2026.",
+      "topics": [
+        "Filosofia",
+        "Cidadania",
+        "Ética",
+        "Rousseau e propriedade privada"
       ]
     }
   ]
