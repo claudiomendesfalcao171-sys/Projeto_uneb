@@ -278,7 +278,7 @@
     "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado.",
     "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral.",
     "UNEB 2026, 1º dia: 45/45 questões catalogadas, mas a Q42 está anulada. Q7–15 possuem confiança média por terem sido conferidas em transcrição indexada de espelho, já que o PDF oficial não pôde ser aberto diretamente nesta consulta.",
-    "UNEB 2025, 1º dia: classificação parcial de 42/45 baseada em trechos indexados do PDF oficial em inglês; Q7–9 pendentes. Q18 anulada."
+    "UNEB 2025, 1º dia: classificação parcial de 43/45 baseada em trechos indexados do PDF oficial em inglês; Q7–8 pendentes. Q18 anulada."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -516,28 +516,27 @@
       "A distribuição interna entre História e Geografia variou: 2024 teve 12 questões classificadas como Geografia e 8 como História; 2026 teve 8 de Geografia e 12 de História, antes de considerar as anuladas."
     ],
     "limites": [
-      "A comparação quantitativa continua restrita a 2024 e 2026. Em 2025, 42 das 45 posições já têm classificação temática baseada em trechos do PDF oficial em inglês; Q7–9 aguardam confirmação na versão escolhida.",
+      "A comparação quantitativa continua restrita a 2024 e 2026. Em 2025, 43 das 45 posições já têm classificação temática baseada em trechos do PDF oficial em inglês; Q7–8 aguardam confirmação na versão escolhida.",
       "A amostra é pequena e as classificações temáticas são amplas; não constituem previsão estatística de incidência."
     ]
   },
   "progressoPrimeiroDia2025": {
     "status": "classificacao-parcial-pdf-oficial-indexado",
-    "questoesClassificadas": 42,
+    "questoesClassificadas": 43,
     "totalQuestoes": 45,
     "questoesValidas": null,
     "questoesAnuladas": 1,
     "questoesPendentes": [
       7,
-      8,
-      9
+      8
     ],
     "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
     "sourcePage": "https://vestibular2025.uneb.br/?p=149",
-    "observacao": "Foram recuperados trechos indexados diretamente do PDF oficial da versão Inglês, cobrindo Q1–6 e Q10–45. Q7–9 não foram classificadas porque os trechos localizados para esse bloco vieram da versão Espanhol, não sendo suficiente para validar a versão escolhida. Q18 está explicitamente anulada no caderno em inglês. A comparação dos primeiros dias permanece restrita a 2024 e 2026 até completar as três questões pendentes.",
+    "observacao": "Foram recuperados trechos indexados diretamente do PDF oficial da versão Inglês, cobrindo Q1–6, Q9–45. Q7–8 não foram classificadas porque os trechos localizados para esse bloco vieram das versões Espanhol/Francês, não sendo suficiente para validar a versão escolhida. Q18 está explicitamente anulada no caderno em inglês. A comparação dos primeiros dias permanece restrita a 2024 e 2026 até completar as duas questões pendentes.",
     "tentativasAcesso": [
-      "Recuperados trechos oficiais do PDF em inglês nas páginas indexadas 4–22, incluindo questões de Português, Inglês e Ciências Humanas.",
+      "Recuperados trechos oficiais do PDF em inglês nas páginas indexadas 4–22, incluindo questões de Português, Inglês e Ciências Humanas; Q9 confirmada no resultado indexado da página 8.",
       "Abertura direta e download integral do PDF continuam indisponíveis.",
-      "Q7–9 foram localizadas apenas em trecho indexado da versão Espanhol; mantidas pendentes por rigor de versão."
+      "Q7–8 foram localizadas apenas em trechos indexados das versões Espanhol/Francês; mantidas pendentes por rigor de versão."
     ]
   },
   "pistasSecundariasPendentes": {
