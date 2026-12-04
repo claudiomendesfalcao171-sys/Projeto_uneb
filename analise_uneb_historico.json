@@ -1016,8 +1016,8 @@
             "Caderno de Provas 1",
             "Caderno de Provas 2"
           ],
-          "gabaritos": "A página consultada lista os cadernos; não explicita links de gabarito no trecho indexado.",
-          "status": "inventário parcial; gabaritos a localizar"
+          "gabaritos": "Reproduções secundárias dos gabaritos do 1º e 2º dias localizadas. O primeiro dia apresenta múltiplas tabelas associadas a diferentes diagramas; o segundo dia também exige correspondência do diagrama com o caderno. Nenhuma tabela foi vinculada ao caderno oficial correspondente.",
+          "status": "links oficiais dos dois cadernos listados; matriz do edital oficial confirmada; reproduções secundárias dos gabaritos dos dois dias localizadas, com variantes/diagramas ainda sem cotejo com os cadernos oficiais"
         },
         {
           "ano": 2013,
@@ -1036,8 +1036,8 @@
             "Provas do 1º dia",
             "Provas do 2º dia"
           ],
-          "gabaritos": "Divulgação oficial confirmada pela SECOM/BA em 14/12/2011 e corroborada por notícias contemporâneas; duas fontes secundárias preservam links separados para os gabaritos do 1º e 2º dias, mas os destinos não foram resolvidos. Nenhuma resposta individual transcrita.",
-          "status": "links oficiais dos dois dias listados; divulgação dos gabaritos confirmada por fonte institucional e fontes contemporâneas independentes; pistas de links para ambos os gabaritos localizadas, destinos ainda não recuperados; reprodução secundária do Edital 048/2011 localizada com matriz de provas"
+          "gabaritos": "Divulgação oficial confirmada em 14/12/2011. Links diretos separados para os gabaritos do 1º e 2º dias foram extraídos de notícia contemporânea do Acorda Cidade, mas os PDFs de destino não puderam ser recuperados/validados. Nenhuma resposta individual transcrita.",
+          "status": "links oficiais dos dois dias listados; divulgação institucional confirmada; URLs diretas secundárias dos dois gabaritos identificadas, mas os PDFs não foram recuperados nem validados; reprodução secundária do Edital 048/2011 localizada"
         }
       ],
       "totalCadernosListados": 16,
@@ -1291,6 +1291,34 @@
           "url": "https://www.acordacidade.com.br/educacao/confira-os-gabaritos-das-provas-do-vestibular-da-uneb/",
           "evidencia": "Notícia de 14/12/2011 inclui links separados identificados como gabarito do 1º dia e gabarito do 2º dia, e alerta para a correspondência com o código da prova realizada.",
           "limite": "Os destinos dos links não foram resolvidos e a fonte não é institucional. Registrar apenas como pista de recuperação dos arquivos, sem considerar os gabaritos recuperados."
+        },
+        {
+          "ano": 2012,
+          "tipo": "link-direto-secundario-para-gabarito-do-primeiro-dia",
+          "url": "https://www.acordacidade.com.br/meuespaco/132388547897.pdf",
+          "evidencia": "O artigo contemporâneo do Acorda Cidade, publicado em 14/12/2011, apresenta link clicável separado para o gabarito do 1º dia; a URL de destino foi resolvida pela navegação da página e aponta para um PDF com nome numérico.",
+          "limite": "O destino PDF não pôde ser recuperado/validado nesta execução. Não há confirmação do conteúdo, do código do caderno nem da versão definitiva; não transcrever respostas."
+        },
+        {
+          "ano": 2012,
+          "tipo": "link-direto-secundario-para-gabarito-do-segundo-dia",
+          "url": "https://www.acordacidade.com.br/meuespaco/132388573613.pdf",
+          "evidencia": "O artigo contemporâneo do Acorda Cidade, publicado em 14/12/2011, apresenta link clicável separado para o gabarito do 2º dia; a URL de destino foi resolvida pela navegação da página e aponta para um PDF com nome numérico.",
+          "limite": "O destino PDF não pôde ser recuperado/validado nesta execução. Não há confirmação do conteúdo, do código do caderno nem da versão definitiva; não transcrever respostas."
+        },
+        {
+          "ano": 2014,
+          "tipo": "reproducao-secundaria-de-gabarito-primeiro-dia-variante-nao-identificada",
+          "url": "https://www.vestibulandoweb.com.br/wp-content/uploads/2022/07/gabarito-uneb-2014-1dia.pdf",
+          "evidencia": "PDF reproduzido em site de terceiros, com cabeçalho da Consultec e identificação do Processo Seletivo 2014 da UNEB, aplicação em 24/11/2013. A extração indexada apresenta ao menos duas tabelas de gabarito associadas a conjuntos diferentes de diagramas de caderno.",
+          "limite": "Não é hospedagem institucional. Os diagramas precisam ser cotejados com os cadernos oficiais correspondentes antes de atribuir qualquer tabela a uma prova específica. Não inserir respostas no banco nem converter códigos sem esse cotejo."
+        },
+        {
+          "ano": 2014,
+          "tipo": "reproducao-secundaria-de-gabarito-segundo-dia-variante-nao-identificada",
+          "url": "https://www.vestibulandoweb.com.br/wp-content/uploads/2022/07/gabarito-uneb-2014-2dia.pdf",
+          "evidencia": "PDF reproduzido em site de terceiros, com cabeçalho da Consultec e identificação do Processo Seletivo 2014 da UNEB, aplicação em 25/11/2013. A extração indexada apresenta uma tabela para Matemática (questões 1–15) e Ciências da Natureza (questões 16–40), associada a diagramas identificadores do caderno.",
+          "limite": "Não é hospedagem institucional. A tabela ainda não foi vinculada a um código/caderno oficial específico. Não transcrever respostas para o acervo operacional até cotejar diagramas e caderno."
         }
       ],
       "observacoesDeRecuperacao": [
