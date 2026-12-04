@@ -566,12 +566,13 @@
     "area": "Humanas",
     "topic": "Economia açucareira colonial",
     "fonte": "Autoral",
-    "q": "O ciclo econômico que marcou o Nordeste colonial, baseado no engenho, foi o do:",
+    "q": "No litoral nordestino, especialmente nos séculos XVI e XVII, engenhos integravam lavouras, instalações de moagem e produção de um gênero destinado à exportação atlântica. Qual era esse gênero?",
     "o": [
       "ouro",
       "café",
       "açúcar",
-      "borracha"
+      "borracha",
+      "algodão"
     ],
     "a": 2,
     "e": "A alternativa correta é o açúcar. Durante a colonização portuguesa, a produção açucareira organizou parte importante da economia do litoral nordestino, baseada em grandes propriedades, trabalho escravizado, engenhos e exportação. Na Bahia, o Recôncavo tornou-se uma região central dessa atividade, articulada ao comércio atlântico.",
@@ -590,19 +591,21 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q18",
     "area": "Humanas",
     "topic": "Salvador como capital colonial",
     "fonte": "Autoral",
-    "q": "A capital do Brasil colonial até 1763 foi:",
+    "q": "Entre 1549 e 1763, qual cidade sediou o Governo-Geral e, posteriormente, a administração central da América portuguesa?",
     "o": [
       "Rio de Janeiro",
       "Salvador",
       "Recife",
-      "São Paulo"
+      "São Paulo",
+      "Olinda"
     ],
     "a": 1,
     "e": "Salvador foi fundada em 1549 para sediar o Governo-Geral e permaneceu como capital da América portuguesa até 1763, quando a sede administrativa foi transferida para o Rio de Janeiro. A mudança esteve relacionada à crescente importância econômica e estratégica do Centro-Sul, especialmente pela mineração e pelo controle do território.",
@@ -621,7 +624,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q19",
@@ -633,7 +637,8 @@
       "Caatinga",
       "Amazônia",
       "Mata Atlântica",
-      "Pampa"
+      "Pampa",
+      "Cerrado"
     ],
     "a": 0,
     "e": "A Caatinga é o bioma característico de grande parte do semiárido nordestino e ocorre exclusivamente no território brasileiro. Sua vegetação apresenta adaptações à irregularidade das chuvas e aos períodos de estiagem, como perda sazonal de folhas e espécies resistentes à escassez de água. A região, porém, também apresenta diversidade de ambientes e formas de uso do solo.",
@@ -652,7 +657,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q20",
@@ -698,7 +704,8 @@
       "Platão",
       "Descartes",
       "Marx",
-      "Kant"
+      "Kant",
+      "Spinoza"
     ],
     "a": 1,
     "e": "A frase é associada a René Descartes e sintetiza um ponto de partida de sua filosofia: mesmo que alguém coloque em dúvida suas percepções e conhecimentos, o próprio ato de pensar evidencia a existência de quem pensa. A ideia integra a busca cartesiana por uma certeza fundamental, alcançada por meio da dúvida metódica.",
@@ -717,7 +724,8 @@
     ],
     "prioridadeEdital": "complementar",
     "prioridadeTreino": "complementar",
-    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q22",
@@ -729,7 +737,8 @@
       "7 de setembro",
       "2 de julho",
       "15 de novembro",
-      "21 de abril"
+      "21 de abril",
+      "13 de maio"
     ],
     "a": 1,
     "e": "A data comemorativa é 2 de julho, que marca a consolidação da Independência na Bahia em 1823, após os conflitos contra as forças portuguesas. A comemoração destaca a participação de diferentes grupos sociais e a importância das lutas ocorridas no território baiano para a separação política do Brasil em relação a Portugal.",
@@ -748,7 +757,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q23",
@@ -1751,7 +1761,8 @@
       "Estados Unidos",
       "Inglaterra",
       "Alemanha",
-      "França"
+      "França",
+      "Bélgica"
     ],
     "a": 1,
     "e": "A Revolução Industrial começou na Inglaterra, na segunda metade do século XVIII. A disponibilidade de capitais, carvão mineral, mão de obra, mercados consumidores e redes comerciais favoreceu a mecanização da produção, inicialmente com destaque para a indústria têxtil. O processo transformou o trabalho, as cidades e as relações econômicas.",
@@ -1770,7 +1781,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q54",
@@ -1782,7 +1794,8 @@
       "o Parlamento escolhia diretamente o imperador e definia os ministros sem interferência da Coroa.",
       "o presidente do Conselho de Ministros era eleito por voto direto de toda a população.",
       "o imperador nomeava o presidente do Conselho de Ministros, que então buscava organizar um gabinete com apoio parlamentar.",
-      "as províncias escolhiam os ministros e controlavam o Poder Moderador."
+      "as províncias escolhiam os ministros e controlavam o Poder Moderador.",
+      "a Câmara dos Deputados nomeava o chefe do governo sem possibilidade de intervenção do Poder Moderador."
     ],
     "a": 2,
     "e": "No Segundo Reinado, o imperador conservava o Poder Moderador e nomeava o presidente do Conselho de Ministros. Esse presidente organizava o gabinete e buscava apoio na Câmara, mas a Coroa podia interferir na dinâmica política, inclusive com a dissolução da Câmara e a convocação de novas eleições. Por isso, a prática ficou conhecida como “parlamentarismo às avessas”: a escolha do chefe do governo não dependia inicialmente de uma maioria parlamentar formada de modo autônomo.",
@@ -1801,7 +1814,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q55",
@@ -1813,7 +1827,8 @@
       "criação de um império",
       "igualdade social e fim da escravidão",
       "monarquia absoluta",
-      "volta do domínio holandês"
+      "volta do domínio holandês",
+      "preservação dos privilégios comerciais da metrópole"
     ],
     "a": 1,
     "e": "A Conjuração Baiana de 1798, também chamada Revolta dos Alfaiates, reuniu participantes de diferentes grupos sociais e difundiu propostas republicanas, de igualdade e de transformação da ordem colonial. Entre suas reivindicações estavam o fim de privilégios e da escravidão. Seu caráter popular e suas propostas sociais a distinguem de movimentos restritos às elites.",
@@ -1832,7 +1847,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q56",
@@ -1873,15 +1889,16 @@
     "area": "Humanas",
     "topic": "Geografia urbana",
     "fonte": "Autoral",
-    "q": "O crescimento das cidades em população e área, com migração do campo, chama-se:",
+    "q": "O aumento da proporção da população que vive em áreas urbanas, em relação à população total, caracteriza o processo de:",
     "o": [
-      "êxodo marítimo",
-      "conurbação rural",
+      "industrialização",
+      "conurbação",
       "urbanização",
-      "mineração"
+      "êxodo urbano",
+      "metropolização"
     ],
     "a": 2,
-    "e": "Urbanização é o processo de crescimento da população urbana e de expansão das cidades, associado a transformações econômicas e sociais. A migração do campo para a cidade pode contribuir para esse processo, mas não é seu único fator.",
+    "e": "A urbanização corresponde ao aumento da participação da população urbana na população total. A industrialização pode favorecer esse processo, mas não é sinônimo dele. Conurbação é a integração física de manchas urbanas, enquanto metropolização envolve a concentração e articulação de atividades em torno de metrópoles.",
     "disciplina": "Geografia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1897,19 +1914,21 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q58",
     "area": "Humanas",
     "topic": "Geografia do Brasil",
     "fonte": "Autoral",
-    "q": "O rio São Francisco, importante para a Bahia, é chamado de:",
+    "q": "Por atravessar regiões distintas do território brasileiro e articular atividades econômicas e abastecimento, o rio São Francisco ficou historicamente conhecido como:",
     "o": [
       "rio dos Bandeirantes",
       "rio de fronteira",
       "rio da integração nacional",
-      "rio Amazonas"
+      "rio Amazonas",
+      "rio da unidade platina"
     ],
     "a": 2,
     "e": "O rio São Francisco recebeu historicamente o apelido de “rio da integração nacional” por atravessar diferentes áreas do território e conectar regiões, com importância para o abastecimento, a agricultura, a geração de energia e os transportes.",
@@ -1928,7 +1947,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q59",
@@ -1974,7 +1994,8 @@
       "Nietzsche",
       "Sócrates",
       "Locke",
-      "Aristóteles"
+      "Aristóteles",
+      "Epicuro"
     ],
     "a": 1,
     "e": "A frase “Só sei que nada sei” é tradicionalmente associada a Sócrates e sintetiza sua postura de reconhecer os limites do próprio conhecimento. É uma formulação popular que resume ideias transmitidas principalmente pelos diálogos de Platão, não uma citação literal seguramente registrada.",
@@ -1993,7 +2014,8 @@
     ],
     "prioridadeEdital": "complementar",
     "prioridadeTreino": "complementar",
-    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q61",
@@ -2039,7 +2061,8 @@
       "Constituição Cidadã",
       "Carta do Estado Novo",
       "Constituição Militar",
-      "Constituição Imperial"
+      "Constituição Imperial",
+      "Constituição da Primeira República"
     ],
     "a": 0,
     "e": "A Constituição de 1988 ficou conhecida como Constituição Cidadã por reafirmar a democracia e ampliar a proteção de direitos civis, políticos e sociais após o regime militar. O texto reconhece garantias individuais, direitos trabalhistas e sociais, além de estabelecer mecanismos de participação e organização dos poderes. O apelido destaca essa ênfase na cidadania.",
@@ -2058,7 +2081,8 @@
     ],
     "prioridadeEdital": "complementar",
     "prioridadeTreino": "complementar",
-    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "area": "Matemática",
@@ -3577,7 +3601,8 @@
       "foi conduzido exclusivamente por autoridades portuguesas",
       "envolveu conflitos e mobilização de diferentes grupos sociais na província",
       "ocorreu sem resistência militar ou disputas locais",
-      "eliminou imediatamente as desigualdades sociais herdadas do período colonial"
+      "eliminou imediatamente as desigualdades sociais herdadas do período colonial",
+      "restringiu-se a acordos diplomáticos celebrados fora da província"
     ],
     "a": 1,
     "e": "A Independência da Bahia envolveu conflitos armados e participação de diferentes segmentos sociais. A consolidação em 2 de julho de 1823 mostra que a emancipação não se limitou ao episódio de 7 de setembro de 1822 e não eliminou automaticamente as desigualdades.",
@@ -3596,7 +3621,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q112",
@@ -3608,7 +3634,8 @@
       "a maior presença de setores populares e de reivindicações de igualdade social na Conjuração Baiana",
       "a defesa da manutenção do domínio colonial pela Conjuração Baiana",
       "a ausência de influência iluminista nos dois movimentos",
-      "o caráter exclusivamente religioso da Inconfidência Mineira"
+      "o caráter exclusivamente religioso da Inconfidência Mineira",
+      "a defesa da restauração do monopólio comercial português pelos dois movimentos"
     ],
     "a": 0,
     "e": "A Conjuração Baiana teve participação expressiva de trabalhadores, soldados e artesãos e difundiu reivindicações de igualdade social, além de propostas emancipacionistas. A comparação exige observar composição social e projetos políticos.",
@@ -3627,7 +3654,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q113",
@@ -3639,7 +3667,8 @@
       "600 m",
       "2 km",
       "6 km",
-      "60 km"
+      "60 km",
+      "0,06 km"
     ],
     "a": 2,
     "e": "Na escala 1:200.000, cada 1 cm no mapa representa 200.000 cm no terreno. Para 3 cm: 600.000 cm = 6.000 m = 6 km.",
@@ -3658,7 +3687,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q114",
@@ -3670,7 +3700,8 @@
       "A vulnerabilidade depende apenas da quantidade de chuva",
       "A ocupação de áreas de risco, a impermeabilização do solo e a infraestrutura urbana influenciam os impactos",
       "A vegetação urbana não interfere no escoamento superficial",
-      "A ocorrência de enchentes é independente do planejamento territorial"
+      "A ocorrência de enchentes é independente do planejamento territorial",
+      "A distribuição da população e dos equipamentos urbanos é irrelevante para a exposição ao risco"
     ],
     "a": 1,
     "e": "Desastres resultam da interação entre ameaça e vulnerabilidade. Ocupação de áreas suscetíveis, drenagem insuficiente, impermeabilização e desigualdade socioespacial podem ampliar os danos mesmo quando a chuva é semelhante.",
@@ -3689,7 +3720,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q115",
@@ -3701,7 +3733,8 @@
       "eliminou as desigualdades entre os países",
       "tornou as economias nacionais completamente autossuficientes",
       "ampliou a interdependência econômica, mas também pode gerar vulnerabilidades",
-      "acabou com a importância das decisões geopolíticas"
+      "acabou com a importância das decisões geopolíticas",
+      "reduziu a necessidade de coordenação entre fornecedores distribuídos por diferentes países"
     ],
     "a": 2,
     "e": "As cadeias produtivas conectam territórios e ampliam a interdependência. Ao mesmo tempo, crises logísticas, conflitos e disputas comerciais podem afetar vários países, revelando vulnerabilidades e assimetrias.",
@@ -3720,7 +3753,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q116",
