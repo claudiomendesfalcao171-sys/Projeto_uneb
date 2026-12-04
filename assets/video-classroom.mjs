@@ -64,7 +64,7 @@ export function mountClassroom(root,catalog,options){
  sidebar.append(outlineHeading,outline,objectives,practice);layout.append(viewer,sidebar);
  const assessmentRoot=make("section",undefined,"module-assessment");
  root.replaceChildren(header,selectors,progressText,bar,layout,assessmentRoot);
- const assessment=mountAssessment(assessmentRoot,{storage:options.storage,user:options.user,topicResources:options.topicResources});
+ const assessment=mountAssessment(assessmentRoot,{storage:options.storage,user:options.user,topicResources:options.topicResources,active:options.active,onChange:()=>options.onAssessmentChange?.()});
  const notes=mountVideoNotes(notesRoot,{storage:options.storage,user:options.user,active:options.active,onChange:()=>{refresh();options.onLibraryChange?.()}});
  const save=()=>{try{if(module&&items[index])options.storage.setItem(key,JSON.stringify({moduleId:module.id,videoId:items[index].video.youtubeId}));}catch{}};
  const isFavorite=id=>{try{return readFavorite(options.storage,options.user,id)}catch{return false}};
@@ -128,5 +128,5 @@ export function mountClassroom(root,catalog,options){
  discipline.field.addEventListener("change",()=>{const m=modules.find(x=>x.discipline===discipline.field.value);if(m)showModule(m.id)});
  moduleSelect.field.addEventListener("change",()=>showModule(moduleSelect.field.value));
  if(module)showModule(module.id,{restore:!initial,persist:false});
- return {refresh,openModule(id,videoId=null){if(showModule(id,{videoId})){root.scrollIntoView?.({block:"start"});discipline.field.focus();}},resume(){root.scrollIntoView?.({block:"start"});discipline.field.focus();}};
+ return {refresh,openAssessment(id){if(showModule(id)){assessmentRoot.scrollIntoView?.({block:"start"});assessmentRoot.tabIndex=-1;assessmentRoot.focus();}},openModule(id,videoId=null){if(showModule(id,{videoId})){root.scrollIntoView?.({block:"start"});discipline.field.focus();}},resume(){root.scrollIntoView?.({block:"start"});discipline.field.focus();}};
 }
