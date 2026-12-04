@@ -1152,11 +1152,59 @@
           "gabarito": {
             "presenteNoMesmoPdf": true,
             "tipo": "gabarito impresso no caderno",
-            "respostasTranscritas": false,
-            "statusDeDefinitividade": "não explicitado no trecho recuperado"
+            "respostasTranscritas": true,
+            "statusDeDefinitividade": "não explicitado no trecho recuperado",
+            "formatoOriginal": "códigos numéricos de 01 a 05; preservados como publicados, sem conversão para letras",
+            "codigoResposta": {
+              "matematica": [
+                "01",
+                "04",
+                "02",
+                "04",
+                "05",
+                "02",
+                "01",
+                "02",
+                "03",
+                "05",
+                "02",
+                "03",
+                "02",
+                "03",
+                "01"
+              ],
+              "cienciasDaNatureza": [
+                "01",
+                "02",
+                "05",
+                "03",
+                "04",
+                "05",
+                "04",
+                "03",
+                "02",
+                "04",
+                "01",
+                "05",
+                "03",
+                "04",
+                "05",
+                "05",
+                "04",
+                "02",
+                "01",
+                "05",
+                "03",
+                "04",
+                "02",
+                "01",
+                "03"
+              ]
+            },
+            "fonteDaTranscricao": "Página 18 do PDF oficial; índice textual recuperado da própria página"
           },
-          "status": "pdf-oficial-localizado-com-gabarito-no-arquivo-e-conteudo-parcial-indexado; revisao-integral-e-cotejo-de-respostas-pendentes",
-          "limites": "Os trechos indexados confirmam a existência do caderno e de uma página de gabarito no mesmo PDF. As letras/códigos de resposta não foram transcritos nem cotejados individualmente; não afirmar que o gabarito é definitivo ou pós-recursos. A classificação temática integral das 40 questões permanece pendente."
+          "status": "pdf-oficial-localizado-com-gabarito-no-arquivo-e-codigos-transcritos-do-indice-textual; cotejo-visual-e-revisao-integral-pendentes",
+          "limites": "Os códigos numéricos foram transcritos do texto indexado da página 18 do PDF oficial, mas ainda precisam de cotejo visual direto com o documento. Não converter códigos 01–05 para letras A–E. A definitividade/pós-recursos não foi estabelecida. A classificação temática integral das 40 questões permanece pendente."
         },
         {
           "ano": 2013,
