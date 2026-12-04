@@ -170,3 +170,7 @@ Central de cursos com nove disciplinas e 55 módulos, progresso deduplicado e na
 ### Biblioteca pessoal — 04/12/2026
 
 Implementados favoritos por vídeo e conta, biblioteca de anotações e favoritos com busca por título, assunto, disciplina e texto das notas, filtro por coleção, status de conclusão e acesso à aula exata. Indexação deduplicada dos vídeos curriculares disponíveis, sem incluir vídeos exclusivos da seção literária nesta versão. Registros locais não sincronizados, sem alteração do XP. Próxima etapa: revisão personalizada e recomendações baseadas em resultados das avaliações, com expansão do banco de questões e cobertura das lacunas.
+
+### Revisão personalizada — 04/12/2026
+
+Central de revisão por erros na última avaliação de cada módulo. Novos resultados guardam respostas, identificadores e revisões das questões; recomendações recalculadas somente se a seleção atual corresponde ao registro. Resultados antigos sem respostas ou com seleção alterada pedem nova avaliação, sem inferir erros pela nota. Filtros por disciplina, acesso à aula exata, prática por assunto e retorno à avaliação. Dados locais, sem XP ou sincronização adicional. Próxima etapa: revisar a experiência de navegação e ampliar os recursos de revisão/exercícios dos módulos prioritários, com verificação de fontes e de reprodução no navegador.
