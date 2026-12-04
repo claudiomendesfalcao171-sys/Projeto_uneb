@@ -312,7 +312,7 @@
   {
     "id": "q10",
     "area": "Linguagens",
-    "topic": "Literatura",
+    "topic": "Modernismo brasileiro",
     "fonte": "Autoral",
     "q": "O Modernismo brasileiro de 1922 tem como marca central:",
     "o": [
@@ -374,7 +374,7 @@
   {
     "id": "q12",
     "area": "Natureza",
-    "topic": "Biologia",
+    "topic": "Organismos autotróficos e fotossíntese",
     "fonte": "Autoral",
     "q": "O organismo que produz o próprio alimento por fotossíntese é chamado de:",
     "o": [
@@ -405,7 +405,7 @@
   {
     "id": "q13",
     "area": "Natureza",
-    "topic": "Física",
+    "topic": "Grandezas e unidades físicas",
     "fonte": "Autoral",
     "q": "A unidade de força no Sistema Internacional é:",
     "o": [
@@ -436,7 +436,7 @@
   {
     "id": "q14",
     "area": "Natureza",
-    "topic": "Química",
+    "topic": "pH e caráter ácido-base",
     "fonte": "Autoral",
     "q": "O pH de uma solução neutra a 25 °C é:",
     "o": [
@@ -498,7 +498,7 @@
   {
     "id": "q16",
     "area": "Natureza",
-    "topic": "Física",
+    "topic": "Dinâmica e leis de Newton",
     "fonte": "Autoral",
     "q": "Um corpo de 2 kg sob aceleração de 3 m/s² sofre força resultante de:",
     "o": [
@@ -529,7 +529,7 @@
   {
     "id": "q17",
     "area": "Humanas",
-    "topic": "História",
+    "topic": "Economia açucareira colonial",
     "fonte": "Autoral",
     "q": "O ciclo econômico que marcou o Nordeste colonial, baseado no engenho, foi o do:",
     "o": [
@@ -560,7 +560,7 @@
   {
     "id": "q18",
     "area": "Humanas",
-    "topic": "História",
+    "topic": "Salvador como capital colonial",
     "fonte": "Autoral",
     "q": "A capital do Brasil colonial até 1763 foi:",
     "o": [
@@ -591,7 +591,7 @@
   {
     "id": "q19",
     "area": "Humanas",
-    "topic": "Geografia",
+    "topic": "Bioma Caatinga e semiárido",
     "fonte": "Autoral",
     "q": "O bioma predominante no semiárido nordestino é a:",
     "o": [
@@ -684,7 +684,7 @@
   {
     "id": "q22",
     "area": "Humanas",
-    "topic": "História",
+    "topic": "Independência da Bahia",
     "fonte": "Autoral",
     "q": "A Independência da Bahia é comemorada em:",
     "o": [
@@ -1149,7 +1149,7 @@
   {
     "id": "q37",
     "area": "Linguagens",
-    "topic": "Literatura",
+    "topic": "Romantismo brasileiro",
     "fonte": "Autoral",
     "q": "Um traço marcante do Romantismo brasileiro é:",
     "o": [
@@ -1180,7 +1180,7 @@
   {
     "id": "q38",
     "area": "Linguagens",
-    "topic": "Literatura",
+    "topic": "Literatura brasileira: Jorge Amado e Capitães da Areia",
     "fonte": "Autoral",
     "q": "Jorge Amado, escritor baiano, é autor de:",
     "o": [
