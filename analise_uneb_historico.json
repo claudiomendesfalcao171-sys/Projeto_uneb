@@ -1036,8 +1036,8 @@
             "Provas do 1º dia",
             "Provas do 2º dia"
           ],
-          "gabaritos": "Notícia institucional estadual confirma divulgação de gabaritos separados para os dois dias; arquivos ainda não recuperados.",
-          "status": "links oficiais dos dois dias listados; notícia institucional confirma divulgação de gabaritos; reprodução secundária do Edital 048/2011 localizada com matriz de provas; destinos oficiais dos PDFs dos cadernos e gabaritos ainda pendentes"
+          "gabaritos": "Divulgação oficial confirmada pela SECOM/BA em 14/12/2011 e corroborada por notícias contemporâneas; duas fontes secundárias preservam links separados para os gabaritos do 1º e 2º dias, mas os destinos não foram resolvidos. Nenhuma resposta individual transcrita.",
+          "status": "links oficiais dos dois dias listados; divulgação dos gabaritos confirmada por fonte institucional e fontes contemporâneas independentes; pistas de links para ambos os gabaritos localizadas, destinos ainda não recuperados; reprodução secundária do Edital 048/2011 localizada com matriz de provas"
         }
       ],
       "totalCadernosListados": 16,
@@ -1277,6 +1277,20 @@
           "url": "https://arquivos.qconcursos.com/prova/arquivo_prova/71918/uneb-2016-uneb-vestibular-portugues-ingles-ciencias-prova.pdf",
           "evidencia": "PDF de prova reproduzido em repositório de terceiros, identificado como Processo Seletivo UNEB 2016, aplicação em 06/03/2016, código de caderno 80169. A indexação apresenta questões de Língua Portuguesa/Literatura, língua estrangeira e Ciências Humanas, correspondentes ao primeiro dia.",
           "limite": "A hospedagem não é institucional. O código 80169 coincide com o gabarito definitivo localizado em reprodução secundária, mas o PDF ainda precisa de revisão visual integral e cotejo com a cópia oficial antes de classificar individualmente todas as questões ou disponibilizar enunciados."
+        },
+        {
+          "ano": 2012,
+          "tipo": "confirmacao-independente-de-divulgacao-dos-gabaritos",
+          "url": "https://vestibular.brasilescola.uol.com.br/noticias/uneb-divulga-gabaritos-dos-dois-dias-provas-vestibular-2012/317498.html",
+          "evidencia": "Notícia publicada em 14/12/2011 confirma que os gabaritos dos dois dias do Vestibular UNEB 2012 foram divulgados naquela data; descreve a composição das provas e as datas de aplicação 11 e 12/12/2011.",
+          "limite": "Fonte jornalística secundária. Confirma a divulgação, mas os links originais de gabarito incorporados à notícia não foram recuperados nesta etapa; não transcrever respostas a partir de snippets."
+        },
+        {
+          "ano": 2012,
+          "tipo": "referencia-secundaria-com-links-para-gabaritos-dos-dois-dias",
+          "url": "https://www.acordacidade.com.br/educacao/confira-os-gabaritos-das-provas-do-vestibular-da-uneb/",
+          "evidencia": "Notícia de 14/12/2011 inclui links separados identificados como gabarito do 1º dia e gabarito do 2º dia, e alerta para a correspondência com o código da prova realizada.",
+          "limite": "Os destinos dos links não foram resolvidos e a fonte não é institucional. Registrar apenas como pista de recuperação dos arquivos, sem considerar os gabaritos recuperados."
         }
       ],
       "observacoesDeRecuperacao": [
