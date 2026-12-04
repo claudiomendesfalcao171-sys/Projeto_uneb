@@ -23,20 +23,24 @@ export function gradeAssessment(items,answers){
  }
  return {correct,total:items.length,percent:Math.round(correct/items.length*100),topics:[...topics.values()]};
 }
-export function mountAssessment(root,{storage,user,topicResources}){
+export function readAssessmentRecords(storage,user){
+ if(typeof user!=="string"||!user)throw Error("Conta inválida.");
+ const value=storage.getItem("rota-uneb-module-assessment-v1:"+encodeURIComponent(user));
+ if(value===null)return {};
+ const r=JSON.parse(value);
+ if(!r||typeof r!=="object"||Array.isArray(r))throw Error("Registro inválido.");
+ return r;
+}
+export function assessmentSignature(items){return JSON.stringify(items.map(q=>[q.id,q.revision??null]))}
+export function mountAssessment(root,{storage,user,topicResources,active=()=>true,onChange=()=>{}}){
  const d=root.ownerDocument,key="rota-uneb-module-assessment-v1:"+encodeURIComponent(user),drafts=new Map();
  let module=null,pool=null;
  const make=(tag,text,cls)=>{const n=d.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
  const btn=(text,fn)=>{const b=make("button",text);b.type="button";b.addEventListener("click",fn);return b};
  const summary=make("div"),body=make("div"),note=make("p",undefined,"m");note.setAttribute("role","status");
  root.replaceChildren(make("h3","Avaliação de aprendizagem"),summary,body,note);
- function read(){
-  const value=storage.getItem(key);if(value===null)return {};
-  const r=JSON.parse(value);
-  if(!r||typeof r!=="object"||Array.isArray(r))throw Error("Registro inválido.");
-  return r;
- }
- function signature(items){return JSON.stringify(items.map(q=>[q.id,q.revision??null]))}
+ const read=()=>readAssessmentRecords(storage,user);
+ const signature=assessmentSignature;
  function show(m){
   module=m;pool=assessmentPool(m,topicResources);note.textContent="";
   summary.replaceChildren(make("p",m.axis),make("p",pool.items.length+" questões selecionadas de "+pool.available+" questões textuais vinculadas · "+pool.topics+" assunto(s) com questões.","m"),make("p","Atividade formativa, sem XP. Resultado independente do progresso em vídeo; questões com imagens não entram nesta versão.","m"));
@@ -73,11 +77,13 @@ export function mountAssessment(root,{storage,user,topicResources}){
   fieldset.append(make("p",q.q,"module-assessment-text"));
   const nav=make("div",undefined,"row");
   const next=btn(draft.index===draft.items.length-1?"Entregar avaliação":"Próxima questão",()=>{
-   if(draft.answers[draft.index]===null)return;
+   if(!active()||draft.answers[draft.index]===null)return;
    if(draft.index<draft.items.length-1){draft.index++;render(draft);return}
    if(draft.answers.some(a=>a===null))return;
    const grade=gradeAssessment(draft.items,draft.answers);draft.finished=true;
-   try{const all=read();all[module.id]={correct:grade.correct,total:grade.total,signature:draft.signature,completedAt:new Date().toISOString()};storage.setItem(key,JSON.stringify(all));note.textContent="Resultado salvo neste dispositivo."}catch{note.textContent="Resultado calculado, mas não foi possível salvá-lo. O registro anterior foi preservado."}
+   let saved=false;
+   try{const all=read();all[module.id]={correct:grade.correct,total:grade.total,signature:draft.signature,completedAt:new Date().toISOString(),topics:grade.topics,answers:draft.items.map((q,i)=>({id:q.id,revision:q.revision??null,selected:draft.answers[i]}))};storage.setItem(key,JSON.stringify(all));saved=true;note.textContent="Resultado salvo neste dispositivo."}catch{note.textContent="Resultado calculado, mas não foi possível salvá-lo. O registro anterior foi preservado."}
+   if(saved)onChange();
    render(draft);
   });
   next.disabled=draft.answers[draft.index]===null;
