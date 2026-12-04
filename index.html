@@ -833,12 +833,12 @@ function flashcardLibrary(){
   L.forEach(lesson=>{
     cards.push({
       id:"lesson:"+lesson.id+":summary",area:lesson.area,discipline:lesson.disciplina,
-      topic:lesson.topic,front:"What is a ideia central de "+lesson.title+"?",
+      topic:lesson.topic,front:"What is the central idea of "+lesson.title+"?",
       back:lesson.summary,builtIn:true
     });
     lesson.concepts.forEach((concept,index)=>cards.push({
       id:"lesson:"+lesson.id+":concept:"+index,area:lesson.area,discipline:lesson.disciplina,
-      topic:lesson.topic,front:"Complete a ideia: "+clozeConcept(concept),
+      topic:lesson.topic,front:"Complete the idea: "+clozeConcept(concept),
       back:concept,builtIn:true
     }));
   });
@@ -866,14 +866,14 @@ function renderFlashcards(){
   const selectedArea=editing?.area||"Geral";
   shell("<div class=\"card\"><h2>Flashcards</h2><p>Practice active recall: try to answer before revealing the back. Your rating determines when each card will return for review.</p>"
      +"<div class=\"grid\"><div><div class=\"n\">"+all.length+"</div><div class=\"m\">cards available</div></div>"
-     +"<div><div class=\"n\">"+due+"</div><div class=\"m\">novos ou vencidos</div></div>"
+     +"<div><div class=\"n\">"+due+"</div><div class=\"m\">new or due</div></div>"
      +"<div><div class=\"n\">"+completed+"</div><div class=\"m\">already reviewed</div></div></div>"
      +"<div class=\"row\"><button class=\"p\" onclick=\"startFlashcardSession('due')\">Study due and new cards ("+Math.min(20,due)+")</button>"
      +"<button onclick=\"startFlashcardSession('all')\">Study collection</button></div>"
      +"<p class=\"m\">Review intervals and personal cards are saved in this browser and kept separate for each account. They are not synced across devices.</p></div>"
-     +"<div class=\"card\"><h3>"+(editing?"Edit my flashcard":"Create a flashcard")+"</h3><label for=\"fc-topic\">Topic</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"Ex.: Leis de Newton\" value=\""+esc(editing?.topic||"")+"\">"
+     +"<div class=\"card\"><h3>"+(editing?"Edit my flashcard":"Create a flashcard")+"</h3><label for=\"fc-topic\">Topic</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"e.g. Newton’s laws\" value=\""+esc(editing?.topic||"")+"\">"
      +"<label for=\"fc-area\">Subject area</label><select id=\"fc-area\"><option "+(selectedArea==="Geral"?"selected":"")+">Geral</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
-     +"<label for=\"fc-front\">Front · question</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Escreva uma pergunta ou conceito para lembrar\">"+esc(editing?.front||"")+"</textarea>"
+     +"<label for=\"fc-front\">Front · question</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Write a question or concept to remember\">"+esc(editing?.front||"")+"</textarea>"
      +"<label for=\"fc-back\">Back · answer</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Write the answer or explanation\">"+esc(editing?.back||"")+"</textarea>"
      +"<button class=\"p\" onclick=\"createFlashcard()\">"+(editing?"Save changes":"Save flashcard")+"</button>"+(editing?" <button onclick=\"cancelFlashcardEdit()\">Cancel editing</button>":"")+"</div>"
      +"<div class=\"card\"><h3>Card library</h3><div class=\"row\"><select id=\"fc-filter\" onchange=\"flashArea=this.value;renderFlashcards()\">"
@@ -998,7 +998,7 @@ function writePlanner(data){
 }
 function plannerDateLabel(date){
   const [y,m,d]=date.split("-").map(Number);
-  return new Intl.DateTimeFormat("pt-BR",{weekday:"long",day:"2-digit",month:"2-digit"}).format(new Date(y,m-1,d,12));
+  return new Intl.DateTimeFormat("en-US",{weekday:"long",day:"2-digit",month:"short"}).format(new Date(y,m-1,d,12));
 }
 function plannerTaskId(day,type,ref){return day+"|"+type+"|"+(ref||"")}
 function plannerTasksForDay(date,minutes,lessonIndex){
@@ -1016,10 +1016,10 @@ function plannerTasksForDay(date,minutes,lessonIndex){
   }
   const lessonMinutes=Math.min(30,Math.max(15,Math.round(minutes*.35)));
   if(lesson){
-    tasks.push({type:"lesson",ref:lesson.id,title:"Estudar: "+lesson.title,detail:lesson.disciplina+" · "+lesson.area,minutes:lessonMinutes,done:false});
+    tasks.push({type:"lesson",ref:lesson.id,title:"Study: "+lesson.title,detail:lesson.disciplina+" · "+lesson.area,minutes:lessonMinutes,done:false});
     remaining-=lessonMinutes;
   }
-  tasks.push({type:"practice",ref:area,title:"Praticar: "+area,detail:"Smart practice priorizando assuntos com menor aproveitamento",minutes:Math.max(10,remaining),done:false});
+  tasks.push({type:"practice",ref:area,title:"Practice: "+area,detail:"Smart practice priorizando assuntos com menor aproveitamento",minutes:Math.max(10,remaining),done:false});
   const total=tasks.reduce((sum,t)=>sum+t.minutes,0);
   if(total>minutes)tasks[tasks.length-1].minutes=Math.max(5,tasks[tasks.length-1].minutes-(total-minutes));
   return tasks;
@@ -1092,7 +1092,7 @@ function renderPlanner(){
     }).join("");
     return '<section class="card"><h3>Week '+(weekIndex+1)+' · '+esc(weekStart)+' to '+esc(weekEnd)+'</h3>'+ (content||'<p class="m">No study days selected for this week.</p>')+'</section>';
   }).join(""):'<div class="card"><p>Your calendar has not been generated yet. Set your available days and create your next four weeks.</p></div>';
-  shell('<div class="card"><h2>Study planner</h2><p>Organize your next four weeks with realistic goals, lessons, question practice, and pending reviews. The plan is editable: mark tasks as complete and adjust your availability.</p><div class="planner-settings"><b>Available days</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Study time per day</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutes</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Generate / update 4 weeks</button>'+(plan?'<button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Previous period</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Next 4 weeks</button>':'')+'</div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Period goal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutes previstos</p><p class="m">Period started '+esc(plan.startDate||plan.weekStart)+' · generated '+new Date(plan.generatedAt).toLocaleString("en-US")+'</p></div>':'')+daysHtml+'<div class="card"><h3>How the plan is built</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. Tasks and settings are saved in this browser and kept separate for each account.</p><p class="m">Completing a calendar task does not replace recording answers or marking a lesson as complete. Open the activity and record your study as usual.</p></div>');
+  shell('<div class="card"><h2>Study planner</h2><p>Organize your next four weeks with realistic goals, lessons, question practice, and pending reviews. The plan is editable: mark tasks as complete and adjust your availability.</p><div class="planner-settings"><b>Available days</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Study time per day</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutes</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Generate / update 4 weeks</button>'+(plan?'<button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Previous period</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Next 4 weeks</button>':'')+'</div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Period goal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutes previstos</p><p class="m">Period started '+esc(plan.startDate||plan.weekStart)+' · generated '+new Date(plan.generatedAt).toLocaleString("en-US")+'</p></div>':'')+daysHtml+'<div class="card"><h3>How the plan is built</h3><p>The system schedules unfinished lessons, practice in areas with lower accuracy, and overdue reviews. Tasks and settings are saved in this browser and kept separate for each account.</p><p class="m">Completing a calendar task does not replace recording answers or marking a lesson as complete. Open the activity and record your study as usual.</p></div>');
 }
 
 /* ===== FAVORITOS ===== */
