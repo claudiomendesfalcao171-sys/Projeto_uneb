@@ -1071,7 +1071,52 @@
         "As páginas oficiais dos portais 2018 e 2023 retornaram erro ao tentar abrir seus conteúdos completos nesta sessão. Portanto, os destinos diretos dos arquivos e os conteúdos dos PDFs permanecem pendentes de inspeção.",
         "Não usar espelhos de terceiros como substitutos do gabarito oficial quando houver divergência ou quando a versão/modelo não estiver claramente identificado."
       ]
-    }
+    },
+    "estruturaDeProvaHistorica": [
+      {
+        "ano": 2018,
+        "edicao": "Vestibular UNEB 2018",
+        "fonte": "https://www.vestibular2018.uneb.br/wp-content/themes/vuneb/images/manual_candidato_2018.pdf",
+        "paginaFonte": "Manual do Candidato, seção 5.1",
+        "status": "estrutura-oficial-confirmada; cadernos individuais ainda pendentes de inspeção",
+        "aplicacao": {
+          "primeiroDia": {
+            "data": "2017-12-17",
+            "duracao": "4h30",
+            "disciplinas": [
+              {
+                "disciplina": "Língua Portuguesa e Literatura Brasileira",
+                "questoes": 15
+              },
+              {
+                "disciplina": "Língua Estrangeira (Inglês, Espanhol ou Francês)",
+                "questoes": 10
+              },
+              {
+                "disciplina": "Ciências Humanas (História, Atualidades e Geografia)",
+                "questoes": 20
+              }
+            ]
+          },
+          "segundoDia": {
+            "data": "2017-12-18",
+            "duracao": "4h",
+            "disciplinas": [
+              {
+                "disciplina": "Matemática",
+                "questoes": 15
+              },
+              {
+                "disciplina": "Ciências da Natureza (Física, Química e Biologia)",
+                "questoes": 25
+              }
+            ]
+          }
+        },
+        "totalQuestoesObjetivas": 85,
+        "observacao": "O manual oficial descreve a matriz e o calendário da edição 2018. Não foi usado como prova de que os cadernos ou gabaritos foram baixados, nem como classificação temática de questões."
+      }
+    ]
   },
   "comparacaoSegundosDias": {
     "edicoes": [
