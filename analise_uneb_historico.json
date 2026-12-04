@@ -2554,7 +2554,7 @@
         "counts": [
           15,
           12,
-          15,
+          13,
           15,
           12
         ]
@@ -2590,7 +2590,7 @@
         ]
       }
     ],
-    "observacao": "A comparação inclui UNEB 2022.2 (Prova 3), 2023 (Prova 2) e 2024–2026. As contagens válidas excluem as questões anuladas: nenhuma identificada nas duas versões de 2022.2; Q3, Q12, Q14 e Q38 em 2023; Q26 em 2025; Q4, Q10 e Q11 em 2026. A classificação de cada caderno foi cotejada com a fonte oficial correspondente.",
+    "observacao": "A comparação inclui UNEB 2022.2 (Prova 3), 2023 (Prova 2) e 2024–2026. As contagens válidas excluem as questões anuladas: nenhuma identificada nas duas versões de 2022.2; Q3, Q12, Q14 e Q38 em 2023; Q7 e Q14 em 2024; Q26 em 2025; Q4, Q10 e Q11 em 2026. A classificação de cada caderno foi cotejada com a fonte oficial correspondente.",
     "limite": "A amostra contém cinco edições, mas os temas são agrupamentos amplos e não constituem previsão estatística. A composição disciplinar pode variar em edições futuras."
   },
   "progressoPrimeiroDia2026": {
@@ -2759,8 +2759,11 @@
       {
         "ano": 2024,
         "dia": 2,
-        "questoes": [],
-        "validas": 40
+        "questoes": [
+          7,
+          14
+        ],
+        "validas": 38
       },
       {
         "ano": 2025,
@@ -2806,7 +2809,8 @@
       "UNEB 2025, 1º dia, Q45: corrigida para Mata Atlântica no Recôncavo Baiano; não é uma questão geral de territorialidade religiosa.",
       "UNEB 2026, 2º dia, Q25–31: as classificações de Química foram conferidas em trechos indexados oficiais das páginas 10–12 do PDF.",
       "UNEB 2023: 85 questões das duas provas foram classificadas individualmente a partir dos cadernos oficiais Prova 3 (dia 1, Inglês) e Prova 2 (dia 2), com gabaritos definitivos cotejados por código. Q19 e Q33 (dia 1) e Q3, Q12, Q14 e Q38 (dia 2) estão anuladas. Q8 do segundo dia teve gabarito alterado para D.",
-      "UNEB 2022.2: 85 questões classificadas a partir da Prova 1 (dia 1, Inglês) e Prova 3 (dia 2), com gabaritos definitivos cotejados por versão."
+      "UNEB 2022.2: 85 questões classificadas a partir da Prova 1 (dia 1, Inglês) e Prova 3 (dia 2), com gabaritos definitivos cotejados por versão.",
+      "UNEB 2024, segundo dia: Q7 e Q14 anuladas no espelho retificado, conforme páginas 4 e 5 indexadas em 04/12/2026. As letras anteriores foram removidas."
     ],
     "proximaPrioridadeTecnica": "Com 2022.2 e 2023 classificados, priorizar a conferência dos gabaritos individuais de 2024–2026 quando houver acesso legítimo, depois classificar provas históricas de 2018, 2017, 2016, 2014, 2013 e 2012. Manter o texto integral de questões oficiais fora do banco até haver base de reprodução adequada.",
     "pendenciasGabarito": [

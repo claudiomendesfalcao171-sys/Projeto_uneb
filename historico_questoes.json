@@ -544,7 +544,7 @@
       "totalQuestions": 40,
       "classifiedQuestions": 40,
       "coverageStatus": "completa",
-      "note": "As 40 questões objetivas foram classificadas individualmente. A categorização registra disciplina, assunto, habilidade e, quando a indicação de correção está explícita no espelho consultado, a letra correspondente. Não armazena enunciados, textos-base, imagens ou alternativas. A distribuição disciplinar foi revisada contra o índice temático: a questão 32 pertence a Química; as questões de Física são 33–40.",
+      "note": "As 40 questões objetivas foram classificadas individualmente. A categorização registra disciplina, assunto, habilidade e, quando a indicação de correção está explícita no espelho consultado, a letra correspondente. Não armazena enunciados, textos-base, imagens ou alternativas. A distribuição disciplinar foi revisada contra o índice temático: a questão 32 pertence a Química; as questões de Física são 33–40. Revisão em 04/12/2026: as questões 7 e 14 constam anuladas nos trechos indexados do espelho retificado; excluídas dos cálculos de aproveitamento.",
       "questions": [
         {
           "number": 1,
@@ -624,11 +624,12 @@
           "topic": "Geometria",
           "subtopic": "Volume de prisma",
           "skill": "Determinar volume de prisma a partir da geometria da base.",
-          "officialAnswer": "A",
-          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "officialAnswer": null,
+          "answerEvidence": "Anulação indicada nos trechos indexados do espelho oficial retificado de 24/01/2024, página 4.",
           "confidence": "alta",
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "anulada",
+          "answerStatus": "anulada"
         },
         {
           "number": 8,
@@ -708,11 +709,12 @@
           "topic": "Geometria",
           "subtopic": "Circunferência e área do círculo",
           "skill": "Aplicar relações métricas para obter raio e área de um círculo.",
-          "officialAnswer": "D",
-          "answerEvidence": "letra indicada como correta no espelho oficial pós-recursos",
+          "officialAnswer": null,
+          "answerEvidence": "Anulação indicada nos trechos indexados do espelho oficial retificado de 24/01/2024, página 5.",
           "confidence": "alta",
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "anulada",
+          "answerStatus": "anulada"
         },
         {
           "number": 15,
@@ -1029,10 +1031,13 @@
           "status": "classificada"
         }
       ],
-      "annulledQuestions": [],
-      "validQuestions": 40,
+      "annulledQuestions": [
+        7,
+        14
+      ],
+      "validQuestions": 38,
       "editionEn": "UNEB 2024 — Day 2",
-      "noteEn": "All 40 objective questions were classified individually. The records include subject, topic, skill and, when explicitly shown in the consulted answer sheet, the corresponding answer letter. Question statements, source texts, images and options are not stored. The subject distribution was checked against the topic index: question 32 belongs to Chemistry; Physics questions are 33–40.",
+      "noteEn": "All 40 objective questions were classified individually. The records include subject, topic, skill and, when explicitly shown in the consulted answer sheet, the corresponding answer letter. Question statements, source texts, images and options are not stored. The subject distribution was checked against the topic index: question 32 belongs to Chemistry; Physics questions are 33–40. On 2026-12-04, indexed excerpts from the corrected official booklet identified questions 7 and 14 as annulled.",
       "answerKeyAudit": {
         "status": "official-publication-indexed",
         "checkedAt": "2026-12-04",
@@ -1040,7 +1045,12 @@
         "publishedAt": "2023-12-27",
         "officialBookletPublicationUrl": "https://vestibular2024.uneb.br/2024/01/16/espelhos-das-provas-do-1o-e-2o-dias-pos-recursos/",
         "individualAnswerUrl": "https://uneb.selecao.net.br/painel/provas/objetiva/html/2/0",
-        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida."
+        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida. Trechos indexados das páginas 3–5 do espelho oficial retificado foram confrontados com os registros das questões 1–15; Q7 e Q14 anuladas, as demais letras desse bloco mantidas. PDF integral não pôde ser aberto.",
+        "indexedPages": [
+          3,
+          4,
+          5
+        ]
       }
     },
     {
@@ -3335,7 +3345,7 @@
         "discipline": "Matemática",
         "theme": "Geometria plana, espacial e analítica",
         "years": 3,
-        "evidence": "2024: Q4, Q7, Q9, Q11–14; 2025: Q2, Q9; 2026: Q5, Q13–14",
+        "evidence": "2024: Q4, Q9, Q11–13 (Q7 e Q14 anuladas); 2025: Q2, Q9; 2026: Q5, Q13–14",
         "pattern": "Relações métricas, áreas, volumes e representação no plano."
       },
       {
@@ -3469,7 +3479,7 @@
       {
         "discipline": "Matemática",
         "counts": [
-          15,
+          13,
           15,
           12
         ]
@@ -3499,7 +3509,7 @@
         ]
       }
     ],
-    "observacao": "As contagens válidas excluem Q26 (2025) e Q4, Q10 e Q11 (2026); em 2024, nenhuma questão do segundo dia foi registrada como anulada. As classificações do caderno de 2025 foram confrontadas com trechos indexados do PDF oficial."
+    "observacao": "As contagens válidas excluem Q7 e Q14 (2024), Q26 (2025) e Q4, Q10 e Q11 (2026). As anulações de 2024 foram reconferidas nos trechos indexados do espelho retificado."
   },
   "comparativeFirstDay": {
     "sampleYears": [

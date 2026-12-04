@@ -27,3 +27,10 @@ test("chave ainda não registrada impede publicação",()=>{
  const other=raw.officialResolutionPapers.find(x=>x.paperId==="uneb-2025:day1");
  assert.throws(()=>resolutionIndex(fixture([{...example,...other,questionNumber:1}]),hist));
 });
+
+test("resoluções do bloco de matemática de 2024 excluem as duas anuladas",()=>{
+ const index=resolutionIndex(raw,hist);
+ const entries=[...index.values()].filter(x=>x.paperId==="uneb-2024:day2");
+ assert.deepEqual(entries.map(x=>x.questionNumber).sort((a,b)=>a-b),[1,2,3,4,5,6,8,9,10,11,12,13,15]);
+ assert.ok(entries.every(x=>x.matchEvidenceUrl.startsWith(x.officialSourceUrl+"#page=")));
+});

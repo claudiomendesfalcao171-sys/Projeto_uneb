@@ -493,7 +493,7 @@ async function loadOfficialResolutions(paper){
   const raw=await response.json();
   if(!active())return;
   const entries=mod.paperResolutions(mod.resolutionIndex(raw,HISTORICAL_QUESTION_DATA),paper);
-  target.textContent=entries.length+" de "+paper.day.questions+" questões deste caderno com resolução em vídeo validada. Apenas correspondências exatas são exibidas.";
+  target.textContent=entries.length+" de "+paper.day.questions+" questões deste caderno com vídeo de resolução identificado. A correspondência foi conferida; a reprodução e a explicação podem ainda não ter sido revisadas.";
   for(const entry of entries){
    const row=document.getElementById("archive-video-"+entry.questionNumber);
    if(!row)continue;

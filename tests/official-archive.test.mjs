@@ -19,7 +19,7 @@ test("acervo permite resolver dez cadernos com a versão correta",()=>{
  const papers=editions.flatMap(e=>e.days.map(d=>f.archivePaper(e.id,d.id)));
  assert.equal(papers.length,10);
  assert.equal(papers.reduce((n,p)=>n+p.day.questions,0),425);
- assert.equal(papers.reduce((n,p)=>n+f.archiveScore(p,{}).verifiedAvailable,0),204);
+ assert.equal(papers.reduce((n,p)=>n+f.archiveScore(p,{}).verifiedAvailable,0),202);
  assert.equal(f.archivePaper("uneb-2022-2","day2").day.pdf.includes("PROVA-3"),true);
  assert.equal(f.archivePaper("uneb-2023","day1").day.pdf.includes("MODELO_3"),true);
 });
@@ -58,7 +58,7 @@ test("diagnóstico separa respostas oficiais, manuais, pendentes e anuladas",()=
 });
 test("diagnóstico de acervo vazio não inventa desempenho",()=>{
  const f=setup(),d=f.archiveDiagnosis({});
- assert.equal(d.totals.verifiedAvailable,204);
+ assert.equal(d.totals.verifiedAvailable,202);
  assert.equal(d.totals.verifiedChecked,0);
  assert.equal(d.totals.answered,0);
  assert.equal(d.subjects.length,0);
@@ -93,5 +93,11 @@ test("auditoria de gabaritos distingue letras registradas, pendências e anulaç
  for(const p of papers){const c=f.archiveKeyCoverage(p);assert.equal(c.total,c.verified+c.pending+c.annulled);verified+=c.verified;pending+=c.pending;annulled+=c.annulled;
   if(p.exam.year>=2024){assert.equal(p.answerKeyAudit.status,"official-publication-indexed");assert.equal(p.answerKeyAudit.individualAnswerUrl,p.day.answerUrl);assert.match(p.answerKeyAudit.publicationUrl,/^https:\/\/vestibular20/);}
  }
- assert.equal(verified,204);assert.equal(verified+pending+annulled,425);
+ assert.equal(verified,202);assert.equal(verified+pending+annulled,425);
+});
+
+test("espelho retificado de 2024 exclui as questões 7 e 14 do segundo dia",()=>{
+ const f=setup(),p=f.archivePaper("uneb-2024","day2");
+ assert.equal(f.archiveKeyCoverage(p).verified,38);assert.equal(f.archiveKeyCoverage(p).annulled,2);
+ for(const n of [7,14])assert.equal(f.archiveKey(p.questions.get(n),{key:"A"}).kind,"annulled");
 });
