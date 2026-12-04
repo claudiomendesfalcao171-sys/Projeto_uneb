@@ -1066,8 +1066,8 @@
             "1º dia — Caderno 1 — código B-59 — 01/02/2009",
             "2º dia — Caderno 3 — código E-26 — 02/02/2009"
           ],
-          "gabaritos": "Dois gabaritos reproduzidos localizados, com correspondência explícita aos códigos B-59 e E-26. A notícia contemporânea de 04/02/2009 confirma a divulgação dos gabaritos e lista os códigos dos cadernos do primeiro e segundo dias. Respostas ainda não transcritas neste inventário.",
-          "status": "Cadernos e gabaritos secundários localizados para os dois dias; códigos e identificação de caderno conferidos nos cabeçalhos; divulgação dos gabaritos confirmada por notícia contemporânea; arquivos institucionais diretos não recuperados"
+          "gabaritos": "Para o Caderno 1, código B-59, foi localizado gabarito reproduzido em PDF no UOL/Consultec. Para o Caderno 3, código E-26, há reprodução independente associada ao arquivo do caderno; uma busca também localizou gabarito UOL do Caderno 3 para o código H-48, que é outra variante listada pela imprensa contemporânea. Não transferir respostas entre códigos. Nenhuma resposta do Caderno 3 foi transcrita neste inventário.",
+          "status": "Cadernos e variantes B-59 e E-26 localizados em reproduções secundárias; a existência de variantes adicionais do Caderno 3 (D-62, E-26, G-84 e H-48) é corroborada por notícia contemporânea. Gabarito B-59 localizado no UOL/Consultec; gabarito H-48 também localizado, mas não corresponde ao código E-26. Arquivos institucionais diretos ainda não recuperados."
         }
       ],
       "totalCadernosListados": 22,
@@ -1661,6 +1661,20 @@
           "urlGabarito": "https://www.acheprovas.com.br/arquivos/academicas/ba41be39-f5e1-40bf-a8f0-9e7d3301f5f1/gabarito.pdf",
           "evidencia": "Caderno reproduzido identifica UNEB 3 E 26 2009, 2º dia, Caderno 3, código E-26. Gabarito reproduzido tem título Segundo Dia/Caderno 3 - E 26. A notícia contemporânea da UNEB/Correio confirma a existência de cadernos 2 e 3 no segundo dia e que o Caderno 3 era válido somente para o vestibular UNEB. A prova contém Matemática e Ciências da Natureza.",
           "limite": "Fonte secundária, não hospedada em domínio institucional. A correspondência do código E-26 e do Caderno 3 é explícita nos cabeçalhos. Respostas ainda não transcritas no inventário; verificar visualmente a página única do gabarito antes de importar."
+        },
+        {
+          "ano": 2009,
+          "tipo": "gabarito-secundario-para-variante-H48-do-caderno-3",
+          "url": "https://download.uol.com.br/vestibular2/gabarito/uneb_dia2_cad3-h48.pdf",
+          "evidencia": "PDF reproduzido no domínio UOL/Consultec identifica expressamente o Caderno de Provas número 3, código H-48, aplicado em 02/02/2009; a imprensa contemporânea lista H-48 entre os códigos do Caderno 3.",
+          "limite": "Não é o gabarito do código E-26. Não utilizar suas respostas para corrigir o Caderno 3 E-26. A correspondência deve respeitar o código impresso no caderno de cada candidato."
+        },
+        {
+          "ano": 2009,
+          "tipo": "caderno-secundario-do-caderno-3-codigo-E26",
+          "url": "https://www.ufrb.edu.br/pibid/documentos/category/38-2009?download=106%3A2-dia",
+          "evidencia": "PDF reproduzido no domínio da UFRB contém o Caderno 3, código E-26, com identificação '2º dia - 02/02/2009'.",
+          "limite": "Reprodução institucional universitária, mas não hospedada no domínio da UNEB. Serve para confirmar o código do caderno, não para validar automaticamente gabaritos de outros códigos."
         }
       ],
       "observacoesDeRecuperacao": [
