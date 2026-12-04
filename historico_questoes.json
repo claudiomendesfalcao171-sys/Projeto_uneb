@@ -1831,14 +1831,14 @@
           "number": 19,
           "discipline": "Física",
           "topic": "Cinemática",
-          "subtopic": "Movimento relativo",
-          "skill": "Resolver situação de movimento relativo em trajetórias paralelas.",
+          "subtopic": "Movimento uniformemente variado e interpretação de gráfico velocidade-tempo",
+          "skill": "Interpretar um gráfico velocidade-tempo e determinar a distância percorrida em um intervalo a partir da área sob a curva.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn757066search0"
         },
         {
           "number": 20,
