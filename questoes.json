@@ -652,7 +652,9 @@
     ],
     "prioridadeEdital": "complementar",
     "prioridadeTreino": "complementar",
-    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "id": "q21",
@@ -1242,7 +1244,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "id": "q40",
@@ -1770,7 +1774,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "id": "q57",
@@ -1864,7 +1870,9 @@
     ],
     "prioridadeEdital": "complementar",
     "prioridadeTreino": "complementar",
-    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "id": "q60",
@@ -1927,7 +1935,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "id": "q62",
@@ -1990,7 +2000,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "area": "Matemática",
@@ -2332,7 +2344,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "area": "Linguagens",
@@ -2860,7 +2874,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "area": "Natureza",
@@ -2954,7 +2970,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "area": "Humanas",
@@ -3079,7 +3097,9 @@
     ],
     "prioridadeEdital": "complementar",
     "prioridadeTreino": "complementar",
-    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027."
+    "justificativaPrioridade": "Conteúdo complementar; útil para formação geral, mas não integra a distribuição objetiva explicitada para a UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "area": "Humanas",
@@ -3241,7 +3261,9 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, com cinco alternativas e abordagem compatível com habilidades recorrentes de leitura e interpretação do vestibular; não reproduz enunciado, alternativa ou material de prova oficial."
   },
   {
     "id": "q106",
