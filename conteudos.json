@@ -305,7 +305,10 @@
       "O grupo 1 corresponde à primeira coluna, desconsiderado o hidrogênio.",
       "O elemento nessa posição é o sódio (Na)."
     ],
-    "tip": "Não confunda número do período com número de elétrons de valência em todos os elementos; use a configuração eletrônica quando necessário."
+    "tip": "Não confunda número do período com número de elétrons de valência em todos os elementos; use a configuração eletrônica quando necessário.",
+    "matrixTopics": [
+      "Tabela periódica"
+    ]
   },
   {
     "id": "hum-brasil-imperio",
@@ -610,7 +613,10 @@
       "Escolha a filtração, pois o filtro retém o sólido e permite a passagem do líquido.",
       "A areia fica retida e a água atravessa o filtro."
     ],
-    "tip": "Escolha o método considerando propriedades físicas como tamanho das partículas, densidade, solubilidade e ponto de ebulição."
+    "tip": "Escolha o método considerando propriedades físicas como tamanho das partículas, densidade, solubilidade e ponto de ebulição.",
+    "matrixTopics": [
+      "Misturas"
+    ]
   },
   {
     "id": "hum-era-vargas",
@@ -1764,6 +1770,230 @@
     "tip": "Frequência e velocidade não são a mesma coisa: ao mudar o meio, a velocidade pode mudar, enquanto a frequência é determinada pela fonte.",
     "matrixTopics": [
       "Ondulatória e acústica"
+    ]
+  },
+  {
+    "id": "nat-acidos-bases-ph",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "pH e caráter ácido-base",
+    "title": "Ácidos, bases, pH e indicadores",
+    "summary": "O caráter ácido ou básico de uma solução aquosa está relacionado às espécies químicas presentes e à concentração de íons. A escala de pH é logarítmica, e a interpretação exige considerar temperatura, concentração e o contexto em que o indicador é utilizado.",
+    "concepts": [
+      "Pela definição de Arrhenius, ácidos aumentam a concentração de H⁺ (ou H₃O⁺) em água, enquanto bases aumentam a concentração de OH⁻.",
+      "Em soluções aquosas diluídas, pH = −log[H₃O⁺] e pOH = −log[OH⁻].",
+      "A 25 °C, em água, pH + pOH = 14; essa relação depende da temperatura.",
+      "Em condições usuais a 25 °C, pH menor que 7 indica caráter ácido, pH igual a 7 indica neutralidade e pH maior que 7 indica caráter básico.",
+      "A escala é logarítmica: uma diferença de uma unidade de pH corresponde a uma variação de dez vezes na concentração de H₃O⁺.",
+      "Indicadores ácido-base mudam de cor em faixas de pH; papel indicador e indicadores naturais permitem estimativas, não necessariamente valores precisos.",
+      "Neutralização entre ácido e base pode formar sal e água, mas o pH final depende das forças relativas e das quantidades reagentes."
+    ],
+    "example": "Se [H₃O⁺] = 10⁻³ mol/L, então pH = 3. Uma solução com pH 2 apresenta concentração de H₃O⁺ dez vezes maior.",
+    "solution": [
+      "Identifique se a informação fornecida é concentração de H₃O⁺, concentração de OH⁻, pH ou pOH.",
+      "Aplique a definição logarítmica adequada e verifique a temperatura quando a relação pH+pOH for utilizada.",
+      "Compare valores lembrando que a escala é logarítmica, não linear.",
+      "Se houver neutralização, escreva a reação e avalie a proporção entre as quantidades de ácido e base."
+    ],
+    "tip": "Não interprete a diferença entre pH 3 e pH 6 como apenas três unidades lineares: a concentração de H₃O⁺ difere por um fator de mil.",
+    "matrixTopics": [
+      "pH e caráter ácido-base"
+    ]
+  },
+  {
+    "id": "nat-ligacoes-quimicas",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Ligações e fórmulas",
+    "title": "Ligações químicas, polaridade e fórmulas",
+    "summary": "As ligações químicas resultam de interações entre partículas e ajudam a explicar propriedades das substâncias. A interpretação deve relacionar configuração eletrônica, tipo de ligação, geometria molecular, polaridade e forças intermoleculares, evitando associar uma propriedade macroscópica a um único fator isolado.",
+    "concepts": [
+      "A ligação iônica envolve atração eletrostática entre íons de cargas opostas, frequentemente formados por transferência de elétrons.",
+      "A ligação covalente envolve compartilhamento de pares de elétrons entre átomos.",
+      "A ligação metálica é descrita por cátions em rede e elétrons deslocalizados, o que ajuda a explicar condução elétrica e maleabilidade.",
+      "A fórmula química informa a proporção entre elementos ou íons, mas não representa sozinha toda a geometria de uma molécula.",
+      "A polaridade de uma ligação depende da diferença de eletronegatividade; a polaridade molecular também depende da geometria e da soma vetorial dos dipolos.",
+      "Forças intermoleculares incluem dispersão de London, dipolo-dipolo e ligações de hidrogênio; elas influenciam propriedades como ponto de ebulição.",
+      "Substâncias iônicas, moleculares e metálicas apresentam comportamentos distintos de condução, solubilidade e estado físico."
+    ],
+    "example": "Uma molécula pode ter ligações polares e ser globalmente apolar se a geometria permitir o cancelamento dos dipolos, como ocorre no CO₂ linear.",
+    "solution": [
+      "Identifique os elementos e a natureza provável da ligação a partir das propriedades e da estrutura.",
+      "Se a substância for molecular, determine a geometria antes de concluir se a molécula é polar.",
+      "Relacione as forças intermoleculares às propriedades físicas, sem confundi-las com as ligações intramoleculares.",
+      "Use a fórmula e o contexto para distinguir composição, estrutura e comportamento da substância."
+    ],
+    "tip": "Não conclua que uma molécula é polar apenas porque possui ligações polares: a geometria molecular também importa.",
+    "matrixTopics": [
+      "Ligações e fórmulas"
+    ]
+  },
+  {
+    "id": "nat-estequiometria-termoquimica",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Estequiometria e termoquímica",
+    "title": "Estequiometria e termoquímica: quantidades e energia",
+    "summary": "A estequiometria relaciona quantidades de reagentes e produtos por meio das proporções indicadas em equações químicas balanceadas. A termoquímica analisa a energia envolvida nas transformações, permitindo interpretar entalpia, processos exotérmicos e endotérmicos.",
+    "concepts": [
+      "Uma equação química deve ser balanceada para conservar o número de átomos de cada elemento.",
+      "O mol representa uma quantidade de matéria; a massa molar permite converter massa em quantidade de matéria: n = m/M.",
+      "Os coeficientes da equação balanceada indicam proporções em mol entre reagentes e produtos.",
+      "O reagente limitante é consumido primeiro e determina a quantidade máxima de produto; os demais podem estar em excesso.",
+      "Rendimento percentual compara a quantidade real obtida com a quantidade teórica: rendimento = (real/teórico)×100%.",
+      "Reações exotérmicas liberam energia para o ambiente e apresentam ΔH negativo; reações endotérmicas absorvem energia e apresentam ΔH positivo.",
+      "A Lei de Hess permite somar equações termoquímicas para obter a variação de entalpia de uma reação global."
+    ],
+    "example": "Na reação 2H₂ + O₂ → 2H₂O, 2 mol de H₂ reagem com 1 mol de O₂ para formar 2 mol de água, se houver proporção estequiométrica.",
+    "solution": [
+      "Balanceie a equação e converta os dados para mol, quando necessário.",
+      "Compare as quantidades disponíveis com os coeficientes para identificar o reagente limitante.",
+      "Use a proporção molar para calcular a quantidade teórica de produto e, se solicitado, o rendimento.",
+      "Na parte termoquímica, observe o sinal de ΔH e a direção da transferência de energia."
+    ],
+    "tip": "Não compare diretamente massas de reagentes usando os coeficientes: a proporção da equação é molar, então converta primeiro para mol.",
+    "matrixTopics": [
+      "Estequiometria e termoquímica"
+    ]
+  },
+  {
+    "id": "nat-equilibrio-quimico",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Equilíbrio químico",
+    "title": "Equilíbrio químico e princípio de Le Chatelier",
+    "summary": "Em reações reversíveis, o equilíbrio químico é um estado dinâmico no qual as velocidades das reações direta e inversa são iguais. As concentrações permanecem constantes ao longo do tempo, embora as reações continuem ocorrendo. A análise exige distinguir velocidade, concentração e posição do equilíbrio.",
+    "concepts": [
+      "Equilíbrio químico é dinâmico: as reações direta e inversa continuam ocorrendo com velocidades iguais.",
+      "No equilíbrio, as concentrações de reagentes e produtos permanecem constantes, mas não precisam ser iguais.",
+      "A constante Kc expressa uma relação entre concentrações de produtos e reagentes elevadas aos coeficientes estequiométricos, omitindo sólidos e líquidos puros.",
+      "O valor de K indica a posição relativa do equilíbrio em determinada temperatura, não a velocidade da reação.",
+      "Pelo princípio de Le Chatelier, um sistema em equilíbrio tende a responder a uma perturbação reduzindo seu efeito.",
+      "Alterações de concentração e pressão podem deslocar o equilíbrio; catalisadores aceleram a chegada ao equilíbrio, mas não alteram K nem a posição final.",
+      "A temperatura pode alterar o valor de K; o sentido do deslocamento depende de a reação direta ser endotérmica ou exotérmica."
+    ],
+    "example": "Se a reação direta é exotérmica, o aumento da temperatura favorece o sentido inverso, que consome parte do calor adicionado.",
+    "solution": [
+      "Escreva a reação reversível e identifique o sentido direto e o inverso.",
+      "Determine a perturbação: concentração, pressão/volume, temperatura ou catalisador.",
+      "Aplique Le Chatelier considerando como o sistema tende a reduzir o efeito da perturbação.",
+      "Se houver cálculo, monte a expressão de Kc com os coeficientes e avalie as concentrações de equilíbrio."
+    ],
+    "tip": "Catalisador não desloca o equilíbrio: ele aumenta as velocidades direta e inversa e permite atingir o estado de equilíbrio mais rapidamente.",
+    "matrixTopics": [
+      "Equilíbrio químico"
+    ]
+  },
+  {
+    "id": "nat-cinetica-quimica",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Cinética química e fatores que alteram a velocidade",
+    "title": "Cinética química: velocidade e fatores de reação",
+    "summary": "A cinética química investiga a velocidade das transformações e os fatores que a influenciam. A análise microscópica considera colisões entre partículas, orientação adequada e energia suficiente para superar a energia de ativação.",
+    "concepts": [
+      "Velocidade média de reação pode ser expressa pela variação da concentração de reagente ou produto por intervalo de tempo.",
+      "A teoria das colisões relaciona a reação a colisões efetivas, com energia e orientação adequadas.",
+      "Aumentar a temperatura tende a elevar a energia cinética das partículas e a fração de colisões com energia suficiente para reagir.",
+      "Maior concentração de reagentes ou maior pressão em sistemas gasosos pode aumentar a frequência de colisões.",
+      "A superfície de contato maior de um sólido expõe mais partículas e pode acelerar a reação.",
+      "Catalisadores oferecem um caminho reacional com menor energia de ativação, sem serem consumidos globalmente na reação.",
+      "A lei de velocidade deve ser determinada experimentalmente; os expoentes não são necessariamente iguais aos coeficientes da equação global."
+    ],
+    "example": "Um comprimido triturado reage mais rapidamente do que o mesmo comprimido inteiro, em condições equivalentes, porque apresenta maior superfície de contato.",
+    "solution": [
+      "Identifique qual variável foi alterada entre as condições comparadas.",
+      "Relacione a variável ao número ou à eficácia das colisões entre partículas.",
+      "Distinga aumento de velocidade de deslocamento do equilíbrio: cinética e equilíbrio respondem a perguntas diferentes.",
+      "Se houver dados experimentais, compare variações de concentração e velocidade para inferir a lei de velocidade."
+    ],
+    "tip": "Um catalisador altera a rapidez com que o sistema chega ao equilíbrio, não a composição de equilíbrio por si só.",
+    "matrixTopics": [
+      "Cinética química e fatores que alteram a velocidade"
+    ]
+  },
+  {
+    "id": "nat-eletroquimica",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Eletroquímica",
+    "title": "Eletroquímica: pilhas, eletrólise e oxirredução",
+    "summary": "A eletroquímica estuda reações de transferência de elétrons e sua relação com energia elétrica. Pilhas convertem energia química em elétrica por meio de reações espontâneas; eletrólise utiliza energia elétrica para promover reações não espontâneas.",
+    "concepts": [
+      "Oxidação é perda de elétrons e aumento do número de oxidação; redução é ganho de elétrons e diminuição do número de oxidação.",
+      "O agente redutor provoca a redução de outra espécie e é oxidado; o agente oxidante provoca a oxidação de outra espécie e é reduzido.",
+      "Em pilhas galvânicas, a oxidação ocorre no ânodo e a redução no cátodo; elétrons percorrem o circuito externo do ânodo para o cátodo.",
+      "Em uma pilha espontânea, o ânodo é negativo e o cátodo é positivo; em eletrólise, a polaridade dos eletrodos é diferente, mas oxidação continua no ânodo e redução no cátodo.",
+      "A ponte salina permite migração de íons e mantém a neutralidade elétrica das soluções em uma pilha.",
+      "A diferença de potencial da pilha está relacionada aos potenciais dos eletrodos e à espontaneidade da reação.",
+      "Na eletrólise, a quantidade de substância formada pode ser relacionada à carga elétrica transferida e à estequiometria da reação."
+    ],
+    "example": "Em uma pilha de zinco e cobre, o zinco sofre oxidação no ânodo e fornece elétrons que chegam ao cátodo, onde íons Cu²⁺ são reduzidos.",
+    "solution": [
+      "Identifique as espécies que perdem e ganham elétrons e determine seus números de oxidação.",
+      "Separe as semirreações de oxidação e redução e identifique ânodo e cátodo.",
+      "Determine o sentido do fluxo de elétrons no circuito externo e a função da ponte salina.",
+      "Diferencie pilha espontânea de eletrólise e, se houver cálculo, relacione carga, corrente e tempo."
+    ],
+    "tip": "Ânodo é sempre o local da oxidação e cátodo o da redução; os sinais dos eletrodos dependem de ser pilha ou eletrólise.",
+    "matrixTopics": [
+      "Eletroquímica"
+    ]
+  },
+  {
+    "id": "nat-polimeros-materiais",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Polímeros e materiais",
+    "title": "Polímeros: estrutura, propriedades e impactos",
+    "summary": "Polímeros são macromoléculas formadas pela repetição de unidades menores chamadas monômeros. Suas propriedades dependem da estrutura química, do tipo de ligação entre cadeias, da organização molecular e dos processos de fabricação e descarte.",
+    "concepts": [
+      "Polímeros podem ser naturais, como celulose e proteínas, ou sintéticos, como polietileno e PVC.",
+      "Monômeros são unidades que se ligam para formar cadeias poliméricas; a estrutura pode ser linear, ramificada ou reticulada.",
+      "Polimerização por adição envolve a união de monômeros sem liberação de pequenas moléculas em cada etapa da cadeia principal.",
+      "Polimerização por condensação costuma envolver a formação de ligações com eliminação de moléculas pequenas, como água, em determinadas reações.",
+      "Termoplásticos podem amolecer com aquecimento e ser remodelados; termofixos formam redes reticuladas e não se comportam da mesma maneira.",
+      "A estrutura molecular influencia flexibilidade, resistência, temperatura de transição e outras propriedades do material.",
+      "Reciclagem, reutilização, redução do consumo e desenho de materiais são estratégias importantes para diminuir impactos ambientais."
+    ],
+    "example": "O polietileno é formado por unidades repetidas derivadas do eteno e é utilizado em embalagens e diversos produtos.",
+    "solution": [
+      "Identifique o polímero e, se disponível, sua unidade repetitiva ou monômero.",
+      "Observe se a cadeia é linear, ramificada ou reticulada e relacione a estrutura às propriedades.",
+      "Diferencie os processos de adição e condensação pelo mecanismo e pelos produtos formados.",
+      "Considere o ciclo de vida do material, incluindo produção, uso, descarte e possibilidades de reciclagem."
+    ],
+    "tip": "Não classifique todo plástico como igual: composição, aditivos, estrutura e condições de uso alteram propriedades e possibilidades de reciclagem.",
+    "matrixTopics": [
+      "Polímeros e materiais"
+    ]
+  },
+  {
+    "id": "nat-funcoes-organicas-esteres",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Funções orgânicas: ésteres e esterificação",
+    "title": "Química orgânica: ésteres e reações de esterificação",
+    "summary": "A Química Orgânica estuda compostos de carbono e suas transformações. O reconhecimento de funções orgânicas depende de identificar grupos funcionais na estrutura, enquanto a análise de reações exige observar reagentes, produtos e condições do processo.",
+    "concepts": [
+      "Ésteres apresentam o grupo funcional –COO– entre dois grupos orgânicos, com estrutura geral R–COO–R'.",
+      "A esterificação de Fischer ocorre, em condições ácidas, entre um ácido carboxílico e um álcool, formando éster e água.",
+      "A reação de esterificação é reversível; a quantidade de reagentes, produtos e a remoção de água podem influenciar o rendimento.",
+      "Ésteres de baixa massa molar podem apresentar odores característicos e aparecem em fragrâncias e aromatizantes.",
+      "Ácidos carboxílicos apresentam o grupo –COOH; álcoois apresentam grupo hidroxila ligado a carbono saturado.",
+      "A nomenclatura de ésteres considera a parte derivada do ácido e o grupo ligado ao oxigênio, com regras específicas de nomeação.",
+      "A identificação de função deve partir da estrutura, não apenas do nome comercial ou da aplicação do composto."
+    ],
+    "example": "Ácido etanoico e etanol podem reagir formando etanoato de etila e água, em presença de catalisador ácido.",
+    "solution": [
+      "Localize o grupo funcional na estrutura e identifique se o composto é ácido carboxílico, álcool ou éster.",
+      "Na esterificação, reconheça a origem dos fragmentos: parte acila do ácido e grupo ligado ao oxigênio proveniente do álcool.",
+      "Escreva reagentes e produtos e confira a conservação dos átomos.",
+      "Considere a reversibilidade da reação ao interpretar rendimento e condições experimentais."
+    ],
+    "tip": "Diferencie éster de éter: o éster contém o grupo carbonila ligado ao oxigênio (–COO–); o éter apresenta C–O–C sem carbonila adjacente.",
+    "matrixTopics": [
+      "Funções orgânicas: ésteres e esterificação"
     ]
   }
 ]
