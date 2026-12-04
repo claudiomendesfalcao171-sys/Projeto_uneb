@@ -31,8 +31,8 @@
     "topicsWithInitialLesson": 123,
     "modules": 55,
     "objectives": 146,
-    "uniqueVerifiedVideoIds": 193,
-    "uniqueRegisteredVideoIds": 221
+    "uniqueVerifiedVideoIds": 195,
+    "uniqueRegisteredVideoIds": 224
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -374,11 +374,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Dois recursos de fenômenos ondulatórios registrados no módulo pré-requisito mod-fisica-07 (QhXWKQ_wN_g e c4oi1SE2glw), com título e canal identificados na indexação do YouTube, sem teste de reprodução. Candidato de espelho plano aguardando confirmação direta. Mantida pendência de óptica e o vínculo curricular original."
+        "youtubeIds": [
+          "gro868gV1CU"
+        ],
+        "note": "Revisão de espelho plano com título e autoria identificados no índice do YouTube. Revisão geral de óptica também cadastrada, mas sem conferência integral de escopo. Refração e campo visual permanecem como candidatos: abertura direta não disponível. Fenômenos ondulatórios estão no módulo pré-requisito; prismas e lentes ainda exigem curadoria. Reprodução não testada."
       }
     },
     {
@@ -1734,8 +1736,8 @@
   ],
   "resourceReviewSummary": {
     "reviewedAt": "2026-12-04",
-    "groupsWithPartialLinks": 31,
-    "groupsAwaitingTargetedReview": 39,
+    "groupsWithPartialLinks": 32,
+    "groupsAwaitingTargetedReview": 38,
     "groupsConfirmedComplete": 0,
     "scope": "Revisão incremental dos lotes recentes; não substitui auditoria completa de objetivos. Status original das lacunas preservado."
   }
