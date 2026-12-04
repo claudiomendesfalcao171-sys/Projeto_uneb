@@ -406,7 +406,7 @@ async function loadQ(){if(Q.length)return true;try{
   if(!Array.isArray(data)||!data.length)throw new Error();
   const ids=new Set();
   for(const q of data){
-    if(!q||typeof q.id!=="string"||ids.has(q.id)||typeof q.area!=="string"||typeof q.disciplina!=="string"||typeof q.topic!=="string"||!["Easy","Medium","Hard"].includes(q.dificuldade)||typeof q.fonte!=="string"||typeof q.q!=="string"||!Array.isArray(q.o)||![4,5].includes(q.o.length)||q.o.some(o=>typeof o!=="string")||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||typeof q.e!=="string")throw new Error();
+    if(!q||typeof q.id!=="string"||ids.has(q.id)||typeof q.area!=="string"||typeof q.disciplina!=="string"||typeof q.topic!=="string"||!["Fácil","Intermediária","Difícil"].includes(q.dificuldade)||typeof q.fonte!=="string"||typeof q.q!=="string"||!Array.isArray(q.o)||![4,5].includes(q.o.length)||q.o.some(o=>typeof o!=="string")||!Number.isInteger(q.a)||q.a<0||q.a>=q.o.length||typeof q.e!=="string")throw new Error();
     if(q.apoio!=null&&typeof q.apoio!=="string")throw new Error();
     if(q.imagemUrl!=null&&typeof q.imagemUrl!=="string")throw new Error();
     if(q.imagemAlt!=null&&typeof q.imagemAlt!=="string")throw new Error();
@@ -417,7 +417,7 @@ async function loadQ(){if(Q.length)return true;try{
     ids.add(q.id);
   }
   Q=data;return true;
-}catch{$("#app").innerHTML='<div class="card" role="alert">Could not load a valid question bank. Reload the page or contact the administrator.</div>';return false}}
+}catch(error){console.error("Rota UNEB: question bank could not be loaded",error);$("#app").innerHTML='<div class="card" role="alert">Could not load a valid question bank. Reload the page or contact the administrator. <button type="button" onclick="location.reload()">Reload</button></div>';return false}}
 
 async function loadEditalMatrix(){try{const r=await fetch("/matriz_edital.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data.disciplines)||!data.disciplines.length)throw new Error();EDITAL_MATRIX=data;return true}catch{EDITAL_MATRIX=null;return false}}
 function renderCoverageMatrix(){if(!EDITAL_MATRIX)return "";return '<details class="card"><summary><b>UNEB 2027 exam syllabus coverage matrix</b> · view topics and gaps</summary><p class="m">'+esc(EDITAL_MATRIX.note)+'</p>'+EDITAL_MATRIX.disciplines.map(d=>'<h4>'+esc(d.name)+'</h4><ul>'+d.items.map(item=>{const allowedDisciplines=d.disciplines||[d.name];const matches=Q.filter(q=>allowedDisciplines.includes(q.disciplina)&&item.topics.includes(q.topic));const n=matches.length;return '<li><b>'+esc(item.label)+'</b> — '+n+' related question(s)'+(n===0?' · gap':n<3?' · initial coverage':' · existing coverage')+'<p class="m">'+esc(item.pattern)+'</p></li>'}).join('')+'</ul>').join('')+'<p class="m">A associação usa os assuntos cadastrados no banco; itens com zero correspondências são lacunas prioritárias para novas questions e aulas.</p><a href="'+esc(EDITAL_MATRIX.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Consultar o Anexo II do edital</a></details>'}
@@ -1396,7 +1396,7 @@ function go(v){
         <label>Subject area<select id="area" aria-label="Subject area" onchange="fillTopics();updatePoolCount()"><option value="">All areas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select></label>
         <label>Subject<select id="discipline" aria-label="Subject" onchange="fillTopics();updatePoolCount()"><option value="">All subjects</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select></label>
         <label>Topic<select id="topic" aria-label="Topic" onchange="updatePoolCount()"><option value="">All topics</option></select></label>
-        <label>Difficulty<select id="difficulty" aria-label="Difficulty" onchange="updatePoolCount()"><option value="">All difficulties</option><option>Easy</option><option>Medium</option><option>Hard</option></select></label>
+        <label>Difficulty<select id="difficulty" aria-label="Difficulty" onchange="updatePoolCount()"><option value="">All difficulties</option><option value="Fácil">Easy</option><option value="Intermediária">Medium</option><option value="Difícil">Hard</option></select></label>
         <label class="filter-search">Search questions<input id="qsearch" type="search" placeholder="Question wording or topic" aria-label="Search questions" oninput="updatePoolCount()"></label>
         <label>Source<select id="source-type" aria-label="Question source" onchange="updatePoolCount()"><option value="">All sources</option><option value="uneb">Past UNEB exams</option><option value="vestibular">Other entrance exams</option><option value="autoral">Platform-created</option></select></label>
         <label>Priority<select id="priority-type" aria-label="UNEB priority" onchange="updatePoolCount()"><option value="">All priorities</option><option value="nucleo">UNEB 2027 core content</option><option value="complementar">Supplementary content</option></select></label>
