@@ -31,8 +31,8 @@
     "topicsWithInitialLesson": 123,
     "modules": 55,
     "objectives": 146,
-    "uniqueVerifiedVideoIds": 186,
-    "uniqueRegisteredVideoIds": 209
+    "uniqueVerifiedVideoIds": 191,
+    "uniqueRegisteredVideoIds": 214
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -237,11 +237,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "eAAKzZcbITI"
+        ],
+        "note": "Vetores e operações vetoriais; análise dimensional e interpretação gráfica ainda pendentes. Título e canal identificados em resultados públicos do YouTube; reprodução e cobertura integral não testadas."
       }
     },
     {
@@ -255,11 +257,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "o347WMyy4aE"
+        ],
+        "note": "MUV; lançamentos, queda livre e movimento circular ainda requerem curadoria. Título e canal identificados em resultados públicos do YouTube; reprodução e cobertura integral não testadas."
       }
     },
     {
@@ -295,11 +299,14 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "qXfu31IC8Q4",
+          "PaAT6t99zYE"
+        ],
+        "note": "Impulso e conservação da quantidade de movimento; gravitação ainda pendente. Título e canal identificados em resultados públicos do YouTube; reprodução e cobertura integral não testadas."
       }
     },
     {
@@ -1727,8 +1734,8 @@
   ],
   "resourceReviewSummary": {
     "reviewedAt": "2026-12-04",
-    "groupsWithPartialLinks": 28,
-    "groupsAwaitingTargetedReview": 42,
+    "groupsWithPartialLinks": 31,
+    "groupsAwaitingTargetedReview": 39,
     "groupsConfirmedComplete": 0,
     "scope": "Revisão incremental dos lotes recentes; não substitui auditoria completa de objetivos. Status original das lacunas preservado."
   }
