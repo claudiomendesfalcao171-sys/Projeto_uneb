@@ -2553,7 +2553,22 @@
       "id": "matematica--progressoes",
       "discipline": "Matemática",
       "topic": "Progressões",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "bDXW5rjQjh8",
+          "title": "Aprenda progressão aritmética em menos de 2 minutos!",
+          "channel": "Gis com Giz",
+          "durationSeconds": 120,
+          "durationApproximate": true,
+          "role": "reforco",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=bDXW5rjQjh8",
+          "scopeNote": "Revisão breve do termo geral de PA. Não substitui uma aula principal de PA e PG; dois minutos são um limite aproximado indicado no título."
+        }
+      ]
     },
     {
       "id": "matematica--razao-e-proporcao",
@@ -2706,13 +2721,43 @@
       "id": "fisica--grandezas-e-unidades-fisicas",
       "discipline": "Física",
       "topic": "Grandezas e unidades físicas",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "MLEZI03kUkE",
+          "title": "Grandezas físicas, notação padrão e ordem de grandeza",
+          "channel": "Física Total — Ivys Urquiza",
+          "durationSeconds": 1380,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
+          "scopeNote": "Candidato corroborado por referências de ensino; página do vídeo não pôde ser aberta. Revalidar antes de exibir."
+        }
+      ]
     },
     {
       "id": "fisica--cinematica",
       "discipline": "Física",
       "topic": "Cinemática",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "g61dy6E8JNo",
+          "title": "Movimento uniforme — Física do zero",
+          "channel": "Professor Boaro",
+          "durationSeconds": 540,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
+          "scopeNote": "Candidato de movimento uniforme; página do vídeo não pôde ser aberta. Revalidar antes de exibir."
+        }
+      ]
     },
     {
       "id": "fisica--energia",
@@ -2760,13 +2805,43 @@
       "id": "fisica--ondulatoria-e-acustica",
       "discipline": "Física",
       "topic": "Ondulatória e acústica",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "0WeaGRPun94",
+          "title": "Ondulatória: conceitos iniciais",
+          "channel": "Professor Boaro",
+          "durationSeconds": 1440,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://www.todoestudo.com.br/fisica/ondulatoria",
+          "scopeNote": "Candidato introdutório; página do vídeo não pôde ser aberta. Revalidar antes de exibir."
+        }
+      ]
     },
     {
       "id": "quimica--tabela-periodica",
       "discipline": "Química",
       "topic": "Tabela periódica",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "mfObV_CKrYo",
+          "title": "Tabela periódica: organização dos elementos químicos",
+          "channel": "Curso Enem Gratuito — Felipe Sobis",
+          "durationSeconds": 420,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://enemhub.com.br/topico/propriedades-periodicas/mfObV_CKrYo",
+          "scopeNote": "Organização em grupos e períodos; complementar com propriedades periódicas e configuração eletrônica."
+        }
+      ]
     },
     {
       "id": "quimica--misturas",
@@ -2826,7 +2901,22 @@
       "id": "biologia--citologia",
       "discipline": "Biologia",
       "topic": "Citologia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "N33jWXzV8RU",
+          "title": "Introdução à citologia",
+          "channel": "Biologia com Samuel Cunha",
+          "durationSeconds": 2100,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
+          "scopeNote": "Fundamentos da célula; não cobre todos os mecanismos celulares."
+        }
+      ]
     },
     {
       "id": "biologia--biologia",
@@ -2844,7 +2934,22 @@
       "id": "biologia--genetica",
       "discipline": "Biologia",
       "topic": "Genética",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "tUtj4HIg4Wo",
+          "title": "Introdução à genética",
+          "channel": "Biologia com Samuel Cunha",
+          "durationSeconds": 2580,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://summarizeyou.com/pt/video-14764-introducao-a-genetica-genetica-biologia-com-samuel-cunha",
+          "scopeNote": "Conceitos iniciais de hereditariedade; exige complementação de genética molecular e padrões de herança."
+        }
+      ]
     },
     {
       "id": "biologia--equilibrio-de-hardy-weinberg",
@@ -2862,7 +2967,22 @@
       "id": "biologia--ecologia",
       "discipline": "Biologia",
       "topic": "Ecologia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "KKELP-3_Dlk",
+          "title": "Como ecologia é cobrada no ENEM",
+          "channel": "Paulo Jubilut",
+          "durationSeconds": 1860,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://summarizeyou.com/pt/video-29268-como-ecologia-e-cobrada-no-enem-prof-paulo-jubilut",
+          "scopeNote": "Revisão de ecologia aplicada a provas; os padrões do ENEM não equivalem à incidência na UNEB."
+        }
+      ]
     },
     {
       "id": "biologia--saude",

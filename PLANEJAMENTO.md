@@ -90,3 +90,7 @@ Implementados player oficial do YouTube com carregamento sob demanda, domínio d
 ### Recomendações audiovisuais por desempenho
 
 Implementadas recomendações no painel Desempenho: associação exata entre disciplina/assunto do catálogo e questões do banco, prioridade abaixo de 70% com pelo menos três questões distintas, sinal inicial para amostras menores e exploração sem tentativas. Aulas principais já concluídas localmente saem das sugestões; vídeos repetidos são deduplicados. Assuntos prioritários sem vídeo são listados como lacunas. As respostas oficiais e o XP permanecem fora deste algoritmo; não se atribui incidência histórica nem domínio. A recomendação abre a trilha já filtrada. A integração ao planejador, o catálogo mais amplo e a sincronização em nuvem seguem pendentes. Testes de `539f8b0` aprovados antes desta intervenção.
+
+### Curadoria audiovisual — segundo lote
+
+Confirmada a aprovação dos testes do commit `5070768`. Em 04/12/2026, foram cadastradas cinco novas aulas com metadados públicos confirmados: citologia, genética, ecologia, tabela periódica e reforço breve de progressão aritmética. As referências de duração são aproximadas; não houve revisão integral do conteúdo nem teste de reprodução. Três candidatos de Física têm links e referências de conteúdo, mas o acesso direto não foi confirmado, por isso permanecem `pending`, invisíveis na interface. Catálogo: 9 vídeos com metadados conferidos, 8 assuntos com aula principal e 3 candidatos pendentes. A seleção de uma aula não comprova cobertura de todos os objetivos nem incidência na UNEB.

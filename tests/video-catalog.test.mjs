@@ -72,3 +72,11 @@ test("lote piloto registra duração aproximada, escopo e origem dos metadados",
   assert.match(v.metadataSourceUrl,/^https:\/\//);
  }
 });
+
+test("candidatos não confirmados não são classificados como aulas verificadas",()=>{
+ for(const v of catalog.topics.flatMap(t=>t.videos).filter(v=>v.verificationLevel==="candidate")){
+  assert.equal(v.status,"pending");
+  assert.ok(v.scopeNote.trim());
+  assert.match(v.metadataSourceUrl,/^https:\/\//);
+ }
+});
