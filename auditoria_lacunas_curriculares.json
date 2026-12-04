@@ -31,8 +31,8 @@
     "topicsWithInitialLesson": 123,
     "modules": 55,
     "objectives": 146,
-    "uniqueVerifiedVideoIds": 180,
-    "uniqueRegisteredVideoIds": 204
+    "uniqueVerifiedVideoIds": 186,
+    "uniqueRegisteredVideoIds": 209
   },
   "scope": "Triagem dos nove grupos curriculares por comparação dos objetivos preliminares já mapeados da cópia da republicação com títulos e escopo registrado no catálogo. Não é uma nova inspeção do PDF, auditoria exaustiva dos subitens ou revisão integral dos vídeos. Cada lacuna sinaliza necessidade de conferência/curadoria; não prova ausência absoluta do conteúdo.",
   "ambiguities": [
@@ -985,11 +985,14 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "mlk3LQcbhgY",
+          "4PhN6tmLKfo"
+        ],
+        "note": "Duas aulas de Guerra Fria; descolonização, Oriente Médio e redemocratização ainda exigem recursos específicos. Vínculo por metadados; reprodução e cobertura integral não confirmadas."
       }
     },
     {
@@ -1081,11 +1084,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "E3lOxx6e_D8"
+        ],
+        "note": "Relevo brasileiro; geologia, solos e hidrografia ainda exigem curadoria. Vínculo por metadados; reprodução e cobertura integral não confirmadas."
       }
     },
     {
@@ -1211,11 +1216,13 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "6FFjh9O0KXc"
+        ],
+        "note": "Matriz energética e elétrica; indústria e redes de comunicação ainda exigem curadoria. Vínculo por metadados; reprodução e cobertura integral não confirmadas."
       }
     },
     {
@@ -1336,11 +1343,14 @@
       "status": "pending-specific-resource",
       "reviewLevel": "catalog-metadata",
       "resourceReview": {
-        "status": "awaiting-targeted-review",
+        "status": "partial-resource-linked",
         "reviewLevel": "catalog-metadata",
         "reviewedAt": "2026-12-04",
-        "youtubeIds": [],
-        "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+        "youtubeIds": [
+          "KtiEiMBpso8",
+          "yliBypW94j8"
+        ],
+        "note": "Soluções, solubilidade e concentração; diluição, gases e demais componentes ainda exigem curadoria. Vínculo por metadados; reprodução e cobertura integral não confirmadas."
       }
     },
     {
@@ -1717,8 +1727,8 @@
   ],
   "resourceReviewSummary": {
     "reviewedAt": "2026-12-04",
-    "groupsWithPartialLinks": 24,
-    "groupsAwaitingTargetedReview": 46,
+    "groupsWithPartialLinks": 28,
+    "groupsAwaitingTargetedReview": 42,
     "groupsConfirmedComplete": 0,
     "scope": "Revisão incremental dos lotes recentes; não substitui auditoria completa de objetivos. Status original das lacunas preservado."
   }
