@@ -406,7 +406,9 @@
     "questoesOficiaisOutrosVestibulares": 0,
     "questoesAutorais": 157,
     "questoesAutoraisComEstiloUNEB": 42,
-    "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais."
+    "observacao": "A plataforma ainda não importou enunciados oficiais. As questões de estilo UNEB são inéditas e autorais. O banco mantém links para cadernos oficiais para treino direto na fonte. A classificação histórica do 2º dia de 2026 foi concluída em metadados; o banco de treino continua distinguindo questões autorais de questões oficiais.",
+    "auditoriaTaxonomia": "11 etiquetas genéricas substituídas por temas específicos; matriz curricular atualizada para refletir esses conteúdos. As questões continuam autorais.",
+    "etiquetasGenericasPendentes": 0
   },
   "proximaPrioridadeTecnica": "Concluir auditoria cruzada dos temas recorrentes e das habilidades descritas nos seis cadernos, verificando se as famílias temáticas comparativas refletem os enunciados e não apenas rótulos amplos; depois, usar apenas padrões confirmados para orientar a expansão do banco autoral.",
   "acervoVerificado": {
