@@ -3056,7 +3056,24 @@
       "id": "historia-atualidades--conquista-das-americas-e-aliancas-indigenas",
       "discipline": "História / Atualidades",
       "topic": "Conquista das Américas e alianças indígenas",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "1bJCTbekH30",
+          "title": "Conquista espanhola da América",
+          "channel": "Prof. Basilio Historiando",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=1bJCTbekH30",
+          "scopeNote": "Descrição confirma o papel das divisões internas, alianças indígenas e epidemias. Complementar outras regiões e formas de resistência.",
+          "playbackVerified": false,
+          "publishedAt": "2019-04-11"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--colonizacao-portuguesa-e-governo-geral",
@@ -3210,7 +3227,22 @@
       "id": "historia-atualidades--revolucao-industrial-e-trabalho",
       "discipline": "História / Atualidades",
       "topic": "Revolução Industrial e trabalho",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "t6nJNv-pNr8",
+          "title": "Resumo de História — Revolução Industrial",
+          "channel": "Débora Aladim",
+          "durationSeconds": 780,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://staging.enemhub.com.br/topico/revolucao-industrial/t6nJNv-pNr8",
+          "scopeNote": "Recurso compartilhado como introdução histórica. Complementar relações de trabalho, condições operárias e organização sindical."
+        }
+      ]
     },
     {
       "id": "historia-atualidades--brasil-imperio",
@@ -3306,37 +3338,152 @@
       "id": "historia-atualidades--democracia-antiga-e-moderna",
       "discipline": "História / Atualidades",
       "topic": "Democracia antiga e moderna",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "kWOYoL0st5M",
+          "title": "Democracia ateniense e democracia atual",
+          "channel": "Profa. Anelize (docente identificada; canal não confirmado)",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.todoestudo.com.br/historia/grecia-antiga",
+          "scopeNote": "Fonte secundária identifica link e comparação entre democracia ateniense e atual. Complementar representatividade, cidadania e exclusões.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "historia-atualidades--mudancas-climaticas-e-vulnerabilidade-socioambiental",
       "discipline": "História / Atualidades",
       "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "1Y5WgGjUKdo",
+          "title": "Mudanças climáticas",
+          "channel": "Brasil Escola Oficial",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=1Y5WgGjUKdo",
+          "scopeNote": "Introdução às causas e impactos das mudanças climáticas. Complementar desigualdade de exposição e capacidade de adaptação.",
+          "playbackVerified": false,
+          "publishedAt": "2022-08-22"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--mudancas-climaticas-e-eventos-extremos",
       "discipline": "História / Atualidades",
       "topic": "Mudanças climáticas e eventos extremos",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "FctjKQqWu8s",
+          "title": "As mudanças climáticas e os eventos extremos",
+          "channel": "Escolha Educação",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=FctjKQqWu8s",
+          "scopeNote": "Título identifica eventos extremos; descrição aborda causas, agenda ambiental e mitigação. Complementar mecanismos físicos e atribuição de eventos.",
+          "playbackVerified": false,
+          "publishedAt": "2024-05-15"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--risco-ambiental-e-urbanizacao",
       "discipline": "História / Atualidades",
       "topic": "Risco ambiental e urbanização",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "Em_BZp8cuNQ",
+          "title": "Geografia — Problemas ambientais urbanos",
+          "channel": "SeduES",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Em_BZp8cuNQ",
+          "scopeNote": "Aula da Secretaria de Educação do Espírito Santo com impactos urbanos e questões comentadas; complementar exposição, vulnerabilidade e risco.",
+          "playbackVerified": false,
+          "publishedAt": "2020-11-10"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--globalizacao-e-geopolitica",
       "discipline": "História / Atualidades",
       "topic": "Globalização e geopolítica",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "QGvwWyP1S4o",
+          "title": "Globalização — aula completa",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QGvwWyP1S4o",
+          "scopeNote": "Descrição confirma história, consequências e críticas à globalização. Complementar disputas geopolíticas e circulação cultural.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-11"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--mundo-feudal-e-formacao-do-mundo-islamico",
       "discipline": "História / Atualidades",
       "topic": "Mundo feudal e formação do mundo islâmico",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "CTIs_RSPr84",
+          "title": "Resumo da Idade Média",
+          "channel": "Débora Aladim",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.todoestudo.com.br/historia/baixa-idade-media",
+          "scopeNote": "Fonte secundária identifica vídeo introdutório; estudar junto à aula de história do islamismo.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "m2IzyHDT73s",
+          "title": "História geral — História do islamismo",
+          "channel": "Parabólica",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://sme.goiania.go.gov.br/conexaoescola/eaja/voce-conhece-a-historia-do-islamismo/",
+          "scopeNote": "Recurso indicado pela SME Goiânia; aborda o segundo componente do assunto.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "geografia--cartografia-e-escala",
@@ -3390,19 +3537,68 @@
       "id": "geografia--ecologia",
       "discipline": "Geografia",
       "topic": "Ecologia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "KKELP-3_Dlk",
+          "title": "Como ecologia é cobrada no ENEM",
+          "channel": "Paulo Jubilut",
+          "durationSeconds": 1860,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://summarizeyou.com/pt/video-29268-como-ecologia-e-cobrada-no-enem-prof-paulo-jubilut",
+          "scopeNote": "Recurso compartilhado com Biologia como entrada em ecologia. Complementar relações sociedade-natureza e distribuição espacial de ecossistemas."
+        }
+      ]
     },
     {
       "id": "geografia--mudancas-climaticas-e-vulnerabilidade-socioambiental",
       "discipline": "Geografia",
       "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "1Y5WgGjUKdo",
+          "title": "Mudanças climáticas",
+          "channel": "Brasil Escola Oficial",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=1Y5WgGjUKdo",
+          "scopeNote": "Introdução às causas e impactos das mudanças climáticas. Complementar desigualdade de exposição e capacidade de adaptação.",
+          "playbackVerified": false,
+          "publishedAt": "2022-08-22"
+        }
+      ]
     },
     {
       "id": "geografia--mudancas-climaticas-e-eventos-extremos",
       "discipline": "Geografia",
       "topic": "Mudanças climáticas e eventos extremos",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "FctjKQqWu8s",
+          "title": "As mudanças climáticas e os eventos extremos",
+          "channel": "Escolha Educação",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=FctjKQqWu8s",
+          "scopeNote": "Título identifica eventos extremos; descrição aborda causas, agenda ambiental e mitigação. Complementar mecanismos físicos e atribuição de eventos.",
+          "playbackVerified": false,
+          "publishedAt": "2024-05-15"
+        }
+      ]
     },
     {
       "id": "geografia--bioma-caatinga-e-semiarido",
@@ -3414,13 +3610,47 @@
       "id": "geografia--geografia-urbana",
       "discipline": "Geografia",
       "topic": "Geografia urbana",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "jPZyKuMrAj4",
+          "title": "Geografia urbana — Urbanização",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=jPZyKuMrAj4",
+          "scopeNote": "Descrição confirma metrópoles, hierarquia e redes urbanas.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-31"
+        }
+      ]
     },
     {
       "id": "geografia--risco-ambiental-e-urbanizacao",
       "discipline": "Geografia",
       "topic": "Risco ambiental e urbanização",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "Em_BZp8cuNQ",
+          "title": "Geografia — Problemas ambientais urbanos",
+          "channel": "SeduES",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Em_BZp8cuNQ",
+          "scopeNote": "Aula da Secretaria de Educação do Espírito Santo com impactos urbanos e questões comentadas; complementar exposição, vulnerabilidade e risco.",
+          "playbackVerified": false,
+          "publishedAt": "2020-11-10"
+        }
+      ]
     },
     {
       "id": "geografia--ilhas-de-calor-e-planejamento-urbano",
@@ -3432,13 +3662,47 @@
       "id": "geografia--globalizacao-e-geopolitica",
       "discipline": "Geografia",
       "topic": "Globalização e geopolítica",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "QGvwWyP1S4o",
+          "title": "Globalização — aula completa",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QGvwWyP1S4o",
+          "scopeNote": "Descrição confirma história, consequências e críticas à globalização. Complementar disputas geopolíticas e circulação cultural.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-11"
+        }
+      ]
     },
     {
       "id": "geografia--globalizacao-e-cultura",
       "discipline": "Geografia",
       "topic": "Globalização e cultura",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "QGvwWyP1S4o",
+          "title": "Globalização — aula completa",
+          "channel": "Professor Ricardo Marcílio",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QGvwWyP1S4o",
+          "scopeNote": "Descrição confirma história, consequências e críticas à globalização. Complementar disputas geopolíticas e circulação cultural.",
+          "playbackVerified": false,
+          "publishedAt": "2020-03-11"
+        }
+      ]
     },
     {
       "id": "geografia--geografia-do-brasil",
