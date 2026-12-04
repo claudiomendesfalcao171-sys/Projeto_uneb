@@ -6053,5 +6053,113 @@
       "reagente limitante e reagente em excesso",
       "proporção molar e massa"
     ]
+  },
+  {
+    "fonte": "Autoral",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e controle de condições; não representa alegação de incidência histórica.",
+    "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio integrado em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
+    "id": "q189",
+    "area": "Matemática",
+    "disciplina": "Matemática",
+    "topic": "Análise combinatória",
+    "dificuldade": "Difícil",
+    "q": "Uma comissão será formada por 3 dos 12 estudantes de uma turma. Entre eles, 3 participam apenas de atividades de Linguagens, 4 participam apenas de atividades de Ciências, 2 participam de ambas e 3 não participam de nenhuma dessas atividades. Todos têm a mesma chance de ser escolhidos. Sabendo que a comissão formada terá pelo menos um estudante ligado a Linguagens e pelo menos um ligado a Ciências, qual é a probabilidade de que exatamente dois integrantes participem de pelo menos uma dessas duas áreas e o terceiro não participe de nenhuma?",
+    "o": [
+      "27/166",
+      "3/5",
+      "9/20",
+      "81/166",
+      "1/2"
+    ],
+    "a": 3,
+    "e": "Primeiro contamos todas as comissões que satisfazem a condição. Há C(12,3)=220 comissões possíveis. Sem ninguém ligado a Linguagens, só poderíamos escolher entre os 4 exclusivos de Ciências e os 3 sem participação: C(7,3)=35. Sem ninguém ligado a Ciências, escolhemos entre os 3 exclusivos de Linguagens e os 3 sem participação: C(6,3)=20. As comissões sem ninguém de nenhuma das duas áreas foram subtraídas duas vezes, então somamos C(3,3)=1. O espaço condicionado tem 220−35−20+1=166 comissões. Para os casos favoráveis, escolhemos exatamente um dos 3 estudantes sem participação e dois entre os 9 ligados a pelo menos uma área, exigindo que o par contenha alguém de cada área. Existem C(9,2)=36 pares; retiramos os 6 pares formados apenas pelos 4 exclusivos de Ciências e os 3 pares formados apenas pelos 3 exclusivos de Linguagens. Restam 36−6−3=27 pares, que podem ser combinados com qualquer um dos 3 estudantes sem participação: 81 comissões. Logo, a probabilidade condicional é 81/166.",
+    "apoio": "Problema autoral de contagem com categorias sobrepostas, princípio da inclusão-exclusão e probabilidade condicional.",
+    "perfilCobranca": [
+      "análise combinatória com categorias sobrepostas",
+      "princípio da inclusão-exclusão",
+      "probabilidade condicional",
+      "modelagem de restrições simultâneas"
+    ]
+  },
+  {
+    "fonte": "Autoral",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e controle de condições; não representa alegação de incidência histórica.",
+    "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio integrado em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
+    "id": "q190",
+    "area": "Natureza",
+    "disciplina": "Física",
+    "topic": "Eletricidade",
+    "dificuldade": "Difícil",
+    "q": "Uma bateria de força eletromotriz 24 V e resistência interna 1 Ω alimenta um circuito externo formado por um resistor de 4 Ω em série com a associação em paralelo de resistores de 6 Ω e 3 Ω. Inicialmente, uma chave está aberta. Ao fechá-la, um resistor adicional de 12 Ω é ligado em paralelo com todo o circuito externo original. Considerando fios ideais, qual é a razão entre a potência dissipada no resistor de 6 Ω depois e antes do fechamento da chave?",
+    "o": [
+      "225/196",
+      "3/4",
+      "196/225",
+      "7/8",
+      "4/3"
+    ],
+    "a": 2,
+    "e": "Com a chave aberta, os resistores de 6 Ω e 3 Ω em paralelo equivalem a 2 Ω. O circuito externo vale 4+2=6 Ω e, incluindo a resistência interna, a corrente total é 24/(6+1)=24/7 A. A tensão na associação paralela interna é (24/7)·2=48/7 V; portanto, a corrente no resistor de 6 Ω é 8/7 A e sua potência inicial é (8/7)²·6=384/49 W. Com a chave fechada, o ramo original de 6 Ω fica em paralelo com o novo resistor de 12 Ω, resultando em 4 Ω de resistência externa equivalente. A resistência total passa a 4+1=5 Ω, a corrente fornecida é 24/5 A e a tensão nos terminais da bateria é (24/5)·4=96/5 V. A corrente no ramo original é (96/5)/6=16/5 A. Dentro desse ramo, a associação de 6 Ω e 3 Ω continua equivalente a 2 Ω; a tensão nela é (16/5)·2=32/5 V. Assim, a corrente no resistor de 6 Ω passa a 16/15 A e sua potência final é (16/15)²·6=512/75 W. A razão final/inicial é (512/75)/(384/49)=196/225. Apesar da corrente total da bateria aumentar, a queda de tensão interna muda a tensão disponível e a potência no resistor analisado diminui.",
+    "apoio": "Problema autoral de circuito com resistência interna, associação mista e comparação de potência em duas configurações de chave.",
+    "perfilCobranca": [
+      "força eletromotriz e resistência interna",
+      "associação série-paralelo de resistores",
+      "divisão de corrente e tensão terminal",
+      "potência elétrica e comparação entre configurações"
+    ]
+  },
+  {
+    "fonte": "Autoral",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Questão inédita de alta complexidade, alinhada à matriz e elaborada para exigir integração de conceitos e controle de condições; não representa alegação de incidência histórica.",
+    "notaProveniencia": "Questão inédita e autoral, elaborada para avaliar raciocínio integrado em múltiplas etapas; não reproduz enunciado, alternativa ou material de prova oficial.",
+    "id": "q191",
+    "area": "Natureza",
+    "disciplina": "Química",
+    "topic": "Equilíbrio químico",
+    "dificuldade": "Difícil",
+    "q": "Em um recipiente de volume constante, o sistema A(g) ⇌ 2 B(g) está inicialmente em equilíbrio, com [A] = 0,75 mol/L e [B] = 0,50 mol/L. Em seguida, adiciona-se B até que sua concentração aumente instantaneamente em 0,50 mol/L. Mantendo a temperatura constante, qual alternativa apresenta corretamente o sentido do deslocamento e as concentrações finais de equilíbrio? Considere que Kc permanece constante.",
+    "o": [
+      "Deslocamento para a direita; [A] = (31 − √61)/24 mol/L e [B] = (√61 − 1)/12 mol/L.",
+      "Deslocamento para a esquerda; [A] = (31 − √61)/24 mol/L e [B] = (√61 − 1)/12 mol/L.",
+      "Deslocamento para a esquerda; [A] = (31 + √61)/24 mol/L e [B] = (√61 + 1)/12 mol/L.",
+      "Não há deslocamento, pois a temperatura permanece constante; [A] = 0,75 mol/L e [B] = 1,00 mol/L.",
+      "Deslocamento para a direita; [A] = (31 + √61)/24 mol/L e [B] = (√61 − 1)/12 mol/L."
+    ],
+    "a": 1,
+    "e": "A constante inicial é Kc=[B]²/[A]=(0,50)²/0,75=1/3. Imediatamente após a adição, antes de o sistema responder, [A]=0,75 e [B]=1,00; logo, Qc=1²/0,75=4/3, maior que Kc. O sistema desloca-se para a esquerda, consumindo B e formando A. Seja x a concentração de A formada. No novo equilíbrio, [A]=0,75+x e [B]=1−2x, pois cada avanço inverso consome 2 mol de B para formar 1 mol de A. Aplicando Kc: (1−2x)²/(0,75+x)=1/3. A expansão fornece 12x²−13x+2,25=0, cujas raízes são (13±√61)/24. A raiz maior produziria concentração negativa de B e é fisicamente impossível; portanto, x=(13−√61)/24. Substituindo, [A]=(31−√61)/24 mol/L e [B]=(√61−1)/12 mol/L. O item exige distinguir Qc de Kc, prever o deslocamento e resolver a nova condição de equilíbrio, descartando a raiz incompatível com as concentrações físicas.",
+    "apoio": "Problema autoral de equilíbrio químico que combina quociente reacional, princípio de Le Chatelier, tabela de variação e resolução de equação quadrática.",
+    "perfilCobranca": [
+      "equilíbrio químico e constante Kc",
+      "quociente reacional Qc e princípio de Le Chatelier",
+      "tabela de variação de concentrações",
+      "resolução algébrica e validação física das raízes"
+    ]
   }
 ]
