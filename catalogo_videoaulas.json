@@ -2274,6 +2274,14 @@
         {
           "videoId": "0WeaGRPun94",
           "stage": "study"
+        },
+        {
+          "videoId": "QhXWKQ_wN_g",
+          "stage": "study"
+        },
+        {
+          "videoId": "c4oi1SE2glw",
+          "stage": "study"
         }
       ]
     },
@@ -6052,6 +6060,66 @@
           "playbackVerified": false,
           "publishedAt": "2020-07-09",
           "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw"
+        },
+        {
+          "youtubeId": "IWQf_uEgK7s",
+          "title": "Queda livre — Cinemática",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://glasp.co/youtube/IWQf_uEgK7s",
+          "scopeNote": "Transcrição indexada indica teoria de queda livre; página direta não acessível nesta consulta.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "iqV4TQ9UrWQ",
+          "title": "Movimento circular — Física do Zero, aula 8",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://enemhub.com.br/topico/movimento-circular-cinematica-e-dinamica/iqV4TQ9UrWQ",
+          "scopeNote": "Título consta em índice secundário e no canal; correspondência do ID depende de confirmação direta.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "CdwKLIytVco",
+          "title": "Exercícios de queda livre",
+          "channel": "Professor Boaro",
+          "role": "exercicios",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://glasp.co/youtube/CdwKLIytVco",
+          "scopeNote": "Transcrição indexada indica resolução de exercícios. Aguardar confirmação do vídeo.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "izGN-6VrBM8",
+          "title": "Exercícios de movimento circular uniforme",
+          "channel": "Professor Boaro",
+          "role": "exercicios",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://glasp.co/youtube/izGN-6VrBM8",
+          "scopeNote": "Transcrição indexada indica exercícios de MCU. Página direta indisponível.",
+          "playbackVerified": false
         }
       ]
     },
@@ -6305,6 +6373,21 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=QKPj0f3mN5c",
           "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw",
           "scopeNote": "Introdução à óptica e à luz; espelhos, refração e lentes requerem aulas complementares."
+        },
+        {
+          "youtubeId": "WDDJsiN-_aY",
+          "title": "Espelho plano I e campo visual — Óptica, aula 3",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://pickscribe.com/es/v/WDDJsiN-_aY",
+          "scopeNote": "Dois índices secundários corroboram tema e ID; página direta indisponível.",
+          "playbackVerified": false
         }
       ]
     },
@@ -6418,6 +6501,36 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://summarizeyou.com/pt/video-21864-ondulatoria-conceitos-iniciais-professor-boaro-aula-1",
           "scopeNote": "Metadados corroborados por duas fontes secundárias; classificação das ondas e conceitos introdutórios. Reprodução direta não testada.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "QhXWKQ_wN_g",
+          "title": "Fenômenos ondulatórios",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QhXWKQ_wN_g",
+          "scopeNote": "Título e canal constam no resultado indexado do YouTube; página direta indisponível, reprodução não testada.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "c4oi1SE2glw",
+          "title": "Interferência — fenômenos ondulatórios",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=c4oi1SE2glw",
+          "scopeNote": "Título e canal constam no resultado indexado do YouTube; reprodução não testada.",
           "playbackVerified": false
         }
       ]
