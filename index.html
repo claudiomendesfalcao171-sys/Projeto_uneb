@@ -66,6 +66,10 @@ header b:before{content:"";display:inline-block;width:10px;height:10px;margin:0 
 #app{width:min(1440px,100%);max-width:1440px;min-height:calc(100vh - 68px);margin:0 auto;padding:22px 24px 48px;display:grid;grid-template-columns:224px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:26px;align-items:start}
 #app>nav{grid-column:1;grid-row:1/4;position:sticky;top:88px;display:flex;flex-direction:column;align-items:stretch;gap:5px;margin:0;padding:14px 10px;border:1px solid var(--bd);border-radius:18px;background:var(--card);box-shadow:var(--shadow)}
 #app>nav:before{content:"SUA JORNADA";padding:5px 10px 10px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.14em}
+.nav-group{display:flex;flex-direction:column;gap:3px}
+.nav-group-label{padding:8px 10px 3px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.nav-group+.nav-group{margin-top:5px;padding-top:7px;border-top:1px solid var(--bd)}
+
 #app>nav button{width:100%;min-height:42px;padding:9px 12px;text-align:left;border:1px solid transparent;border-radius:10px;background:transparent;color:var(--mut);font-size:14px;font-weight:650;transition:background .18s ease,color .18s ease,transform .18s ease}
 #app>nav button:hover{background:var(--surface);color:var(--ink);transform:translateX(2px)}
 #app>nav button.on{background:color-mix(in srgb,var(--az) 12%,var(--card));color:var(--az);border-color:color-mix(in srgb,var(--az) 22%,var(--bd));box-shadow:inset 3px 0 0 var(--az)}
@@ -111,6 +115,10 @@ a:hover{text-decoration-thickness:2px}
  #app{display:flex;flex-direction:column;gap:12px;padding:12px 12px 32px}
  #app>nav{position:sticky;top:0;z-index:20;width:100%;flex-direction:row;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;padding:7px;border-radius:13px;box-shadow:0 5px 16px rgba(28,48,82,.08);scrollbar-width:thin}
  #app>nav:before{display:none}
+ #app>nav .nav-group{flex:0 0 auto;flex-direction:row;align-items:center;gap:5px}
+ #app>nav .nav-group-label{display:none}
+ #app>nav .nav-group+.nav-group{margin:0;padding:0;border:0}
+
  #app>nav button{flex:0 0 auto;width:auto;min-height:38px;padding:8px 11px;text-align:center;font-size:12px}
  #app>nav button:hover{transform:none}
  #app>nav button.on{box-shadow:inset 0 -3px 0 var(--az)}
@@ -126,7 +134,7 @@ a:hover{text-decoration-thickness:2px}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#app">Pular para o conteúdo</a>
+<a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
 <header><b>Rota UNEB</b><span id="who"></span></header>
 <main id="app"></main>
 <script>
