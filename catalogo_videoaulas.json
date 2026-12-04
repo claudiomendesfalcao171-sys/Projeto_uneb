@@ -2113,6 +2113,14 @@
         {
           "videoId": "QKPj0f3mN5c",
           "stage": "study"
+        },
+        {
+          "videoId": "gro868gV1CU",
+          "stage": "review"
+        },
+        {
+          "videoId": "87dbt1tJ-wY",
+          "stage": "review"
         }
       ]
     },
@@ -6386,7 +6394,53 @@
           "checkedAt": "2026-12-04",
           "verificationLevel": "candidate",
           "metadataSourceUrl": "https://pickscribe.com/es/v/WDDJsiN-_aY",
-          "scopeNote": "Dois índices secundários corroboram tema e ID; página direta indisponível.",
+          "scopeNote": "Transcrição indexada e resumo secundário corroboram espelhos planos e campo visual. Página direta inacessível em 04/12/2026; mantido pendente.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://videohighlight.com/v/WDDJsiN-_aY"
+        },
+        {
+          "youtubeId": "gro868gV1CU",
+          "title": "Espelho plano — revisão com teoria e exercícios",
+          "channel": "Professor Boaro",
+          "role": "revisao",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=gro868gV1CU",
+          "scopeNote": "Título e autoria corroborados no resultado indexado do YouTube (23/09/2020). Aula de revisão, não exclusivamente de exercícios.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "87dbt1tJ-wY",
+          "title": "Óptica — mega revisão ENEM 2022",
+          "channel": "Professor Boaro",
+          "role": "revisao",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=87dbt1tJ-wY",
+          "scopeNote": "Revisão geral identificada no índice do YouTube; extensão temática não verificada integralmente.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "gvUfJXHybIY",
+          "title": "Refração da luz e dispersão luminosa — aula 8",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://pickscribe.com/v/gvUfJXHybIY",
+          "scopeNote": "Transcrição indexada indica lei de Snell e refração. A página direta do YouTube não abriu nesta consulta.",
           "playbackVerified": false
         }
       ]
