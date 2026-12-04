@@ -1026,8 +1026,8 @@
             "Provas do 1º dia",
             "Provas do 2º dia"
           ],
-          "gabaritos": "Não informado no trecho indexado da página de arquivo.",
-          "status": "inventário de cadernos confirmado; gabaritos a localizar"
+          "gabaritos": "Os PDFs oficiais dos dois dias foram localizados no domínio da UNEB e contêm gabaritos impressos nos próprios arquivos: página 22 do Caderno 1 (códigos numéricos 01–05, com variantes de idioma) e página 18 do Caderno 2. As transcrições textuais já estão registradas, mas o cotejo visual e a confirmação de definitividade/pós-recursos ainda estão pendentes.",
+          "status": "PDFs oficiais dos dois dias localizados; gabaritos impressos nos próprios cadernos e transcritos do índice textual; revisão visual, confirmação de definitividade e classificação temática integral pendentes"
         },
         {
           "ano": 2012,
@@ -1775,6 +1775,20 @@
           "url": "https://www.ba.gov.br/comunicacao/2009/12/noticias/inscricoes-para-vestibular-de-2010-da-uneb-bate-recorde-de-candidatos",
           "evidencia": "Notícia da SECOM/BA publicada em 03/12/2009 confirma que as provas ocorreriam nos dias 20 e 21 de dezembro, após a alteração do calendário.",
           "limite": "Fonte institucional de notícia, não é o caderno nem o gabarito; serve para validar as datas efetivas de aplicação."
+        },
+        {
+          "ano": 2013,
+          "tipo": "confirmacao-oficial-de-divulgacao-de-gabaritos-e-alerta-de-variante",
+          "url": "https://www.vestibular2013.uneb.br/wp-content/uploads/manual_candidato_vest_13..pdf",
+          "evidencia": "Manual do candidato hospedado no domínio oficial do Vestibular UNEB 2013 informa no cronograma que o gabarito seria publicado em 15/01/2013. O caderno oficial Caderno 1 contém tabela de gabarito na página 22, com aviso de correspondência à marcação UNEB/ no rodapé; notícia contemporânea da A TARDE explica que havia quatro configurações da sigla UNEB, cada uma referente a um caderno.",
+          "limite": "O manual comprova a previsão de divulgação, não o caráter definitivo do gabarito impresso nos cadernos. A notícia contemporânea descreve variantes, mas a correspondência de cada tabela deve respeitar a marcação do caderno."
+        },
+        {
+          "ano": 2014,
+          "tipo": "confirmacao-contemporanea-de-publicacao-de-gabaritos-com-variantes-de-diagrama",
+          "url": "https://vestibular.brasilescola.uol.com.br/noticias/uneb-disponibiliza-gabaritos-vestibular-2014/325272.html",
+          "evidencia": "Notícia de 27/11/2013 confirma que os gabaritos do Vestibular 2014 foram divulgados em 26/11/2013 e alerta expressamente que os candidatos deveriam observar os diagramas constantes no caderno. Informa a estrutura de 15 questões de Português/Literatura, 10 de língua estrangeira e 20 de Humanas no primeiro dia; 15 de Matemática e 25 de Natureza no segundo.",
+          "limite": "Fonte jornalística contemporânea, não arquivo oficial do gabarito. Não resolve por si só qual tabela/diagrama corresponde a cada PDF secundário; respostas não devem ser associadas sem cotejo com o caderno."
         }
       ],
       "observacoesDeRecuperacao": [
