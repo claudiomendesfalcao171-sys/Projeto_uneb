@@ -723,21 +723,14 @@
       }
     ],
     "baixaConfianca": [],
-    "confiancaMedia": 7,
-    "pendencias": [
-      "2026, 2º dia, Q25: Química — Modelo atômico de Bohr e espectros de emissão (requer conferência individual no PDF oficial).",
-      "2026, 2º dia, Q26: Química — Funções orgânicas: ácido carboxílico e éster (requer conferência individual no PDF oficial).",
-      "2026, 2º dia, Q27: Química — Estados físicos e mudanças de estado (requer conferência individual no PDF oficial).",
-      "2026, 2º dia, Q28: Química — Períodos e grupos dos elementos (requer conferência individual no PDF oficial).",
-      "2026, 2º dia, Q29: Química — Número de oxidação do carbono (requer conferência individual no PDF oficial).",
-      "2026, 2º dia, Q30: Química — pH e equilíbrio ácido-base (requer conferência individual no PDF oficial).",
-      "2026, 2º dia, Q31: Química — Poder calorífico de combustíveis (requer conferência individual no PDF oficial)."
-    ],
+    "confiancaMedia": 0,
+    "pendencias": [],
     "observacoesRevisao": [
       "UNEB 2024, 2º dia, Q32: corrigida a classificação para propriedades físicas da matéria (temperaturas de fusão/ebulição, volatilidade e pressão de vapor). O espelho pós-recursos indica alternativa E; a versão inicial indexada apresentava B.",
       "UNEB 2026, 2º dia: Q19 é Cinemática (deslocamento de carreta); Q20 é Eletrodinâmica (lâmpadas em série); Q22 é propagação do calor; Q23 é equilíbrio de alavancas; Q36 é herança autossômica recessiva.",
-      "UNEB 2025, 1º dia, Q45: corrigida para Mata Atlântica no Recôncavo Baiano; não é uma questão geral de territorialidade religiosa."
+      "UNEB 2025, 1º dia, Q45: corrigida para Mata Atlântica no Recôncavo Baiano; não é uma questão geral de territorialidade religiosa.",
+      "UNEB 2026, 2º dia, Q25–31: as classificações de Química foram conferidas em trechos indexados oficiais das páginas 10–12 do PDF."
     ],
-    "proximaPrioridadeTecnica": "Revisar Q25–31 de Química do segundo dia de 2026, conferindo a sequência de numeração e a correspondência entre cada enunciado e seu tema antes de elevar a confiança. Em seguida, auditar as comparações de incidência e as evidências das seis provas."
+    "proximaPrioridadeTecnica": "Com as seis provas conferidas em nível de alta confiança por meio dos PDFs oficiais e sem pendências classificatórias, a próxima etapa é auditar novamente as evidências das famílias temáticas comparativas, cruzando todos os números de questão com disciplina e status; depois, orientar a expansão autoral com base nesses padrões."
   }
 }
