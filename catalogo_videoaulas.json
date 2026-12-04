@@ -2361,6 +2361,10 @@
         {
           "videoId": "yliBypW94j8",
           "stage": "study"
+        },
+        {
+          "videoId": "d-b3W5ELkzw",
+          "stage": "study"
         }
       ],
       "curriculumNote": "Fundamentos: estude matéria, modelos atômicos e tabela periódica; as aulas de soluções ao final antecipam o módulo 3 e não precisam ser repetidas."
@@ -2495,6 +2499,10 @@
           "stage": "study"
         },
         {
+          "videoId": "d-b3W5ELkzw",
+          "stage": "study"
+        },
+        {
           "videoId": "rApxBwP_ZnA",
           "stage": "study"
         },
@@ -2503,7 +2511,7 @@
           "stage": "study"
         }
       ],
-      "curriculumNote": "Retome as aulas compartilhadas de misturas e funções inorgânicas se necessário. Priorize soluções, solubilidade e concentração; diluição e gases ainda requerem recursos específicos."
+      "curriculumNote": "Siga introdução às soluções, concentração e diluição/mistura com Paulo Valim. Retome as aulas compartilhadas se necessário. Gases e propriedades coligativas ainda exigem curadoria."
     },
     {
       "id": "mod-quimica-04",
@@ -2576,7 +2584,19 @@
           "stage": "study"
         },
         {
+          "videoId": "cQUfUtHpuos",
+          "stage": "study"
+        },
+        {
+          "videoId": "W6_yFulL4cs",
+          "stage": "study"
+        },
+        {
           "videoId": "UfQ60Kw6MxQ",
+          "stage": "study"
+        },
+        {
+          "videoId": "zk3Jlw7Fdbs",
           "stage": "study"
         },
         {
@@ -2604,7 +2624,7 @@
           "stage": "study"
         }
       ],
-      "curriculumNote": "Sequência sugerida: mol e balanceamento, estequiometria, termoquímica, cinética e equilíbrio. Retome pH do módulo 2 após estudar as constantes de equilíbrio."
+      "curriculumNote": "Estude mol e balanceamento, as duas aulas introdutórias de Paulo Valim, excesso/limitante e rendimento, antes de termoquímica, cinética e equilíbrio. Aulas exclusivamente de resolução ainda precisam de curadoria."
     },
     {
       "id": "mod-quimica-05",
@@ -6798,6 +6818,22 @@
           "scopeNote": "Concentração comum, densidade, título, molaridade e ppm; diluição ainda necessita de recurso específico.",
           "playbackVerified": false,
           "publishedAt": "2020-09-16"
+        },
+        {
+          "youtubeId": "d-b3W5ELkzw",
+          "title": "Diluição e mistura de soluções",
+          "channel": "Química com Prof. Paulo Valim",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=d-b3W5ELkzw",
+          "scopeNote": "Complementa concentração e solubilidade. Título, canal e data identificados no índice público do YouTube em 04/12/2026; reprodução não testada.",
+          "playbackVerified": false,
+          "publishedAt": "2022-05-03"
         }
       ]
     },
@@ -7014,6 +7050,54 @@
           "metadataSourceUrl": "https://blogdoenem.com.br/estequiometria-quimica-enem/",
           "scopeNote": "Página do Blog do Enem identifica a professora Larissa Santos e vincula este vídeo. A abertura direta falhou; manter pendente.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "cQUfUtHpuos",
+          "title": "Introdução ao cálculo estequiométrico — parte 1",
+          "channel": "Química com Prof. Paulo Valim",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=cQUfUtHpuos",
+          "scopeNote": "Equações, balanceamento e proporções. Descrição do vídeo confirma sequência em duas partes.",
+          "playbackVerified": false,
+          "publishedAt": "2013-10-28"
+        },
+        {
+          "youtubeId": "W6_yFulL4cs",
+          "title": "Introdução ao cálculo estequiométrico — parte 2",
+          "channel": "Química com Prof. Paulo Valim",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=W6_yFulL4cs",
+          "scopeNote": "Relações de massa molar e proporções; continuação indicada na descrição pública.",
+          "playbackVerified": false,
+          "publishedAt": "2013-10-28"
+        },
+        {
+          "youtubeId": "zk3Jlw7Fdbs",
+          "title": "Estequiometria com rendimento",
+          "channel": "Professor Gabriel Cabral",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=zk3Jlw7Fdbs",
+          "scopeNote": "Complemento de rendimento teórico e real; título e autoria identificados no YouTube, sem revisão integral.",
+          "playbackVerified": false,
+          "publishedAt": "2020-05-04"
         }
       ]
     },
