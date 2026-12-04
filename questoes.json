@@ -3246,7 +3246,8 @@
       "To replace all local supermarkets.",
       "To bring residents together while producing food.",
       "To create a private business for tourists.",
-      "To prevent children from attending school."
+      "To prevent children from attending school.",
+      "To sell the entire harvest to local restaurants."
     ],
     "a": 1,
     "e": "The text explains that residents work together, grow vegetables and share knowledge. The central purpose is community cooperation and local food production.",
@@ -3258,7 +3259,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q102",
@@ -3272,10 +3274,11 @@
       "Expensive.",
       "Trustworthy.",
       "Temporary.",
-      "Unusual."
+      "Unusual.",
+      "Popular."
     ],
     "a": 1,
-    "e": "“Reliable” means dependable: something or someone that can be trusted. In a reading question, the surrounding sentence helps narrow the meaning; here, the reference to information that can be trusted supports “trustworthy”. The other options describe price, duration or unusualness, none of which expresses reliability.",
+    "e": "“Reliable” means dependable: something or someone that can be trusted. In a reading question, the surrounding sentence helps narrow the meaning; here, the reference to information that can be trusted supports “trustworthy”. The other options describe price, duration or unusualness, none of which expresses reliability. Popularity does not necessarily imply reliability.",
     "apoio": "Before sharing a news story, readers should check whether the source is reliable. A careful reader looks for the author, the date and evidence that supports the information.",
     "origemTipo": "autoral",
     "perfilCobranca": [
@@ -3284,7 +3287,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q103",
@@ -3298,10 +3302,11 @@
       "Public transportation can reduce some environmental problems.",
       "Cars are always faster than buses.",
       "Cities should close all streets to pedestrians.",
-      "Bicycles are not useful in urban areas."
+      "Bicycles are not useful in urban areas.",
+      "Public transportation is mainly a way to increase car ownership."
     ],
     "a": 0,
-    "e": "The passage presents public transportation as a way to reduce traffic and pollution, while acknowledging that it needs planning and investment.",
+    "e": "The passage presents frequent, safe and accessible public transportation as an alternative to private cars that can reduce traffic and air pollution. The other choices either contradict the passage or introduce claims it does not make.",
     "apoio": "Public transportation is an important part of sustainable cities. When buses and trains are frequent, safe and accessible, more people may choose them instead of using private cars. This can reduce traffic and air pollution.",
     "origemTipo": "autoral",
     "perfilCobranca": [
@@ -3310,7 +3315,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q104",
@@ -3324,10 +3330,11 @@
       "The researchers.",
       "The urban trees.",
       "The roads.",
-      "The buildings."
+      "The buildings.",
+      "The local species."
     ],
     "a": 1,
-    "e": "To identify a pronoun reference, look back for an antecedent that agrees in number and makes sense in the sentence. “They” is plural, and the previous sentence presents “urban trees” as the subject. The sentence says that these trees help protect local species, so “They” refers to the trees, not to the researchers, roads or buildings.",
+    "e": "To identify a pronoun reference, look back for an antecedent that agrees in number and makes sense in the sentence. “They” is plural, and the previous sentence presents “urban trees” as the subject. The sentence says that these trees help protect local species, so “They” refers to the trees, not to the researchers, roads or buildings. The local species are the beneficiaries of the protection, not the antecedent of “They”.",
     "apoio": "Urban trees provide shade and make streets more comfortable. They also help protect local species by offering food and shelter to birds and insects.",
     "origemTipo": "autoral",
     "perfilCobranca": [
@@ -3336,7 +3343,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q105",
@@ -3379,7 +3387,8 @@
       "An action that began in the past and continues to the present.",
       "An action that will certainly happen tomorrow.",
       "A completed action with no relation to the present.",
-      "A habitual action in the distant past."
+      "A habitual action in the distant past.",
+      "An action in progress at a specific moment in the past."
     ],
     "a": 0,
     "e": "The present perfect with “for” indicates a situation that started in the past and continues up to now.",
@@ -3391,7 +3400,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q107",
@@ -3405,7 +3415,8 @@
       "The speaker rejects every digital tool.",
       "The speaker believes technology is useful when used critically.",
       "The speaker thinks printed books should disappear.",
-      "The speaker considers online information always accurate."
+      "The speaker considers online information always accurate.",
+      "The speaker believes technical convenience is more important than accuracy."
     ],
     "a": 1,
     "e": "The text recognizes the benefits of digital tools but warns that users should evaluate sources and protect their privacy. This indicates a balanced, critical attitude.",
@@ -3417,7 +3428,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q108",
@@ -3431,7 +3443,8 @@
       "Researchers collected the samples.",
       "The team will analyze the results.",
       "The samples were collected by researchers.",
-      "The students are discussing the results."
+      "The students are discussing the results.",
+      "The researchers have stored the samples."
     ],
     "a": 2,
     "e": "“Were collected” is a passive construction: the subject receives the action, and the agent is introduced by “by”.",
@@ -3443,7 +3456,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q109",
@@ -3457,7 +3471,8 @@
       "Invite people to participate in a local event.",
       "Report the result of a scientific experiment.",
       "Advertise a new electronic device.",
-      "Give instructions for preparing a meal."
+      "Give instructions for preparing a meal.",
+      "Recruit workers for a permanent cleaning job."
     ],
     "a": 0,
     "e": "The purpose of a message is identified by its communicative function, not merely by isolated words. The information about a date, a place and an activity, together with an invitation addressed to residents, indicates that the message encourages people to attend a local event. It is not reporting research, advertising a device or giving cooking instructions.",
@@ -3469,7 +3484,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q110",
@@ -3483,10 +3499,11 @@
       "Increase.",
       "Decrease.",
       "Collect.",
-      "Replace."
+      "Replace.",
+      "Measure."
     ],
     "a": 1,
-    "e": "In this context, “reduce” means to make the amount or level of something smaller. “Decrease” preserves that meaning: an initiative that reduces waste aims to generate or leave less waste. “Increase” expresses the opposite idea, while “collect” and “replace” describe different actions.",
+    "e": "In this context, “reduce” means to make the amount or level of something smaller. “Decrease” preserves that meaning: an initiative that reduces waste aims to generate or leave less waste. “Increase” expresses the opposite idea, while “collect” and “replace” describe different actions. Measuring waste does not necessarily make its amount smaller.",
     "apoio": "The initiative aims to reduce waste by encouraging people to repair objects, reuse materials and recycle products whenever possible.",
     "origemTipo": "autoral",
     "perfilCobranca": [
@@ -3495,7 +3512,8 @@
     ],
     "prioridadeEdital": "alinhada",
     "prioridadeTreino": "nucleo",
-    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027."
+    "justificativaPrioridade": "Disciplina contemplada diretamente na matriz de provas da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   },
   {
     "id": "q111",
