@@ -473,6 +473,26 @@ function updateArchiveScore(examId,dayId){
  const el=document.getElementById("archive-score");
  if(el)el.textContent=s.answered+"/"+s.valid+" questões válidas respondidas · "+s.verifiedCorrect+"/"+s.verifiedChecked+" acertos com gabaritos verificados ("+s.verifiedAvailable+" gabaritos verificados disponíveis) · "+s.manualCorrect+"/"+s.manualChecked+" acertos com gabaritos manuais · "+s.ungraded+" aguardando gabarito · "+s.annulled+" anuladas (excluídas)";
 }
+async function loadOfficialResolutions(paper){
+ const target=document.getElementById("archive-video-summary"),owner=S.user;
+ if(!target||!HISTORICAL_QUESTION_DATA||!paper)return;
+ const active=()=>S.user===owner&&S.view==="archive"&&document.getElementById("archive-video-summary")===target;
+ try{
+  const [mod,response]=await Promise.all([import("/assets/official-resolutions.mjs"),fetch("/catalogo_videoaulas.json",{cache:"no-store"})]);
+  if(!response.ok)throw Error("Catálogo indisponível.");
+  const raw=await response.json();
+  if(!active())return;
+  const entries=mod.paperResolutions(mod.resolutionIndex(raw,HISTORICAL_QUESTION_DATA),paper);
+  target.textContent=entries.length+" de "+paper.day.questions+" questões deste caderno com resolução em vídeo validada. Apenas correspondências exatas são exibidas.";
+  for(const entry of entries){
+   const row=document.getElementById("archive-video-"+entry.questionNumber);
+   if(!row)continue;
+   const a=document.createElement("a");a.href=mod.resolutionUrl(entry);a.target="_blank";a.rel="noopener noreferrer";a.textContent="Ver resolução em vídeo";
+   const note=document.createElement("p");note.className="m";note.textContent=entry.channel+" · conferido em "+entry.checkedAt;
+   row.replaceChildren(a,note);
+  }
+ }catch{if(active())target.textContent="Não foi possível carregar as resoluções. O caderno e a folha de respostas continuam disponíveis."}
+}
 async function renderArchive(){
  if(!HISTORICAL_QUESTION_DATA){
   const owner=S.user;
@@ -494,18 +514,18 @@ async function renderArchive(){
  '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Abrir caderno oficial (PDF)</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">Consultar publicação do gabarito oficial</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Site da edição</a></div>'+
  '<p class="m">'+esc(day.answerInfo)+' O portal oficial pode exigir autenticação para exibir o gabarito individual. Esta plataforma não armazena nem solicita suas credenciais.</p>'+
  '<p class="m">Somente questões objetivas. Os gabaritos verificados correspondem ao caderno vinculado. Gabaritos manuais são contabilizados separadamente. Questões anuladas não entram no aproveitamento.</p>'+
- '<h3>Folha de respostas</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
+ '<h3>Folha de respostas</h3><p id="archive-video-summary" class="m" role="status">Consultando resoluções em vídeo…</p><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
  Array.from({length:day.questions},(_,i)=>{
   const n=i+1,x=data[n]||{},q=paper.questions.get(n),k=archiveKey(q,x);
   const opts=(field)=>["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x[field]===v?'selected':'')+'>'+v+'</option>').join("");
   const handler=field=>'saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\''+field+'\',this.value)';
-  return '<div class="card" style="padding:9px;margin:0"><b>Question '+n+'</b>'+(q?'<p class="m">'+esc(q.discipline)+' · '+esc(q.topic)+'</p>':'')+
+  return '<div class="card" style="padding:9px;margin:0"><b>Questão '+n+'</b>'+(q?'<p class="m">'+esc(q.discipline)+' · '+esc(q.topic)+'</p>':'')+
    (k.kind==="annulled"?'<p>Anulada</p>':'<label class="m" for="archive-a-'+n+'">Sua resposta</label><select id="archive-a-'+n+'" aria-label="Your answer to question '+n+'" onchange="'+handler("answer")+'"><option value="">Em branco</option>'+opts("answer")+'</select>'+
    (k.kind==="verified"?'<p class="m">Gabarito oficial (verificado)</p>':'<label class="m" for="archive-k-'+n+'">Gabarito manual</label><select id="archive-k-'+n+'" aria-label="Manual key for question '+n+'" onchange="'+handler("key")+'"><option value="">Não informado</option>'+opts("key")+'</select>'))+
-   '<p class="m" id="archive-status-'+n+'" aria-live="polite">'+esc(archiveRowStatus(q,x))+'</p></div>';
+   '<p class="m" id="archive-status-'+n+'" aria-live="polite">'+esc(archiveRowStatus(q,x))+'</p><div id="archive-video-'+n+'"></div></div>';
  }).join("")+
  '</div><p class="m">As respostas são salvas neste dispositivo para a conta conectada. Entram no backup de estudos, mas ainda não são sincronizadas na nuvem.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
- shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();
+ shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();void loadOfficialResolutions(paper);
 }
 
 /* ===== BANCO DE QUESTÕES AUTORAIS ===== */

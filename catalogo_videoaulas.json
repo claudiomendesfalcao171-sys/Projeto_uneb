@@ -3555,5 +3555,67 @@
         "note": "Projeto institucional de leituras comentadas das dez obras indicadas para 2025, realizado em novembro e dezembro de 2024. Os links individuais das gravações ainda não foram confirmados; o canal não conta como videoaula."
       }
     ]
-  }
+  },
+  "officialResolutionPapers": [
+    {
+      "paperId": "uneb-2024:day1",
+      "bookletVersion": "matriz",
+      "officialSourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
+      "totalQuestions": 45
+    },
+    {
+      "paperId": "uneb-2024:day2",
+      "bookletVersion": "matriz",
+      "officialSourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+      "totalQuestions": 40
+    },
+    {
+      "paperId": "uneb-2025:day1",
+      "bookletVersion": "matriz",
+      "officialSourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+      "totalQuestions": 45
+    },
+    {
+      "paperId": "uneb-2025:day2",
+      "bookletVersion": "matriz",
+      "officialSourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+      "totalQuestions": 40
+    },
+    {
+      "paperId": "uneb-2026:day1",
+      "bookletVersion": "matriz",
+      "officialSourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf",
+      "totalQuestions": 45
+    },
+    {
+      "paperId": "uneb-2026:day2",
+      "bookletVersion": "matriz",
+      "officialSourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf",
+      "totalQuestions": 40
+    },
+    {
+      "paperId": "uneb-2022-2:day1",
+      "bookletVersion": "1",
+      "officialSourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+      "totalQuestions": 45
+    },
+    {
+      "paperId": "uneb-2022-2:day2",
+      "bookletVersion": "3",
+      "officialSourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-3-SEGUNDO-DIA-ok.pdf",
+      "totalQuestions": 40
+    },
+    {
+      "paperId": "uneb-2023:day1",
+      "bookletVersion": "3",
+      "officialSourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_1_MODELO_3_final.pdf",
+      "totalQuestions": 45
+    },
+    {
+      "paperId": "uneb-2023:day2",
+      "bookletVersion": "2",
+      "officialSourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+      "totalQuestions": 40
+    }
+  ]
 }
