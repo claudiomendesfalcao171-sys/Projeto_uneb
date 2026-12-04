@@ -45,7 +45,9 @@
         },
         {
           "label": "Intertextualidade e formas do discurso",
-          "topics": [],
+          "topics": [
+            "Intertextualidade e paródia"
+          ],
           "pattern": "Paráfrase, paródia, citação e formas direta, indireta e indireta livre ainda precisam de itens específicos."
         }
       ]
@@ -250,7 +252,9 @@
         },
         {
           "label": "Espaço agrário, indústria, energia e redes de transporte",
-          "topics": [],
+          "topics": [
+            "Logística, transportes e produção agropecuária"
+          ],
           "pattern": "Analisar produção, estrutura fundiária, fontes energéticas, circulação e impactos socioambientais."
         }
       ]
@@ -320,7 +324,9 @@
         },
         {
           "label": "Sistemas lineares, matrizes e determinantes",
-          "topics": [],
+          "topics": [
+            "Sistemas lineares e matrizes"
+          ],
           "pattern": "Resolver situações com sistemas e interpretar operações matriciais e determinantes."
         },
         {
@@ -381,7 +387,9 @@
         },
         {
           "label": "Movimento harmônico simples e fenômenos ondulatórios",
-          "topics": [],
+          "topics": [
+            "Ondulatória e acústica"
+          ],
           "pattern": "Relacionar período, frequência, amplitude, comprimento de onda e velocidade."
         }
       ]
@@ -430,7 +438,9 @@
         },
         {
           "label": "Química orgânica: funções, nomenclatura e propriedades",
-          "topics": [],
+          "topics": [
+            "Funções orgânicas: ésteres e esterificação"
+          ],
           "pattern": "Reconhecer funções orgânicas, propriedades e aplicações a partir de estruturas."
         }
       ]
@@ -450,7 +460,8 @@
         {
           "label": "Divisão celular, genética e hereditariedade",
           "topics": [
-            "Genética"
+            "Genética",
+            "Equilíbrio de Hardy-Weinberg"
           ],
           "pattern": "Interpretar transmissão de características e variabilidade."
         },
