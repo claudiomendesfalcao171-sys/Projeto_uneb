@@ -454,7 +454,7 @@
       "questoesComplementares": 9,
       "questoesDificeis": 3,
       "alternativasDeCincoOpcoes": 73,
-      "nota": "Três questões autorais difíceis foram acrescentadas em probabilidade condicional, circuitos elétricos e estequiometria com reagente limitante. A classificação de dificuldade foi recalibrada para não confundir aplicação direta de conceitos com problemas multietapas. Todas as questões adicionadas são inéditas e vinculadas à matriz, sem alegação de incidência histórica. Auditoria pedagógica de 03/12/2026: explicações ampliadas em 27 itens, q54 substituída para eliminar repetição temática com q94 e distribuição de posições do gabarito registrada como pendência de versionamento. Segunda rodada: explicações curtas de q35, q66, q69, q70, q72, q87, q88, q89, q102, q104, q109 e q110 ampliadas; nenhuma explicação do banco ficou abaixo de 100 caracteres."
+      "nota": "Três questões autorais difíceis foram acrescentadas em probabilidade condicional, circuitos elétricos e estequiometria com reagente limitante. A classificação de dificuldade foi recalibrada para não confundir aplicação direta de conceitos com problemas multietapas. Todas as questões adicionadas são inéditas e vinculadas à matriz, sem alegação de incidência histórica. Auditoria pedagógica de 03/12/2026: explicações ampliadas em 27 itens, q54 substituída para eliminar repetição temática com q94 e distribuição de posições do gabarito registrada como pendência de versionamento. Segunda rodada: explicações curtas de q35, q66, q69, q70, q72, q87, q88, q89, q102, q104, q109 e q110 ampliadas; nenhuma explicação do banco ficou abaixo de 100 caracteres. Implementada randomização das alternativas por sessão, com mapeamento para índices canônicos e persistência da ordem em rascunhos de simulados."
     },
     "auditoriaQualidadePedagogica": {
       "data": "2026-12-03",
@@ -510,8 +510,25 @@
         "3": 16,
         "4": 1
       },
-      "alertaDistribuicao": "A alternativa B é a resposta correta em 92 de 188 questões; A=23, C=56, D=16 e E=1. A concentração é real, mas as questões antigas não devem ser reordenadas sem versionar as alternativas, pois isso poderia alterar a correção de tentativas já registradas.",
-      "nota": "A auditoria não encontrou enunciados exatamente duplicados. Foram ampliadas explicações de 27 questões introdutórias e substituída q54, que repetia o conteúdo factual da q94 sobre a Lei Áurea, por uma questão sobre o parlamentarismo às avessas. A análise de semelhança temática continua qualitativa e não equivale a uma revisão humana integral. Na segunda rodada, as 12 explicações restantes abaixo de 100 caracteres foram ampliadas; o banco ficou sem explicações abaixo desse limite."
+      "alertaDistribuicao": "A ordem canônica do arquivo permanece B=92, C=56, A=23, D=16 e E=1. Para evitar padrão visível ao estudante, a interface embaralha as alternativas em cada sessão e remapeia os índices antes da sincronização. A distribuição canônica é mantida para integridade e compatibilidade.",
+      "nota": "A auditoria não encontrou enunciados exatamente duplicados. Foram ampliadas explicações de 27 questões introdutórias e substituída q54, que repetia o conteúdo factual da q94 sobre a Lei Áurea, por uma questão sobre o parlamentarismo às avessas. A análise de semelhança temática continua qualitativa e não equivale a uma revisão humana integral. Na segunda rodada, as 12 explicações restantes abaixo de 100 caracteres foram ampliadas; o banco ficou sem explicações abaixo desse limite.",
+      "randomizacaoAlternativas": {
+        "status": "implementada",
+        "estrategia": "Embaralhamento independente das alternativas em cada sessão, usando Fisher–Yates",
+        "escopo": [
+          "treino por assunto",
+          "treino adaptativo",
+          "revisão",
+          "questões favoritas",
+          "simulados configuráveis",
+          "simulados no formato UNEB"
+        ],
+        "bancoOriginalPreservado": true,
+        "correcao": "O índice selecionado na ordem exibida é convertido para o índice canônico antes da sincronização; o gabarito é remapeado na sessão.",
+        "retomada": "Os simulados salvam a permutação de cada questão e restauram a mesma ordem ao retomar.",
+        "compatibilidade": "Rascunhos antigos sem metadados de embaralhamento são retomados na ordem original para preservar respostas já marcadas.",
+        "ressalva": "A distribuição fica aleatória por sessão; não se altera nem se promete uma distribuição exata A–E em cada simulado."
+      }
     }
   },
   "proximaPrioridadeTecnica": "Com a auditoria temática das seis provas concluída e o banco ampliado para 169 questões, a próxima etapa é preencher lacunas específicas da matriz: trigonometria e resolução de triângulos, divisão celular/reprodução/desenvolvimento, história medieval e formação do mundo islâmico, além de ampliar leitura e vocabulário contextual em Inglês. Manter a autoria explícita e não importar texto de provas protegidas.",
