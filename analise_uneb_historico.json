@@ -277,9 +277,8 @@
     "A edição UNEB 2024, 2º dia, foi classificada integralmente (40/40); a amostra de uma edição ainda não permite generalizar incidência histórica para todas as provas.",
     "UNEB 2025, 2º dia: as 40 questões foram identificadas e classificadas tematicamente; a questão 26 foi anulada. Nenhuma letra de gabarito foi inferida, pois o definitivo é individualizado.",
     "UNEB 2026, 2º dia: as 40 posições foram classificadas; a questão 4 está anulada. A distribuição temática é uma descrição desta edição, não uma medida de incidência histórica geral.",
-    "UNEB 2026, 1º dia: classificação temática parcial de 41/45 questões; Q7–10 de Língua Portuguesa/Literatura permanecem pendentes. A Q42 de Geografia está anulada. Não tratar os temas desta edição isolada como incidência histórica.",
     "UNEB 2026, 1º dia: 45/45 questões catalogadas, mas a Q42 está anulada. Q7–15 possuem confiança média por terem sido conferidas em transcrição indexada de espelho, já que o PDF oficial não pôde ser aberto diretamente nesta consulta.",
-    "UNEB 2025, 1º dia: a página oficial confirma a publicação do caderno de Inglês e o endereço do PDF foi identificado, mas o arquivo integral não foi acessado. Pistas de fontes secundárias não são tratadas como classificação nem incidência."
+    "UNEB 2025, 1º dia: o PDF oficial está identificado e parcialmente indexado, mas a abertura/download integral falharam. Nenhuma das 45 questões foi classificada; trechos isolados não são evidência suficiente."
   ],
   "principiosSelecaoBanco": [
     "Prioridade 1: questões oficiais da UNEB, identificadas por edição, dia, disciplina, número e link para o caderno/gabarito oficial.",
@@ -528,7 +527,12 @@
     "questoesValidas": null,
     "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
     "sourcePage": "https://vestibular2025.uneb.br/?p=149",
-    "observacao": "A página oficial confirma a publicação das versões Inglês, Espanhol e Francês; o link direto da matriz de Inglês foi identificado em indexação do domínio oficial. A abertura/download do PDF integral falhou nesta rodada. Nenhuma questão do 1º dia de 2025 está validada individualmente nesta auditoria."
+    "observacao": "A página oficial confirma as versões Inglês, Espanhol e Francês; o link direto da matriz de Inglês foi identificado no domínio oficial. A indexação retorna apenas trechos do documento (incluindo páginas 10 e 23); a abertura e o download integral falharam. Nenhuma questão do 1º dia de 2025 está validada individualmente nesta auditoria.",
+    "tentativasAcesso": [
+      "A indexação do domínio oficial retornou o PDF matriz e trechos associados às páginas 10 e 23.",
+      "A abertura direta do PDF e da página oficial falhou nas ferramentas de consulta; o download do arquivo integral também falhou.",
+      "Os trechos indexados não cobrem as 45 questões integralmente e, portanto, não sustentam classificação individual."
+    ]
   },
   "pistasSecundariasPendentes": {
     "ano": 2025,
