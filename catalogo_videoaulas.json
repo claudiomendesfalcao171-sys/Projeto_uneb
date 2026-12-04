@@ -2767,6 +2767,22 @@
           "verificationLevel": "candidate",
           "metadataSourceUrl": "https://www.todoestudo.com.br/ingles/falsos-cognatos-em-ingles",
           "scopeNote": "Identificado por fonte educacional; acesso direto ao YouTube não confirmado."
+        },
+        {
+          "youtubeId": "WXF060FKLyA",
+          "title": "Aula de Inglês — Falsos Cognatos",
+          "channel": "professordecalculo — professor Cezar",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=WXF060FKLyA",
+          "scopeNote": "Descrição pública identifica aula introdutória sobre false friends. Complementar interpretação em contexto de vestibular. A aula antiga permanece candidata, sem reprodução confirmada.",
+          "playbackVerified": false,
+          "publishedAt": "2014-02-22"
         }
       ]
     },
@@ -3131,6 +3147,22 @@
           "verificationLevel": "candidate",
           "metadataSourceUrl": "https://blogdoenem.com.br/aula-independencia-da-bahia/",
           "scopeNote": "Fonte educacional identifica o vídeo; acesso direto ao YouTube não confirmado."
+        },
+        {
+          "youtubeId": "TNAPsaAs_DU",
+          "title": "TV UFBA .DOC — Independência da Bahia",
+          "channel": "TV UFBA",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=TNAPsaAs_DU",
+          "scopeNote": "Documentário com o professor Adalberto Santos sobre memória, cultura e significado histórico do Dois de Julho. Recurso de entrada; complementar cronologia e participação social com aula específica. Reprodução não testada.",
+          "playbackVerified": false,
+          "publishedAt": "2014-07-09"
         }
       ]
     },
@@ -3214,6 +3246,22 @@
           "verificationLevel": "candidate",
           "metadataSourceUrl": "https://blogdoenem.com.br/aula-independencia-da-bahia/",
           "scopeNote": "Complemento sobre o processo de independência na Bahia."
+        },
+        {
+          "youtubeId": "TNAPsaAs_DU",
+          "title": "TV UFBA .DOC — Independência da Bahia",
+          "channel": "TV UFBA",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=TNAPsaAs_DU",
+          "scopeNote": "Documentário com o professor Adalberto Santos sobre memória, cultura e significado histórico do Dois de Julho. Recurso de entrada; complementar cronologia e participação social com aula específica. Reprodução não testada.",
+          "playbackVerified": false,
+          "publishedAt": "2014-07-09"
         }
       ]
     },
@@ -4364,6 +4412,21 @@
           "verificationLevel": "candidate",
           "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
           "scopeNote": "Recurso introdutório compartilhado sobre grandezas e unidades. Não representa a cobertura de toda a Física.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "A4wFJ_np1Z0",
+          "title": "Grandezas físicas e unidades de medida",
+          "channel": "Professor Thiago Calza",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=A4wFJ_np1Z0",
+          "scopeNote": "Aula de entrada em Física, grandezas, SI e notação científica, compartilhada com o tópico específico. Não equivale a cobertura integral da disciplina.",
           "playbackVerified": false
         }
       ]
