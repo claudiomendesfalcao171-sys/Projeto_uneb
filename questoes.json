@@ -5891,7 +5891,11 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Questão autoral de leitura contextualizada, avaliando a relação lógico-semântica estabelecida por um conector.",
+    "perfilCobranca": [
+      "identificar a relação lógico-semântica de conectores",
+      "interpretar concessão e contraste no contexto",
+      "inferir o efeito de sentido de uma escolha lexical"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2024-2026",
     "notaProveniencia": "Questão inédita e autoral, com texto original elaborado para avaliar leitura e interpretação; não reproduz enunciado, alternativa ou material de prova oficial.",
@@ -5922,7 +5926,11 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "perfilCobranca": "Questão autoral com texto original e inferência sustentada por evidências explícitas, evitando extrapolações além do trecho.",
+    "perfilCobranca": [
+      "localizar evidências explícitas em texto em inglês",
+      "formular inferências sem extrapolar o texto",
+      "distinguir ideia central e informação de apoio"
+    ],
     "prioridadeEdital": "alinhada",
     "estiloBanca": "uneb-2024-2026",
     "notaProveniencia": "Questão inédita e autoral, com texto original elaborado para avaliar leitura e interpretação; não reproduz enunciado, alternativa ou material de prova oficial.",
