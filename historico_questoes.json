@@ -1591,7 +1591,7 @@
       "totalQuestions": 40,
       "classifiedQuestions": 40,
       "coverageStatus": "completa",
-      "note": "As 40 questões do segundo dia foram catalogadas. A classificação temática foi confrontada com trechos indexados do caderno oficial para Matemática (Q1–15) e para Ciências da Natureza (Q16–26); a Q26 consta expressamente como anulada. As questões Q27–40 ainda dependem de conferência individual mais detalhada. A consulta oficial é individualizada na área do candidato, por isso as letras do gabarito definitivo não foram preenchidas.",
+      "note": "As 40 questões do segundo dia foram catalogadas e confrontadas com trechos indexados do caderno oficial. Matemática (Q1–15), Física (Q16–23), Química (Q24–31) e Biologia (Q32–40) tiveram suas classificações temáticas verificadas; a Q26 consta expressamente como anulada. Restam 39 questões válidas. As letras do gabarito definitivo não foram preenchidas, pois a consulta oficial é individualizada na área do candidato.",
       "questions": [
         {
           "number": 1,
@@ -1939,10 +1939,10 @@
           "skill": "Comparar modelos atômicos e avaliar a validade de conjuntos de números quânticos.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search1"
         },
         {
           "number": 28,
@@ -1952,10 +1952,10 @@
           "skill": "Balancear combustão e relacionar massa de combustível à quantidade de oxigênio.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search1"
         },
         {
           "number": 29,
@@ -1965,10 +1965,10 @@
           "skill": "Reconhecer funções, nomenclatura e propriedades estruturais de compostos orgânicos.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search3"
         },
         {
           "number": 30,
@@ -1978,10 +1978,10 @@
           "skill": "Calcular volume de solução concentrada necessário para preparar solução de concentração definida.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search3"
         },
         {
           "number": 31,
@@ -1991,10 +1991,10 @@
           "skill": "Classificar compostos inorgânicos e analisar reações de neutralização.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search3"
         },
         {
           "number": 32,
@@ -2004,10 +2004,10 @@
           "skill": "Relacionar hipóxia, secreção de eritropoietina e aumento da produção de hemácias.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn305353search0"
         },
         {
           "number": 33,
@@ -2017,23 +2017,23 @@
           "skill": "Calcular frequência de heterozigotos a partir da frequência de um fenótipo recessivo.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn305353search0"
         },
         {
           "number": 34,
           "discipline": "Biologia",
           "topic": "Evolução biológica",
-          "subtopic": "Irradiação adaptativa e homologia",
-          "skill": "Interpretar semelhanças anatômicas entre mamíferos e processos evolutivos.",
+          "subtopic": "Estruturas homólogas e evolução divergente",
+          "skill": "Interpretar semelhanças anatômicas entre membros de mamíferos como evidência de ancestralidade comum e evolução divergente.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn305353search0"
         },
         {
           "number": 35,
@@ -2043,10 +2043,10 @@
           "skill": "Relacionar o pH de um órgão digestório à digestão predominante de nutrientes.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search0"
         },
         {
           "number": 36,
@@ -2056,10 +2056,10 @@
           "skill": "Reconhecer características diagnósticas dos artrópodes.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search0"
         },
         {
           "number": 37,
@@ -2069,10 +2069,10 @@
           "skill": "Calcular probabilidade de descendência afetada a partir de histórico familiar.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search0"
         },
         {
           "number": 38,
@@ -2082,10 +2082,10 @@
           "skill": "Explicar como a remoção de dióxido de carbono pela vegetação influencia o aquecimento global.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search2"
         },
         {
           "number": 39,
@@ -2095,10 +2095,10 @@
           "skill": "Relacionar controle estomático, transpiração e conservação de água.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search2"
         },
         {
           "number": 40,
@@ -2108,18 +2108,13 @@
           "skill": "Associar organelas celulares às suas funções.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn623791search2"
         }
       ],
-      "sourceNotes": [
-        "PDF oficial da matriz do segundo dia, localizado no domínio vestibular2025.uneb.br e indexado diretamente.",
-        "A página oficial de espelhos pós-recursos confirma a publicação do caderno do segundo dia e o acesso individual ao gabarito definitivo.",
-        "A classificação temática foi apoiada por índices educacionais secundários; enunciados, alternativas e letras de gabarito não foram armazenados.",
-        "Q26 permanece marcada como anulada."
-      ],
+      "sourceNotes": "Fonte primária: caderno oficial matriz do segundo dia. A conferência questão a questão utilizou trechos indexados do próprio PDF oficial; a abertura integral do arquivo pelo navegador de pesquisa não foi possível. As letras do gabarito exibidas em alguns índices não foram transcritas como gabarito oficial definitivo.",
       "annulledQuestions": [
         26
       ],
@@ -3324,7 +3319,7 @@
         ]
       }
     ],
-    "observacao": "As contagens válidas excluem Q26 (2025) e Q4, Q10 e Q11 (2026); em 2024, nenhuma questão do segundo dia foi registrada como anulada."
+    "observacao": "As contagens válidas excluem Q26 (2025) e Q4, Q10 e Q11 (2026); em 2024, nenhuma questão do segundo dia foi registrada como anulada. As classificações do caderno de 2025 foram confrontadas com trechos indexados do PDF oficial."
   },
   "comparativeFirstDay": {
     "sampleYears": [
