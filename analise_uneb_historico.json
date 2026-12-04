@@ -425,7 +425,24 @@
       },
       "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por área. As questões complementares de Filosofia/Sociologia ficam fora da matriz nuclear; itens da matriz sem etiquetas representam lacunas que ainda precisam de questões."
     },
-    "questoesAutoria": "Todas as questões do banco são autorais; as classificações históricas servem para orientar habilidades e temas, não para reproduzir provas oficiais."
+    "questoesAutoria": "Todas as questões do banco são autorais; as classificações históricas servem para orientar habilidades e temas, não para reproduzir provas oficiais.",
+    "ultimaRevisaoBanco": {
+      "data": "2026-12-03",
+      "questoesAdicionadas": [
+        "q158",
+        "q159",
+        "q160",
+        "q161",
+        "q162",
+        "q163"
+      ],
+      "quantidadeTotal": 163,
+      "questoesNucleo": 154,
+      "questoesComplementares": 9,
+      "questoesDificeis": 9,
+      "alternativasDeCincoOpcoes": 48,
+      "nota": "As seis novas questões são autorais, foram classificadas como difíceis e vinculadas à matriz curricular. As expectativas dos testes foram atualizadas para refletir os novos quantitativos."
+    }
   },
   "proximaPrioridadeTecnica": "Completar os quatro eixos ainda sem questões específicas: classes de palavras/formação de palavras em Inglês, mundo feudal e formação do mundo islâmico, trigonometria/resolução de triângulos e divisão celular/reprodução/desenvolvimento. Em seguida, elevar a proporção de itens difíceis e revisar a fila de 69 classificações históricas de confiança média.",
   "acervoVerificado": {
