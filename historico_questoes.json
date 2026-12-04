@@ -346,9 +346,11 @@
           "subtopic": "Dinâmica ambiental e interpretação de fenômenos geográficos",
           "skill": "Interpretar fenômeno geográfico a partir de dados e representação temática.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf",
-          "status": "classificada"
+          "status": "classificada",
+          "sourceEvidence": "turn806114search46",
+          "sourceNotes": "Questão localizada no PDF oficial da matriz; o enunciado e as alternativas confirmam interpretação de climogramas e fatores geográficos."
         },
         {
           "number": 31,
@@ -1027,13 +1029,7 @@
       "classifiedQuestions": 45,
       "coverageStatus": "completa",
       "note": "As 45 questões foram classificadas tematicamente com base em trechos indexados do PDF oficial da versão Inglês. A questão 18 está anulada, resultando em 44 questões válidas. A abertura e o download integral do PDF continuam indisponíveis; não foram registrados gabaritos.",
-      "sourceNotes": [
-        "A página oficial de espelhos pós-recursos lista as versões Inglês, Espanhol e Francês e o caderno do 2º dia.",
-        "Trechos indexados do PDF oficial em inglês cobrem as 45 questões, incluindo os blocos Q1–15, Q16–25 e Q26–45.",
-        "Q7 e Q8 foram confirmadas em trechos indexados das páginas 6 e 7 da versão Inglês; Q9, na página 8.",
-        "Q18 foi identificada como anulada no próprio PDF oficial em inglês.",
-        "Classificação temática, não reprodução de enunciados ou alternativas; letras de gabarito não foram registradas."
-      ],
+      "sourceNotes": "A página oficial de espelhos pós-recursos lista as versões Inglês, Espanhol e Francês e o caderno do 2º dia.,Trechos indexados do PDF oficial em inglês cobrem as 45 questões, incluindo os blocos Q1–15, Q16–25 e Q26–45.,Q7 e Q8 foram confirmadas em trechos indexados das páginas 6 e 7 da versão Inglês; Q9, na página 8.,Q18 foi identificada como anulada no próprio PDF oficial em inglês.,Classificação temática, não reprodução de enunciados ou alternativas; letras de gabarito não foram registradas. Q6 e Q37–39 foram confirmadas em trechos indexados do PDF oficial; Q40–45 ainda requerem verificação individual.",
       "pendingQuestions": [],
       "questions": [
         {
@@ -1103,10 +1099,11 @@
           "subtopic": "Capitães da Areia: infância, abandono e marginalização",
           "skill": "Interpretar a representação da infância socialmente vulnerabilizada na narrativa.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn347639search2"
+          "sourceEvidence": "turn782001search3",
+          "sourceNotes": "Questão localizada no PDF oficial da matriz; fragmento de Capitães da Areia e comando confirmam a classificação literária/social."
         },
         {
           "number": 7,
@@ -1475,10 +1472,11 @@
           "subtopic": "Darwinismo social",
           "skill": "Identificar a legitimação ideológica do imperialismo por hierarquizações raciais e culturais.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search2"
+          "sourceEvidence": "turn695051search0",
+          "sourceNotes": "Questões localizadas no PDF oficial da matriz; os enunciados confirmam darwinismo social, integração energética amazônica e migração internacional."
         },
         {
           "number": 38,
@@ -1487,10 +1485,11 @@
           "subtopic": "Integração energética e impactos na Amazônia",
           "skill": "Avaliar impactos socioambientais de infraestrutura energética em áreas florestais.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search2"
+          "sourceEvidence": "turn695051search0",
+          "sourceNotes": "Questões localizadas no PDF oficial da matriz; os enunciados confirmam darwinismo social, integração energética amazônica e migração internacional."
         },
         {
           "number": 39,
@@ -1499,10 +1498,11 @@
           "subtopic": "Migração internacional e busca por oportunidades",
           "skill": "Relacionar fluxos migratórios a fatores econômicos e sociais.",
           "officialAnswer": null,
-          "confidence": "média",
+          "confidence": "alta",
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
-          "sourceEvidence": "turn319416search2"
+          "sourceEvidence": "turn695051search0",
+          "sourceNotes": "Questões localizadas no PDF oficial da matriz; os enunciados confirmam darwinismo social, integração energética amazônica e migração internacional."
         },
         {
           "number": 40,
@@ -1601,10 +1601,11 @@
           "skill": "Determinar a posição de uma palavra em uma lista ordenada de anagramas.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search0",
+          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro."
         },
         {
           "number": 2,
@@ -1614,10 +1615,11 @@
           "skill": "Relacionar área da base e volume para determinar a altura de uma pirâmide.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search0",
+          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro."
         },
         {
           "number": 3,
@@ -1627,10 +1629,11 @@
           "skill": "Combinar as relações de uma PA e de uma PG para determinar termos e produto de uma sequência.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search0",
+          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro."
         },
         {
           "number": 4,
@@ -1640,10 +1643,11 @@
           "skill": "Aplicar propriedades de potências e logaritmos para resolver uma situação quantitativa.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search0",
+          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro."
         },
         {
           "number": 5,
@@ -1653,10 +1657,11 @@
           "skill": "Determinar elementos ou combinações de elementos da matriz inversa.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search0",
+          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro."
         },
         {
           "number": 6,
@@ -1666,10 +1671,11 @@
           "skill": "Relacionar preço de custo, preço de venda, lucro e desconto percentual.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search0",
+          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro."
         },
         {
           "number": 7,
@@ -1679,10 +1685,11 @@
           "skill": "Determinar valores desconhecidos a partir da alteração da média de um conjunto.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search1",
+          "sourceNotes": "Questões 7–11 localizadas diretamente no PDF oficial: média aritmética, função quadrática, circunferência e reta, porcentagem aplicada a fórmula e composição de funções."
         },
         {
           "number": 8,
@@ -1692,10 +1699,11 @@
           "skill": "Modelar lucro por função quadrática e determinar seu valor máximo.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search1",
+          "sourceNotes": "Questões 7–11 localizadas diretamente no PDF oficial: média aritmética, função quadrática, circunferência e reta, porcentagem aplicada a fórmula e composição de funções."
         },
         {
           "number": 9,
@@ -1705,10 +1713,11 @@
           "skill": "Determinar comprimento de corda a partir da interseção entre reta e circunferência.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search1",
+          "sourceNotes": "Questões 7–11 localizadas diretamente no PDF oficial: média aritmética, função quadrática, circunferência e reta, porcentagem aplicada a fórmula e composição de funções."
         },
         {
           "number": 10,
@@ -1718,10 +1727,11 @@
           "skill": "Inverter uma fórmula após uma variação percentual de uma grandeza.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search1",
+          "sourceNotes": "Questões 7–11 localizadas diretamente no PDF oficial: média aritmética, função quadrática, circunferência e reta, porcentagem aplicada a fórmula e composição de funções."
         },
         {
           "number": 11,
@@ -1731,10 +1741,11 @@
           "skill": "Aplicar composição e igualdade entre funções para determinar uma razão.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn782001search1",
+          "sourceNotes": "Questões 7–11 localizadas diretamente no PDF oficial: média aritmética, função quadrática, circunferência e reta, porcentagem aplicada a fórmula e composição de funções."
         },
         {
           "number": 12,
@@ -1747,7 +1758,8 @@
           "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "turn622691search2"
+          "sourceEvidence": "turn695051search1",
+          "sourceNotes": "Questões 12–15 localizadas diretamente no PDF oficial: probabilidade combinatória, conjuntos/interseção, matemática financeira e geometria plana."
         },
         {
           "number": 13,
@@ -1760,7 +1772,8 @@
           "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "turn622691search2"
+          "sourceEvidence": "turn695051search1",
+          "sourceNotes": "Questões 12–15 localizadas diretamente no PDF oficial: probabilidade combinatória, conjuntos/interseção, matemática financeira e geometria plana."
         },
         {
           "number": 14,
@@ -1770,10 +1783,11 @@
           "skill": "Modelar uma compra parcelada e o rendimento de uma aplicação para determinar o capital inicial.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn695051search1",
+          "sourceNotes": "Questões 12–15 localizadas diretamente no PDF oficial: probabilidade combinatória, conjuntos/interseção, matemática financeira e geometria plana."
         },
         {
           "number": 15,
@@ -1786,7 +1800,8 @@
           "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "turn622691search2"
+          "sourceEvidence": "turn695051search1",
+          "sourceNotes": "Questões 12–15 localizadas diretamente no PDF oficial: probabilidade combinatória, conjuntos/interseção, matemática financeira e geometria plana."
         },
         {
           "number": 16,
@@ -2114,7 +2129,7 @@
           "sourceEvidence": "turn623791search2"
         }
       ],
-      "sourceNotes": "Fonte primária: caderno oficial matriz do segundo dia. A conferência questão a questão utilizou trechos indexados do próprio PDF oficial; a abertura integral do arquivo pelo navegador de pesquisa não foi possível. As letras do gabarito exibidas em alguns índices não foram transcritas como gabarito oficial definitivo.",
+      "sourceNotes": "Fonte primária: caderno oficial matriz do segundo dia. A conferência questão a questão utilizou trechos indexados do próprio PDF oficial; a abertura integral do arquivo pelo navegador de pesquisa não foi possível. As letras do gabarito exibidas em alguns índices não foram transcritas como gabarito oficial definitivo. Revisão das questões 1–15 concluída com trechos indexados diretamente do PDF oficial, cobrindo todos os enunciados e tópicos; classificação elevada para alta confiança.",
       "annulledQuestions": [
         26
       ],
