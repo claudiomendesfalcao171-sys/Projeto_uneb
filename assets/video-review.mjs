@@ -18,7 +18,8 @@ export function reviewRecommendations(catalog,records,topicResources){
     if(ids.has(video.youtubeId))continue;
     ids.add(video.youtubeId);videos.push(video);
    }
-   rows.push({moduleId:m.id,discipline:m.discipline,axis:m.axis,topic:result.topic,topicId:topics[0]?.id,correct:result.correct,total:result.total,errors:result.total-result.correct,videos,completedAt:record.completedAt});
+   const missed=pool.filter((q,i)=>q.topic===result.topic&&record.answers[i].selected!==q.a);
+   rows.push({moduleId:m.id,discipline:m.discipline,axis:m.axis,topic:result.topic,topicId:topics[0]?.id,correct:result.correct,total:result.total,errors:result.total-result.correct,missed,videos,completedAt:record.completedAt});
   }
  }
  rows.sort((a,b)=>b.errors-a.errors||a.correct/a.total-b.correct/b.total||a.topic.localeCompare(b.topic,"pt-BR"));
