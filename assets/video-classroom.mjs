@@ -1,4 +1,5 @@
 // Sala de aula: sequência de estudo baseada no catálogo, sem duplicar progresso.
+import {mountAssessment} from "./module-assessment.mjs";
 const roleLabels={principal:"Aula principal",reforco:"Aprofundamento",revisao:"Revisão",exercicios:"Exercícios"};
 const stageLabels={study:"Teoria e aprofundamento",review:"Revisão",practice:"Exercícios resolvidos"};
 const stageOrder=["study","review","practice"];
@@ -55,7 +56,9 @@ export function mountClassroom(root,catalog,options){
  objectives.append(make("summary","Objetivos e pré-requisitos"));const objectiveBody=make("div");objectives.append(objectiveBody);
  const practice=make("section",undefined,"video-classroom-practice");
  sidebar.append(outlineHeading,outline,objectives,practice);layout.append(viewer,sidebar);
- root.replaceChildren(header,selectors,progressText,bar,layout);
+ const assessmentRoot=make("section",undefined,"module-assessment");
+ root.replaceChildren(header,selectors,progressText,bar,layout,assessmentRoot);
+ const assessment=mountAssessment(assessmentRoot,{storage:options.storage,user:options.user,topicResources:options.topicResources});
  const save=()=>{try{if(module&&items[index])options.storage.setItem(key,JSON.stringify({moduleId:module.id,videoId:items[index].video.youtubeId}));}catch{}};
  function refresh(){
   const p=moduleProgress(module,options.getProgress());progressText.textContent=p.completed+" de "+p.total+" aulas marcadas como concluídas · "+p.percent+"%";bar.value=p.percent;
@@ -85,6 +88,7 @@ export function mountClassroom(root,catalog,options){
    const opt=make("option",(i+1)+". "+x.axis);opt.value=x.id;moduleSelect.field.append(opt)
   }
   moduleSelect.field.value=m.id;items=moduleSequence(m);index=-1;outline.replaceChildren();objectiveBody.replaceChildren();
+  assessment.show(m);
   if(m.prerequisites.length)objectiveBody.append(make("p","Pré-requisitos sugeridos: "+m.prerequisites.map(id=>modules.find(x=>x.id===id)?.axis).filter(Boolean).join(" · "),"m"));
   const ul=make("ul");for(const o of m.objectives)ul.append(make("li",o.label));objectiveBody.append(ul);
   if(m.curriculumNote)objectiveBody.append(make("p",m.curriculumNote,"m"));
@@ -106,6 +110,7 @@ export function mountClassroom(root,catalog,options){
    for(const {topic,count} of practiceTopics){const b=make("button",topic.topic+" ("+count+")");b.type="button";b.dataset.practice=topic.id;practice.append(b)}
   }else practice.append(make("p","Questões de fixação ainda não vinculadas a este módulo.","m"));
   if(!items.some(x=>x.stage==="review"))practice.append(make("p","Revisão em vídeo ainda não cadastrada como etapa específica.","m"));
+  practice.append(button("Ir à avaliação do módulo",()=>{assessmentRoot.scrollIntoView?.({block:"start"});assessmentRoot.tabIndex=-1;assessmentRoot.focus()}));
   if(!items.length){heading.textContent="Módulo aguardando videoaulas";meta.textContent="Nenhum vídeo liberado.";resource.replaceChildren();resources.replaceChildren();prev.disabled=next.disabled=true;refresh();return true}
   const restored=restore&&saved?.moduleId===m.id?items.findIndex(x=>x.video.youtubeId===saved.videoId):-1;
   choose(restored>=0?restored:nextLessonIndex(items,options.getProgress()),{persist});return true;
