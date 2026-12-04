@@ -127,8 +127,8 @@ function makeQueueHarness({user="alice",cryptoImpl}={}) {
     Date,Math,JSON,Number,String,Array,Object,Set,Error,Promise,encodeURIComponent
   };
   context.API=async(path)=>{
-    if(path==="answer"&&context.simulateLogout){context.S.user=null;return{ok:true,d:{owner:"alice"}}}
-    return{ok:true,d:{owner:user}};
+    if(path==="answer"&&context.simulateLogout){context.S.user=null;return{ok:true,saved:true,user:"alice",d:{owner:"alice"}}}
+    return{ok:true,saved:true,user,d:{owner:user}};
   };
   runInNewContext(script.slice(start,end)+"\nglobalThis.__queueApi={createAttemptId,readQueue,writeQueue,flushPending,queueKey};",context);
   return {context,storage,queue:context.__queueApi};
@@ -190,10 +190,10 @@ test("resposta adicionada durante envio também é drenada na mesma sincronizaç
   context.API=(path,body)=>{
     if(path==="answer"){
       calls.push(body.qid);
-      if(calls.length===1)return new Promise(resolve=>{release=()=>resolve({ok:true,d:{owner:"alice"}})});
-      return Promise.resolve({ok:true,d:{owner:"alice"}});
+      if(calls.length===1)return new Promise(resolve=>{release=()=>resolve({ok:true,saved:true,user:"alice",d:{owner:"alice"}})});
+      return Promise.resolve({ok:true,saved:true,user:"alice",d:{owner:"alice"}});
     }
-    return Promise.resolve({ok:true,d:{owner:"alice"}});
+    return Promise.resolve({ok:true,saved:true,user:"alice",d:{owner:"alice"}});
   };
   const pending=queue.flushPending();
   await Promise.resolve();
@@ -213,7 +213,7 @@ test("troca para outra conta durante envio não aplica o retorno à nova sessão
   storage.set("rota-uneb-outbox-v2:alice",JSON.stringify([aliceItem]));
   storage.set("rota-uneb-outbox-v2:bob",JSON.stringify([bobItem]));
   let release;
-  context.API=()=>new Promise(resolve=>{release=()=>resolve({ok:true,d:{owner:"alice"}})});
+  context.API=()=>new Promise(resolve=>{release=()=>resolve({ok:true,saved:true,user:"alice",d:{owner:"alice"}})});
   context.S.d={owner:"alice"};
   const pending=queue.flushPending();
   await Promise.resolve();
@@ -289,7 +289,7 @@ test("rejeição definitiva preserva a resposta e libera a próxima", async () =
       calls.push(body.qid);
       if(body.qid==="removed")return {ok:false,status:400,code:"INVALID_ANSWER"};
     }
-    return {ok:true,d:{owner:"alice"}};
+    return {ok:true,saved:true,user:"alice",d:{owner:"alice"}};
   };
   await queue.flushPending();
   assert.deepEqual(calls,["removed","valid"]);
@@ -321,4 +321,47 @@ test("falha ao arquivar rejeição mantém resposta na fila",async()=>{
   await queue.flushPending();
   assert.equal(queue.readQueue("alice").length,1);
   assert.equal(context.S.syncError,true);
+});
+
+test("aba antiga não envia respostas para conta diferente da autenticada",async()=>{
+  const {context,queue}=makeQueueHarness();
+  const item={qid:"q1",selected:4,elapsedMs:500,attemptId:"123e4567-e89b-42d3-a456-426614174011",mode:"study",createdAt:1};
+  queue.writeQueue([item],"alice");
+  context.API=async(path,body)=>{
+    assert.equal(path,"answer");
+    assert.equal(body.expectedUser,"alice");
+    return {ok:false,status:409,code:"ACCOUNT_MISMATCH"};
+  };
+  await queue.flushPending();
+  assert.equal(queue.readQueue("alice").length,1);
+  assert.equal(context.S.syncError,true);
+});
+test("resposta HTTP de sucesso sem confirmação da conta não apaga fila",async()=>{
+  for(const result of [{ok:true},{ok:true,saved:true,user:"bob",d:{owner:"bob"}},{ok:true,saved:false,user:"alice",d:{owner:"alice"}}]){
+    const {context,queue}=makeQueueHarness();
+    queue.writeQueue([{qid:"q1",selected:4,elapsedMs:500,attemptId:"123e4567-e89b-42d3-a456-426614174012",mode:"study",createdAt:1}],"alice");
+    context.API=async()=>result;
+    await queue.flushPending();
+    assert.equal(queue.readQueue("alice").length,1);
+    assert.equal(context.S.syncError,true);
+  }
+});
+test("consulta me de outra conta não sobrescreve progresso local",async()=>{
+  const {context,queue}=makeQueueHarness();
+  context.S.d={owner:"alice"};
+  context.API=async()=>({ok:true,user:"bob",d:{owner:"bob"}});
+  await queue.flushPending();
+  assert.equal(context.S.d.owner,"alice");
+  assert.equal(context.S.syncError,true);
+});
+test("API rejeita identidade esperada diferente antes de tocar no banco",async()=>{
+  const start=api.indexOf("async function handleAnswer("),end=api.indexOf("export async function onRequest(",start);
+  assert.ok(start>=0&&end>start);
+  const context={json:(data,status)=>({data,status}),questionById:()=>{throw Error("must not inspect question")}};
+  runInNewContext(api.slice(start,end)+";globalThis.handle=handleAnswer;",context);
+  for(const expectedUser of ["alice",undefined]){
+    const result=await context.handle({}, {id:2,username:"bob"}, {expectedUser});
+    assert.equal(result.status,409);
+    assert.equal(result.data.code,"ACCOUNT_MISMATCH");
+  }
 });

@@ -515,7 +515,7 @@ async function flushPending(){
       const item=queue[0];
       const result=await API("answer",{
         qid:item.qid,selected:item.selected,elapsedMs:item.elapsedMs,
-        attemptId:item.attemptId,mode:item.mode
+        attemptId:item.attemptId,mode:item.mode,expectedUser:syncUser
       });
       if(!result.ok){
         if(result.status===400&&result.code==="INVALID_ANSWER"){
@@ -526,12 +526,16 @@ async function flushPending(){
         if(S.user===syncUser)S.syncError=true;
         break;
       }
+      if(result.saved!==true||result.user!==syncUser||!result.d||typeof result.d!=="object"){
+        if(S.user===syncUser)S.syncError=true;
+        break;
+      }
       removeQueued(item.attemptId,syncUser);
       if(S.user===syncUser)S.d=result.d;
     }
     if(S.user===syncUser&&readQueue(syncUser).length===0){
       const latest=await API("me");
-      if(latest.ok){if(S.user===syncUser)S.d=latest.d}
+      if(latest.ok&&latest.user===syncUser&&latest.d&&typeof latest.d==="object"){if(S.user===syncUser)S.d=latest.d}
       else if(S.user===syncUser)S.syncError=true;
     }
   }catch{

@@ -358,6 +358,11 @@ async function handleLogin(env, request, body) {
 }
 
 async function handleAnswer(env, user, body) {
+  // The authenticated cookie remains the only source of account identity.
+  // This value is a guard against stale tabs, never authorization.
+  if (body.expectedUser !== user.username) {
+    return json({ code: "ACCOUNT_MISMATCH", error: "A sessão mudou. Recarregue a página e entre na conta correta para sincronizar." }, 409);
+  }
   const question = questionById(body.qid);
   const selected = body.selected;
   const elapsedMs = body.elapsedMs;
@@ -383,7 +388,7 @@ async function handleAnswer(env, user, body) {
   ).bind(attemptId, user.id).first();
 
   if (prior) {
-    return json({ saved: true, duplicate: true, d: await loadData(env, user.id) });
+    return json({ saved: true, user: user.username, duplicate: true, d: await loadData(env, user.id) });
   }
 
   const now = Date.now();
@@ -461,7 +466,7 @@ async function handleAnswer(env, user, body) {
     if (!duplicate) throw error;
   }
 
-  return json({ saved: true, correct: !!correct, gainedXp: xp, d: await loadData(env, user.id) });
+  return json({ saved: true, user: user.username, correct: !!correct, gainedXp: xp, d: await loadData(env, user.id) });
 }
 
 export async function onRequest({ request, env }) {
