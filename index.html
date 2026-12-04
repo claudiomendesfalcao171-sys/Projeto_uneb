@@ -461,7 +461,7 @@ function readQueue(user=S.user){
 }
 function writeQueue(list,user=S.user){
   try{
-    if(list.length>1000)throw new Error("A fila local atingiu o limite de segurança. Conecte-se para sincronizar antes de continuar.");
+    if(list.length>1000)throw new Error("The local queue has reached its safety limit. Connect to sync before continuing.");
     localStorage.setItem(queueKey(user),JSON.stringify(list));
     if(user===S.user)updateSyncStatus();
     return true;
