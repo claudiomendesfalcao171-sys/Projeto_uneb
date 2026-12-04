@@ -1416,15 +1416,20 @@ function pickExamProportionalGroup(pool,count,disciplines,label){
 function unebExamItems(day){
   if(day===1){
     return shuffleList([
-      ...pickExamProportionalGroup(Q.filter(q=>["Língua Portuguesa","Literatura"].includes(q.disciplina)),15,["Língua Portuguesa","Literatura"],"Português e Literatura"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Língua Portuguesa"),11,"Língua Portuguesa"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Literatura"),4,"Literatura"),
       ...pickExamGroup(Q.filter(q=>q.disciplina==="Inglês"),10,"Língua Estrangeira (Inglês)"),
-      ...pickExamProportionalGroup(Q.filter(q=>["História","Geografia","Atualidades"].includes(q.disciplina)),20,["História","Geografia","Atualidades"],"Ciências Humanas — História, Geografia e Atualidades")
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="História"),10,"História"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Geografia"),9,"Geografia"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Atualidades"),1,"Atualidades")
     ]);
   }
   if(day===2){
     return shuffleList([
       ...pickExamGroup(Q.filter(q=>q.disciplina==="Matemática"),15,"Matemática"),
-      ...pickExamProportionalGroup(Q.filter(q=>q.area==="Natureza"),25,["Biologia","Física","Química"],"Ciências da Natureza")
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Biologia"),8,"Biologia"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Física"),9,"Física"),
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Química"),8,"Química")
     ]);
   }
   throw new Error("Dia de prova inválido.");
