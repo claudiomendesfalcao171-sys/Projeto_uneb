@@ -410,23 +410,24 @@
     "auditoriaTaxonomia": "11 etiquetas genéricas substituídas por temas específicos; matriz curricular atualizada para refletir esses conteúdos. As questões continuam autorais.",
     "etiquetasGenericasPendentes": 0,
     "auditoriaCoberturaMatriz": {
-      "totalQuestoes": 157,
-      "nucleo": 148,
+      "totalQuestoes": 163,
+      "nucleo": 154,
       "complementares": 9,
-      "nucleoComCorrespondenciaTematica": 148,
+      "nucleoComCorrespondenciaTematica": 154,
       "complementaresForaDaMatrizNuclear": 9,
       "itensMatriz": 55,
-      "itensComEtiquetasTematicas": 46,
-      "itensSemEtiquetasTematicas": 9,
+      "itensComEtiquetasTematicas": 51,
+      "itensSemEtiquetasTematicas": 4,
       "dificuldade": {
         "facil": 82,
         "intermediaria": 72,
-        "dificil": 3
+        "dificil": 9
       },
-      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por área. Os nove itens complementares de Filosofia/Sociologia ficam fora da matriz nuclear de disciplinas; não são contabilizados como lacunas de cobertura."
-    }
+      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por área. As questões complementares de Filosofia/Sociologia ficam fora da matriz nuclear; itens da matriz sem etiquetas representam lacunas que ainda precisam de questões."
+    },
+    "questoesAutoria": "Todas as questões do banco são autorais; as classificações históricas servem para orientar habilidades e temas, não para reproduzir provas oficiais."
   },
-  "proximaPrioridadeTecnica": "Concluir auditoria cruzada dos temas recorrentes e das habilidades descritas nos seis cadernos, verificando se as famílias temáticas comparativas refletem os enunciados e não apenas rótulos amplos; depois, usar apenas padrões confirmados para orientar a expansão do banco autoral.",
+  "proximaPrioridadeTecnica": "Completar os quatro eixos ainda sem questões específicas: classes de palavras/formação de palavras em Inglês, mundo feudal e formação do mundo islâmico, trigonometria/resolução de triângulos e divisão celular/reprodução/desenvolvimento. Em seguida, elevar a proporção de itens difíceis e revisar a fila de 69 classificações históricas de confiança média.",
   "acervoVerificado": {
     "metodologia": "Registro de cadernos oficiais e endereços de gabaritos definitivos individualizados. Os links de prova apontam para PDFs oficiais quando localizados; quando não foi possível confirmar o PDF direto, apontam para a página oficial que publica os espelhos.",
     "edicoes": [
