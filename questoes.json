@@ -7028,5 +7028,73 @@
     "notaProveniencia": "Questão inédita e autoral, elaborada para cobrir conteúdo da matriz; não reproduz item oficial.",
     "prioridadeTreino": "nucleo",
     "justificativaPrioridade": "Amplia a cobertura de Ecologia no eixo de natureza e questões ambientais da matriz."
+  },
+  {
+    "id": "q216",
+    "area": "Humanas",
+    "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
+    "fonte": "Autoral",
+    "q": "Dois bairros de uma cidade enfrentam a mesma onda de calor. O bairro A possui pouca arborização, alta densidade construída e muitas superfícies impermeáveis; o bairro B tem maior cobertura vegetal e áreas sombreadas. Qual interpretação geográfica é mais adequada?",
+    "o": [
+      "A temperatura será necessariamente igual, pois a onda de calor é o único fator que influencia o clima local.",
+      "O bairro A pode apresentar maior intensidade de calor urbano, pois suas características reduzem o sombreamento e a evapotranspiração.",
+      "O bairro B terá temperaturas maiores, pois a vegetação impede a circulação de ar em qualquer situação.",
+      "A diferença entre os bairros prova que não existe influência de fatores climáticos regionais.",
+      "A arborização altera apenas a umidade do solo, sem interferir no conforto térmico urbano."
+    ],
+    "a": 1,
+    "e": "A cobertura vegetal favorece sombra e evapotranspiração, enquanto superfícies construídas podem armazenar calor. A densidade construída e a impermeabilização também influenciam o microclima. A onda de calor regional atua nos dois bairros, mas as características locais podem modificar a intensidade do aquecimento e a exposição da população.",
+    "disciplina": "Geografia",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Questão autoral de interpretação socioambiental sobre microclima urbano e vulnerabilidade ao calor.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "relação sociedade-natureza e análise territorial",
+      "mudanças climáticas e vulnerabilidade"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Amplia a cobertura de mudanças climáticas, eventos extremos e vulnerabilidade urbana."
+  },
+  {
+    "id": "q217",
+    "area": "Humanas",
+    "topic": "Globalização e geopolítica",
+    "fonte": "Autoral",
+    "q": "Uma empresa depende de minerais extraídos em um país, componentes fabricados em outro e montagem realizada em uma terceira região. Uma restrição comercial sobre um componente estratégico interrompe a produção em vários países. O exemplo demonstra que a globalização:",
+    "o": [
+      "elimina a dependência entre países, pois cada etapa ocorre em território independente.",
+      "produz interdependência entre territórios, mas também pode gerar vulnerabilidades e assimetrias de poder nas cadeias produtivas.",
+      "faz com que todos os países controlem igualmente as tecnologias e os lucros da produção.",
+      "impede que decisões políticas nacionais afetem o comércio internacional.",
+      "torna irrelevantes as rotas de transporte e a localização das atividades econômicas."
+    ],
+    "a": 1,
+    "e": "A fragmentação internacional da produção conecta diferentes territórios e faz com que interrupções em uma etapa repercutam em outras. Essa interdependência não significa igualdade: países e empresas controlam de maneira desigual tecnologia, financiamento, matérias-primas e etapas de maior valor agregado.",
+    "disciplina": "Geografia",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Questão autoral sobre cadeias globais de valor, interdependência e assimetrias geopolíticas.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "globalização e geopolítica",
+      "interpretação de redes e fluxos"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Amplia a cobertura de geopolítica e cadeias produtivas globais prevista na matriz."
   }
 ]
