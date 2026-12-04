@@ -1355,6 +1355,7 @@ function renderBackup(){
 }
 
 function go(v){
+  if(S.quiz?.finalizing)return;
   if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
   S.view=v;S.quiz=null;
   if(v==="home"){
@@ -1423,6 +1424,9 @@ function go(v){
 
 /* ===== SIMULADOS CONFIGURÁVEIS COM RETOMADA ===== */
 function simStorageKey(){return "rota-uneb-sim-draft-v1:"+encodeURIComponent(S.user||"anon")}
+function hasSimDraft(){
+  try{return localStorage.getItem(simStorageKey())!==null}catch{return true}
+}
 function readSimDraft(){
   try{
     const d=JSON.parse(localStorage.getItem(simStorageKey())||"null");
@@ -1430,6 +1434,20 @@ function readSimDraft(){
     const byId=new Map(Q.map(q=>[q.id,q]));
     if(d.items.some(id=>typeof id!=="string"||!byId.has(id)))return null;
     const itemSet=new Set(d.items),answers={};
+    if(itemSet.size!==d.items.length)return null;
+    if(d.questionRevisions!==undefined){
+      if(!d.questionRevisions||typeof d.questionRevisions!=="object")return null;
+      if(d.items.some(id=>d.questionRevisions[id]!==byId.get(id).revision))return null;
+    }
+    const attemptIds={};
+    if(d.attemptIds!==undefined){
+      if(!d.attemptIds||typeof d.attemptIds!=="object")return null;
+      for(const id of d.items){
+        if(typeof d.attemptIds[id]!=="string"||!UUID_PATTERN.test(d.attemptIds[id]))return null;
+        attemptIds[id]=d.attemptIds[id];
+      }
+      if(new Set(Object.values(attemptIds)).size!==d.items.length)return null;
+    }
     if(d.answers&&typeof d.answers==="object")Object.entries(d.answers).forEach(([id,value])=>{if(itemSet.has(id)&&Number.isInteger(value)&&value>=0&&value<byId.get(id).o.length)answers[id]=value});
     const optionShuffleVersion=d.optionShuffleVersion===1?1:0,optionOrders={};
     if(optionShuffleVersion===1){
@@ -1440,13 +1458,16 @@ function readSimDraft(){
         optionOrders[id]=order;
       }
     }
-    return {version:1,items:d.items,answers,optionShuffleVersion,optionOrders,marked:Array.isArray(d.marked)?d.marked.filter(id=>itemSet.has(id)):[],currentIndex:Math.max(0,Math.min(d.items.length-1,d.currentIndex)),startedAt:d.startedAt,durationMinutes:Number.isInteger(d.durationMinutes)&&d.durationMinutes>=0?d.durationMinutes:0,deadlineAt:Number.isFinite(d.deadlineAt)?d.deadlineAt:0,timeSpent:d.timeSpent&&typeof d.timeSpent==="object"?d.timeSpent:{},examLabel:typeof d.examLabel==="string"?d.examLabel:"",examDay:Number.isInteger(d.examDay)?d.examDay:null};
+    return {version:1,items:d.items,answers,optionShuffleVersion,optionOrders,attemptIds,marked:Array.isArray(d.marked)?d.marked.filter(id=>itemSet.has(id)):[],currentIndex:Math.max(0,Math.min(d.items.length-1,d.currentIndex)),startedAt:d.startedAt,durationMinutes:Number.isInteger(d.durationMinutes)&&d.durationMinutes>=0?d.durationMinutes:0,deadlineAt:Number.isFinite(d.deadlineAt)?d.deadlineAt:0,timeSpent:d.timeSpent&&typeof d.timeSpent==="object"?d.timeSpent:{},examLabel:typeof d.examLabel==="string"?d.examLabel:"",examDay:Number.isInteger(d.examDay)?d.examDay:null};
   }catch{return null}
 }
 function saveSimDraft(){
   const z=S.quiz;if(!z||z.mode!=="sim")return true;
   const optionOrders=Object.fromEntries(z.items.map(q=>[q.id,q._optionOrder||q.o.map((_,i)=>i)]));
-  const data={version:1,optionShuffleVersion:1,optionOrders,items:z.items.map(q=>q.id),answers:z.answers,marked:z.marked,currentIndex:z.i,startedAt:z.startedAt,durationMinutes:z.durationMinutes,deadlineAt:z.deadlineAt,timeSpent:z.timeSpent,examLabel:z.examLabel||"",examDay:z.examDay||null};
+  const questionRevisions=Object.fromEntries(z.items.map(q=>[q.id,q.revision]));
+  if(!z.attemptIds)z.attemptIds={};
+  for(const q of z.items)if(!z.attemptIds[q.id])z.attemptIds[q.id]=makeSimAttemptId();
+  const data={version:1,optionShuffleVersion:1,optionOrders,questionRevisions,attemptIds:z.attemptIds,items:z.items.map(q=>q.id),answers:z.answers,marked:z.marked,currentIndex:z.i,startedAt:z.startedAt,durationMinutes:z.durationMinutes,deadlineAt:z.deadlineAt,timeSpent:z.timeSpent,examLabel:z.examLabel||"",examDay:z.examDay||null};
   try{localStorage.setItem(simStorageKey(),JSON.stringify(data));return true}catch{return false}
 }
 function clearSimDraft(){try{localStorage.removeItem(simStorageKey())}catch{}}
@@ -1482,6 +1503,7 @@ function formatSimTime(ms){
 function renderSimSetup(){
   const draft=readSimDraft();
   let saved="";
+  if(!draft&&hasSimDraft())saved='<div class="card" role="alert"><h3>Saved exam needs attention</h3><p>The saved exam is incompatible with the current question bank or could not be read. Your original draft has been preserved. Export a study backup before discarding it.</p><div class="row"><button onclick="downloadStudyBackup()">Download backup</button><button onclick="discardSimDraft()">Discard attempt</button></div></div>';
   if(draft){
     const answered=draft.items.filter(id=>Object.prototype.hasOwnProperty.call(draft.answers,id)).length;
     const remaining=draft.deadlineAt?Math.max(0,draft.deadlineAt-Date.now()):0;
@@ -1525,9 +1547,8 @@ function unebExamItems(day){
   throw new Error("Invalid exam day.");
 }
 function startUnebSim(day){
-  const saved=readSimDraft();
-  if(saved&&!confirm("A saved attempt already exists. Discard it and start this exam?"))return;
-  if(saved)clearSimDraft();
+  const saved=hasSimDraft();
+  if(saved&&!confirm("A saved attempt already exists. Replace it and start this exam? Export a backup first if needed."))return;
   let items;
   try{items=unebExamItems(day)}catch(error){alert(error.message);renderSimSetup();return}
   const now=Date.now(),duration=day===1?270:240;
@@ -1536,9 +1557,8 @@ function startUnebSim(day){
   S.view="quiz";renderSimQuestion();startSimClock();
 }
 function startSim(){
-  const saved=readSimDraft();
-  if(saved&&!confirm("A saved attempt already exists. Discard it and start another?"))return;
-  if(saved)clearSimDraft();
+  const saved=hasSimDraft();
+  if(saved&&!confirm("A saved attempt already exists. Replace it and start another? Export a backup first if needed."))return;
   const quantity=Math.max(1,Math.min(Q.length,Number($("#sim-quantity")?.value)||10));
   const duration=Math.max(0,Number($("#sim-duration")?.value)||0),now=Date.now();
   S.quiz={mode:"sim",items:shuffleQuestionListOptions(balancedSimItems(quantity)),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:duration?now+duration*60000:0,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
@@ -1546,9 +1566,9 @@ function startSim(){
   S.view="quiz";renderSimQuestion();startSimClock();
 }
 function resumeSim(){
-  const d=readSimDraft();if(!d){clearSimDraft();renderSimSetup();return}
+  const d=readSimDraft();if(!d){renderSimSetup();return}
   const byId=new Map(Q.map(q=>[q.id,q])),now=Date.now();
-  S.quiz={mode:"sim",items:d.items.map(id=>restoreQuestionOptions(byId.get(id),d.optionShuffleVersion===1?d.optionOrders[id]:byId.get(id).o.map((_,i)=>i))),answers:d.answers,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,examLabel:d.examLabel||"",examDay:d.examDay||null,currentEnteredAt:now,done:false,finalizing:false};
+  S.quiz={mode:"sim",items:d.items.map(id=>restoreQuestionOptions(byId.get(id),d.optionShuffleVersion===1?d.optionOrders[id]:byId.get(id).o.map((_,i)=>i))),answers:d.answers,attemptIds:d.attemptIds,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,examLabel:d.examLabel||"",examDay:d.examDay||null,currentEnteredAt:now,done:false,finalizing:false};
   S.view="quiz";
   if(S.quiz.deadlineAt&&S.quiz.deadlineAt<=now){finalizeSim(true);return}
   renderSimQuestion();startSimClock();
@@ -1615,12 +1635,19 @@ async function confirmFinishSim(){
 async function finalizeSim(timeExpired){
   const z=S.quiz;if(!z||z.mode!=="sim"||z.finalizing)return;
   z.finalizing=true;trackSimTime();stopSimClock();
+  if(!saveSimDraft()){
+    z.finalizing=false;
+    shell('<div class="card" role="alert">Could not preserve this exam before submission. Free up browser storage and try again.<button onclick="renderSimQuestion();startSimClock()">Return to exam</button></div>');
+    return;
+  }
   const queue=readQueue();
   z.items.forEach(q=>{
     if(!Object.prototype.hasOwnProperty.call(z.answers,q.id))return;
     const selected=z.answers[q.id];
     const canonicalSelected=Array.isArray(q._optionOrder)?q._optionOrder[selected]:selected;
-    queue.push({qid:q.id,questionRevision:q.revision,selected:canonicalSelected,elapsedMs:Math.max(0,Math.min(3600000,Math.round(z.timeSpent[q.id]||0))),attemptId:makeSimAttemptId(),mode:"sim",createdAt:Date.now()});
+    const attemptId=z.attemptIds[q.id];
+    if(queue.some(item=>item.attemptId===attemptId))return;
+    queue.push({qid:q.id,questionRevision:q.revision,selected:canonicalSelected,elapsedMs:Math.max(0,Math.min(3600000,Math.round(z.timeSpent[q.id]||0))),attemptId,mode:"sim",createdAt:Date.now()});
   });
   try{writeQueue(queue)}
   catch(error){
