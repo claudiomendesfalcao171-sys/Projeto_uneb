@@ -1789,6 +1789,20 @@
           "url": "https://vestibular.brasilescola.uol.com.br/noticias/uneb-disponibiliza-gabaritos-vestibular-2014/325272.html",
           "evidencia": "Notícia de 27/11/2013 confirma que os gabaritos do Vestibular 2014 foram divulgados em 26/11/2013 e alerta expressamente que os candidatos deveriam observar os diagramas constantes no caderno. Informa a estrutura de 15 questões de Português/Literatura, 10 de língua estrangeira e 20 de Humanas no primeiro dia; 15 de Matemática e 25 de Natureza no segundo.",
           "limite": "Fonte jornalística contemporânea, não arquivo oficial do gabarito. Não resolve por si só qual tabela/diagrama corresponde a cada PDF secundário; respostas não devem ser associadas sem cotejo com o caderno."
+        },
+        {
+          "ano": "2012-2014",
+          "tipo": "indice-oficial-de-provas-anteriores-com-links-por-edicao",
+          "url": "https://www.vestibular2018.uneb.br/index.php/provas-vestibulares-anteriores/",
+          "evidencia": "A página agregadora oficial do Vestibular UNEB 2018 lista links separados para os cadernos 1 e 2 de 2014, provas do primeiro e segundo dias de 2013 e provas do primeiro e segundo dias de 2012. A página foi confirmada por indexação de busca; a abertura direta nesta consulta retornou erro interno.",
+          "limite": "A listagem confirma a existência dos links institucionais, mas não recupera os destinos diretos dos arquivos nem comprova que os PDFs foram baixados ou examinados. Para 2012, manter pendentes os arquivos e as respostas individuais."
+        },
+        {
+          "ano": 2014,
+          "tipo": "edital-oficial-confirma-data-de-divulgacao-dos-gabaritos",
+          "url": "https://www.vestibular2014.uneb.br/wp-content/themes/vestibular/docs/edital_vestibular_2014_republicado.pdf",
+          "evidencia": "O Edital nº 084/2013, no item 7.12, estabelece que os gabaritos seriam divulgados a partir das 15h de 26/11/2013. Isso corrobora a data da notícia contemporânea de divulgação.",
+          "limite": "O edital comprova a previsão oficial de divulgação, não recupera o gabarito definitivo nem identifica qual diagrama dos PDFs secundários corresponde a cada caderno. Não usar para transcrever respostas."
         }
       ],
       "observacoesDeRecuperacao": [
