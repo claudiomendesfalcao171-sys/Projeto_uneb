@@ -2108,6 +2108,21 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=MR6zpz88fYI",
           "scopeNote": "Exercícios de concursos; recurso complementar, não demonstra padrão específico da UNEB."
+        },
+        {
+          "youtubeId": "6t3lnCNCB6Q",
+          "title": "Compreensão e interpretação de texto",
+          "channel": "Trilha do Enem — Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=6t3lnCNCB6Q",
+          "scopeNote": "Aula voltada ao ENEM, com distinção entre compreensão e interpretação e aplicação em questões; não é resolução da UNEB.",
+          "playbackVerified": false
         }
       ]
     },
@@ -2115,7 +2130,23 @@
       "id": "lingua-portuguesa--tipologia-textual",
       "discipline": "Língua Portuguesa",
       "topic": "Tipologia textual",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "ibwf_X3498c",
+          "title": "Tipos textuais",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=ibwf_X3498c",
+          "scopeNote": "Descrição e capítulos indicam narração, descrição, dissertação e injunção; complementar gêneros textuais.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--funcoes-da-linguagem",
@@ -2162,7 +2193,38 @@
       "id": "lingua-portuguesa--conjuncoes",
       "discipline": "Língua Portuguesa",
       "topic": "Conjunções",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "qk7_8CqUVgE",
+          "title": "Conjunções e períodos compostos",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://glasp.co/youtube/qk7_8CqUVgE",
+          "scopeNote": "Fonte secundária identifica análise contextual das relações semânticas entre orações.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "AGoRgpivCwM",
+          "title": "Exercícios de conjunção",
+          "channel": "Professor Noslen",
+          "role": "exercicios",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=AGoRgpivCwM",
+          "scopeNote": "Exercícios sobre sentido dos conectivos e coesão; não são resoluções identificadas da UNEB.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--coesao-e-referencia-pronominal",
@@ -2180,7 +2242,23 @@
       "id": "lingua-portuguesa--crase",
       "discipline": "Língua Portuguesa",
       "topic": "Crase",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "yUpRa62vcSI",
+          "title": "Crase — Aula 1",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=yUpRa62vcSI",
+          "scopeNote": "Conceito e regras de emprego, locuções, nomes geográficos e pronomes.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--figuras-de-linguagem",
@@ -2213,19 +2291,82 @@
       "id": "lingua-portuguesa--semantica",
       "discipline": "Língua Portuguesa",
       "topic": "Semântica",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "l1HOqhpsLZE",
+          "title": "Semântica — versão acessível em Libras e LSE",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=l1HOqhpsLZE",
+          "scopeNote": "Descrição identifica efeitos de contexto e mudança de sentido; versão com recursos de acessibilidade.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--variacao-linguistica",
       "discipline": "Língua Portuguesa",
       "topic": "Variação linguística",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "6fBOVygtNoU",
+          "title": "Variação linguística",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://sme.goiania.go.gov.br/conexaoescola/eaja/as-variedades-linguisticas-e-a-adequacao-de-conceitos/",
+          "scopeNote": "Vídeo indicado pela Secretaria Municipal de Educação de Goiânia; variedades linguísticas, norma-padrão e preconceito linguístico.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "G3F7sRfK9FE",
+          "title": "Variação linguística ao longo do tempo",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://glasp.co/youtube/G3F7sRfK9FE",
+          "scopeNote": "Fonte secundária identifica estudo da variação histórica e mudanças de uso da língua.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--intertextualidade-e-parodia",
       "discipline": "Língua Portuguesa",
       "topic": "Intertextualidade e paródia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "jI8WcHeKPgQ",
+          "title": "Intertextualidade, interdiscursividade e polifonia",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://glasp.co/youtube/jI8WcHeKPgQ",
+          "scopeNote": "Fonte secundária identifica relações entre textos, discursos e vozes; complementar estudo específico de paródia.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "literatura-brasileira--romantismo-brasileiro",
@@ -2252,13 +2393,45 @@
       "id": "literatura-brasileira--realismo-brasileiro",
       "discipline": "Literatura Brasileira",
       "topic": "Realismo brasileiro",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "iCXp_ic4p_E",
+          "title": "Realismo no Brasil",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://videohighlight.com/v/iCXp_ic4p_E",
+          "scopeNote": "Identificação secundária da aula sobre Realismo e Machado de Assis; leitura das obras continua necessária.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "literatura-brasileira--modernismo-brasileiro",
       "discipline": "Literatura Brasileira",
       "topic": "Modernismo brasileiro",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "WmOICqpg4Rg",
+          "title": "Modernismo — primeira geração",
+          "channel": "Professor Noslen",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://videohighlight.com/v/WmOICqpg4Rg",
+          "scopeNote": "Metadados corroborados por índice secundário e curso de literatura; primeira geração, Semana de 1922 e ruptura estética; complementar segunda e terceira gerações.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "literatura-brasileira--literatura-e-contexto-social",
