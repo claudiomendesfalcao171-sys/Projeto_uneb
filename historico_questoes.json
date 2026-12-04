@@ -1,8 +1,52 @@
 {
   "version": 1,
   "updatedAt": "2026-12-04",
-  "methodology": "Classificação manual de metadados das questões a partir do caderno oficial pós-recursos. Não armazena enunciados, textos-base, imagens ou alternativas. A letra de resposta só é registrada quando aparece expressamente no espelho oficial consultado.",
+  "methodology": "Classificação manual de metadados das questões a partir do caderno oficial pós-recursos. Não armazena enunciados, textos-base, imagens ou alternativas. A letra de resposta só é registrada quando aparece expressamente no espelho oficial consultado. O catálogo também pode registrar edições oficiais localizadas cuja classificação questão a questão ainda esteja pendente; esses registros nunca devem ser exibidos como questões já catalogadas. O banco de treino só recebe texto integral de questão oficial quando houver autorização/licença compatível; nos demais casos, mantém metadados, gabarito confirmado quando disponível e link para o caderno oficial.",
   "editions": [
+    {
+      "year": 2022,
+      "edition": "UNEB 2022.2 — 1º dia",
+      "sourceType": "caderno oficial e espelho definitivo pós-recursos",
+      "archiveUrl": "https://vestibular2022.uneb.br/provas-vestibulares-anteriores/",
+      "officialMirrorPage": "https://vestibular2022.uneb.br/2022/08/01/gabaritos-e-espelhos-das-provas-do-1o-e-2o-dias/",
+      "versionCount": 4,
+      "classifiedQuestions": 0,
+      "coverageStatus": "fonte-oficial-localizada-classificacao-pendente",
+      "questions": [],
+      "day": 1,
+      "totalQuestions": 45,
+      "validQuestions": null,
+      "annulledQuestions": null,
+      "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+      "sourceNotes": [
+        "PDF oficial de amostra — Prova 1: https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-1-PRIMEIRO-DIA-ok.pdf",
+        "Gabarito definitivo pós-recursos com as quatro versões: https://vestibular2022.uneb.br/wp-content/uploads/2022/08/Gabarito-UNEB-primeiro-dia.pdf",
+        "Espelhos oficiais das provas 1 a 4 e publicação dos gabaritos: https://vestibular2022.uneb.br/2022/08/01/gabaritos-e-espelhos-das-provas-do-1o-e-2o-dias/"
+      ],
+      "note": "Caderno com 15 questões de Língua Portuguesa/Literatura, 10 de língua estrangeira e 20 de Ciências Humanas. Para este projeto, a catalogação da seção de língua estrangeira deve considerar somente Inglês. A classificação individual e a conferência de anuladas ainda não foram concluídas."
+    },
+    {
+      "year": 2022,
+      "edition": "UNEB 2022.2 — 2º dia",
+      "sourceType": "caderno oficial e espelho definitivo pós-recursos",
+      "archiveUrl": "https://vestibular2022.uneb.br/provas-vestibulares-anteriores/",
+      "officialMirrorPage": "https://vestibular2022.uneb.br/2022/08/01/gabaritos-e-espelhos-das-provas-do-1o-e-2o-dias/",
+      "versionCount": 4,
+      "classifiedQuestions": 0,
+      "coverageStatus": "fonte-oficial-localizada-classificacao-pendente",
+      "questions": [],
+      "day": 2,
+      "totalQuestions": 40,
+      "validQuestions": null,
+      "annulledQuestions": null,
+      "sourceUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-2-SEGUNDO-DIA-ok.pdf",
+      "sourceNotes": [
+        "PDF oficial de amostra — Prova 2: https://vestibular2022.uneb.br/wp-content/uploads/2022/08/UNEB-PROVA-2-SEGUNDO-DIA-ok.pdf",
+        "Gabarito definitivo pós-recursos com as quatro versões: https://vestibular2022.uneb.br/wp-content/uploads/2022/08/Gabarito-UNEB-segundo-dia.pdf",
+        "Espelhos oficiais das provas 1 a 4 e publicação dos gabaritos: https://vestibular2022.uneb.br/2022/08/01/gabaritos-e-espelhos-das-provas-do-1o-e-2o-dias/"
+      ],
+      "note": "Caderno com 15 questões de Matemática e 25 de Ciências da Natureza. A classificação individual, o cotejo de cada versão com seu gabarito e a conferência de anuladas ainda não foram concluídos."
+    },
     {
       "year": 2024,
       "day": 1,
