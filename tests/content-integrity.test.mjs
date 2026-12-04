@@ -21,7 +21,7 @@ test("questões têm campos essenciais, alternativas e gabarito válidos", () =>
     assert.ok(typeof q.disciplina === "string" && q.disciplina.trim(), `disciplina ausente em ${q.id}`);
     assert.ok(typeof q.topic === "string" && q.topic.trim(), `tópico ausente em ${q.id}`);
     assert.ok(typeof q.q === "string" && q.q.trim(), `enunciado ausente em ${q.id}`);
-    assert.ok(Array.isArray(q.o) && (q.o.length === 4 || (q.estiloBanca && q.estiloBanca.startsWith("uneb-") && q.o.length === 5)), `alternativas inválidas em ${q.id}`);
+    assert.ok(Array.isArray(q.o) && (q.o.length === 4 || ((q.estiloBanca && q.estiloBanca.startsWith("uneb-") || q.formatoAlternativas === "cinco-opcoes") && q.o.length === 5)), `alternativas inválidas em ${q.id}`);
     assert.ok(q.o.every(option => typeof option === "string" && option.trim()), `alternativa vazia em ${q.id}`);
     assert.ok(Number.isInteger(q.a) && q.a >= 0 && q.a < q.o.length, `gabarito inválido em ${q.id}`);
     assert.ok(typeof q.e === "string" && q.e.trim(), `explicação ausente em ${q.id}`);
