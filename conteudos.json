@@ -641,5 +641,150 @@
       "Essa característica tende a moderar as variações de temperatura nas áreas litorâneas."
     ],
     "tip": "Tempo atmosférico descreve condições de curto prazo; clima é caracterizado por padrões observados durante períodos longos."
+  },
+  {
+    "id": "eng-reading-comprehension",
+    "area": "Linguagens",
+    "disciplina": "Inglês",
+    "topic": "Reading comprehension",
+    "matrixTopics": [
+      "Reading comprehension",
+      "Main idea",
+      "Reading comprehension — main idea",
+      "Text genre and purpose",
+      "Multimodal text and communicative purpose",
+      "Reading comprehension — inference"
+    ],
+    "title": "Reading comprehension: main idea, purpose and inference",
+    "summary": "Reading comprehension in the UNEB exam requires identifying what a text says, how it is organized and what can be inferred from textual evidence. The safest answer is the one supported by the passage, not by outside assumptions.",
+    "concepts": [
+      "Skim the title, source, images and first sentences to predict the subject; then scan for details required by the question.",
+      "The main idea is the central message, while a supporting detail explains or illustrates it.",
+      "Text purpose may be to inform, persuade, criticize, entertain, warn or instruct; use language and context as evidence.",
+      "Inference connects clues in the passage. It must be reasonable and supported, not an unsupported guess.",
+      "In multimodal texts, combine words, layout, captions, symbols and images; do not interpret an image separately from its context.",
+      "Eliminate alternatives that exaggerate, contradict the passage or introduce information that the author never states."
+    ],
+    "example": "A notice says: “Bring a reusable bottle. Small actions can reduce the amount of plastic sent to landfills.” The question asks for its main purpose.",
+    "solution": [
+      "Identify the audience: people who may bring a bottle.",
+      "Notice the imperative “Bring”, which encourages an action.",
+      "Connect the action to the stated environmental benefit.",
+      "The purpose is to encourage reusable bottles as a way to reduce plastic waste, not merely to describe landfill statistics."
+    ],
+    "tip": "Before reading the alternatives, try to answer the question in your own words and locate the sentence or visual clue that supports it."
+  },
+  {
+    "id": "eng-vocabulary-context",
+    "area": "Linguagens",
+    "disciplina": "Inglês",
+    "topic": "Vocabulary in context",
+    "matrixTopics": [
+      "Vocabulary in context",
+      "Inference",
+      "False cognates",
+      "Phrasal verbs",
+      "Synonyms and antonyms"
+    ],
+    "title": "Vocabulary in context: meaning from clues",
+    "summary": "Vocabulary questions often test whether you can infer the meaning of a word or expression from its context. Translation by resemblance alone is risky, especially with false cognates and phrasal verbs.",
+    "concepts": [
+      "Read the complete sentence and the sentences around the unknown word before choosing a meaning.",
+      "Use contrast markers such as but and however, cause markers such as because, and examples introduced by such as as contextual clues.",
+      "Check the word's grammatical role: a noun, verb or adjective may require different interpretations.",
+      "False cognates look similar to Portuguese words but have different meanings; decide from context, not spelling.",
+      "Phrasal verbs combine a verb with a particle, and the combination may have a meaning different from the verb alone.",
+      "A synonym must preserve the meaning in that particular sentence; dictionary meanings are not interchangeable in every context."
+    ],
+    "example": "The sentence reads: “Although the route was difficult, the hikers managed to reach the village.” The question asks for the meaning of “managed to”.",
+    "solution": [
+      "The connector “although” introduces a difficulty or contrast.",
+      "The hikers still reached the village, so the expression describes succeeding despite the difficulty.",
+      "“Managed to” means “succeeded in” or “were able to”, rather than simply “planned to”."
+    ],
+    "tip": "Replace the expression with a possible meaning and reread the sentence. If the logic changes, the synonym is probably wrong."
+  },
+  {
+    "id": "eng-cohesion-reference",
+    "area": "Linguagens",
+    "disciplina": "Inglês",
+    "topic": "Pronoun reference",
+    "matrixTopics": [
+      "Pronoun reference",
+      "Connectors",
+      "Reference and inference"
+    ],
+    "title": "Cohesion: pronouns, connectors and reference",
+    "summary": "Pronouns and connectors create relationships between ideas. Identifying what a pronoun refers to and what a connector expresses helps reconstruct the logic of a passage.",
+    "concepts": [
+      "A pronoun usually refers to a noun phrase mentioned earlier, but its reference must agree with meaning and number.",
+      "Read the previous sentence when a pronoun such as it, they, this or these appears; the referent may be an idea, not only a single noun.",
+      "Connectors signal relations: however (contrast), therefore (result), although (concession), because (reason), and moreover (addition).",
+      "Do not translate a connector in isolation; determine the relationship between the two clauses.",
+      "A reference question asks what an expression points to, while an inference question asks what can be concluded from the relationship."
+    ],
+    "example": "“The city expanded its bus network. This reduced waiting times in several neighborhoods.” The question asks what “This” refers to.",
+    "solution": [
+      "Look at the sentence immediately before the pronoun.",
+      "The only action that can cause shorter waiting times is the expansion of the bus network.",
+      "“This” refers to the expansion of the bus network, not to the city or the neighborhoods."
+    ],
+    "tip": "For pronoun questions, replace the pronoun with the candidate referent and read the sentence again. Check whether the meaning remains coherent."
+  },
+  {
+    "id": "eng-functional-grammar",
+    "area": "Linguagens",
+    "disciplina": "Inglês",
+    "topic": "Verb tenses",
+    "matrixTopics": [
+      "Verb tenses",
+      "Passive voice",
+      "Second conditional",
+      "Prepositions of time and place"
+    ],
+    "title": "Functional grammar: tenses and sentence structure",
+    "summary": "Grammar in reading questions is usually tested through meaning and use. Focus on how verb forms, voice, conditionals and prepositions shape the message rather than memorizing isolated translations.",
+    "concepts": [
+      "The simple present commonly describes routines, facts and general statements; the present continuous often describes an action in progress or a temporary situation.",
+      "The simple past presents a completed past event; present perfect connects a past event to the present in contexts such as experience or continuing relevance.",
+      "In the passive voice, the receiver of an action becomes the grammatical subject: be + past participle. The agent may be omitted.",
+      "The second conditional describes an unreal or hypothetical present/future situation: if + simple past, would + base verb.",
+      "Use at for precise times, on for days and dates, and in for months, years and longer periods; place expressions also depend on the relationship described.",
+      "Always interpret the form in its sentence; time expressions and surrounding clauses help establish the intended meaning."
+    ],
+    "example": "“If public transport were more reliable, more residents would use it.” The question asks whether the sentence describes a fact or a hypothetical situation.",
+    "solution": [
+      "Notice “were” after if, which marks the second conditional pattern.",
+      "Notice “would use” in the result clause.",
+      "The sentence imagines a different situation; it does not state that public transport is currently more reliable."
+    ],
+    "tip": "Underline the verb form and its time or condition clue. Then explain what the sentence means before selecting an alternative."
+  },
+  {
+    "id": "eng-word-formation",
+    "area": "Linguagens",
+    "disciplina": "Inglês",
+    "topic": "Word formation and affixes",
+    "matrixTopics": [
+      "Word formation and affixes",
+      "Word classes and grammatical function"
+    ],
+    "title": "Word formation and grammatical function",
+    "summary": "Recognizing prefixes, suffixes and word classes helps infer unfamiliar vocabulary and understand how a word functions in a sentence.",
+    "concepts": [
+      "A prefix is added before a base and may change meaning, as un- in unhappy or re- in rewrite.",
+      "A suffix is added after a base and may change meaning or grammatical class, as -ness in kindness and -ly in carefully.",
+      "Common negative prefixes include un-, in-, im- and dis-, but their use depends on the word; do not attach them freely.",
+      "Suffixes such as -tion and -ment often form nouns; -ful and -less often form adjectives; -ly often forms adverbs.",
+      "Use the sentence position to identify word class: an adjective may modify a noun, while an adverb may modify a verb, adjective or another adverb.",
+      "The same base may form related words with different functions, so analyze both morphology and syntax."
+    ],
+    "example": "In “The researchers carefully examined the results”, the question asks what role “carefully” plays.",
+    "solution": [
+      "The word describes how the researchers examined the results.",
+      "It modifies the verb “examined”, so it functions as an adverb.",
+      "The suffix -ly is a useful clue, but the sentence function confirms the classification."
+    ],
+    "tip": "When you see an unfamiliar derived word, identify its base, inspect its prefix or suffix, and then test its grammatical role in the sentence."
   }
 ]
