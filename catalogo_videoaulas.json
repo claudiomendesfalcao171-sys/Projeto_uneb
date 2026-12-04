@@ -1136,6 +1136,32 @@
       "topicIds": [
         "fisica--fisica",
         "fisica--grandezas-e-unidades-fisicas"
+      ],
+      "objectives": [
+        {
+          "id": "mod-fisica-01-obj-01",
+          "label": "Representar medidas em notação científica e converter unidades do SI.",
+          "sourcePages": [
+            78
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-01-obj-02",
+          "label": "Distinguir escalares de vetores e operar com componentes vetoriais.",
+          "sourcePages": [
+            78
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-01-obj-03",
+          "label": "Interpretar gráficos, proporções e dimensões físicas.",
+          "sourcePages": [
+            78
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1147,6 +1173,53 @@
         "fisica--cinematica",
         "fisica--energia",
         "fisica--dinamica-e-leis-de-newton"
+      ],
+      "objectives": [
+        {
+          "id": "mod-fisica-02-obj-01",
+          "label": "Analisar movimentos retilíneos, lançamentos e movimento circular por equações e gráficos.",
+          "sourcePages": [
+            78,
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-02-obj-02",
+          "label": "Aplicar as leis de Newton a forças, atrito, equilíbrio e elasticidade.",
+          "sourcePages": [
+            78,
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-02-obj-03",
+          "label": "Relacionar impulso, momento linear e sua conservação; interpretar gravitação.",
+          "sourcePages": [
+            78,
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-02-obj-04",
+          "label": "Aplicar trabalho e conservação de energia considerando dissipação.",
+          "sourcePages": [
+            78,
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-02-obj-05",
+          "label": "Resolver situações de pressão, densidade, empuxo e princípios da hidrostática.",
+          "sourcePages": [
+            78,
+            79
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1157,6 +1230,32 @@
       "topicIds": [
         "fisica--termologia",
         "fisica--termologia-e-propagacao-de-calor"
+      ],
+      "objectives": [
+        {
+          "id": "mod-fisica-03-obj-01",
+          "label": "Converter escalas térmicas e interpretar equilíbrio térmico e dilatação.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-03-obj-02",
+          "label": "Relacionar calor específico, mudanças de fase e transferência de energia térmica.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-03-obj-03",
+          "label": "Analisar trabalho dos gases, energia interna e rendimento de máquinas térmicas.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1166,6 +1265,24 @@
       "order": 4,
       "topicIds": [
         "fisica--optica-geometrica-e-lentes"
+      ],
+      "objectives": [
+        {
+          "id": "mod-fisica-04-obj-01",
+          "label": "Interpretar reflexão, refração, interferência e difração de ondas.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-04-obj-02",
+          "label": "Analisar trajetórias luminosas, prismas e formação de imagens em espelhos e lentes.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1175,6 +1292,48 @@
       "order": 5,
       "topicIds": [
         "fisica--eletricidade"
+      ],
+      "objectives": [
+        {
+          "id": "mod-fisica-05-obj-01",
+          "label": "Relacionar eletrização, conservação de carga, força, campo e potencial elétrico.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-05-obj-02",
+          "label": "Interpretar energia elétrica e superfícies de mesmo potencial.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-05-obj-03",
+          "label": "Resolver associações de capacitores e relacionar capacitância e energia.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-05-obj-04",
+          "label": "Analisar resistores, efeito Joule, geradores, receptores e circuitos simples.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-05-obj-05",
+          "label": "Interpretar campos e forças magnéticas e indução eletromagnética.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1184,7 +1343,34 @@
       "order": 6,
       "topicIds": [
         "fisica--fisica-moderna-e-nuclear"
-      ]
+      ],
+      "objectives": [
+        {
+          "id": "mod-fisica-06-obj-01",
+          "label": "Relacionar espectro eletromagnético e dualidade da luz.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-06-obj-02",
+          "label": "Interpretar radioatividade e meia-vida em contextos científicos e aplicações civis.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-06-obj-03",
+          "label": "Distinguir conceitualmente fissão e fusão nuclear.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        }
+      ],
+      "curriculumNote": "O documento apresenta um título de relatividade seguido de tópicos nucleares, sem detalhar relatividade restrita. Não inferir conteúdos específicos ausentes do texto."
     },
     {
       "id": "mod-fisica-07",
@@ -1193,6 +1379,32 @@
       "order": 7,
       "topicIds": [
         "fisica--ondulatoria-e-acustica"
+      ],
+      "objectives": [
+        {
+          "id": "mod-fisica-07-obj-01",
+          "label": "Interpretar movimento harmônico simples por amplitude, período e frequência.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-07-obj-02",
+          "label": "Relacionar frequência, comprimento de onda e velocidade de propagação.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-fisica-07-obj-03",
+          "label": "Analisar fenômenos sonoros e ondas mecânicas.",
+          "sourcePages": [
+            79
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1203,6 +1415,40 @@
       "topicIds": [
         "quimica--tabela-periodica",
         "quimica--misturas"
+      ],
+      "objectives": [
+        {
+          "id": "mod-quimica-01-obj-01",
+          "label": "Distinguir propriedades da matéria, mudanças físicas e químicas, substâncias e misturas.",
+          "sourcePages": [
+            80
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-01-obj-02",
+          "label": "Interpretar alotropia e princípios de separação de misturas.",
+          "sourcePages": [
+            80
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-01-obj-03",
+          "label": "Relacionar modelos atômicos, isótopos, número atômico, massa e configuração eletrônica.",
+          "sourcePages": [
+            80
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-01-obj-04",
+          "label": "Explicar tendências periódicas a partir da estrutura eletrônica.",
+          "sourcePages": [
+            80
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1213,6 +1459,35 @@
       "topicIds": [
         "quimica--ligacoes-e-formulas",
         "quimica--ph-e-carater-acido-base"
+      ],
+      "objectives": [
+        {
+          "id": "mod-quimica-02-obj-01",
+          "label": "Interpretar ligações químicas e representações de Lewis.",
+          "sourcePages": [
+            80,
+            81
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-02-obj-02",
+          "label": "Relacionar geometria, polaridade e interações intermoleculares às propriedades.",
+          "sourcePages": [
+            80,
+            81
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-02-obj-03",
+          "label": "Classificar ácidos, bases, óxidos e sais; distinguir os modelos de Arrhenius e Brønsted.",
+          "sourcePages": [
+            80,
+            81
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1223,6 +1498,40 @@
       "topicIds": [
         "quimica--misturas",
         "quimica--ph-e-carater-acido-base"
+      ],
+      "objectives": [
+        {
+          "id": "mod-quimica-03-obj-01",
+          "label": "Relacionar estados físicos, teoria cinética e comportamento dos gases ideais.",
+          "sourcePages": [
+            81
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-03-obj-02",
+          "label": "Calcular concentração e diluição em diferentes unidades.",
+          "sourcePages": [
+            81
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-03-obj-03",
+          "label": "Interpretar solubilidade, eletrólitos e propriedades coligativas qualitativamente.",
+          "sourcePages": [
+            81
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-03-obj-04",
+          "label": "Classificar transformações químicas a partir de equações e evidências.",
+          "sourcePages": [
+            81
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1234,6 +1543,53 @@
         "quimica--estequiometria-e-termoquimica",
         "quimica--equilibrio-quimico",
         "quimica--cinetica-quimica-e-fatores-que-alteram-a-velocidade"
+      ],
+      "objectives": [
+        {
+          "id": "mod-quimica-04-obj-01",
+          "label": "Aplicar leis ponderais, balanceamento, mol, massas e volumes molares a cálculos.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-04-obj-02",
+          "label": "Interpretar diagramas energéticos, entalpias, energias de ligação e lei de Hess.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-04-obj-03",
+          "label": "Relacionar velocidade das reações a temperatura, concentração, superfície e catalisadores.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-04-obj-04",
+          "label": "Interpretar equilíbrios homogêneos e heterogêneos, deslocamentos e constantes Kc e Kp.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-04-obj-05",
+          "label": "Resolver problemas de equilíbrio ácido-base com pH e pOH.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1244,7 +1600,46 @@
       "topicIds": [
         "quimica--polimeros-e-materiais",
         "quimica--eletroquimica"
-      ]
+      ],
+      "objectives": [
+        {
+          "id": "mod-quimica-05-obj-01",
+          "label": "Interpretar pilhas, eletrólise e potenciais de redução em nível conceitual.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-05-obj-02",
+          "label": "Analisar aplicações civis da radioatividade e seus efeitos ambientais e médicos.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-05-obj-03",
+          "label": "Relacionar fontes energéticas, polímeros e metalurgia a impactos sociais e ambientais.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-05-obj-04",
+          "label": "Reconhecer a relevância industrial de compostos químicos sem abordar procedimentos de fabricação.",
+          "sourcePages": [
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        }
+      ],
+      "curriculumNote": "Os objetivos de processos industriais são conceituais e ambientais, não instruções de fabricação."
     },
     {
       "id": "mod-quimica-06",
@@ -1253,6 +1648,38 @@
       "order": 6,
       "topicIds": [
         "quimica--funcoes-organicas-esteres-e-esterificacao"
+      ],
+      "objectives": [
+        {
+          "id": "mod-quimica-06-obj-01",
+          "label": "Identificar e nomear hidrocarbonetos e funções orgânicas oxigenadas, nitrogenadas e halogenadas.",
+          "sourcePages": [
+            80,
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-06-obj-02",
+          "label": "Relacionar estrutura de compostos orgânicos às propriedades e usos.",
+          "sourcePages": [
+            80,
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-quimica-06-obj-03",
+          "label": "Reconhecer classes de carboidratos, lipídios, aminoácidos e proteínas.",
+          "sourcePages": [
+            80,
+            81,
+            82
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1264,6 +1691,35 @@
         "biologia--citologia",
         "biologia--biologia",
         "biologia--organismos-autotroficos-e-fotossintese"
+      ],
+      "objectives": [
+        {
+          "id": "mod-biologia-01-obj-01",
+          "label": "Relacionar composição e organização celular à função biológica.",
+          "sourcePages": [
+            82,
+            83
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-01-obj-02",
+          "label": "Comparar células procarióticas, eucarióticas e sistemas acelulares.",
+          "sourcePages": [
+            82,
+            83
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-01-obj-03",
+          "label": "Interpretar fermentação, fotossíntese e respiração celular.",
+          "sourcePages": [
+            82,
+            83
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1274,6 +1730,35 @@
       "topicIds": [
         "biologia--genetica",
         "biologia--equilibrio-de-hardy-weinberg"
+      ],
+      "objectives": [
+        {
+          "id": "mod-biologia-02-obj-01",
+          "label": "Relacionar replicação, transcrição e tradução à continuidade da informação genética.",
+          "sourcePages": [
+            83,
+            84
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-02-obj-02",
+          "label": "Aplicar princípios mendelianos e padrões de herança posteriores a Mendel.",
+          "sourcePages": [
+            83,
+            84
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-02-obj-03",
+          "label": "Analisar a expressão de características pela interação entre genótipo e ambiente.",
+          "sourcePages": [
+            83,
+            84
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1283,6 +1768,35 @@
       "order": 3,
       "topicIds": [
         "biologia--evolucao-e-selecao-natural"
+      ],
+      "objectives": [
+        {
+          "id": "mod-biologia-03-obj-01",
+          "label": "Interpretar classificação biológica, nomenclatura binomial, domínios e reinos.",
+          "sourcePages": [
+            83,
+            84
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-03-obj-02",
+          "label": "Comparar características morfológicas, fisiológicas e ecológicas dos grandes grupos.",
+          "sourcePages": [
+            83,
+            84
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-03-obj-03",
+          "label": "Relacionar seleção natural, mutação, recombinação e especiação.",
+          "sourcePages": [
+            83,
+            84
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1292,6 +1806,40 @@
       "order": 4,
       "topicIds": [
         "biologia--ecologia"
+      ],
+      "objectives": [
+        {
+          "id": "mod-biologia-04-obj-01",
+          "label": "Distinguir níveis de organização ecológica e relações intra e interespecíficas.",
+          "sourcePages": [
+            84
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-04-obj-02",
+          "label": "Interpretar cadeias alimentares, fluxo energético e ciclos da matéria.",
+          "sourcePages": [
+            84
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-04-obj-03",
+          "label": "Analisar poluição, perda de biodiversidade e desequilíbrios ecológicos.",
+          "sourcePages": [
+            84
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-04-obj-04",
+          "label": "Discutir implicações éticas da biotecnologia, terapia gênica e conservação.",
+          "sourcePages": [
+            84
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1301,6 +1849,24 @@
       "order": 5,
       "topicIds": [
         "biologia--saude"
+      ],
+      "objectives": [
+        {
+          "id": "mod-biologia-05-obj-01",
+          "label": "Relacionar epidemias e endemias a fatores biológicos, sociais e ambientais.",
+          "sourcePages": [
+            84
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-05-obj-02",
+          "label": "Interpretar hipóteses de origem da vida, incluindo organização de moléculas e compartimentos celulares.",
+          "sourcePages": [
+            84
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1311,6 +1877,32 @@
       "topicIds": [
         "biologia--divisao-celular-e-meiose",
         "biologia--reproducao-das-angiospermas"
+      ],
+      "objectives": [
+        {
+          "id": "mod-biologia-06-obj-01",
+          "label": "Comparar interfase, mitose e meiose e sua importância biológica.",
+          "sourcePages": [
+            83
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-06-obj-02",
+          "label": "Distinguir reprodução sexuada e assexuada e estratégias reprodutivas de plantas e animais.",
+          "sourcePages": [
+            83
+          ],
+          "status": "mapped-from-mirror"
+        },
+        {
+          "id": "mod-biologia-06-obj-03",
+          "label": "Compreender fecundação, desenvolvimento inicial e aspectos biológicos e éticos da reprodução humana em abordagem educativa.",
+          "sourcePages": [
+            83
+          ],
+          "status": "mapped-from-mirror"
+        }
       ]
     },
     {
@@ -1320,7 +1912,18 @@
       "order": 7,
       "topicIds": [
         "biologia--fisiologia-vegetal-e-hormonios"
-      ]
+      ],
+      "objectives": [
+        {
+          "id": "mod-biologia-07-obj-01",
+          "label": "Relacionar características fisiológicas dos vegetais ao seu funcionamento e ambiente.",
+          "sourcePages": [
+            83
+          ],
+          "status": "mapped-from-mirror"
+        }
+      ],
+      "curriculumNote": "O programa menciona fisiologia vegetal de modo amplo, mas não especifica fitormônios nas páginas consultadas. Manter esse assunto como aprofundamento até conferir a publicação primária."
     }
   ],
   "topics": [
@@ -2066,7 +2669,7 @@
   "officialQuestionResolutions": [],
   "curriculumAudit": {
     "checkedAt": "2026-12-04",
-    "status": "partial-mirror-review",
+    "status": "all-groups-mirror-review",
     "officialAnnouncementUrl": "https://portal.uneb.br/2026/10/05/uneb-divulga-edital-do-vestibular-2027-inscricoes-comecam-em-15-de-setembro/",
     "officialPortalUrl": "https://uneb.selecao.net.br/informacoes/23/",
     "mirrorPdfUrl": "https://blog.pensarcursos.com.br/wp-content/uploads/2026/10/edital-082-2026-Republicacao.pdf",
@@ -2076,7 +2679,10 @@
       "Inglês",
       "História / Atualidades",
       "Geografia",
-      "Matemática"
+      "Matemática",
+      "Física",
+      "Química",
+      "Biologia"
     ],
     "sourcePages": [
       67,
@@ -2087,8 +2693,15 @@
       74,
       75,
       76,
-      77
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
     ],
-    "note": "Páginas físicas, iniciadas em 1. Objetivos didáticos preliminares sintetizados da cópia da republicação. PDF primário ainda não validado. Não equivale a cobertura integral: objetivos não alteram etiquetas nem contam como vídeos cobertos. Em Matemática, a expressão truncada do item 1.3 não foi interpretada como conteúdo confirmado; conferir a fonte primária."
+    "note": "Páginas físicas iniciadas em 1. Todos os nove grupos receberam objetivos preliminares a partir da republicação; isso não comprova cobertura integral de cada subitem nem valida a fonte primária. Pendências: expressão truncada em Lógica Matemática, título de relatividade sem detalhamento, escopo dos fitormônios e lista de obras. Objetivos não equivalem a vídeos cobertos."
   }
 }

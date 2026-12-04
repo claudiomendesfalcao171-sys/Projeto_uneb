@@ -70,3 +70,7 @@ Em 04/12/2026 foi localizada a confirmação institucional do Edital 082/2026 e 
 ### Auditoria curricular — Humanas e Matemática
 
 Conferência visual das páginas físicas 72–77 da cópia da republicação em 04/12/2026. Mais 22 módulos receberam objetivos de aprendizagem, totalizando 35 módulos e 80 objetivos preliminares em seis grupos. A numeração e os vínculos anteriores foram preservados. O item 1.3 de Lógica Matemática aparece truncado no PDF consultado e permanece pendente de confirmação. A cobertura audiovisual segue em zero; Física, Química, Biologia e as obras literárias ainda precisam de revisão. Testes do commit `13f5cc9` aprovados antes desta intervenção.
+
+### Auditoria curricular — Ciências da Natureza
+
+Conferência visual das páginas físicas 78–84 da [cópia da republicação](https://blog.pensarcursos.com.br/wp-content/uploads/2026/10/edital-082-2026-Republicacao.pdf) em 04/12/2026. Os 20 módulos restantes receberam objetivos, totalizando 55 módulos e 146 objetivos preliminares em nove grupos. A fisiologia vegetal aparece de modo amplo, sem menção explícita a fitormônios; o título de relatividade não detalha o assunto. Ambos são sinalizados na interface, sem inferência de obrigatoriedade. A validação da fonte primária, a conferência da lista de obras e o cruzamento exaustivo de subitens continuam pendentes. Nenhum vídeo foi cadastrado. Testes do commit `2ec95c7` aprovados antes desta intervenção.
