@@ -2283,6 +2283,70 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=bLg5Ug8SBYw",
           "scopeNote": "Título da página e índice secundário confirmam adjuntos adverbial e adnominal e complemento nominal. Entrada parcial para gramática contextualizada.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "Gjv44CgF68Y",
+          "title": "Estrutura e formação de palavras: composição e derivação",
+          "channel": "Português com Letícia",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Gjv44CgF68Y",
+          "scopeNote": "Estrutura, radical, afixos, composição e derivação; alternativa pública aos vídeos cuja gratuidade está incerta.",
+          "playbackVerified": false,
+          "publishedAt": "2020-01-20"
+        },
+        {
+          "youtubeId": "4ZJnTqTk4_Y",
+          "title": "Concordância verbal — aula 1",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=4ZJnTqTk4_Y",
+          "scopeNote": "Concordância com sujeito simples e composto. Primeira aula da sequência.",
+          "playbackVerified": false,
+          "publishedAt": "2016-10-10"
+        },
+        {
+          "youtubeId": "iZ7Ryffdoc0",
+          "title": "Concordância verbal — aula 2",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=iZ7Ryffdoc0",
+          "scopeNote": "Verbos impessoais e concordância com o pronome se; continuação da aula 1.",
+          "playbackVerified": false,
+          "publishedAt": "2016-10-17"
+        },
+        {
+          "youtubeId": "98qXxXx51T0",
+          "title": "Formação de palavras por derivação",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=98qXxXx51T0",
+          "scopeNote": "Metadados diretos encontrados, mas índice secundário indica restrição a membros; não presumir gratuidade.",
+          "playbackVerified": false,
+          "publishedAt": "2016-04-04"
         }
       ]
     },
@@ -2465,6 +2529,21 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://summarizeyou.com/video-22877-romantismo-brasil-prosa-prof-noslen",
           "scopeNote": "Romance e prosa romântica brasileira; poesia e contexto histórico exigem complementação."
+        },
+        {
+          "youtubeId": "M7okFxuX8fM",
+          "title": "Romantismo Brasil — poesia",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://summarizeyou.com/pt/video-22881-romantismo-brasil-poesia-prof-noslen",
+          "scopeNote": "Três gerações da poesia romântica; página direta indisponível.",
+          "playbackVerified": false
         }
       ]
     },
@@ -2541,6 +2620,22 @@
           "scopeNote": "A descrição confirma comparação das gerações, prosa regionalista e introspectiva, Clarice Lispector e Guimarães Rosa.",
           "playbackVerified": false,
           "publishedAt": "2022-04-01"
+        },
+        {
+          "youtubeId": "PyojY1qM9pU",
+          "title": "Modernismo — segunda geração (poesia)",
+          "channel": "Professor Noslen",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://educapes.capes.gov.br/bitstream/capes/719058/4/Tra%C3%A7os%20e%20Reflex%C3%B5es%20Educa%C3%A7%C3%A3o%20e%20Ensino%20-%20Volume%204.pdf#page=93",
+          "scopeNote": "Referência bibliográfica localizada; página direta indisponível.",
+          "playbackVerified": false,
+          "publishedAt": "2019-10-07"
         }
       ]
     },
@@ -4446,6 +4541,38 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=C2vQ9pMkvpU",
           "scopeNote": "Distância horizontal, vertical e geral; exercícios de geometria analítica.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "5WeIHwhyDJA",
+          "title": "Equação geral da reta — geometria analítica",
+          "channel": "Gis com Giz Mathematics",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=5WeIHwhyDJA",
+          "scopeNote": "Equação geral, determinação a partir de pontos e representação gráfica.",
+          "playbackVerified": false,
+          "publishedAt": "2023-08-07"
+        },
+        {
+          "youtubeId": "_WAQOcSU2Co",
+          "title": "Equação reduzida da reta — geometria analítica",
+          "channel": "Gis com Giz Mathematics",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=_WAQOcSU2Co",
+          "scopeNote": "Equação reduzida, coeficientes angular e linear, exercícios de leitura de gráficos.",
+          "playbackVerified": false,
+          "publishedAt": "2023-09-04"
         }
       ]
     },
@@ -4598,6 +4725,37 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://dequestoes.com.br/assuntos/matematica/trigonometria-no-triangulo-retangulo/",
           "scopeNote": "Razões trigonométricas no triângulo retângulo; não abrange toda a trigonometria."
+        },
+        {
+          "youtubeId": "9ngYXYmcZw8",
+          "title": "Lei dos senos — teoria e exercícios",
+          "channel": "Gis com Giz Mathematics",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=9ngYXYmcZw8",
+          "scopeNote": "Dedução da lei dos senos e exercícios com triângulos quaisquer.",
+          "playbackVerified": false,
+          "publishedAt": "2022-04-07"
+        },
+        {
+          "youtubeId": "TUBEkA-lGPU",
+          "title": "Lei dos cossenos — teoria e exercícios",
+          "channel": "Gis com Giz Mathematics",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://videohighlight.com/v/TUBEkA-lGPU?language=pt&view=defaultSummary",
+          "scopeNote": "Candidato para triângulos quaisquer; consulta direta falhou.",
+          "playbackVerified": false
         }
       ]
     },
