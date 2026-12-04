@@ -1085,5 +1085,210 @@
     "matrixTopics": [
       "Semântica"
     ]
+  },
+  {
+    "id": "hist-antiguidade-democracia",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "História geral",
+    "title": "Antiguidade: cidadania, democracia e organização política",
+    "summary": "O estudo da Antiguidade permite compreender a formação de diferentes formas de organização política, social e econômica. Na Grécia, a experiência ateniense de democracia direta foi importante, mas a participação política era restrita a uma parcela da população. Comparações com a democracia moderna exigem observar direitos, representação e inclusão.",
+    "concepts": [
+      "Atenas desenvolveu uma experiência de democracia direta, na qual cidadãos participavam de assembleias e decisões públicas.",
+      "A cidadania ateniense era restrita: mulheres, pessoas escravizadas e estrangeiros não tinham os mesmos direitos políticos dos cidadãos homens livres.",
+      "Esparta organizou-se de modo distinto, com forte centralidade militar e instituições políticas próprias.",
+      "A República romana estruturou magistraturas, Senado e assembleias, mas a participação política variou conforme posição social e período.",
+      "A expansão romana transformou relações econômicas, sociais e políticas no Mediterrâneo.",
+      "Democracias antigas e modernas não são equivalentes: a moderna tende a incorporar cidadania mais ampla, direitos individuais e mecanismos representativos."
+    ],
+    "example": "Uma questão compara a participação política em Atenas com o sufrágio universal contemporâneo.",
+    "solution": [
+      "Identifique quem era reconhecido como cidadão na experiência ateniense.",
+      "Observe os grupos excluídos da participação política direta.",
+      "Compare essa restrição com a ampliação histórica dos direitos de cidadania nas democracias modernas.",
+      "Evite projetar valores atuais sobre a Antiguidade sem considerar seu contexto histórico."
+    ],
+    "tip": "Atenas é referência para a história da democracia, mas não deve ser descrita como uma democracia inclusiva nos padrões atuais.",
+    "matrixTopics": [
+      "História geral",
+      "Democracia antiga e moderna"
+    ]
+  },
+  {
+    "id": "hist-medieval-islam",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "Mundo feudal e formação do mundo islâmico",
+    "title": "Mundo medieval: feudalismo, Igreja e formação do mundo islâmico",
+    "summary": "A sociedade medieval europeia passou por transformações políticas, econômicas e culturais após a fragmentação do Império Romano do Ocidente. Ao mesmo tempo, a formação e expansão do mundo islâmico conectaram regiões da Ásia, África e Europa por redes comerciais, políticas e intelectuais.",
+    "concepts": [
+      "O feudalismo europeu desenvolveu relações de poder descentralizadas, vínculos de dependência e economia predominantemente agrária em muitas regiões.",
+      "A sociedade feudal era hierarquizada, mas variava conforme lugar e período; não existiu um modelo único e imutável.",
+      "A Igreja cristã exerceu influência religiosa, cultural e política na Europa medieval.",
+      "O islamismo surgiu na Península Arábica no século VII, associado à pregação de Maomé e à formação de uma comunidade religiosa e política.",
+      "A expansão islâmica favoreceu redes de comércio e circulação de conhecimentos em diferentes áreas, incluindo matemática, medicina e filosofia.",
+      "O mundo medieval não foi isolado: havia conexões entre Europa, África e Ásia por comércio, guerras, peregrinações e intercâmbios culturais."
+    ],
+    "example": "Um mapa apresenta rotas comerciais que conectavam cidades do Mediterrâneo, do norte da África e do Oriente Médio.",
+    "solution": [
+      "Localize as regiões conectadas pelas rotas e identifique os circuitos comerciais.",
+      "Relacione a descentralização política europeia às estruturas feudais, sem generalizar todas as sociedades medievais.",
+      "Reconheça a diversidade política e cultural do mundo islâmico e sua participação nas redes afro-euro-asiáticas.",
+      "Interprete o mapa como evidência de contatos e circulação, e não de isolamento absoluto."
+    ],
+    "tip": "Evite tratar a Idade Média como um período homogêneo ou de ausência de conhecimento e comércio.",
+    "matrixTopics": [
+      "Mundo feudal e formação do mundo islâmico"
+    ]
+  },
+  {
+    "id": "hist-colonizacao-bahia",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "História da Bahia",
+    "title": "Colonização portuguesa e formação histórica da Bahia",
+    "summary": "A colonização portuguesa na América articulou ocupação territorial, exploração econômica, imposição de instituições e conflitos com povos indígenas e populações africanas escravizadas. A Bahia ocupou posição central nesse processo, especialmente com Salvador como capital colonial e com a economia açucareira.",
+    "concepts": [
+      "A colonização portuguesa combinou exploração econômica, controle territorial e organização administrativa.",
+      "O Governo-Geral, estabelecido em 1549, centralizou a administração colonial e teve Salvador como sede inicial.",
+      "A produção açucareira articulou grandes propriedades, monocultura, exportação e trabalho escravizado, especialmente de africanos.",
+      "A ocupação colonial envolveu alianças, negociações, resistências e conflitos com diferentes povos indígenas; não foi um processo passivo ou uniforme.",
+      "Salvador tornou-se centro político, administrativo, religioso e comercial da América portuguesa durante o período em que foi capital colonial.",
+      "A Independência da Bahia, consolidada em 2 de julho de 1823, envolveu mobilização popular e conflitos que ultrapassaram a declaração de independência de 1822.",
+      "A história regional deve ser compreendida em conexão com o tráfico atlântico, a escravidão, as disputas políticas e a formação do Estado brasileiro."
+    ],
+    "example": "Uma questão relaciona a posição de Salvador no período colonial à administração portuguesa e à economia açucareira.",
+    "solution": [
+      "Identifique a função político-administrativa de Salvador como sede do Governo-Geral.",
+      "Relacione a economia açucareira à produção para exportação e ao trabalho escravizado.",
+      "Considere os diferentes sujeitos históricos, incluindo povos indígenas, africanos e seus descendentes.",
+      "Ao abordar a Independência da Bahia, diferencie o processo político iniciado em 1822 de sua consolidação militar em 1823."
+    ],
+    "tip": "A história da Bahia não é um apêndice da história nacional: identifique seus sujeitos, conflitos e temporalidades próprias.",
+    "matrixTopics": [
+      "Conquista das Américas e alianças indígenas",
+      "Colonização portuguesa e Governo-Geral",
+      "Independência da Bahia",
+      "Economia açucareira colonial",
+      "Salvador como capital colonial",
+      "História da Bahia"
+    ]
+  },
+  {
+    "id": "hist-revolucao-industrial",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "Revolução Industrial",
+    "title": "Revolução Industrial: produção, trabalho e urbanização",
+    "summary": "A Revolução Industrial começou na Inglaterra no século XVIII e transformou a produção, as relações de trabalho, a organização das cidades e os circuitos econômicos. A industrialização foi um processo desigual, com mudanças tecnológicas e conflitos sociais que se desenvolveram em diferentes ritmos.",
+    "concepts": [
+      "A industrialização inglesa relacionou-se à acumulação de capitais, disponibilidade de mão de obra, mercados, recursos e mudanças técnicas.",
+      "A mecanização e o sistema fabril alteraram o ritmo e a organização da produção.",
+      "A disciplina do tempo de trabalho e as condições nas fábricas provocaram conflitos entre trabalhadores e proprietários.",
+      "A urbanização acelerada ampliou cidades industriais e também problemas de moradia, saneamento e saúde pública.",
+      "O ludismo expressou resistência à transformação das relações de trabalho, enquanto o cartismo reivindicou direitos políticos para trabalhadores.",
+      "O movimento operário desenvolveu associações, sindicatos e diferentes correntes de pensamento social."
+    ],
+    "example": "Um texto descreve jornadas extensas, trabalho infantil e concentração de trabalhadores em fábricas urbanas.",
+    "solution": [
+      "Relacione a descrição à expansão do sistema fabril e à industrialização.",
+      "Identifique os efeitos da mecanização sobre a organização do trabalho.",
+      "Associe as condições descritas ao surgimento de formas de organização e reivindicação operária.",
+      "Evite interpretar a industrialização apenas como progresso técnico: considere seus conflitos e desigualdades."
+    ],
+    "tip": "Em questões sobre industrialização, conecte tecnologia, trabalho, urbanização e conflitos sociais.",
+    "matrixTopics": [
+      "Revolução Industrial",
+      "Revolução Industrial e trabalho"
+    ]
+  },
+  {
+    "id": "hist-brasil-imperio-abolicao",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "Brasil Império",
+    "title": "Brasil Império: escravidão, abolição e construção do Estado",
+    "summary": "O período imperial brasileiro foi marcado pela construção de instituições nacionais, conflitos regionais, manutenção da escravidão e transformações econômicas. A abolição resultou de décadas de resistência de pessoas escravizadas, mobilização abolicionista e mudanças políticas e econômicas, não de uma concessão isolada do Estado.",
+    "concepts": [
+      "A Independência de 1822 não eliminou estruturas sociais coloniais, e a escravidão permaneceu central na economia e na sociedade.",
+      "O Primeiro Reinado enfrentou disputas sobre centralização política e legitimidade do poder imperial.",
+      "O Período Regencial foi marcado por revoltas e tensões regionais relacionadas a disputas políticas, sociais e econômicas.",
+      "O Segundo Reinado combinou expansão cafeeira, imigração, transformações urbanas e manutenção da escravidão até 1888.",
+      "A resistência negra incluiu fugas, quilombos, negociações, revoltas, ações judiciais e outras formas de luta cotidiana.",
+      "A Lei Eusébio de Queirós, a Lei do Ventre Livre e a Lei dos Sexagenários integraram um processo gradual e conflituoso, sem encerrar imediatamente a escravidão.",
+      "A Lei Áurea aboliu juridicamente a escravidão em 1888, mas não assegurou políticas amplas de reparação, inclusão ou acesso à terra e ao trabalho digno."
+    ],
+    "example": "Uma questão apresenta leis abolicionistas e pergunta por que a abolição não pode ser explicada como resultado exclusivo da ação da monarquia.",
+    "solution": [
+      "Organize as leis em sua sequência histórica e identifique seus limites.",
+      "Considere a resistência das pessoas escravizadas e a atuação de movimentos abolicionistas.",
+      "Relacione pressões econômicas e políticas às disputas sobre a continuidade da escravidão.",
+      "Diferencie o fim jurídico da escravidão da superação das desigualdades construídas por séculos de escravização."
+    ],
+    "tip": "Não reduza a abolição à assinatura da Lei Áurea: reconheça o protagonismo negro e os conflitos sociais que a tornaram possível.",
+    "matrixTopics": [
+      "Brasil Império",
+      "Abolição e interesses econômicos"
+    ]
+  },
+  {
+    "id": "hist-republica-vargas",
+    "area": "Humanas",
+    "disciplina": "História",
+    "topic": "Era Vargas",
+    "title": "República brasileira: movimentos sociais, Era Vargas e cidadania",
+    "summary": "A Primeira República foi marcada por estruturas oligárquicas, desigualdades e movimentos sociais diversos. A partir de 1930, a Era Vargas reorganizou o Estado e as relações de trabalho, combinando legislação trabalhista, centralização política e períodos autoritários.",
+    "concepts": [
+      "A Primeira República (1889–1930) foi marcada por poder oligárquico, coronelismo e mecanismos eleitorais excludentes.",
+      "Movimentos como Canudos, Contestado, Revolta da Vacina e mobilizações operárias expressaram conflitos distintos e não devem ser confundidos entre si.",
+      "A Revolução de 1930 encerrou a ordem política da Primeira República e levou Getúlio Vargas ao poder.",
+      "O governo Vargas promoveu centralização estatal e legislação trabalhista, ao mesmo tempo que restringiu liberdades em diferentes momentos.",
+      "O Estado Novo (1937–1945) foi uma ditadura caracterizada por censura, repressão e concentração de poder.",
+      "A legislação trabalhista ampliou direitos regulamentados, mas também vinculou sindicatos e trabalhadores a mecanismos de controle estatal.",
+      "A análise histórica deve considerar simultaneamente políticas sociais, propaganda, autoritarismo e disputas entre grupos sociais."
+    ],
+    "example": "Uma questão compara a criação de direitos trabalhistas com a repressão política durante o Estado Novo.",
+    "solution": [
+      "Identifique o período do governo Vargas a que o documento se refere.",
+      "Diferencie legislação trabalhista, organização sindical e liberdade política.",
+      "Observe se o texto expressa propaganda oficial ou descreve práticas institucionais concretas.",
+      "Construa uma interpretação que reconheça avanços legais e mecanismos de controle e repressão."
+    ],
+    "tip": "Evite classificar a Era Vargas como exclusivamente modernizadora ou exclusivamente repressiva: analise o período e a política específica.",
+    "matrixTopics": [
+      "Era Vargas",
+      "Movimentos sociais da Primeira República"
+    ]
+  },
+  {
+    "id": "atualidades-clima-globalizacao",
+    "area": "Humanas",
+    "disciplina": "Atualidades",
+    "topic": "Mudanças climáticas e vulnerabilidade socioambiental",
+    "title": "Atualidades: mudanças climáticas, vulnerabilidade e globalização",
+    "summary": "Questões contemporâneas exigem relacionar processos ambientais, econômicos e políticos. As mudanças climáticas resultam do aumento da concentração de gases de efeito estufa, enquanto os impactos são distribuídos de forma desigual conforme exposição, infraestrutura, renda e capacidade de adaptação. A globalização conecta economias e territórios, mas não elimina assimetrias de poder.",
+    "concepts": [
+      "O aquecimento global atual está associado principalmente ao aumento antropogênico de gases de efeito estufa, especialmente pela queima de combustíveis fósseis e mudanças no uso da terra.",
+      "Mitigação busca reduzir emissões ou ampliar sumidouros; adaptação reduz vulnerabilidades e prepara sociedades para impactos.",
+      "Risco socioambiental depende da interação entre ameaça, exposição e vulnerabilidade, não apenas da ocorrência de um evento extremo.",
+      "Populações com menor renda e infraestrutura precária podem sofrer impactos mais intensos, mesmo quando contribuíram menos para as emissões históricas.",
+      "A globalização amplia fluxos de mercadorias, capitais, informações e pessoas, mas seus benefícios e custos são distribuídos desigualmente.",
+      "Cadeias produtivas globais conectam territórios e podem deslocar impactos ambientais e sociais entre países.",
+      "A leitura crítica de notícias e gráficos exige observar escala, período, fonte, indicadores e distinção entre correlação e causalidade."
+    ],
+    "example": "Uma reportagem compara danos de um evento climático em bairros com infraestrutura urbana desigual.",
+    "solution": [
+      "Identifique a ameaça climática e a população ou infraestrutura exposta.",
+      "Observe fatores de vulnerabilidade, como moradia, renda, drenagem e acesso a serviços.",
+      "Diferencie o evento físico das condições sociais que ampliam seus impactos.",
+      "Ao analisar a escala global, relacione produção, consumo, emissões e desigualdade entre territórios."
+    ],
+    "tip": "Não confunda evento extremo com desastre: os danos dependem também da exposição e da vulnerabilidade social.",
+    "matrixTopics": [
+      "Mudanças climáticas e vulnerabilidade socioambiental",
+      "Mudanças climáticas e eventos extremos",
+      "Risco ambiental e urbanização",
+      "Globalização e geopolítica"
+    ]
   }
 ]
