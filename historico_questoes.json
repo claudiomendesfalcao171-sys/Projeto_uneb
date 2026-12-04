@@ -934,20 +934,19 @@
       "sourceType": "caderno-oficial-pdf-indexado-parcialmente",
       "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
       "totalQuestions": 45,
-      "classifiedQuestions": 42,
+      "classifiedQuestions": 43,
       "coverageStatus": "parcial",
-      "note": "Classificação temática parcial baseada em trechos indexados do PDF oficial da versão Inglês. Questões 7–9 permanecem pendentes de confirmação no próprio caderno em inglês. Questão 18 aparece explicitamente anulada no espelho oficial. Gabaritos não foram registrados. A comparação entre primeiros dias continua restrita a 2024 e 2026 até completar a cobertura.",
+      "note": "Classificação temática parcial baseada em trechos indexados do PDF oficial da versão Inglês. Questões 7 e 8 permanecem pendentes de confirmação no próprio caderno em inglês. Questão 18 aparece explicitamente anulada no espelho oficial. Gabaritos não foram registrados. A comparação entre primeiros dias continua restrita a 2024 e 2026 até completar as duas questões pendentes.",
       "sourceNotes": [
         "A página oficial de espelhos pós-recursos lista as versões Inglês, Espanhol e Francês e o caderno do 2º dia.",
         "Trechos do PDF oficial em inglês foram recuperados em páginas indexadas do próprio domínio da UNEB, cobrindo os blocos Q1–6, Q10–45.",
-        "Q7–9 não foram incluídas porque os trechos recuperados com esse conteúdo vieram da versão Espanhol; não foram promovidas sem confirmação na versão Inglês.",
+        "Q7–8 não foram incluídas porque os trechos recuperados com esse conteúdo vieram das versões Espanhol/Francês, não sendo suficiente para validar a versão escolhida.",
         "Q18 foi identificada como anulada no próprio PDF oficial em inglês.",
         "Classificação temática, não reprodução de enunciados ou alternativas; letras de gabarito não foram registradas."
       ],
       "pendingQuestions": [
         7,
-        8,
-        9
+        8
       ],
       "questions": [
         {
@@ -1021,6 +1020,18 @@
           "status": "classificada",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
           "sourceEvidence": "turn347639search2"
+        },
+        {
+          "number": 9,
+          "discipline": "Língua Portuguesa e Literatura",
+          "topic": "Intertextualidade",
+          "subtopic": "Referência a Branca de Neve e aos contos de fadas",
+          "skill": "Reconhecer a associação intertextual entre a personagem que dialoga com Rami e uma personagem de conto de fadas.",
+          "officialAnswer": null,
+          "confidence": "alta",
+          "status": "classificada",
+          "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf",
+          "sourceEvidence": "turn266395search1"
         },
         {
           "number": 10,
