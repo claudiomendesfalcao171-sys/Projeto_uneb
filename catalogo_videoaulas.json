@@ -3062,7 +3062,24 @@
       "id": "historia-atualidades--colonizacao-portuguesa-e-governo-geral",
       "discipline": "História / Atualidades",
       "topic": "Colonização portuguesa e Governo-Geral",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "P8G8VEQ9xps",
+          "title": "Governo-Geral e administração do Brasil colonial",
+          "channel": "Daniel Drummond Marques Porto (autor; canal não confirmado)",
+          "role": "principal",
+          "durationSeconds": 440,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://educapes.capes.gov.br/bitstream/capes/718597/2/DANIEL%20DRUMMOND%20MARQUES%20PORTO%20-%20PROFHIST%C3%93RIA%20UNEB.pdf#page=107",
+          "scopeNote": "Aula 6 do trabalho ProfHistória/UNEB, p. 105; link e conteúdo conferidos visualmente no documento. Complementar capitanias e outras fases coloniais.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://educapes.capes.gov.br/bitstream/capes/718597/2/DANIEL%20DRUMMOND%20MARQUES%20PORTO%20-%20PROFHIST%C3%93RIA%20UNEB.pdf#page=107"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--independencia-da-bahia",
@@ -3089,19 +3106,84 @@
       "id": "historia-atualidades--economia-acucareira-colonial",
       "discipline": "História / Atualidades",
       "topic": "Economia açucareira colonial",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "Ukf2aXi48wA",
+          "title": "A economia açucareira — parte 1",
+          "channel": "Descomplica",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Ukf2aXi48wA",
+          "scopeNote": "Introdução à economia do açúcar no Brasil colonial; complementar relações de trabalho e sociedade.",
+          "playbackVerified": false,
+          "publishedAt": "2012-03-14"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--salvador-como-capital-colonial",
       "discipline": "História / Atualidades",
       "topic": "Salvador como capital colonial",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "C-faMsc__cw",
+          "title": "Fundação de Salvador — primeira capital do Brasil",
+          "channel": "Daniel Drummond Marques Porto (autor; canal não confirmado)",
+          "role": "principal",
+          "durationSeconds": 259,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://educapes.capes.gov.br/bitstream/capes/718597/2/DANIEL%20DRUMMOND%20MARQUES%20PORTO%20-%20PROFHIST%C3%93RIA%20UNEB.pdf#page=107",
+          "scopeNote": "Aula 5 do trabalho ProfHistória/UNEB, pp. 104–105; link conferido visualmente. Aborda a localização e o papel histórico da cidade.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://educapes.capes.gov.br/bitstream/capes/718597/2/DANIEL%20DRUMMOND%20MARQUES%20PORTO%20-%20PROFHIST%C3%93RIA%20UNEB.pdf#page=107"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--historia-da-bahia",
       "discipline": "História / Atualidades",
       "topic": "História da Bahia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "C-faMsc__cw",
+          "title": "Fundação de Salvador — primeira capital do Brasil",
+          "channel": "Daniel Drummond Marques Porto (autor; canal não confirmado)",
+          "role": "principal",
+          "durationSeconds": 259,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://educapes.capes.gov.br/bitstream/capes/718597/2/DANIEL%20DRUMMOND%20MARQUES%20PORTO%20-%20PROFHIST%C3%93RIA%20UNEB.pdf#page=107",
+          "scopeNote": "Entrada regional compartilhada; complementar com a Independência da Bahia, Conjuração Baiana e outros períodos.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://educapes.capes.gov.br/bitstream/capes/718597/2/DANIEL%20DRUMMOND%20MARQUES%20PORTO%20-%20PROFHIST%C3%93RIA%20UNEB.pdf#page=107"
+        },
+        {
+          "youtubeId": "eNe1Uh37Kog",
+          "title": "2 de julho: a Independência da Bahia",
+          "channel": "Curso Enem Gratuito — Felipe",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "reforco",
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://blogdoenem.com.br/aula-independencia-da-bahia/",
+          "scopeNote": "Complemento sobre o processo de independência na Bahia."
+        }
+      ]
     },
     {
       "id": "historia-atualidades--revolucao-industrial",
@@ -3134,25 +3216,91 @@
       "id": "historia-atualidades--brasil-imperio",
       "discipline": "História / Atualidades",
       "topic": "Brasil Império",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "eERlMeLvQlI",
+          "title": "Brasil Império — visão geral",
+          "channel": "Toda Matéria",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=eERlMeLvQlI",
+          "scopeNote": "Capítulos abrangem Primeiro Reinado, Regências e Segundo Reinado.",
+          "playbackVerified": false,
+          "publishedAt": "2023-02-23"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--abolicao-e-interesses-economicos",
       "discipline": "História / Atualidades",
       "topic": "Abolição e interesses econômicos",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "ew0FRBxf2eM",
+          "title": "Abolição da escravidão no Brasil",
+          "channel": "Curso Enem Gratuito",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://blogdoenem.com.br/questoes-sobre-escravidao/",
+          "scopeNote": "A página identifica o vídeo sobre movimento abolicionista e legislação; complementar interesses econômicos, resistência e pós-abolição.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "historia-atualidades--movimentos-sociais-da-primeira-republica",
       "discipline": "História / Atualidades",
       "topic": "Movimentos sociais da Primeira República",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "TqSEGSxvivc",
+          "title": "Revoltas na Primeira República",
+          "channel": "Brasil Escola",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.interativaguaxupe.com.br/download/2o-ano-2/historia/",
+          "scopeNote": "Link identificado na página escolar; escopo confirmado em https://brasilescola.uol.com.br/videos/revoltas-na-primeira-republica.htm. A abertura direta não funcionou nesta consulta.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "historia-atualidades--era-vargas",
       "discipline": "História / Atualidades",
       "topic": "Era Vargas",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "S5ibiU9xxLI",
+          "title": "Era Vargas — Governo Provisório (1930–1934)",
+          "channel": "Diacrônico",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=S5ibiU9xxLI",
+          "scopeNote": "Aula sobre ascensão de Vargas, economia, movimento operário e Constituição de 1934; complementar Governo Constitucional e Estado Novo.",
+          "playbackVerified": false,
+          "publishedAt": "2021-08-11"
+        }
+      ]
     },
     {
       "id": "historia-atualidades--democracia-antiga-e-moderna",
