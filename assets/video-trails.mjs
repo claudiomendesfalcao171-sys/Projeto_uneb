@@ -30,7 +30,12 @@ export function prepareCatalog(raw){
    return {id:o.id,label:o.label,sourcePages:o.sourcePages};
   }):[];
   if(new Set(objectives.map(o=>o.id)).size!==objectives.length)throw Error("Objetivos duplicados.");
-  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items,objectives,prerequisites:m.prerequisites??[],curriculumNote:typeof m.curriculumNote==="string"?m.curriculumNote:""};
+  const available=new Set(items.flatMap(t=>t.videos.map(v=>v.youtubeId)));
+  const plan=Array.isArray(m.lessonPlan)?m.lessonPlan:[];
+  // Um vídeo removido ou suspenso não invalida o módulo; só não aparece na sequência.
+  const planSeen=new Set();
+  const lessonPlan=plan.filter(x=>x&&youtubePattern.test(x.videoId||"")&&["study","review","practice"].includes(x.stage)&&available.has(x.videoId)&&!planSeen.has(x.videoId)&&(planSeen.add(x.videoId),true)).map(x=>({videoId:x.videoId,stage:x.stage}));
+  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items,objectives,lessonPlan,prerequisites:m.prerequisites??[],curriculumNote:typeof m.curriculumNote==="string"?m.curriculumNote:""};
  });
  if(referenced.size!==topics.size)throw Error("Assuntos sem módulo.");
  const ordered=orderModules(modules);
