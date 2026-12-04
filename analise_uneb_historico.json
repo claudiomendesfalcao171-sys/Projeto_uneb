@@ -973,7 +973,75 @@
       ],
       "tipo": "pagina-oficial-de-arquivo",
       "status": "pagina-institucional-confirmada; PDFs individuais ainda precisam de conferência e classificação",
-      "observacoes": "A página oficial de provas anteriores lista cadernos e gabaritos das edições indicadas. O registro comprova a existência do acervo institucional, mas não afirma que todos os PDFs individuais foram baixados, conferidos ou analisados questão a questão."
+      "observacoes": "A página oficial de provas anteriores lista cadernos e gabaritos das edições indicadas. O registro comprova a existência do acervo institucional, mas não afirma que todos os PDFs individuais foram baixados, conferidos ou analisados questão a questão.",
+      "inventarioConfirmado": [
+        {
+          "ano": 2018,
+          "cadernos": 4,
+          "variantes": [
+            "Medicina — 1º dia",
+            "Medicina — 2º dia",
+            "Demais cursos — 1º dia",
+            "Demais cursos — 2º dia"
+          ],
+          "gabaritos": "A página oficial apresenta link de gabarito para cada um dos quatro cadernos.",
+          "status": "inventário de links confirmado; arquivos individuais ainda não conferidos"
+        },
+        {
+          "ano": 2017,
+          "cadernos": 4,
+          "variantes": [
+            "Medicina — 1º dia",
+            "Medicina — 2º dia",
+            "Demais cursos — 1º dia",
+            "Demais cursos — 2º dia"
+          ],
+          "gabaritos": "A página oficial apresenta link de gabarito para cada um dos quatro cadernos.",
+          "status": "inventário de links confirmado; arquivos individuais ainda não conferidos"
+        },
+        {
+          "ano": 2016,
+          "cadernos": 2,
+          "variantes": [
+            "Caderno de Provas 1",
+            "Caderno de Provas 2"
+          ],
+          "gabaritos": "A página consultada lista os cadernos; não explicita links de gabarito no trecho indexado.",
+          "status": "inventário parcial; gabaritos a localizar"
+        },
+        {
+          "ano": 2014,
+          "cadernos": 2,
+          "variantes": [
+            "Caderno de Provas 1",
+            "Caderno de Provas 2"
+          ],
+          "gabaritos": "A página consultada lista os cadernos; não explicita links de gabarito no trecho indexado.",
+          "status": "inventário parcial; gabaritos a localizar"
+        },
+        {
+          "ano": 2013,
+          "cadernos": 2,
+          "variantes": [
+            "Provas do 1º dia",
+            "Provas do 2º dia"
+          ],
+          "gabaritos": "Não informado no trecho indexado da página de arquivo.",
+          "status": "inventário de cadernos confirmado; gabaritos a localizar"
+        },
+        {
+          "ano": 2012,
+          "cadernos": 2,
+          "variantes": [
+            "Provas do 1º dia",
+            "Provas do 2º dia"
+          ],
+          "gabaritos": "Não informado no trecho indexado da página de arquivo.",
+          "status": "inventário de cadernos confirmado; gabaritos a localizar"
+        }
+      ],
+      "totalCadernosListados": 16,
+      "observacaoInventario": "O total de 16 é apenas a soma dos links/cadernos listados pela página: 4 em 2018, 4 em 2017, 2 em 2016, 2 em 2014, 2 em 2013 e 2 em 2012. Não representa 16 provas baixadas ou classificadas; versões podem compartilhar estrutura ou conteúdo."
     }
   },
   "comparacaoSegundosDias": {
