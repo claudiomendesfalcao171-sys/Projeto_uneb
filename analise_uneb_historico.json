@@ -400,34 +400,34 @@
     ]
   },
   "statusBancoAtual": {
-    "atualizadoEm": "2026-12-04",
-    "totalQuestoes": 185,
+    "atualizadoEm": "2026-12-03",
+    "totalQuestoes": 188,
     "questoesOficiaisUNEB": 0,
     "questoesOficiaisOutrosVestibulares": 0,
-    "questoesAutorais": 185,
-    "questoesAutoraisComEstiloUNEB": 70,
+    "questoesAutorais": 188,
+    "questoesAutoraisComEstiloUNEB": 73,
     "observacao": "O banco contém questões autorais; nenhuma questão oficial da UNEB ou de outros vestibulares foi importada. O acervo histórico permite abrir os cadernos oficiais e registrar respostas sem reproduzir conteúdo protegido.",
     "auditoriaTaxonomia": "Auditoria de taxonomia atualizada: 11 etiquetas genéricas substituídas por temas específicos; matriz curricular revisada, com duplicações internas removidas e cobertura de Atualidades alinhada ao banco. As questões continuam autorais.",
     "etiquetasGenericasPendentes": 0,
     "auditoriaCoberturaMatriz": {
-      "totalQuestoes": 185,
-      "nucleo": 176,
+      "totalQuestoes": 188,
+      "nucleo": 179,
       "complementares": 9,
-      "nucleoComCorrespondenciaTematica": 176,
+      "nucleoComCorrespondenciaTematica": 179,
       "complementaresForaDaMatrizNuclear": 9,
       "itensMatriz": 55,
       "itensComEtiquetasTematicas": 55,
       "itensSemEtiquetasTematicas": 0,
       "dificuldade": {
-        "facil": 82,
-        "intermediaria": 93,
-        "dificil": 10
+        "facil": 84,
+        "intermediaria": 101,
+        "dificil": 3
       },
-      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por disciplina. As 176 questões de núcleo possuem correspondência explícita na matriz; as nove complementares de Filosofia/Sociologia ficam fora da matriz nuclear. Foram removidas duplicações acidentais dentro de itens e incluída a etiqueta Globalização e geopolítica no eixo de Atualidades. Os 55 itens da matriz possuem ao menos uma etiqueta, mas isso não significa domínio integral de cada subtema."
+      "observacao": "Correspondência calculada por igualdade de etiquetas temáticas após normalização textual e agrupamento por disciplina. As questões de núcleo possuem correspondência explícita na matriz; as complementares de Filosofia/Sociologia ficam fora da matriz nuclear. A dificuldade foi recalibrada: questões conceituais ou de aplicação direta foram reclassificadas, e o nível difícil ficou reservado a problemas multietapas."
     },
     "questoesAutoria": "Todas as questões do banco são autorais; as classificações históricas servem para orientar habilidades e temas, não para reproduzir provas oficiais.",
     "ultimaRevisaoBanco": {
-      "data": "2026-12-04",
+      "data": "2026-12-03",
       "questoesAdicionadas": [
         "q170",
         "q171",
@@ -444,14 +444,17 @@
         "q182",
         "q183",
         "q184",
-        "q185"
+        "q185",
+        "q186",
+        "q187",
+        "q188"
       ],
-      "quantidadeTotal": 185,
-      "questoesNucleo": 176,
+      "quantidadeTotal": 188,
+      "questoesNucleo": 179,
       "questoesComplementares": 9,
-      "questoesDificeis": 10,
-      "alternativasDeCincoOpcoes": 70,
-      "nota": "Dezesseis questões autorais recentes ampliaram a cobertura de lacunas da matriz, incluindo lógica e trigonometria, leitura e coesão em Inglês, estrutura agrária, Física ondulatória, cinética química, eletroquímica, biologia celular e reprodução. Todas possuem cinco alternativas, explicação e vínculo temático; a inclusão amplia cobertura, sem alegar incidência histórica."
+      "questoesDificeis": 3,
+      "alternativasDeCincoOpcoes": 73,
+      "nota": "Três questões autorais difíceis foram acrescentadas em probabilidade condicional, circuitos elétricos e estequiometria com reagente limitante. A classificação de dificuldade foi recalibrada para não confundir aplicação direta de conceitos com problemas multietapas. Todas as questões adicionadas são inéditas e vinculadas à matriz, sem alegação de incidência histórica."
     }
   },
   "proximaPrioridadeTecnica": "Com a auditoria temática das seis provas concluída e o banco ampliado para 169 questões, a próxima etapa é preencher lacunas específicas da matriz: trigonometria e resolução de triângulos, divisão celular/reprodução/desenvolvimento, história medieval e formação do mundo islâmico, além de ampliar leitura e vocabulário contextual em Inglês. Manter a autoria explícita e não importar texto de provas protegidas.",
