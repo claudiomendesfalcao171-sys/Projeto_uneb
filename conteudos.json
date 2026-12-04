@@ -349,7 +349,10 @@
       "Esse processo é denominado conurbação.",
       "A integração física não elimina necessariamente as divisões administrativas."
     ],
-    "tip": "Diferencie metrópole, região metropolitana, conurbação e megalópole: são conceitos relacionados, mas não equivalentes."
+    "tip": "Diferencie metrópole, região metropolitana, conurbação e megalópole: são conceitos relacionados, mas não equivalentes.",
+    "matrixTopics": [
+      "Geografia urbana"
+    ]
   },
   {
     "id": "hum-sociologia-desigualdade",
@@ -648,7 +651,10 @@
       "A divisão do IBGE respeita os limites estaduais e organiza cinco regiões.",
       "A divisão geoeconômica destaca processos históricos e econômicos e apresenta três grandes complexos."
     ],
-    "tip": "Em mapas, confira título, legenda, escala e critério utilizado antes de comparar regiões."
+    "tip": "Em mapas, confira título, legenda, escala e critério utilizado antes de comparar regiões.",
+    "matrixTopics": [
+      "Geografia do Brasil"
+    ]
   },
   {
     "id": "hum-climatologia",
@@ -670,7 +676,10 @@
       "A água aquece e esfria mais lentamente que a superfície terrestre.",
       "Essa característica tende a moderar as variações de temperatura nas áreas litorâneas."
     ],
-    "tip": "Tempo atmosférico descreve condições de curto prazo; clima é caracterizado por padrões observados durante períodos longos."
+    "tip": "Tempo atmosférico descreve condições de curto prazo; clima é caracterizado por padrões observados durante períodos longos.",
+    "matrixTopics": [
+      "Climatologia"
+    ]
   },
   {
     "id": "eng-reading-comprehension",
@@ -1298,6 +1307,202 @@
       "Mudanças climáticas e eventos extremos",
       "Risco ambiental e urbanização",
       "Globalização e geopolítica"
+    ]
+  },
+  {
+    "id": "geo-cartografia-escala",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Cartografia e escala",
+    "title": "Cartografia: mapas, escalas, projeções e orientação",
+    "summary": "A cartografia representa fenômenos e espaços por meio de mapas, plantas, cartas e outras linguagens. A leitura cartográfica exige interpretar título, legenda, orientação, escala, coordenadas e projeção, reconhecendo que toda representação seleciona informações e pode produzir distorções.",
+    "concepts": [
+      "O título indica o tema e o recorte espacial; a legenda explica símbolos, cores, linhas e padrões utilizados.",
+      "A escala numérica expressa a relação entre uma unidade no mapa e a distância correspondente no terreno, como 1:100.000.",
+      "Em uma escala 1:n, uma distância medida no mapa deve ser multiplicada por n para obter a distância real na mesma unidade; depois, converta para metros ou quilômetros.",
+      "Escalas grandes representam áreas menores com mais detalhes; escalas pequenas representam áreas maiores com menos detalhes.",
+      "A orientação pode ser indicada por rosa dos ventos, seta do norte ou coordenadas geográficas.",
+      "Latitude é medida a partir do Equador; longitude é medida a partir de Greenwich.",
+      "Projeções cartográficas transformam a superfície curva em um plano e, por isso, sempre apresentam algum tipo de distorção de área, forma, distância ou direção."
+    ],
+    "example": "Em um mapa na escala 1:200.000, duas cidades estão separadas por 4 cm. A distância em linha reta é 4 × 200.000 = 800.000 cm, ou 8 km.",
+    "solution": [
+      "Leia a escala e identifique quantas unidades reais correspondem a uma unidade no mapa.",
+      "Multiplique a medida do mapa pelo denominador da escala, mantendo a mesma unidade.",
+      "Converta o resultado: 100.000 cm equivalem a 1 km.",
+      "Antes de interpretar o tema, confira título, legenda, orientação, fonte e recorte espacial."
+    ],
+    "tip": "Não compare mapas sem conferir suas escalas e legendas: a aparência visual, sozinha, pode induzir a interpretações erradas.",
+    "matrixTopics": [
+      "Cartografia e escala"
+    ]
+  },
+  {
+    "id": "geo-geopolitica-mapas",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Geopolítica e leitura de mapas",
+    "title": "Geopolítica: território, poder e leitura espacial",
+    "summary": "A geopolítica analisa relações de poder que envolvem territórios, fronteiras, recursos, populações e redes. Mapas temáticos ajudam a observar padrões espaciais, mas não explicam sozinhos as causas de um fenômeno nem permitem prever automaticamente decisões políticas.",
+    "concepts": [
+      "Território envolve apropriação, controle e relações de poder sobre um espaço; não se limita à superfície física.",
+      "Fronteiras são construções históricas e políticas que podem ser disputadas, negociadas e transformadas.",
+      "Escala geográfica permite analisar processos locais, nacionais, regionais e globais, que se influenciam mutuamente.",
+      "Recursos naturais, energia, rotas comerciais, infraestrutura e tecnologia podem adquirir importância estratégica.",
+      "Mapas coropléticos usam cores ou tonalidades para representar valores associados a áreas; mapas de símbolos proporcionais representam quantidades por símbolos de tamanhos diferentes.",
+      "A leitura de mapas exige verificar fonte, data, unidade, classificação da legenda e método de representação.",
+      "Um padrão espacial é uma evidência para formular interpretações, mas deve ser relacionado ao contexto histórico, econômico e político."
+    ],
+    "example": "Um mapa mostra concentração de reservas de determinado recurso em poucos países. A concentração pode indicar relevância estratégica, mas não comprova, por si só, a existência de um conflito.",
+    "solution": [
+      "Identifique o fenômeno representado, a unidade e o recorte temporal.",
+      "Compare os territórios segundo a legenda, sem confundir quantidade absoluta com proporção.",
+      "Relacione a distribuição espacial a fatores históricos, econômicos e políticos apresentados no enunciado.",
+      "Separe o que o mapa efetivamente mostra das hipóteses que exigiriam outras fontes."
+    ],
+    "tip": "Em questões geopolíticas, evite conclusões deterministas: mapa mostra distribuição espacial, não intenção política automaticamente.",
+    "matrixTopics": [
+      "Geopolítica e leitura de mapas"
+    ]
+  },
+  {
+    "id": "geo-caatinga-semiarido",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Bioma Caatinga e semiárido",
+    "title": "Caatinga e semiárido: clima, biodiversidade e sociedade",
+    "summary": "A Caatinga é um bioma exclusivamente brasileiro, predominante em extensas áreas do semiárido nordestino. Sua dinâmica combina chuvas irregulares, longos períodos secos, elevada diversidade biológica e formas de adaptação das populações. A seca é um fenômeno climático, enquanto seus impactos dependem também das condições sociais, econômicas e de infraestrutura.",
+    "concepts": [
+      "A Caatinga ocorre em áreas de clima predominantemente semiárido, com chuvas irregulares e elevada evapotranspiração.",
+      "Muitas plantas apresentam adaptações à escassez hídrica, como folhas reduzidas ou sazonais, espinhos, raízes extensas e armazenamento de água.",
+      "A vegetação não é homogênea: há diferentes formações e ambientes, com biodiversidade própria.",
+      "Rios temporários e intermitentes são comuns em áreas semiáridas, embora existam rios perenes e sistemas hídricos importantes, como o São Francisco.",
+      "Desertificação é a degradação de terras em zonas áridas, semiáridas e subúmidas secas, relacionada a fatores climáticos e atividades humanas.",
+      "Práticas de convivência com o semiárido incluem armazenamento de água, manejo sustentável do solo, proteção da vegetação e tecnologias adaptadas às condições locais.",
+      "A vulnerabilidade à seca não é determinada apenas pela chuva: renda, acesso à água, políticas públicas e infraestrutura influenciam os impactos."
+    ],
+    "example": "Duas comunidades enfrentam o mesmo período de estiagem, mas uma possui cisternas, assistência técnica e manejo adequado do solo. Os efeitos sociais podem ser diferentes.",
+    "solution": [
+      "Identifique os fatores climáticos, como irregularidade das chuvas e evapotranspiração elevada.",
+      "Reconheça as adaptações ecológicas da vegetação e a diversidade do bioma.",
+      "Diferencie seca, desertificação e degradação ambiental.",
+      "Relacione os impactos à infraestrutura, ao acesso à água, às atividades econômicas e às políticas de convivência com o semiárido."
+    ],
+    "tip": "Evite representar a Caatinga como um espaço sem vida ou homogêneo: destaque sua biodiversidade e as estratégias de convivência com o semiárido.",
+    "matrixTopics": [
+      "Bioma Caatinga e semiárido"
+    ]
+  },
+  {
+    "id": "geo-risco-ambiental",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Risco ambiental e urbanização",
+    "title": "Riscos ambientais urbanos: exposição e vulnerabilidade",
+    "summary": "Os riscos ambientais urbanos resultam da interação entre ameaças físicas, exposição de pessoas e bens e vulnerabilidades sociais e territoriais. Chuvas intensas, encostas instáveis e cheias podem produzir impactos muito diferentes conforme o padrão de ocupação, a infraestrutura, a renda e o planejamento urbano.",
+    "concepts": [
+      "Ameaça é o processo potencialmente danoso, como chuva intensa, inundação ou movimento de massa.",
+      "Exposição corresponde à presença de pessoas, moradias, equipamentos e atividades em áreas sujeitas a uma ameaça.",
+      "Vulnerabilidade envolve condições que aumentam a possibilidade de danos ou dificultam prevenção, resposta e recuperação.",
+      "Impermeabilização do solo reduz a infiltração e tende a ampliar o escoamento superficial.",
+      "A retirada de vegetação e cortes inadequados em encostas podem aumentar a instabilidade do terreno.",
+      "A ocupação desigual do espaço pode concentrar populações de baixa renda em áreas com maior exposição e infraestrutura insuficiente.",
+      "A redução de riscos combina planejamento territorial, drenagem, recuperação ambiental, sistemas de alerta, participação comunitária e políticas habitacionais."
+    ],
+    "example": "Uma área a montante apresenta grande impermeabilização, enquanto bairros a jusante registram alagamentos. A gestão deve considerar a bacia hidrográfica como sistema conectado.",
+    "solution": [
+      "Identifique a ameaça e a área potencialmente atingida.",
+      "Avalie quem e o que está exposto, observando localização e densidade de ocupação.",
+      "Considere vulnerabilidade social e infraestrutura, sem atribuir o desastre apenas ao fenômeno natural.",
+      "Proponha medidas articuladas na escala da bacia, incluindo retenção, infiltração, drenagem e ordenamento territorial."
+    ],
+    "tip": "Não confunda perigo natural com desastre inevitável: planejamento, desigualdade e vulnerabilidade influenciam os danos.",
+    "matrixTopics": [
+      "Risco ambiental e urbanização"
+    ]
+  },
+  {
+    "id": "geo-ilhas-calor",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Ilhas de calor e planejamento urbano",
+    "title": "Ilhas de calor: uso do solo e clima das cidades",
+    "summary": "Ilhas de calor urbanas são áreas em que as temperaturas tendem a ser mais elevadas do que em áreas rurais ou menos urbanizadas próximas. O fenômeno está relacionado à substituição da vegetação por superfícies construídas, às propriedades dos materiais, à geometria urbana e às atividades humanas.",
+    "concepts": [
+      "Asfalto e concreto podem absorver e armazenar energia, contribuindo para temperaturas mais elevadas.",
+      "A redução da vegetação diminui a sombra e a evapotranspiração, processos que ajudam a resfriar o ambiente.",
+      "Telhados e pavimentos escuros tendem a absorver mais radiação do que superfícies claras e refletivas.",
+      "A geometria dos edifícios pode reduzir a ventilação e alterar o balanço de energia nas ruas.",
+      "Tráfego, equipamentos e sistemas de climatização também liberam calor no ambiente urbano.",
+      "Áreas verdes, arborização de ruas, telhados verdes, superfícies permeáveis e materiais de maior refletância podem reduzir o aquecimento local.",
+      "A distribuição de áreas verdes e de conforto térmico também envolve justiça ambiental, pois os benefícios podem ser desigualmente distribuídos entre bairros."
+    ],
+    "example": "Dois bairros com densidade semelhante apresentam temperaturas diferentes: um tem pouca arborização e muito asfalto; o outro possui árvores e áreas permeáveis.",
+    "solution": [
+      "Compare a cobertura vegetal e os materiais das superfícies.",
+      "Observe como sombra e evapotranspiração alteram o aquecimento local.",
+      "Considere ventilação, densidade construída e fontes de calor antropogênico.",
+      "Relacione medidas de mitigação à distribuição territorial dos benefícios ambientais."
+    ],
+    "tip": "Ao interpretar mapas térmicos, confira horário, estação do ano, escala e método de medição antes de comparar bairros.",
+    "matrixTopics": [
+      "Ilhas de calor e planejamento urbano"
+    ]
+  },
+  {
+    "id": "geo-globalizacao-cultura",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Globalização e cultura",
+    "title": "Globalização cultural: fluxos, apropriações e identidades",
+    "summary": "A globalização intensifica a circulação de mercadorias, capitais, informações, pessoas e referências culturais. Esse processo pode difundir padrões de consumo e produtos culturais, mas também permite apropriações locais, hibridizações e disputas sobre identidade e representação.",
+    "concepts": [
+      "Redes de transporte, comunicação e tecnologia ampliam a velocidade e o alcance dos fluxos globais.",
+      "Empresas e plataformas transnacionais podem difundir produtos, marcas e padrões de consumo em diferentes países.",
+      "Hibridização cultural ocorre quando referências de origens distintas são combinadas e ressignificadas em contextos locais.",
+      "A circulação cultural não elimina automaticamente identidades locais, que podem ser reafirmadas, transformadas ou disputadas.",
+      "A globalização é desigual: territórios e grupos têm capacidades diferentes de produzir, controlar e acessar redes globais.",
+      "A cultura também pode ser mercantilizada, quando expressões culturais são transformadas em produtos e serviços.",
+      "A leitura geográfica deve observar os fluxos e as relações de poder, evitando a ideia de que a globalização produz resultados idênticos em todos os lugares."
+    ],
+    "example": "Um ritmo musical circula internacionalmente e é reinterpretado por artistas locais com instrumentos e referências regionais.",
+    "solution": [
+      "Identifique o fluxo cultural e os meios que permitem sua circulação.",
+      "Observe quais elementos externos são incorporados e quais referências locais permanecem.",
+      "Reconheça se há combinação, adaptação ou padronização, em vez de presumir substituição total.",
+      "Relacione o processo às desigualdades de acesso e ao poder das redes e empresas envolvidas."
+    ],
+    "tip": "Globalização cultural não significa homogeneização completa: procure identificar tanto padrões globais quanto recriações locais.",
+    "matrixTopics": [
+      "Globalização e cultura"
+    ]
+  },
+  {
+    "id": "geo-estrutura-agraria",
+    "area": "Humanas",
+    "disciplina": "Geografia",
+    "topic": "Espaço agrário e estrutura fundiária",
+    "title": "Espaço agrário: estrutura fundiária e produção",
+    "summary": "O espaço agrário é organizado por relações entre propriedade da terra, trabalho, tecnologia, produção e mercados. No Brasil, a concentração fundiária tem raízes históricas e se relaciona a desigualdades, conflitos no campo e diferentes modelos de produção agrícola.",
+    "concepts": [
+      "Estrutura fundiária descreve a distribuição e a dimensão das propriedades rurais.",
+      "A concentração fundiária significa que parcela expressiva das terras está sob controle de um número relativamente pequeno de proprietários.",
+      "A formação histórica da propriedade rural brasileira está ligada à colonização, às sesmarias, à escravidão e a processos posteriores de concentração.",
+      "Agronegócio reúne atividades e cadeias produtivas que conectam insumos, produção, processamento, transporte e comercialização.",
+      "Agricultura familiar possui grande diversidade e participa do abastecimento interno, embora enfrente desafios de crédito, assistência técnica e acesso a mercados.",
+      "Monocultura, mecanização e uso intensivo de insumos podem elevar a produtividade, mas também gerar impactos ambientais e sociais dependendo do manejo.",
+      "Reforma agrária, regularização fundiária e políticas de apoio à produção são temas ligados à distribuição da terra e às condições de vida no campo."
+    ],
+    "example": "Uma região combina grandes propriedades voltadas à exportação e pequenas unidades produtoras de alimentos para mercados locais.",
+    "solution": [
+      "Identifique os diferentes tipos de propriedade e suas escalas de produção.",
+      "Relacione a concentração da terra à formação histórica da estrutura fundiária.",
+      "Diferencie destino da produção, tecnologia empregada e forma de organização do trabalho.",
+      "Avalie impactos sociais, econômicos e ambientais sem presumir que toda grande ou pequena propriedade tenha características idênticas."
+    ],
+    "tip": "Não confunda agronegócio com toda a agricultura nem agricultura familiar com produção exclusivamente de subsistência.",
+    "matrixTopics": [
+      "Espaço agrário e estrutura fundiária"
     ]
   }
 ]
