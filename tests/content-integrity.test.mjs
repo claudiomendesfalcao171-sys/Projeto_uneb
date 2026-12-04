@@ -228,3 +228,5 @@ test("all English items use five distinct choices",()=>{const english=questions.
 test("all language and literature items use five distinct choices",()=>{const items=questions.filter(q=>q.area==="Linguagens");assert.equal(items.length,59);for(const q of items){assert.equal(q.o.length,5,q.id);assert.equal(new Set(q.o.map(x=>x.trim().toLowerCase())).size,5,q.id);}});
 
 test("all mathematics and natural science items use five distinct choices",()=>{const items=questions.filter(q=>["Matemática","Natureza"].includes(q.area));assert.ok(items.length>0);for(const q of items){assert.equal(q.o.length,5,q.id);assert.equal(new Set(q.o.map(x=>x.trim().toLowerCase())).size,5,q.id);}});
+
+test("current authored bank consistently uses five distinct choices and valid answer indices",()=>{for(const q of questions.filter(q=>q.origemTipo==="autoral")){assert.equal(q.o.length,5,q.id);assert.equal(new Set(q.o.map(x=>x.trim().toLowerCase())).size,5,q.id);assert.ok(Number.isInteger(q.a)&&q.a>=0&&q.a<5,q.id);}});
