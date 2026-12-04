@@ -162,7 +162,7 @@ header b:before{content:"";display:inline-block;width:10px;height:10px;margin:0 
 #who{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
 #app{width:min(1440px,100%);max-width:1440px;min-height:calc(100vh - 68px);margin:0 auto;padding:22px 24px 48px;display:grid;grid-template-columns:224px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:26px;align-items:start}
 #app>nav{grid-column:1;grid-row:1/4;position:sticky;top:88px;display:flex;flex-direction:column;align-items:stretch;gap:5px;margin:0;padding:14px 10px;border:1px solid var(--bd);border-radius:18px;background:var(--card);box-shadow:var(--shadow)}
-#app>nav:before{content:"SUA JORNADA";padding:5px 10px 10px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.14em}
+#app>nav:before{content:"YOUR JOURNEY";padding:5px 10px 10px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.14em}
 .nav-group{display:flex;flex-direction:column;gap:3px}
 .nav-group-label{padding:8px 10px 3px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .nav-group+.nav-group{margin-top:5px;padding-top:7px;border-top:1px solid var(--bd)}
@@ -369,9 +369,9 @@ function renderArchive(){
  '<div class="row"><label for="archive-exam" >Edition</label><select id="archive-exam" onchange="renderArchive()">'+EXAM_ARCHIVE.map(x=>'<option value="'+x.id+'" '+(x.id===exam.id?'selected':'')+'>'+x.title+'</option>').join('')+'</select>'+
  '<label for="archive-day">Dia</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+x.id+'" '+(x.id===day.id?'selected':'')+'>'+x.label+'</option>').join('')+'</select></div>'+
  '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">'+esc(day.pdfLabel||"Abrir caderno oficial (PDF)")+'</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">View the official answer-key publication</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Edition website</a></div>'+
- '<p class="m">'+esc(day.answerInfo)+' O portal oficial pode solicitar autenticação para exibir o gabarito individual. A plataforma não armazena nem solicita suas credenciais.</p>'+
+ '<p class="m">'+esc(day.answerInfo)+' The official portal may require authentication to display the individual answer key. This platform does not store or request your credentials.</p>'+
  '<p class="m">The official exam includes an essay, but this platform does not provide grading or recording for that section. The sheet below covers objective questions only.</p>'+
- '<h3>Folha de respostas</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
+ '<h3>Answer sheet</h3><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
  Array.from({length:day.questions},(_,i)=>{const n=i+1,x=data[n]||{};return '<div class="card" style="padding:9px;margin:0"><b>Question '+n+'</b><label class="m" for="archive-a-'+n+'">Your answer</label><select id="archive-a-'+n+'" aria-label="Your answer na question '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'answer\',this.value)"><option value="">Blank</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.answer===v?'selected':'')+'>'+v+'</option>').join('')+'</select><label class="m" for="archive-k-'+n+'">Gabarito oficial</label><select id="archive-k-'+n+'" aria-label="Gabarito da question '+n+'" onchange="saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\'key\',this.value)"><option value="">Not provided</option>'+["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x.key===v?'selected':'')+'>'+v+'</option>').join('')+'</select></div>'}).join('')+
  '</div><p class="m">Answers are saved in this browser and the local app account. Enter the answer key only after checking the final version that matches your booklet.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
  shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();
@@ -530,7 +530,7 @@ const API=async(path,body)=>{
       error=r.status===401?"Sua sessão expirou. Entre novamente.":
         r.status===429?"Muitas attempts. Aguarde um pouco e tente novamente.":
         r.status>=500?"O servidor está temporariamente indisponível. Tente novamente.":
-        "Não foi possível concluir a operação.";
+        "The operation could not be completed.";
     }
     return{...data,ok:r.ok,status:r.status,error};
   }catch(error){
@@ -553,7 +553,7 @@ function fillTopics(){
   const filtered=Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d));
   const topics=[...new Set(filtered.map(q=>q.topic))].sort((x,y)=>x.localeCompare(y,"pt-BR"));
   const current=$("#topic").value;
-  $("#topic").innerHTML='<option value="">Todos os assuntos</option>'+topics.map(x=>`<option>${esc(x)}</option>`).join("");
+  $("#topic").innerHTML='<option value="">All topics</option>'+topics.map(x=>`<option>${esc(x)}</option>`).join("");
   if(topics.includes(current))$("#topic").value=current;
 }
 function studyPool(){
@@ -714,7 +714,7 @@ function renderLearn(){
   shell(`<div class="learn-page">
     <div class="learn-heading"><div><p class="eyebrow">LEARNING LIBRARY</p><h1>Learn step by step</h1><p class="m">Study the theory, understand the examples, and turn each topic into practice.</p></div><div class="learn-progress"><b>${percent}%</b><span>of the library completed</span></div></div>
     <section class="card learn-controls">
-      <div class="learn-progress-line"><div><b>Your progress</b><span>${completed} de ${L.length} lessons completed</span></div><div class="bar"><i style="width:${percent}%"></i></div></div>
+      <div class="learn-progress-line"><div><b>Your progress</b><span>${completed} of ${L.length} lessons completed</span></div><div class="bar"><i style="width:${percent}%"></i></div></div>
       <div class="section-heading"><div><p class="eyebrow">FIND A TOPIC</p><h2>Filter library</h2></div><span class="filter-tag">${list.length} result(s)</span></div>
       <div class="learn-filters">
         <label>Subject area<select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a)}</option>`).join("")}</select></label>
@@ -722,8 +722,8 @@ function renderLearn(){
         <label class="learn-search">Search topics<input id="learn-search" type="search" placeholder="Enter a topic, concept, or title" value="${esc(learnSearch)}" oninput="updateLearnSearch(this.value)"></label>
       </div>
     </section>
-    <div class="learn-results-heading"><div><p class="eyebrow">STUDY PATHS</p><h2>Available content</h2></div><span class="m">${list.length} de ${L.length} topics</span></div>
-    <div class="grid lesson-grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} related question(s)</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Estudar conteúdo"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
+    <div class="learn-results-heading"><div><p class="eyebrow">STUDY PATHS</p><h2>Available content</h2></div><span class="m">${list.length} of ${L.length} topics</span></div>
+    <div class="grid lesson-grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Completed":"Pending"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} related question(s)</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Review lesson":"Study content"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
     ${list.length?"":'<div class="card learn-empty"><h3>No content found</h3><p class="m">Try changing the area, subject, or search term.</p><button onclick="learnArea=\u0027All\u0027;learnDiscipline=\u0027All\u0027;learnSearch=\u0027\u0027;renderLearn()">Clear filters</button></div>'}
     <p class="m learn-footnote">Lesson progress is saved on this device and kept separate for each account. Question answers continue to sync with your account.</p>
   </div>`);
@@ -733,8 +733,8 @@ function openLesson(id){
   const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
   const done=isLessonCompleted(id);
   const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;
-  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos topics</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} related question(s)</p><h2>${esc(l.title)}</h2><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
-  ${noteEditor("lesson:"+l.id,"Notes for this lesson")}<div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Practice questions on this topic</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Mark as incomplete":"Mark as complete"}</button></div><p class="m" role="status">${done?"Esta aula está marcada como concluída.":"Marque a aula como concluída quando terminar o estudo."}</p></div>`);
+  shell(`<div class="card"><button onclick="renderLearn()">← Back to topics</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} related question(s)</p><h2>${esc(l.title)}</h2><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h3>Key concepts</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Worked example</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Study tip</b><p>${esc(l.tip)}</p></div>
+  ${noteEditor("lesson:"+l.id,"Notes for this lesson")}<div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Practice questions on this topic</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Mark as incomplete":"Mark as complete"}</button></div><p class="m" role="status">${done?"This lesson is marked as completed.":"Mark this lesson as completed when you finish studying."}</p></div>`);
 }
 function toggleLessonCompleted(id){const next=!isLessonCompleted(id);if(!setLessonCompleted(id,next)){alert("Unable to save progress on this device. Check your browser storage.");return}openLesson(id)}
 function dueList(){return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.due<=Date.now()})}
@@ -752,7 +752,7 @@ function renderReview(){
     ? `<div class="card"><h3>Error notebook · ${errors.length} question(s)</h3>
       <p class="m">Questions with at least one incorrect answer in your history. The rate includes all recorded attempts.</p>
       ${errors.slice(0,12).map(q=>{const r=S.d.s[q.id],wrong=r.n-r.c,rate=Math.round(r.c/r.n*100);return `<div style="padding:10px 0;border-bottom:1px solid var(--bd)">
-        <b>${esc(q.topic)}</b><div class="m">${esc(q.area)} · ${esc(q.disciplina)} · ${wrong} erro(s) em ${r.n} tentativa(s) · ${rate}% de acertos</div>
+        <b>${esc(q.topic)}</b><div class="m">${esc(q.area)} · ${esc(q.disciplina)} · ${wrong} error(s) in ${r.n} attempt(s) · ${rate}% correct</div>
         <p>${esc(q.q)}</p><div class="exp">${esc(q.e)}</div>
       </div>`}).join("")}
       ${errors.length>12?`<p class="m">Showing 12 of ${errors.length} questions. Your practice session includes all of them.</p>`:""}
@@ -1081,9 +1081,9 @@ function renderPlanner(){
         return '<div class="planner-task"><label><input type="checkbox" '+(task.done?"checked":"")+' onchange="plannerToggleTask(\''+day.date+'\','+index+')"> <span class="'+(task.done?"planner-done":"")+'"><b>'+esc(task.title)+'</b><span class="m">'+esc(task.detail)+' · '+task.minutes+' min</span></span></label><button onclick="plannerOpenTask(\''+day.date+'\','+index+')">'+action+'</button></div>';
       }).join("")+'</section>';
     }).join("");
-    return '<section class="card"><h3>Semana '+(weekIndex+1)+' · '+esc(weekStart)+' a '+esc(weekEnd)+'</h3>'+ (content||'<p class="m">Nenhum dia de estudo selecionado nesta semana.</p>')+'</section>';
+    return '<section class="card"><h3>Week '+(weekIndex+1)+' · '+esc(weekStart)+' to '+esc(weekEnd)+'</h3>'+ (content||'<p class="m">No study days selected for this week.</p>')+'</section>';
   }).join(""):'<div class="card"><p>Your calendar has not been generated yet. Set your available days and create your next four weeks.</p></div>';
-  shell('<div class="card"><h2>Study planner</h2><p>Organize your next four weeks with realistic goals, lessons, question practice, and pending reviews. The plan is editable: mark tasks as complete and adjust your availability.</p><div class="planner-settings"><b>Available days</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Study time per day</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutes</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Generate / update 4 weeks</button>'+(plan?'<button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Período anterior</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Nexts 4 semanas</button>':'')+'</div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta do período</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutes previstos</p><p class="m">Período iniciado em '+esc(plan.startDate||plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. As tarefas e a configuração ficam salvas neste navegador e separadas por conta.</p><p class="m">A conclusão de uma tarefa do calendário não substitui o registro de respostas ou a marcação de uma aula como concluída. Abra a atividade e registre seu estudo normalmente.</p></div>');
+  shell('<div class="card"><h2>Study planner</h2><p>Organize your next four weeks with realistic goals, lessons, question practice, and pending reviews. The plan is editable: mark tasks as complete and adjust your availability.</p><div class="planner-settings"><b>Available days</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Study time per day</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutes</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Generate / update 4 weeks</button>'+(plan?'<button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Previous period</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Next 4 weeks</button>':'')+'</div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Period goal</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutes previstos</p><p class="m">Period started '+esc(plan.startDate||plan.weekStart)+' · generated '+new Date(plan.generatedAt).toLocaleString("en-US")+'</p></div>':'')+daysHtml+'<div class="card"><h3>How the plan is built</h3><p>O sistema distribui aulas ainda não concluídas, prática nas áreas com menor aproveitamento e revisões vencidas. Tasks and settings are saved in this browser and kept separate for each account.</p><p class="m">Completing a calendar task does not replace recording answers or marking a lesson as complete. Open the activity and record your study as usual.</p></div>');
 }
 
 /* ===== FAVORITOS ===== */
@@ -1104,7 +1104,7 @@ function toggleFavorite(type,id){
 }
 function favoriteButton(type,id){
  const safeId=esc(id),active=isFavorite(type,id);
- return `<button type="button" id="favorite-${type}-${safeId}" aria-pressed="${String(active)}" onclick="toggleFavorite('${type}','${safeId}')">${active?"★ Remover dos favoritos":"☆ Adicionar aos favoritos"}</button>`;
+ return `<button type="button" id="favorite-${type}-${safeId}" aria-pressed="${String(active)}" onclick="toggleFavorite('${type}','${safeId}')">${active?"★ Remove from favorites":"☆ Add to favorites"}</button>`;
 }
 function openFavorite(type,id){
  if(type==="lesson"){if(L.some(x=>x.id===id))openLesson(id);return}
@@ -1117,7 +1117,7 @@ function renderFavorites(){
  const valid=list.filter(x=>x.type==="lesson"?lessonIds.has(x.id):x.type==="formula"?formulaIds.has(x.id):questionIds.has(x.id));
  if(valid.length!==list.length){try{localStorage.setItem(favoritesStorageKey(),JSON.stringify(valid))}catch{}}
  const groups=[
-  {type:"lesson",title:"Aulas",items:valid.filter(x=>x.type==="lesson").map(x=>{const v=L.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.disciplina+" · "+v.topic}})},
+  {type:"lesson",title:"Lessons",items:valid.filter(x=>x.type==="lesson").map(x=>{const v=L.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.disciplina+" · "+v.topic}})},
   {type:"formula",title:"Formulas",items:valid.filter(x=>x.type==="formula").map(x=>{const v=FORMULAS.find(y=>y.id===x.id);return {id:x.id,title:v.title,detail:v.area+" · "+v.formula}})},
   {type:"question",title:"Questions",items:valid.filter(x=>x.type==="question").map(x=>{const v=Q.find(y=>y.id===x.id);return {id:x.id,title:v.q,detail:v.area+" · "+v.topic}})}
  ];
@@ -1284,15 +1284,15 @@ function renderBackup(){
   const favorites=readFavorites().length;
   const cards=readFlashData().customCards.length;
   shell(`<section class="card">
-    <h2>Exportar seus dados de estudo</h2>
-    <p>Baixe um arquivo JSON com o progresso sincronizado carregado nesta sessão e os dados locais desta conta: lessons completed, planejamento, flashcards pessoais e avaliações, favoritos, anotações, respostas ainda não sincronizadas e rascunho de simulado.</p>
+    <h2>Export your study data</h2>
+    <p>Download a JSON file containing the synced progress loaded in this session and this account’s local data: completed lessons, planner, personal flashcards and assessments, favorites, notes, unsynced answers, and mock exam draft.</p>
     <div class="grid">
-      <div class="card"><b>${favorites}</b><div class="m">favoritos locais</div></div>
+      <div class="card"><b>${favorites}</b><div class="m">local favorites</div></div>
       <div class="card"><b>${notes}</b><div class="m">saved notes</div></div>
-      <div class="card"><b>${cards}</b><div class="m">flashcards pessoais</div></div>
+      <div class="card"><b>${cards}</b><div class="m">personal flashcards</div></div>
       <div class="card"><b>${queue}</b><div class="m">respostas pendentes</div></div>
     </div>
-    <button type="button" class="p" onclick="downloadStudyBackup()">Baixar backup de estudos (.json)</button>
+    <button type="button" class="p" onclick="downloadStudyBackup()">Download study backup (.json)</button>
     <p id="backup-status" class="m" role="status" aria-live="polite"></p>
   </section>
   <section class="card">
@@ -1353,12 +1353,12 @@ function go(v){
       <div class="section-heading"><div><p class="eyebrow">SET UP YOUR SESSION</p><h2>Build your practice session</h2><p class="m">Combine filters to find exactly what you need to practice.</p></div><span class="filter-tag">Dynamic filters</span></div>
       <div class="filter-grid">
         <label>Subject area<select id="area" aria-label="Subject area" onchange="fillTopics();updatePoolCount()"><option value="">All areas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select></label>
-        <label>Subject<select id="discipline" aria-label="Subject" onchange="fillTopics();updatePoolCount()"><option value="">All as disciplinas</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select></label>
-        <label>Assunto<select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select></label>
+        <label>Subject<select id="discipline" aria-label="Subject" onchange="fillTopics();updatePoolCount()"><option value="">All subjects</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select></label>
+        <label>Topic<select id="topic" aria-label="Topic" onchange="updatePoolCount()"><option value="">All topics</option></select></label>
         <label>Difficulty<select id="difficulty" aria-label="Difficulty" onchange="updatePoolCount()"><option value="">All difficulties</option><option>Easy</option><option>Medium</option><option>Hard</option></select></label>
-        <label class="filter-search">Buscar question<input id="qsearch" type="search" placeholder="Question wording or topic" aria-label="Buscar question" oninput="updatePoolCount()"></label>
-        <label>Origem<select id="source-type" aria-label="Origem da question" onchange="updatePoolCount()"><option value="">All sources</option><option value="uneb">Past UNEB exams</option><option value="vestibular">Outros vestibulares</option><option value="autoral">Autoria da plataforma</option></select></label>
-        <label>Prioridade<select id="priority-type" aria-label="UNEB priority" onchange="updatePoolCount()"><option value="">All priorities</option><option value="nucleo">UNEB 2027 core content</option><option value="complementar">Supplementary content</option></select></label>
+        <label class="filter-search">Search questions<input id="qsearch" type="search" placeholder="Question wording or topic" aria-label="Search questions" oninput="updatePoolCount()"></label>
+        <label>Source<select id="source-type" aria-label="Question source" onchange="updatePoolCount()"><option value="">All sources</option><option value="uneb">Past UNEB exams</option><option value="vestibular">Outros vestibulares</option><option value="autoral">Autoria da plataforma</option></select></label>
+        <label>Priority<select id="priority-type" aria-label="UNEB priority" onchange="updatePoolCount()"><option value="">All priorities</option><option value="nucleo">UNEB 2027 core content</option><option value="complementar">Supplementary content</option></select></label>
         <label>Quantity<select id="quantity" aria-label="Quantity de questions" onchange="updatePoolCount()"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="20">20 questions</option><option value="all">All available</option></select></label>
       </div>
       <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" onclick="startQuiz('area')">Start practice</button></div>
