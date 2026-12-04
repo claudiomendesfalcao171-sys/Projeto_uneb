@@ -44,3 +44,10 @@ test("página de videoaulas é carregada sob demanda e integra o menu",()=>{
  assert.ok(app.includes('if(v==="videos")void renderVideoTrails()'));
  assert.ok(app.includes('await import("/assets/video-trails.mjs")'));
 });
+
+test("duração desconhecida é explícita e não impede exibir aula com metadados confirmados",()=>{
+ const v={youtubeId:"abcdefghijk",status:"verified",free:true,title:"Aula de teste",channel:"Canal",durationSeconds:null,checkedAt:"2026-12-04",role:"principal"};
+ assert.equal(isVerifiedVideo(v),true);
+ assert.equal(isVerifiedVideo({...v,durationSeconds:undefined}),false);
+ assert.equal(isVerifiedVideo({...v,durationSeconds:-1}),false);
+});

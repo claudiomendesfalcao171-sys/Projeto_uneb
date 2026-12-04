@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "edital": "UNEB Vestibular 2027 — Edital 082/2026, Anexo II",
   "matrixFile": "matriz_edital.json",
-  "notice": "Estrutura inicial derivada da matriz curricular existente; não comprova cobertura integral do Anexo II. Vídeos com metadados conferidos têm escopo e duração aproximada indicados, sem garantia de revisão integral do conteúdo ou disponibilidade contínua.",
+  "notice": "Estrutura derivada da matriz curricular existente; não comprova cobertura integral do Anexo II. Vídeos com metadados conferidos têm escopo e duração quando conhecida, sem garantia de revisão integral ou disponibilidade contínua.",
   "modules": [
     {
       "id": "mod-lingua-portuguesa-01",
@@ -2769,13 +2769,45 @@
       "id": "fisica--dinamica-e-leis-de-newton",
       "discipline": "Física",
       "topic": "Dinâmica e leis de Newton",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "8Odjs6gmMRA",
+          "title": "Dinâmica: conceitos fundamentais",
+          "channel": "Professor Boaro",
+          "durationSeconds": 1796,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=8Odjs6gmMRA",
+          "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw",
+          "scopeNote": "Introdução à dinâmica; complementar com leis de Newton, atrito e aplicações."
+        }
+      ]
     },
     {
       "id": "fisica--termologia",
       "discipline": "Física",
       "topic": "Termologia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "QUvmXOY2WvI",
+          "title": "Termologia: conceitos fundamentais",
+          "channel": "Professor Boaro",
+          "durationSeconds": 1700,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QUvmXOY2WvI",
+          "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw",
+          "scopeNote": "Calor, temperatura e lei zero; não substitui calorimetria e termodinâmica."
+        }
+      ]
     },
     {
       "id": "fisica--termologia-e-propagacao-de-calor",
@@ -2787,13 +2819,45 @@
       "id": "fisica--optica-geometrica-e-lentes",
       "discipline": "Física",
       "topic": "Óptica geométrica e lentes",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "QKPj0f3mN5c",
+          "title": "Óptica geométrica: conceitos fundamentais",
+          "channel": "Professor Boaro",
+          "durationSeconds": 1455,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=QKPj0f3mN5c",
+          "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw",
+          "scopeNote": "Introdução à óptica e à luz; espelhos, refração e lentes requerem aulas complementares."
+        }
+      ]
     },
     {
       "id": "fisica--eletricidade",
       "discipline": "Física",
       "topic": "Eletricidade",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "46nINK2nsX8",
+          "title": "Carga elétrica — Eletrodinâmica",
+          "channel": "Professor Boaro",
+          "durationSeconds": 1078,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=46nINK2nsX8",
+          "durationSourceUrl": "https://www.youtube.com/channel/UCzshJ2mSjxhqKFBUXqP49Uw",
+          "scopeNote": "Fundamentos introdutórios; complementar com circuitos, resistência e potência."
+        }
+      ]
     },
     {
       "id": "fisica--fisica-moderna-e-nuclear",
@@ -2847,13 +2911,57 @@
       "id": "quimica--misturas",
       "discipline": "Química",
       "topic": "Misturas",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "N_K3kIx88Nc",
+          "title": "Métodos de separação de misturas — parte 1",
+          "channel": "Marcelão da Química",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=N_K3kIx88Nc",
+          "scopeNote": "Primeira parte da série sobre misturas e separação; cobertura parcial do tema."
+        }
+      ]
     },
     {
       "id": "quimica--ligacoes-e-formulas",
       "discipline": "Química",
       "topic": "Ligações e fórmulas",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "sfSzO-IWn3g",
+          "title": "Ligações químicas: iônica, covalente e metálica",
+          "channel": "Gustavo Hollanda",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=sfSzO-IWn3g",
+          "scopeNote": "Visão geral das ligações químicas; aprofundar geometria molecular e fórmulas."
+        },
+        {
+          "youtubeId": "yzWYsZdZThA",
+          "title": "Ligações químicas covalentes",
+          "channel": "Curso Enem Gratuito — Felipe Sobis",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "reforco",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=yzWYsZdZThA",
+          "scopeNote": "Ligação covalente e representação molecular; não cobre as demais ligações."
+        }
+      ]
     },
     {
       "id": "quimica--ph-e-carater-acido-base",
