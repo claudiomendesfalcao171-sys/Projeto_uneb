@@ -3730,7 +3730,7 @@
       "officialMirrorPage": "https://vestibular2022.uneb.br/2022/08/01/gabaritos-e-espelhos-das-provas-do-1o-e-2o-dias/",
       "versionCount": 4,
       "classifiedQuestions": 45,
-      "coverageStatus": "catalogo-de-metadados-completo-45-de-45-ingles",
+      "coverageStatus": "catalogo-de-metadados-completo-45-de-45-gabarito-45-de-45",
       "questions": [
         {
           "number": 1,
@@ -4330,9 +4330,10 @@
         "Catálogo contém metadados temáticos e letras do gabarito oficial; não reproduz enunciados, textos-base, imagens ou alternativas.",
         "Classificação disciplinar: Língua Portuguesa e Literatura (1–15), Inglês (16–25) e Ciências Humanas (26–45)."
       ],
-      "note": "As 45 questões objetivas da Prova 1 do primeiro dia foram classificadas por disciplina, tópico, habilidade e gabarito definitivo pós-recursos, considerando somente Inglês na seção de língua estrangeira. O texto integral ainda não foi incorporado ao banco de treino; a plataforma deve exibir a fonte oficial e distinguir o catálogo de questões disponíveis para resolução.",
+      "note": "As 45 questões objetivas da Prova 1 do primeiro dia foram classificadas por disciplina, tópico, habilidade e gabarito definitivo pós-recursos, considerando somente Inglês na seção de língua estrangeira. O texto integral ainda não foi incorporado ao banco de treino; a plataforma deve exibir a fonte oficial e distinguir o catálogo de questões disponíveis para resolução. Gabarito definitivo pós-recursos mapeado questão a questão para a versão registrada.",
       "answerKeyUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/Gabarito-UNEB-primeiro-dia-Pos-recursos.pdf",
-      "sourceVersion": 1
+      "sourceVersion": 1,
+      "answerKeyMappedQuestions": 45
     },
     {
       "year": 2022,
@@ -4342,7 +4343,7 @@
       "officialMirrorPage": "https://vestibular2022.uneb.br/2022/08/01/gabaritos-e-espelhos-das-provas-do-1o-e-2o-dias/",
       "versionCount": 4,
       "classifiedQuestions": 40,
-      "coverageStatus": "catalogo-de-metadados-completo-40-de-40",
+      "coverageStatus": "catalogo-de-metadados-completo-40-de-40-gabarito-40-de-40",
       "questions": [
         {
           "number": 1,
@@ -4917,9 +4918,10 @@
         "Classificação disciplinar: Matemática (1–15), Física (16–24), Química (25–32) e Biologia (33–40), conforme a organização do caderno.",
         "A versão do caderno e a versão do gabarito foram cotejadas como Prova 3. Questões anuladas: nenhuma identificada no gabarito consultado."
       ],
-      "note": "As 40 questões da Prova 3 do segundo dia foram classificadas por disciplina, tópico, habilidade e gabarito definitivo. O texto integral das questões ainda não foi incorporado ao banco de treino; a plataforma deve apresentar a fonte oficial e distinguir este catálogo de questões efetivamente disponíveis para resolução.",
+      "note": "As 40 questões da Prova 3 do segundo dia foram classificadas por disciplina, tópico, habilidade e gabarito definitivo. O texto integral das questões ainda não foi incorporado ao banco de treino; a plataforma deve apresentar a fonte oficial e distinguir este catálogo de questões efetivamente disponíveis para resolução. Gabarito definitivo pós-recursos mapeado questão a questão para a versão registrada.",
       "answerKeyUrl": "https://vestibular2022.uneb.br/wp-content/uploads/2022/08/Gabarito-UNEB-segundo-dia.pdf",
-      "sourceVersion": 3
+      "sourceVersion": 3,
+      "answerKeyMappedQuestions": 40
     },
     {
       "year": 2023,
