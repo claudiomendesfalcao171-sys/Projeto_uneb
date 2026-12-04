@@ -7096,5 +7096,107 @@
     "notaProveniencia": "Questão inédita e autoral; não reproduz item oficial.",
     "prioridadeTreino": "nucleo",
     "justificativaPrioridade": "Amplia a cobertura de geopolítica e cadeias produtivas globais prevista na matriz."
+  },
+  {
+    "id": "q218",
+    "area": "Natureza",
+    "topic": "Cinemática",
+    "fonte": "Autoral",
+    "q": "Um veículo parte do repouso e se move em linha reta. Nos primeiros 4 s, sua velocidade aumenta uniformemente até 8 m/s; nos 6 s seguintes, mantém essa velocidade; por fim, reduz a velocidade uniformemente até parar em 2 s. Qual é o deslocamento total durante os 12 s?",
+    "o": [
+      "48 m",
+      "64 m",
+      "72 m",
+      "80 m",
+      "88 m"
+    ],
+    "a": 2,
+    "e": "O deslocamento corresponde à área sob o gráfico velocidade × tempo. No primeiro trecho, a área triangular é (4 × 8)/2 = 16 m. No segundo, a área retangular é 6 × 8 = 48 m. No último trecho, a área triangular é (2 × 8)/2 = 8 m. Somando os trechos: 16 + 48 + 8 = 72 m. A velocidade varia, mas a área representa o deslocamento em cada intervalo.",
+    "disciplina": "Física",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Questão autoral de interpretação de um gráfico velocidade-tempo descrito em etapas, com cálculo do deslocamento pela área.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "interpretação de gráficos e relações entre grandezas",
+      "modelagem de movimento em etapas"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral, inspirada em habilidades de interpretação de gráficos; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Reforça Cinemática com leitura de gráfico velocidade-tempo e integração de trechos."
+  },
+  {
+    "id": "q219",
+    "area": "Natureza",
+    "topic": "Dinâmica e leis de Newton",
+    "fonte": "Autoral",
+    "q": "Um bloco de 5 kg desliza para baixo em um plano inclinado de 37° em relação à horizontal. O coeficiente de atrito cinético entre o bloco e o plano é 0,25. Adote g = 10 m/s², sen 37° = 0,6 e cos 37° = 0,8. Qual é a aceleração do bloco ao longo do plano?",
+    "o": [
+      "1 m/s²",
+      "2 m/s²",
+      "3 m/s²",
+      "4 m/s²",
+      "5 m/s²"
+    ],
+    "a": 3,
+    "e": "A componente do peso paralela ao plano é mg sen 37° = 5 × 10 × 0,6 = 30 N. A normal é N = mg cos 37° = 5 × 10 × 0,8 = 40 N. O atrito cinético vale μN = 0,25 × 40 = 10 N e atua para cima do plano, contrário ao movimento. A força resultante para baixo é 30 − 10 = 20 N. Pela segunda lei de Newton, a = Fresultante/m = 20/5 = 4 m/s².",
+    "disciplina": "Física",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Questão autoral de dinâmica em plano inclinado, exigindo decomposição do peso, normal, atrito e segunda lei de Newton.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "modelagem de forças em situação concreta",
+      "integração entre decomposição vetorial e segunda lei de Newton"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral; não reproduz enunciado, dados ou alternativas de prova oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Amplia Dinâmica com problema multietapas de forças em plano inclinado."
+  },
+  {
+    "id": "q220",
+    "area": "Natureza",
+    "topic": "Óptica geométrica e lentes",
+    "fonte": "Autoral",
+    "q": "Um objeto é colocado a 15 cm de uma lente delgada convergente cuja distância focal é 10 cm. Considerando a convenção usual de sinais e a aproximação de Gauss, a imagem formada é:",
+    "o": [
+      "virtual, direita e com metade do tamanho do objeto.",
+      "real, direita e com o mesmo tamanho do objeto.",
+      "virtual, invertida e duas vezes maior que o objeto.",
+      "real, invertida e com metade do tamanho do objeto.",
+      "real, invertida e duas vezes maior que o objeto."
+    ],
+    "a": 4,
+    "e": "Pela equação das lentes delgadas, 1/f = 1/p + 1/p'. Substituindo f = 10 cm e p = 15 cm: 1/p' = 1/10 − 1/15 = 1/30, portanto p' = 30 cm. Como a distância da imagem é positiva, ela é real. O aumento linear é A = −p'/p = −30/15 = −2. O sinal negativo indica imagem invertida, e o módulo 2 indica tamanho duas vezes maior que o objeto.",
+    "disciplina": "Física",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": "Questão autoral sobre formação de imagens por lente convergente, com aplicação da equação das lentes e aumento linear.",
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "aplicação de relações físicas em contexto",
+      "interpretação de imagem real, virtual, direita ou invertida"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão inédita e autoral; não reproduz item oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Amplia Óptica com cálculo de posição e características da imagem."
   }
 ]
