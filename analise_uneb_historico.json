@@ -1063,6 +1063,20 @@
           "url": "https://vestibular2023.uneb.br/provas-de-vestibulares-anteriores/",
           "evidencia": "O portal oficial do Vestibular UNEB 2023 também apresenta o arquivo de provas anteriores, incluindo cadernos e links de gabarito de 2018 e 2017.",
           "limite": "A listagem indexada confirma a existência dos links, mas não revela os destinos diretos dos PDFs nesta consulta."
+        },
+        {
+          "ano": 2014,
+          "tipo": "reproducao-secundaria-de-gabarito-primeiro-dia-modelo-com-diagrama-1",
+          "url": "https://www.vestibulandoweb.com.br/wp-content/uploads/2022/07/gabarito-uneb-2014-1dia.pdf",
+          "evidencia": "Reprodução indexada de gabarito do primeiro dia, aplicação em 24/11/2013, com códigos numéricos por Português/Literatura, língua estrangeira e Ciências Humanas; apresenta diagramas para identificação do modelo.",
+          "limite": "Fonte não hospedada no domínio oficial da UNEB. Não transcrever respostas para o catálogo principal antes de cotejar os diagramas e as respostas com o caderno oficial e localizar a versão definitiva."
+        },
+        {
+          "ano": 2014,
+          "tipo": "reproducao-secundaria-de-gabarito-segundo-dia-modelos-com-diagramas",
+          "url": "https://www.vestibulandoweb.com.br/wp-content/uploads/2022/07/gabarito-uneb-2014-2dia.pdf",
+          "evidencia": "Reprodução indexada de gabarito do segundo dia, aplicação em 25/11/2013, com códigos numéricos para Matemática e Ciências da Natureza e múltiplas identificações por diagramas.",
+          "limite": "Fonte não hospedada no domínio oficial da UNEB. Não transcrever respostas para o catálogo principal antes de cotejar cada diagrama com o caderno oficial e localizar a versão definitiva."
         }
       ],
       "observacoesDeRecuperacao": [
@@ -1298,6 +1312,49 @@
         },
         "totalQuestoesObjetivas": 85,
         "observacao": "O manual oficial descreve a matriz e o calendário da edição 2018. Não foi usado como prova de que os cadernos ou gabaritos foram baixados, nem como classificação temática de questões."
+      },
+      {
+        "ano": 2014,
+        "edicao": "Vestibular UNEB 2014",
+        "fonte": "https://www.vestibular2014.uneb.br/wp-content/themes/vestibular/docs/edital_vestibular_2014_republicado.pdf",
+        "paginaFonte": "Edital nº 084/2013, seção 5.1",
+        "status": "estrutura-oficial-confirmada; cadernos individuais e gabaritos oficiais definitivos ainda pendentes de cotejo",
+        "aplicacao": {
+          "primeiroDia": {
+            "data": "2013-11-24",
+            "duracao": "4h30",
+            "disciplinas": [
+              {
+                "disciplina": "Língua Portuguesa e Literatura Brasileira",
+                "questoes": 15
+              },
+              {
+                "disciplina": "Língua Estrangeira (Inglês, Espanhol ou Francês)",
+                "questoes": 10
+              },
+              {
+                "disciplina": "Ciências Humanas (História, Atualidades e Geografia)",
+                "questoes": 20
+              }
+            ]
+          },
+          "segundoDia": {
+            "data": "2013-11-25",
+            "duracao": "4h",
+            "disciplinas": [
+              {
+                "disciplina": "Matemática",
+                "questoes": 15
+              },
+              {
+                "disciplina": "Ciências da Natureza (Física, Química e Biologia)",
+                "questoes": 25
+              }
+            ]
+          }
+        },
+        "totalQuestoesObjetivas": 85,
+        "observacao": "O edital oficial confirma a matriz e as datas de aplicação. O nome da edição é Vestibular 2014, embora as provas tenham ocorrido em novembro de 2013. Não foi usado como prova de que os cadernos individuais foram baixados, nem como classificação temática de questões."
       }
     ]
   },
