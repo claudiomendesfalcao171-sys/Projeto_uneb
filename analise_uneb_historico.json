@@ -622,5 +622,82 @@
       "História"
     ],
     "regra": "Não contabilizar estas pistas na comparação histórica, na incidência de assuntos nem na priorização quantitativa do banco."
+  },
+  "auditoriaQualidadeHistorica": {
+    "escopo": "Seis cadernos do primeiro e segundo dias da UNEB 2024–2026",
+    "cobertura": "Todos os 6 cadernos têm sequência numérica completa, sem duplicatas, e cada questão tem disciplina, tema, subtema, habilidade e fonte.",
+    "statusPadronizados": "classificada ou anulada",
+    "questoesAnuladas": [
+      {
+        "ano": 2024,
+        "dia": 1,
+        "questoes": [
+          3,
+          32
+        ],
+        "validas": 43
+      },
+      {
+        "ano": 2024,
+        "dia": 2,
+        "questoes": [],
+        "validas": 40
+      },
+      {
+        "ano": 2025,
+        "dia": 1,
+        "questoes": [
+          18
+        ],
+        "validas": 44
+      },
+      {
+        "ano": 2025,
+        "dia": 2,
+        "questoes": [
+          26
+        ],
+        "validas": 39
+      },
+      {
+        "ano": 2026,
+        "dia": 1,
+        "questoes": [
+          42
+        ],
+        "validas": 44
+      },
+      {
+        "ano": 2026,
+        "dia": 2,
+        "questoes": [
+          4
+        ],
+        "validas": 39
+      }
+    ],
+    "baixaConfianca": [
+      {
+        "year": 2026,
+        "day": 2,
+        "number": 3,
+        "discipline": "Matemática",
+        "topic": "Matemática financeira",
+        "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+      },
+      {
+        "year": 2026,
+        "day": 2,
+        "number": 11,
+        "discipline": "Matemática",
+        "topic": "Álgebra e funções",
+        "sourceUrl": "https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf"
+      }
+    ],
+    "confiancaMedia": 98,
+    "pendencias": [
+      "Revalidar as duas questões de baixa confiança do segundo dia de 2026 antes de utilizá-las como evidência de incidência temática.",
+      "Recuperar e conferir o PDF oficial integral do segundo dia de 2025; a catalogação atual aponta para a página oficial de espelhos e usa indexadores secundários como apoio."
+    ]
   }
 }
