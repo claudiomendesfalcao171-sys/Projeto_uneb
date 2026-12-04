@@ -1041,7 +1041,36 @@
         }
       ],
       "totalCadernosListados": 16,
-      "observacaoInventario": "O total de 16 é apenas a soma dos links/cadernos listados pela página: 4 em 2018, 4 em 2017, 2 em 2016, 2 em 2014, 2 em 2013 e 2 em 2012. Não representa 16 provas baixadas ou classificadas; versões podem compartilhar estrutura ou conteúdo."
+      "observacaoInventario": "O total de 16 é apenas a soma dos links/cadernos listados pela página: 4 em 2018, 4 em 2017, 2 em 2016, 2 em 2014, 2 em 2013 e 2 em 2012. Não representa 16 provas baixadas ou classificadas; versões podem compartilhar estrutura ou conteúdo.",
+      "referenciasComplementares": [
+        {
+          "ano": 2018,
+          "tipo": "publicacao-oficial-de-gabarito-definitivo",
+          "url": "https://www.vestibular2018.uneb.br/index.php/2018/01/04/gabarito-definitivo-das-provas-do-processo-seletivo-vestibular-2018/",
+          "evidencia": "Página oficial do Vestibular UNEB 2018, publicada em 04/01/2018, anuncia o acesso ao gabarito definitivo.",
+          "limite": "O endereço do arquivo PDF vinculado não foi recuperado nesta consulta; não registrar letras de resposta nem afirmar cotejo com os cadernos."
+        },
+        {
+          "ano": 2018,
+          "tipo": "portal-oficial-da-edicao",
+          "url": "https://www.vestibular2018.uneb.br/",
+          "evidencia": "Portal institucional da edição 2018, distinto da página agregadora de provas anteriores.",
+          "limite": "A página inicial, isoladamente, não comprova que os PDFs dos cadernos foram baixados ou examinados."
+        },
+        {
+          "ano": "2012-2018",
+          "tipo": "pagina-agregadora-oficial-republicada",
+          "url": "https://vestibular2023.uneb.br/provas-de-vestibulares-anteriores/",
+          "evidencia": "O portal oficial do Vestibular UNEB 2023 também apresenta o arquivo de provas anteriores, incluindo cadernos e links de gabarito de 2018 e 2017.",
+          "limite": "A listagem indexada confirma a existência dos links, mas não revela os destinos diretos dos PDFs nesta consulta."
+        }
+      ],
+      "observacoesDeRecuperacao": [
+        "A página oficial de provas anteriores também foi localizada no portal da edição 2023; ela reproduz a listagem histórica de 2018 a 2012.",
+        "Para 2018, foi localizada uma publicação oficial específica de 04/01/2018 intitulada Gabarito definitivo das provas do Processo Seletivo Vestibular 2018.",
+        "As páginas oficiais dos portais 2018 e 2023 retornaram erro ao tentar abrir seus conteúdos completos nesta sessão. Portanto, os destinos diretos dos arquivos e os conteúdos dos PDFs permanecem pendentes de inspeção.",
+        "Não usar espelhos de terceiros como substitutos do gabarito oficial quando houver divergência ou quando a versão/modelo não estiver claramente identificado."
+      ]
     }
   },
   "comparacaoSegundosDias": {
