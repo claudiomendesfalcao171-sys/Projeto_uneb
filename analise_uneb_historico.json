@@ -1006,7 +1006,7 @@
             "Caderno de Provas 1",
             "Caderno de Provas 2"
           ],
-          "gabaritos": "A página consultada lista os cadernos; não explicita links de gabarito no trecho indexado.",
+          "gabaritos": "Portal oficial do Vestibular 2016 tem publicação específica intitulada 'Gabaritos das provas'; notícia de 09/03/2016 confirma divulgação dos gabaritos oficiais dos dois dias. Arquivos de resposta ainda não recuperados/cotejados nesta etapa.",
           "status": "links oficiais dos dois cadernos listados; PDF do Caderno 2 localizado e classificado; reprodução secundária do Caderno 1 localizada (código 80169), mas destino e cópia oficial do PDF ainda pendentes"
         },
         {
@@ -1105,6 +1105,20 @@
           "url": "https://www.yumpu.com/pt/document/view/27537894/edital-do-processo-seletivo-uneb",
           "evidencia": "Reprodução digital do Edital nº 048/2011, Vestibular UNEB 2012, com seção 5.1 indicando 15 questões de Língua Portuguesa/Literatura, 10 de Língua Estrangeira e 20 de Ciências Humanas no primeiro dia; 15 de Matemática e 25 de Ciências da Natureza no segundo dia. Indica aplicação em 11 e 12/12/2011, com durações de 4h30 e 4h.",
           "limite": "A cópia consultada está hospedada em plataforma de terceiros, não em domínio institucional. Serve como pista documental do conteúdo do edital, mas a matriz deve permanecer identificada como transcrição/reprodução secundária até cotejo com cópia oficial."
+        },
+        {
+          "ano": 2016,
+          "tipo": "publicacao-oficial-da-uneb-sobre-gabaritos",
+          "url": "https://www.vestibular2016.uneb.br/?p=188",
+          "evidencia": "O portal oficial do Vestibular UNEB 2016 possui uma publicação intitulada 'GABARITOS DAS PROVAS DO VESTIBULAR UNEB 2016'. A existência da publicação foi confirmada pela indexação do mecanismo de busca; a página não pôde ser aberta para recuperar os arquivos vinculados.",
+          "limite": "A publicação confirma a existência de uma comunicação oficial sobre gabaritos, mas nesta etapa não foram recuperados os arquivos nem as letras/códigos das respostas. Não presumir que o gabarito preliminar encontrado no PDF do Caderno 2 seja definitivo."
+        },
+        {
+          "ano": 2016,
+          "tipo": "noticia-secundaria-sobre-publicacao-dos-gabaritos",
+          "url": "https://www.ibahia.com/salvador/uneb-divulga-gabarito-do-vestibular-2016",
+          "evidencia": "Notícia publicada em 09/03/2016 informa que a UNEB divulgou os gabaritos oficiais das provas do Vestibular 2016, aplicadas nos dias 06 e 07/03/2016, e orienta candidatos a consultar o portal do vestibular ou a Consultec.",
+          "limite": "Fonte jornalística secundária. Confirma a divulgação, mas não substitui os arquivos oficiais nem permite transcrever respostas por si só."
         }
       ],
       "observacoesDeRecuperacao": [
@@ -1147,7 +1161,7 @@
             "totalQuestoes": 40
           },
           "status": "pdf-oficial-localizado-com-conteudo-textual-indexado-e-40-questoes-classificadas-tematicamente; gabarito-preliminar-identificado-mas-respostas-nao-transcritas",
-          "limites": "A classificação temática individual foi elaborada a partir dos enunciados indexados no PDF oficial, sem reproduzir os textos das questões. Não foi possível validar visualmente a tabela de respostas do gabarito preliminar, cuja extração textual não expõe as alternativas corretas. Não há confirmação de gabarito definitivo pós-recursos nem revisão integral das figuras e fórmulas presentes no PDF.",
+          "limites": "A classificação temática individual foi elaborada a partir dos enunciados indexados no PDF oficial, sem reproduzir os textos das questões. Não foi possível validar visualmente a tabela de respostas do gabarito preliminar, cuja extração textual não expõe as alternativas corretas. Não há confirmação de gabarito definitivo pós-recursos nem revisão integral das figuras e fórmulas presentes no PDF. Há uma publicação oficial do portal UNEB intitulada 'Gabaritos das provas do Vestibular UNEB 2016' e notícia contemporânea confirmando a divulgação dos gabaritos oficiais em 09/03/2016; os arquivos de respostas ainda não foram recuperados para cotejo com o código 49251.",
           "classificacaoTematicaIndividual": [
             {
               "questao": 1,
