@@ -28,3 +28,7 @@ Validação sintática do JavaScript embutido no HTML e da API. Não foi realiza
 ## Migração 3 — acervo oficial
 
 Aplique `migration_part3.sql` no D1 existente (`rota-uneb-db`) antes de ativar a sincronização da interface. O comando é aditivo e idempotente; não exclui tabelas nem altera XP ou histórico autoral. A API `/api/official-progress` usa versões por campo para rejeitar sobrescritas conflitantes e mantém respostas em branco como registros explícitos. Até a integração da interface, o acervo continua salvando localmente. Se a tabela estiver ausente, apenas a nova rota informa `OFFICIAL_MIGRATION_REQUIRED`; as demais funções permanecem independentes.
+
+## Migração 4 — perfil opcional
+
+Execute `migration_part4.sql` no D1 existente. É aditiva e pode ser repetida. A seção Minha conta permite enviar, carregar e limpar nome de exibição e objetivo na nuvem após confirmação. Foto permanece no navegador. Sem a migração, a conta local permanece utilizável; a rota de perfil informa `PROFILE_MIGRATION_REQUIRED`.

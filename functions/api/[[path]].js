@@ -509,6 +509,33 @@ async function saveOfficialField(env,user,body) {
   return json({saved:true,user:user.username,current});
 }
 
+async function getAccountProfile(env,user) {
+  return await env.DB.prepare(
+    "SELECT display_name AS name,study_goal AS goal,version FROM account_profiles WHERE user_id=?"
+  ).bind(user.id).first() || {name:"",goal:"",version:0};
+}
+async function saveAccountProfile(env,user,body) {
+  if(body.expectedUser!==user.username)return json({code:"ACCOUNT_MISMATCH",error:"A sessão mudou. Entre novamente na conta correta."},409);
+  if(typeof body.name!=="string"||typeof body.goal!=="string"||body.name.length>60||body.goal.length>80||!Number.isSafeInteger(body.expectedVersion)||body.expectedVersion<0){
+    return json({code:"INVALID_PROFILE",error:"Dados de perfil inválidos."},400);
+  }
+  const name=body.name.trim(),goal=body.goal.trim(),now=Date.now();
+  if(body.expectedVersion===0){
+    await env.DB.prepare(`
+      INSERT INTO account_profiles(user_id,display_name,study_goal,version,updated)
+      VALUES(?,?,?,1,?) ON CONFLICT(user_id) DO NOTHING
+    `).bind(user.id,name,goal,now).run();
+  }else{
+    await env.DB.prepare(`
+      UPDATE account_profiles SET display_name=?,study_goal=?,version=version+1,updated=?
+      WHERE user_id=? AND version=? AND (display_name<>? OR study_goal<>?)
+    `).bind(name,goal,now,user.id,body.expectedVersion,name,goal).run();
+  }
+  const profile=await getAccountProfile(env,user);
+  if(profile.name!==name||profile.goal!==goal)return json({code:"PROFILE_CONFLICT",user:user.username,profile,error:"O perfil na nuvem mudou. Consulte a versão atual antes de salvar."},409);
+  return json({saved:true,user:user.username,profile});
+}
+
 export async function onRequest({ request, env }) {
   if (!env.DB) return json({ error: "Banco D1 não conectado. Verifique o binding DB." }, 500);
 
@@ -572,6 +599,15 @@ export async function onRequest({ request, env }) {
         if(/no such table.*official_exam_fields/i.test(String(error?.message||error))) {
           return json({code:"OFFICIAL_MIGRATION_REQUIRED",error:"O armazenamento oficial ainda não foi configurado."},503);
         }
+        throw error;
+      }
+    }
+
+    if (route === "profile") {
+      try {
+        return method==="GET"?json({user:user.username,profile:await getAccountProfile(env,user)}):await saveAccountProfile(env,user,body);
+      }catch(error){
+        if(/no such table.*account_profiles/i.test(String(error?.message||error)))return json({code:"PROFILE_MIGRATION_REQUIRED",error:"O perfil na nuvem ainda não foi configurado."},503);
         throw error;
       }
     }

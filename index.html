@@ -796,15 +796,17 @@ async function boot(){
   const loaded=await loadQ();if(!loaded)return; 
   await loadEditalMatrix();
   const lessonsLoaded=await loadLessons();if(!lessonsLoaded)return;
-  $("#who").innerHTML=`${esc(S.user)} <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sair</button>`;
+  $("#who").innerHTML=`<button class="account-shortcut" onclick="go('account')"><span id="header-profile-name">${esc(readProfile().name||S.user)}</span></button> <span id="sync-status" class="sync-pill" role="status" aria-live="polite"></span> <button onclick="logout()">Sair</button>`;
   updateSyncStatus();
   go("home");
   await flushPending();
 }
 async function logout(){
   const pending=readQueue().length;
-  if(pending&&!confirm(`${pending} answer(s) are still waiting to sync. They will remain on this device and sync when you sign in to this account again. Sign out anyway?`))return;
-  await API("logout",{});
+  if(pending&&!confirm(`${pending} respostas aguardam sincronização. Elas permanecerão neste dispositivo até você entrar novamente nesta conta. Sair mesmo assim?`))return;
+  const owner=S.user,result=await API("logout",{});
+  if(S.user!==owner)return;
+  if(!result.ok){alert(result.error||"Não foi possível encerrar a sessão. Tente novamente.");return}
   S.d=null;S.user=null;login();
 }
 
@@ -880,6 +882,7 @@ function readProfile(user=S.user){
 function writeProfile(profile,user=S.user){
  if(!user)throw Error("Entre na sua conta para salvar.");
  localStorage.setItem(profileStorageKey(user),JSON.stringify(normalizeProfile(profile)));
+ if(user===S.user&&typeof document!=="undefined"){const el=document.getElementById("header-profile-name");if(el)el.textContent=normalizeProfile(profile).name||user}
 }
 function profileAvatar(profile){
  return profile.photo?'<img class="profile-avatar" src="'+esc(profile.photo)+'" alt="Foto do perfil">':'<span class="profile-avatar profile-initial" aria-hidden="true">'+esc((profile.name||S.user||"U").slice(0,1).toUpperCase())+'</span>';
@@ -891,11 +894,13 @@ function renderAccount(){
  <label for="profile-name">Nome de exibição (opcional)</label><input id="profile-name" maxlength="60" autocomplete="off" value="${esc(p.name)}" placeholder="Como deseja ser chamado">
  <label for="profile-goal">Objetivo de estudo (opcional)</label><input id="profile-goal" maxlength="80" value="${esc(p.goal)}" placeholder="Ex.: Medicina na UNEB">
  <div class="row"><button class="p" onclick="saveProfileDetails()">Salvar perfil</button><button onclick="clearProfile()">Limpar perfil local</button></div>
+ <h3>Perfil na nuvem</h3><p class="m">Sincronize opcionalmente seu nome e objetivo entre dispositivos. A foto permanece apenas neste navegador. Salve as alterações locais antes de enviar.</p>
+ <div class="row"><button type="button" onclick="syncProfileCloud('upload')">Enviar perfil salvo à nuvem</button><button type="button" onclick="syncProfileCloud('download')">Carregar perfil da nuvem</button><button type="button" onclick="syncProfileCloud('clear')">Limpar perfil na nuvem</button></div><p id="cloud-profile-status" role="status" aria-live="polite" class="m"></p>
  <h3>Foto de perfil</h3><p class="m">Opcional. JPEG, PNG ou WebP, até 5 MB. A imagem é redimensionada e mantida apenas neste navegador.</p>
  <input id="profile-photo" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto de perfil" onchange="changeProfilePhoto(this)">
  <button onclick="removeProfilePhoto()">Remover foto</button><p id="profile-status" class="m" role="status" aria-live="polite"></p></section>
  <section class="card"><h2>Preferências</h2><p>Personalize o tema, tamanho do texto e modo foco na barra de configurações.</p><p class="m">Idioma da interface: português (Brasil). Língua estrangeira do vestibular: inglês.</p></section>
- <section class="card"><h2>Privacidade e dados</h2><p>O nome de exibição, objetivo e foto ficam neste navegador, separados por conta. Não são necessários CPF, endereço, telefone ou data de nascimento.</p><p>Seu usuário e progresso sincronizado são mantidos no servidor. Você pode exportar os dados de estudo.</p><div class="row"><button onclick="go('backup')">Exportar dados de estudo</button><button onclick="logout()">Sair da conta</button></div><p class="m">Alteração de senha, exclusão definitiva da conta e sincronização do perfil ainda não estão disponíveis.</p></section></div>`);
+ <section class="card"><h2>Privacidade e dados</h2><p>O perfil local é separado por conta. Nome e objetivo podem ser enviados à nuvem apenas por sua escolha; a foto permanece neste navegador. Não são necessários CPF, endereço, telefone ou data de nascimento.</p><p>Seu usuário e progresso sincronizado são mantidos no servidor. Você pode exportar os dados de estudo.</p><div class="row"><button onclick="go('backup')">Exportar dados de estudo</button><button onclick="logout()">Sair da conta</button></div><p class="m">Alteração de senha e exclusão definitiva da conta ainda não estão disponíveis.</p></section></div>`);
 }
 function profileMessage(message){const el=$("#profile-status");if(el)el.textContent=message}
 function saveProfileDetails(){
@@ -903,7 +908,38 @@ function saveProfileDetails(){
 }
 function clearProfile(){
  if(!confirm("Limpar nome, objetivo e foto deste dispositivo? Seu progresso de estudo será mantido."))return;
- try{localStorage.removeItem(profileStorageKey());renderAccount();profileMessage("Perfil local limpo.")}catch{profileMessage("Não foi possível limpar o perfil.")}
+ try{localStorage.removeItem(profileStorageKey());const header=document.getElementById("header-profile-name");if(header)header.textContent=S.user;renderAccount();profileMessage("Perfil local limpo.")}catch{profileMessage("Não foi possível limpar o perfil.")}
+}
+async function syncProfileCloud(action){
+ const owner=S.user,target=$("#cloud-profile-status");
+ if(!owner||!target||!["upload","download","clear"].includes(action))return;
+ const controls=[...target.previousElementSibling.querySelectorAll("button")];
+ if(controls.some(b=>b.disabled))return;
+ controls.forEach(b=>b.disabled=true);
+ const active=()=>S.user===owner&&S.view==="account"&&$("#cloud-profile-status")===target;
+ const say=message=>{if(active())target.textContent=message};
+ try{
+  say("Consultando perfil na nuvem…");
+  const remote=await API("profile");
+  if(!active())return;
+  if(!remote.ok||remote.user!==owner||!remote.profile||!Number.isSafeInteger(remote.profile.version)){
+   say(remote.error||"Não foi possível consultar o perfil. Seus dados locais foram preservados.");return;
+  }
+  const cloud=normalizeProfile(remote.profile),local=readProfile(owner);
+  if(action==="download"){
+   if(!remote.profile.version){say("Ainda não há perfil salvo na nuvem.");return}
+   if((local.name!==cloud.name||local.goal!==cloud.goal)&&!confirm("Substituir nome e objetivo locais pelos dados da nuvem? A foto será mantida.")){say("Operação cancelada.");return}
+   writeProfile({...local,name:cloud.name,goal:cloud.goal},owner);renderAccount();$("#cloud-profile-status").textContent="Perfil carregado da nuvem.";return;
+  }
+  const next=action==="clear"?{name:"",goal:""}:{name:local.name,goal:local.goal};
+  if(action==="clear"&&!confirm("Apagar nome e objetivo da nuvem? Os dados locais e o progresso de estudo serão mantidos.")){say("Operação cancelada.");return}
+  if(action==="upload"&&!confirm(remote.profile.version?"Enviar nome e objetivo locais, substituindo a versão atual da nuvem?":"Enviar seu nome de exibição e objetivo de estudo à nuvem? A foto não será enviada.")){say("Operação cancelada.");return}
+  const result=await API("profile",{expectedUser:owner,expectedVersion:remote.profile.version,...next});
+  if(!active())return;
+  if(!result.ok||result.saved!==true||result.user!==owner){say(result.error||"Não foi possível sincronizar. Dados locais preservados.");return}
+  say(action==="clear"?"Nome e objetivo removidos da nuvem.":"Perfil enviado à nuvem.");
+ }catch{say("Não foi possível concluir a operação. Os dados locais foram preservados.")}
+ finally{controls.forEach(b=>b.disabled=false)}
 }
 function removeProfilePhoto(){
  try{writeProfile({...readProfile(),photo:""});renderAccount();profileMessage("Foto removida.")}catch{profileMessage("Não foi possível remover a foto.")}
