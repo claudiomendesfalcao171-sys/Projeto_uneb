@@ -676,7 +676,7 @@ function renderLearn(){
     </section>
     <div class="learn-results-heading"><div><p class="eyebrow">TRILHAS DE ESTUDO</p><h2>Conteúdos disponíveis</h2></div><span class="m">${list.length} de ${L.length} conteúdos</span></div>
     <div class="grid lesson-grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} questão(ões) relacionadas</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Estudar conteúdo"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
-    ${list.length?"":'<div class="card learn-empty"><h3>Nenhum conteúdo encontrado</h3><p class="m">Tente alterar a área, a disciplina ou o termo de busca.</p><button onclick="learnArea=\"Todas\";learnDiscipline=\"Todas\";learnSearch=\"\";renderLearn()">Limpar filtros</button></div>'}
+    ${list.length?"":'<div class="card learn-empty"><h3>Nenhum conteúdo encontrado</h3><p class="m">Tente alterar a área, a disciplina ou o termo de busca.</p><button onclick="learnArea=\u0027Todas\u0027;learnDiscipline=\u0027Todas\u0027;learnSearch=\u0027\u0027;renderLearn()">Limpar filtros</button></div>'}
     <p class="m learn-footnote">O progresso das aulas fica salvo neste dispositivo e separado por conta. As respostas das questões continuam sincronizadas pela conta.</p>
   </div>`);
 }
