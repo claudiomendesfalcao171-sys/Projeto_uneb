@@ -1042,7 +1042,7 @@ async function renderVideoTrails(){
   if(!active())return;
   const initial=videoTopicSelection?.owner===owner?videoTopicSelection:null;
   videoTopicSelection=null;
-  mod.mountVideoTrails(root,catalog,{matrix:EDITAL_MATRIX,questions:Q,lessons:L,storage:localStorage,user:owner,isActive:active,initial,
+  mod.mountVideoTrails(root,catalog,{matrix:EDITAL_MATRIX,questions:Q,lessons:L,storage:localStorage,user:owner,isActive:active,api:API,initial,
    onLesson:id=>{go("learn");openLesson(id)},
    onPractice:q=>{go("study");$("#area").value=q.area;$("#discipline").value=q.disciplina;fillTopics();$("#topic").value=q.topic;updatePoolCount()}
   });

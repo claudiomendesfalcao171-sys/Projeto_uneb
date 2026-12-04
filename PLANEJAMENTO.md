@@ -114,3 +114,7 @@ Testes do commit `e7ecd4c` aprovados. Em 04/12/2026 foram adicionados quatro rec
 ### Sincronização audiovisual — fundação no servidor
 
 Testes de `5b34bdd` aprovados. Criados `migration_part5.sql` e `/api/video-progress` (GET/POST autenticados). Registro por usuário e ID de vídeo, incluindo desmarcações persistentes; controle de versão, repetição idempotente, rejeição de IDs não liberados e conflito explícito. Não afeta XP ou questões. A migração no D1 de produção e a interface de sincronização ainda estão pendentes; os dados locais existentes continuam intactos.
+
+### Sincronização audiovisual — interface e comparação explícita
+
+Testes de `161d9ff` aprovados. A seção Videoaulas oferece consulta à nuvem sob demanda, comparação de registros locais com remotos e decisão por vídeo (enviar local ou usar nuvem). Ausência de registro não é inferida como desmarcação deliberada. Antes de aplicar uma escolha, o cliente consulta novamente a versão e o estado local; POST usa controle de versão do servidor. Mudança de conta ou navegação invalida a resposta da interface, erros e conflitos não causam sobrescrita automática. O progresso de vídeos retirados continua preservado localmente. A migração 5 no D1 de produção e o teste real entre dispositivos seguem pendentes. Não foi implementada sincronização automática nem fila offline nesta etapa.

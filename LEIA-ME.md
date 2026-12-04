@@ -39,4 +39,4 @@ Consulte `PLANEJAMENTO.md` para a ordem de desenvolvimento e `catalogo_videoaula
 
 ### Migração 5 — progresso audiovisual
 
-No D1 existente, execute o conteúdo de `migration_part5.sql` uma vez (pode repetir com segurança). A rota `/api/video-progress` prepara a sincronização por vídeo, com proteção por conta e versão. A interface ainda utiliza armazenamento local; aplicar a migração não envia automaticamente dados dos dispositivos.
+No D1 existente, execute o conteúdo de `migration_part5.sql` uma vez (pode repetir com segurança). A rota `/api/video-progress` prepara a sincronização por vídeo, com proteção por conta e versão. A interface de Videoaulas permite consultar a nuvem, comparar diferenças e escolher individualmente o registro local ou remoto. Aplicar a migração não envia automaticamente dados dos dispositivos. Sem migração, os registros locais continuam funcionando.
