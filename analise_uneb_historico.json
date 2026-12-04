@@ -669,7 +669,7 @@
   },
   "auditoriaQualidadeHistorica": {
     "escopo": "Seis cadernos do primeiro e segundo dias da UNEB 2024–2026",
-    "cobertura": "Todos os 6 cadernos têm sequência numérica completa, sem duplicatas, e cada questão tem disciplina, tema, subtema, habilidade e fonte. As classificações do segundo dia de 2025 foram confrontadas com trechos indexados do PDF oficial para as 40 questões.",
+    "cobertura": "Todos os 6 cadernos têm sequência numérica completa, sem duplicatas, e cada questão tem disciplina, tema, subtema, habilidade e fonte. Questões de 2025 (1º e 2º dias) e os blocos confirmados de 2024/2026 foram confrontados com trechos indexados dos PDFs oficiais; pendências de confiança média estão listadas individualmente.",
     "statusPadronizados": "classificada ou anulada",
     "questoesAnuladas": [
       {
@@ -723,14 +723,29 @@
       }
     ],
     "baixaConfianca": [],
-    "confiancaMedia": 69,
+    "confiancaMedia": 16,
     "pendencias": [
-      "2024, 1º dia: conferir Q30 de Geografia (confiança média).",
-      "2024, 2º dia: conferir Q32 de Química (confiança média).",
-      "2025, 1º dia: conferir Q6 de Português/Literatura, Q37 de História e Q38–45 de Geografia (confiança média).",
-      "2025, 2º dia: conferir Q1–11 e Q14 de Matemática (confiança média).",
-      "2026, 1º dia: conferir Q7–15 de Português/Literatura (confiança média).",
-      "2026, 2º dia: conferir Q1–2, Q5–9 e Q12–40 (confiança média)."
+      "2026, 1º dia, Q7: Língua Portuguesa e Literatura — Conjunção adversativa e relação de oposição (requer conferência individual no PDF oficial).",
+      "2026, 1º dia, Q8: Língua Portuguesa e Literatura — Pobreza extrema, exclusão social e precariedade do cuidado (requer conferência individual no PDF oficial).",
+      "2026, 1º dia, Q9: Língua Portuguesa e Literatura — Tradição cultural como justificativa para a poligamia em Niketche (requer conferência individual no PDF oficial).",
+      "2026, 1º dia, Q10: Língua Portuguesa e Literatura — Repetição de motivo narrativo e construção do desfecho em Maria (requer conferência individual no PDF oficial).",
+      "2026, 1º dia, Q11: Língua Portuguesa e Literatura — Construção da personagem e inferência narrativa em Maria (requer conferência individual no PDF oficial).",
+      "2026, 1º dia, Q12: Língua Portuguesa e Literatura — Processos de formação de palavras: composição (requer conferência individual no PDF oficial).",
+      "2026, 1º dia, Q13: Língua Portuguesa e Literatura — Racismo estrutural e violência racial no conto Maria (requer conferência individual no PDF oficial).",
+      "2026, 1º dia, Q14: Língua Portuguesa e Literatura — Função sintática: objeto direto (requer conferência individual no PDF oficial).",
+      "2026, 1º dia, Q15: Língua Portuguesa e Literatura — Pobreza, infância vulnerabilizada e abandono estatal em Capitães da Areia (requer conferência individual no PDF oficial).",
+      "2026, 2º dia, Q25: Química — Modelo atômico de Bohr e espectros de emissão (requer conferência individual no PDF oficial).",
+      "2026, 2º dia, Q26: Química — Funções orgânicas: ácido carboxílico e éster (requer conferência individual no PDF oficial).",
+      "2026, 2º dia, Q27: Química — Estados físicos e mudanças de estado (requer conferência individual no PDF oficial).",
+      "2026, 2º dia, Q28: Química — Períodos e grupos dos elementos (requer conferência individual no PDF oficial).",
+      "2026, 2º dia, Q29: Química — Número de oxidação do carbono (requer conferência individual no PDF oficial).",
+      "2026, 2º dia, Q30: Química — pH e equilíbrio ácido-base (requer conferência individual no PDF oficial).",
+      "2026, 2º dia, Q31: Química — Poder calorífico de combustíveis (requer conferência individual no PDF oficial)."
+    ],
+    "observacoesRevisao": [
+      "UNEB 2024, 2º dia, Q32: corrigida a classificação para propriedades físicas da matéria (temperaturas de fusão/ebulição, volatilidade e pressão de vapor). O espelho pós-recursos indica alternativa E; a versão inicial indexada apresentava B.",
+      "UNEB 2026, 2º dia: Q19 é Cinemática (deslocamento de carreta); Q20 é Eletrodinâmica (lâmpadas em série); Q22 é propagação do calor; Q23 é equilíbrio de alavancas; Q36 é herança autossômica recessiva.",
+      "UNEB 2025, 1º dia, Q45: corrigida para Mata Atlântica no Recôncavo Baiano; não é uma questão geral de territorialidade religiosa."
     ]
   }
 }
