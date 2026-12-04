@@ -26,10 +26,25 @@ export function prepareCatalog(raw){
    return {id:o.id,label:o.label,sourcePages:o.sourcePages};
   }):[];
   if(new Set(objectives.map(o=>o.id)).size!==objectives.length)throw Error("Objetivos duplicados.");
-  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items,objectives,curriculumNote:typeof m.curriculumNote==="string"?m.curriculumNote:""};
+  return {id:m.id,discipline:m.discipline,axis:m.axis,order:m.order,topics:items,objectives,prerequisites:m.prerequisites??[],curriculumNote:typeof m.curriculumNote==="string"?m.curriculumNote:""};
  });
  if(referenced.size!==topics.size)throw Error("Assuntos sem módulo.");
- return {modules,topics};
+ const ordered=orderModules(modules);
+ const reading=raw.literaryReading?.works??[];
+ if(!Array.isArray(reading)||new Set(reading.map(w=>w.id)).size!==reading.length||reading.some(w=>!idPattern.test(w.id||"")||typeof w.title!=="string"||typeof w.author!=="string"||!Array.isArray(w.videos)))throw Error("Lista literária inválida.");
+ return {modules:ordered,topics,reading:reading.map(w=>({...w,videos:w.videos.filter(isVerifiedVideo)}))};
+}
+export function orderModules(modules){
+ const byId=new Map(modules.map(m=>[m.id,m])),done=new Set(),visiting=new Set(),ordered=[];
+ function visit(m){
+  if(done.has(m.id))return;
+  if(visiting.has(m.id))throw Error("Ciclo de pré-requisitos.");
+  visiting.add(m.id);
+  if(!Array.isArray(m.prerequisites)||new Set(m.prerequisites).size!==m.prerequisites.length)throw Error("Pré-requisitos inválidos.");
+  for(const id of m.prerequisites){const p=byId.get(id);if(!p||p.discipline!==m.discipline)throw Error("Pré-requisito inválido.");visit(p)}
+  visiting.delete(m.id);done.add(m.id);ordered.push(m);
+ }
+ modules.forEach(visit);return ordered;
 }
 export function coverage(catalog){
  const all=[...catalog.topics.values()];
@@ -63,7 +78,7 @@ export function mountVideoTrails(root,catalog,options){
  '<label>Disciplina<select id="video-discipline"><option value="">Todas as disciplinas</option>'+disciplines.map(d=>'<option value="'+esc(d)+'">'+esc(d)+'</option>').join("")+'</select></label>'+
  '<label>Busca<input id="video-search" type="search" placeholder="Assunto, eixo ou título"></label>'+
  '<label>Disponibilidade<select id="video-status"><option value="">Todos os assuntos</option><option value="covered">Com aula principal</option><option value="gap">Aguardando aula principal</option></select></label></div></section>'+
- '<p class="m" id="video-results-count" role="status" aria-live="polite"></p><div id="video-results"></div></div>';
+ '<details class="card"><summary>Obras literárias indicadas — '+catalog.reading.length+'</summary><p class="m">Anexo III da republicação do edital. Recomenda-se a leitura integral. Videoaulas serão complementares.</p><ol>'+catalog.reading.map(w=>'<li><b>'+esc(w.title)+'</b> — '+esc(w.author)+'</li>').join("")+'</ol></details><p class="m" id="video-results-count" role="status" aria-live="polite"></p><div id="video-results"></div></div>';
  const select=root.querySelector("#video-discipline"),search=root.querySelector("#video-search"),status=root.querySelector("#video-status"),results=root.querySelector("#video-results"),counter=root.querySelector("#video-results-count");
  const openIds=new Set();
  const redraw=()=>{
@@ -72,7 +87,7 @@ export function mountVideoTrails(root,catalog,options){
   const unique=new Set(filtered.flatMap(m=>m.topics.map(t=>t.id)));
   counter.textContent=filtered.length+" módulo(s) · "+unique.size+" assunto(s)";
   if(!filtered.length){results.innerHTML='<div class="card"><h3>Nenhum resultado</h3><p>Altere os filtros ou a busca.</p></div>';return}
-  results.innerHTML=filtered.map(m=>'<details class="card video-module" data-module="'+esc(m.id)+'" '+(openIds.has(m.id)||search.value.trim()?'open':'')+'><summary><div><span class="m">'+esc(m.discipline)+'</span><h3>'+esc(m.axis)+'</h3></div><span class="m">'+m.topics.filter(t=>t.videos.some(v=>v.role==="principal")).length+'/'+m.topics.length+' assuntos com aula</span></summary>'+(m.objectives.length?'<section class="video-topic"><h4>Objetivos de aprendizagem</h4><p class="m">Mapeamento preliminar do edital · cópia da republicação</p><ul>'+m.objectives.map(o=>'<li>'+esc(o.label)+'</li>').join("")+'</ul>'+(m.curriculumNote?'<p class="m">'+esc(m.curriculumNote)+'</p>':'')+'</section>':'')+'<div class="video-topic-list">'+m.topics.map(t=>{
+  results.innerHTML=filtered.map(m=>'<details class="card video-module" data-module="'+esc(m.id)+'" '+(openIds.has(m.id)||search.value.trim()?'open':'')+'><summary><div><span class="m">'+esc(m.discipline)+'</span><h3>'+esc(m.axis)+'</h3></div><span class="m">'+m.topics.filter(t=>t.videos.some(v=>v.role==="principal")).length+'/'+m.topics.length+' assuntos com aula</span></summary>'+(m.objectives.length?'<section class="video-topic"><h4>Objetivos de aprendizagem</h4>'+(m.prerequisites.length?'<p class="m">Pré-requisitos sugeridos: '+m.prerequisites.map(id=>esc(catalog.modules.find(x=>x.id===id).axis)).join(" · ")+'</p>':'')+'<p class="m">Mapeamento preliminar do edital · cópia da republicação</p><ul>'+m.objectives.map(o=>'<li>'+esc(o.label)+'</li>').join("")+'</ul>'+(m.curriculumNote?'<p class="m">'+esc(m.curriculumNote)+'</p>':'')+'</section>':'')+'<div class="video-topic-list">'+m.topics.map(t=>{
    const r=topicResources(t,options.matrix,options.questions,options.lessons);
    const videos=t.videos.map(v=>'<article class="video-resource"><div><span class="m">'+roles[v.role]+' · '+duration(v.durationSeconds)+'</span><h4>'+esc(v.title)+'</h4><p class="m">'+esc(v.channel)+' · verificado em '+esc(v.checkedAt)+'</p></div><a href="https://www.youtube.com/watch?v='+esc(v.youtubeId)+'" target="_blank" rel="noopener noreferrer">Assistir no YouTube</a></article>').join("");
    return '<article class="video-topic"><h4>'+esc(t.topic)+'</h4>'+(!t.videos.some(v=>v.role==="principal")?'<p class="m">Aula principal aguardando curadoria.</p>':'')+videos+

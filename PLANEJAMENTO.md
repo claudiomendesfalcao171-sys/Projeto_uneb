@@ -74,3 +74,7 @@ Conferência visual das páginas físicas 72–77 da cópia da republicação em
 ### Auditoria curricular — Ciências da Natureza
 
 Conferência visual das páginas físicas 78–84 da [cópia da republicação](https://blog.pensarcursos.com.br/wp-content/uploads/2026/10/edital-082-2026-Republicacao.pdf) em 04/12/2026. Os 20 módulos restantes receberam objetivos, totalizando 55 módulos e 146 objetivos preliminares em nove grupos. A fisiologia vegetal aparece de modo amplo, sem menção explícita a fitormônios; o título de relatividade não detalha o assunto. Ambos são sinalizados na interface, sem inferência de obrigatoriedade. A validação da fonte primária, a conferência da lista de obras e o cruzamento exaustivo de subitens continuam pendentes. Nenhum vídeo foi cadastrado. Testes do commit `2ec95c7` aprovados antes desta intervenção.
+
+### Sequência pedagógica e leitura literária
+
+Todos os 55 módulos receberam pré-requisitos sugeridos (decisão pedagógica, não exigência do edital), com ordenação topológica e detecção de ciclos. As dez obras indicadas no Anexo III foram catalogadas a partir da página física 87 da republicação, sem reprodução de conteúdo das obras. A interface exibe a lista e os pré-requisitos. A confirmação do PDF primário e a curadoria de vídeos continuam pendentes. Testes de `f003498` aprovados.
