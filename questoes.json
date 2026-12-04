@@ -6442,8 +6442,8 @@
     "imagemUrl": null,
     "imagemAlt": null,
     "origemTipo": "autoral",
-    "prioridadeEdital": "alinhada",
-    "prioridadeTreino": "nucleo",
+    "prioridadeEdital": "complementar",
+    "prioridadeTreino": "complementar",
     "estiloBanca": "uneb-2024-2026",
     "id": "q199",
     "area": "Humanas",
@@ -6466,7 +6466,7 @@
       "relações de poder na organização produtiva",
       "autonomia, controle e desigualdade"
     ],
-    "justificativaPrioridade": "Questão alinhada à análise sociológica das relações de trabalho, tecnologia e desigualdade social.",
+    "justificativaPrioridade": "Conteúdo complementar de formação geral. O Edital UNEB 082/2026 organiza Ciências Humanas em História, Atualidades e Geografia; Sociologia não aparece como disciplina autônoma da prova e, por isso, este item não integra o núcleo de treino.",
     "notaProveniencia": "Situação e questão inéditas, elaboradas para a plataforma; não reproduzem enunciado ou alternativas de prova oficial."
   },
   {
