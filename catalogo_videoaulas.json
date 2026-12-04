@@ -2761,6 +2761,21 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=bDXW5rjQjh8",
           "scopeNote": "Revisão breve do termo geral de PA. Não substitui uma aula principal de PA e PG; dois minutos são um limite aproximado indicado no título."
+        },
+        {
+          "youtubeId": "TMbTqx8lM4c",
+          "title": "Progressão aritmética e geométrica — PA e PG",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=TMbTqx8lM4c",
+          "scopeNote": "Revisão introdutória de razões e termos gerais de PA e PG; estudar separadamente as somas de termos.",
+          "playbackVerified": false
         }
       ]
     },
@@ -2795,19 +2810,85 @@
       "id": "matematica--analise-combinatoria",
       "discipline": "Matemática",
       "topic": "Análise combinatória",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "xC9RNdce-mg",
+          "title": "Princípio fundamental da contagem",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": 680,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=xC9RNdce-mg",
+          "scopeNote": "Introdução à contagem por etapas; requer complementação com permutações, arranjos e combinações.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://www.mindluster.com/certificate/18663/Princ%C3%ADpio-fundamental-da-contagem-video"
+        },
+        {
+          "youtubeId": "Wr8y4tW3SUs",
+          "title": "Arranjo simples — análise combinatória",
+          "channel": "Gis com Giz",
+          "role": "reforco",
+          "durationSeconds": 1510,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Wr8y4tW3SUs",
+          "scopeNote": "Descrição e capítulos identificam arranjo simples; o título traduzido automaticamente na pesquisa diverge da descrição em português.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://www.mindluster.com/lesson/439072-video"
+        }
+      ]
     },
     {
       "id": "matematica--probabilidade",
       "discipline": "Matemática",
       "topic": "Probabilidade",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "AZH67sWDW5w",
+          "title": "Probabilidade — qual é a chance?",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": 1376,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://summarizeyou.com/pt/video-30413-probabilidade-prof-gis",
+          "scopeNote": "Introdução a casos equiprováveis; complementar com probabilidade condicional, união de eventos e independência.",
+          "playbackVerified": false,
+          "durationSourceUrl": "https://summarizeyou.com/pt/video-30413-probabilidade-prof-gis"
+        }
+      ]
     },
     {
       "id": "matematica--funcoes",
       "discipline": "Matemática",
       "topic": "Funções",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "1laJ-1D372Y",
+          "title": "Função afim — revisão",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=1laJ-1D372Y",
+          "scopeNote": "Função de primeiro grau, coeficientes, raízes e gráficos. Não cobre todas as famílias de funções.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--equacoes",
@@ -2819,13 +2900,75 @@
       "id": "matematica--funcao-quadratica-e-valor-maximo",
       "discipline": "Matemática",
       "topic": "Função quadrática e valor máximo",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "mX3Xeq4QEyQ",
+          "title": "Função quadrática e gráfico da parábola",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://glasp.co/youtube/mX3Xeq4QEyQ",
+          "scopeNote": "Fonte secundária identifica concavidade, raízes, vértice, máximo e mínimo.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--geometria",
       "discipline": "Matemática",
       "topic": "Geometria",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "oQtjuoApc7c",
+          "title": "Áreas de figuras planas — resumo",
+          "channel": "Gis com Giz",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://descubramatematica.wordpress.com/2024/07/24/geometria-medidas-areas-e-volumes/",
+          "scopeNote": "Referência educacional identifica aula de áreas planas. Não cobre integralmente geometria espacial ou analítica.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "WiiX6pcfVUc",
+          "title": "Perímetro das figuras planas",
+          "channel": "Gis com Giz",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=WiiX6pcfVUc",
+          "scopeNote": "Perímetros de polígonos e comprimento de circunferência.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "rtdk7K8Won8",
+          "title": "Geometria espacial — volumes dos sólidos",
+          "channel": "Matemática do Aluno — Rodrigo Ribeiro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://descubramatematica.wordpress.com/2024/07/24/geometria-medidas-areas-e-volumes/",
+          "scopeNote": "Referência educacional identifica aula sobre volumes de prismas, cilindros, pirâmides, cones e esferas.",
+          "playbackVerified": false
+        }
+      ]
     },
     {
       "id": "matematica--plano-cartesiano-e-distancia",
