@@ -1,0 +1,54 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {runInNewContext} from "node:vm";
+
+const app=readFileSync(new URL("../index.html",import.meta.url),"utf8");
+function section(start,end){
+  const a=app.indexOf(start),b=app.indexOf(end,a+start.length);
+  assert.ok(a>=0&&b>a);
+  return app.slice(a,b);
+}
+const shuffle=section("function shuffleList(","function balancedSimItems(");
+const finalize=section("async function finalizeSim(","function startQuiz(");
+const normalize=section("function normalizeQueueItem(","function readQueue(");
+
+function setup(){
+  const queue=[],html=[];
+  let seq=0;
+  const ctx={S:{quiz:null,view:"quiz"},AREAS:["Natureza"],trackSimTime(){},stopSimClock(){},readQueue:()=>queue.slice(),writeQueue(items){queue.splice(0,queue.length,...items)},clearSimDraft(){},async flushPending(){},makeSimAttemptId:()=>String(++seq),formatSimTime:()=>"",esc:String,shell:s=>html.push(s)};
+  runInNewContext(shuffle+finalize+";globalThis.submit=finalizeSim;globalThis.restore=restoreQuestionOptions;",ctx);
+  return {ctx,queue,html};
+}
+
+test("simulado sincroniza índice canônico e mantém resultado exibido correto",async()=>{
+  const {ctx,queue,html}=setup();
+  const base={area:"Natureza",disciplina:"Física",topic:"Óptica",q:"Exemplo",e:"Explicação",o:["A","B","C","D","E"],a:4};
+  const correct=ctx.restore({...base,id:"q1"},[4,0,1,2,3]);
+  const wrong=ctx.restore({...base,id:"q2"},[1,2,3,4,0]);
+  const blank=ctx.restore({...base,id:"q3"},[4,3,2,1,0]);
+  ctx.S.quiz={mode:"sim",items:[correct,wrong,blank],answers:{q1:0,q2:4},marked:[],timeSpent:{},startedAt:Date.now()};
+  await ctx.submit(false);
+  assert.equal(queue.length,2);
+  assert.equal(queue[0].selected,4);
+  assert.equal(queue[1].selected,0);
+  assert.equal(queue[0].mode,"sim");
+  assert.match(html[0],/1\/3/);
+  assert.equal(ctx.S.quiz,null);
+});
+
+test("simulado antigo sem embaralhamento mantém índices originais",async()=>{
+  const {ctx,queue}=setup();
+  const q={id:"q1",area:"Natureza",disciplina:"Física",topic:"Óptica",q:"Exemplo",e:"Explicação",o:["A","B","C","D","E"],a:4};
+  ctx.S.quiz={mode:"sim",items:[q],answers:{q1:4},marked:[],timeSpent:{},startedAt:Date.now()};
+  await ctx.submit(true);
+  assert.equal(queue[0].selected,4);
+});
+
+test("fila aceita as cinco alternativas e rejeita índices fora dos limites",()=>{
+  const ctx={UUID_PATTERN:/^[a-f0-9-]{36}$/i,createAttemptId:()=> "123e4567-e89b-42d3-a456-426614174000"};
+  runInNewContext(normalize+";globalThis.normalize=normalizeQueueItem;",ctx);
+  const item={qid:"q1",elapsedMs:1000,attemptId:"123e4567-e89b-42d3-a456-426614174000",mode:"sim",createdAt:1};
+  for(const selected of [0,1,2,3,4])assert.equal(ctx.normalize({...item,selected}).selected,selected);
+  for(const selected of [-1,5,1.5,"4"])assert.equal(ctx.normalize({...item,selected}),null);
+});

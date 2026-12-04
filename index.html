@@ -440,7 +440,7 @@ function createAttemptId(){
 }
 function queueKey(user=S.user){return QUEUE_PREFIX+encodeURIComponent(user||"anon")}
 function normalizeQueueItem(item){
-  if(!item||typeof item.qid!=="string"||!item.qid||!Number.isInteger(item.selected)||item.selected<0||item.selected>3||!Number.isInteger(item.elapsedMs)||item.elapsedMs<0||item.elapsedMs>3600000)return null;
+  if(!item||typeof item.qid!=="string"||!item.qid||!Number.isInteger(item.selected)||item.selected<0||item.selected>4||!Number.isInteger(item.elapsedMs)||item.elapsedMs<0||item.elapsedMs>3600000)return null;
   return {
     qid:item.qid,
     selected:item.selected,
@@ -1580,7 +1580,9 @@ async function finalizeSim(timeExpired){
   const queue=readQueue();
   z.items.forEach(q=>{
     if(!Object.prototype.hasOwnProperty.call(z.answers,q.id))return;
-    queue.push({qid:q.id,selected:z.answers[q.id],elapsedMs:Math.max(0,Math.min(3600000,Math.round(z.timeSpent[q.id]||0))),attemptId:makeSimAttemptId(),mode:"sim",createdAt:Date.now()});
+    const selected=z.answers[q.id];
+    const canonicalSelected=Array.isArray(q._optionOrder)?q._optionOrder[selected]:selected;
+    queue.push({qid:q.id,selected:canonicalSelected,elapsedMs:Math.max(0,Math.min(3600000,Math.round(z.timeSpent[q.id]||0))),attemptId:makeSimAttemptId(),mode:"sim",createdAt:Date.now()});
   });
   try{writeQueue(queue)}
   catch(error){
