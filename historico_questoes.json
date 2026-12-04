@@ -1591,7 +1591,7 @@
       "totalQuestions": 40,
       "classifiedQuestions": 40,
       "coverageStatus": "completa",
-      "note": "As 40 questões do caderno foram identificadas e classificadas tematicamente. A questão 26 está marcada como anulada. A classificação foi cruzada com indexadores educacionais de questões; as letras do gabarito definitivo não foram registradas porque a consulta oficial é individualizada. Não armazena enunciados, textos-base, imagens ou alternativas.",
+      "note": "As 40 questões do segundo dia foram catalogadas. A classificação temática foi confrontada com trechos indexados do caderno oficial para Matemática (Q1–15) e para Ciências da Natureza (Q16–26); a Q26 consta expressamente como anulada. As questões Q27–40 ainda dependem de conferência individual mais detalhada. As letras do gabarito definitivo não foram preenchidas, pois a banca disponibiliza o espelho individualmente.",
       "questions": [
         {
           "number": 1,
@@ -1740,27 +1740,27 @@
           "number": 12,
           "discipline": "Matemática",
           "topic": "Probabilidade e análise combinatória",
-          "subtopic": "Interseção de conjuntos",
-          "skill": "Modelar contagens de grupos com interseção e relações proporcionais.",
+          "subtopic": "Probabilidade hipergeométrica e combinações",
+          "skill": "Calcular a probabilidade de um conjunto fixo de números conter todos os elementos de um sorteio sem reposição.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search2"
         },
         {
           "number": 13,
           "discipline": "Matemática",
-          "topic": "Conjuntos e lógica",
-          "subtopic": "Operações com conjuntos e raciocínio lógico",
-          "skill": "Interpretar relações entre conjuntos e selecionar uma conclusão válida.",
+          "topic": "Teoria dos conjuntos",
+          "subtopic": "Interseção de conjuntos e princípio da inclusão-exclusão",
+          "skill": "Representar dois grupos com interseção e usar as relações proporcionais dadas para determinar a quantidade de elementos comuns.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search2"
         },
         {
           "number": 14,
@@ -1778,15 +1778,15 @@
         {
           "number": 15,
           "discipline": "Matemática",
-          "topic": "Trigonometria",
-          "subtopic": "Ângulos e relações trigonométricas",
-          "skill": "Interpretar ângulos notáveis e aplicar relações trigonométricas.",
+          "topic": "Geometria plana e trigonometria",
+          "subtopic": "Ângulo entre segmentos em triângulo retângulo",
+          "skill": "Usar relações métricas e trigonométricas em triângulos retângulos para determinar um ângulo.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search2"
         },
         {
           "number": 16,
@@ -1796,10 +1796,10 @@
           "skill": "Relacionar força magnética, corrente induzida e equilíbrio de uma barra condutora.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search0"
         },
         {
           "number": 17,
@@ -1809,10 +1809,10 @@
           "skill": "Usar a equação das lentes para identificar tipo, vergência e distância focal.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search0"
         },
         {
           "number": 18,
@@ -1822,10 +1822,10 @@
           "skill": "Relacionar resistência interna, potência dissipada e grandezas de um circuito.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search0"
         },
         {
           "number": 19,
@@ -1838,7 +1838,7 @@
           "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "turn757066search0"
+          "sourceEvidence": "turn622691search0"
         },
         {
           "number": 20,
@@ -1848,10 +1848,10 @@
           "skill": "Calcular deslocamento em uma ultrapassagem a partir das velocidades relativas.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search1"
         },
         {
           "number": 21,
@@ -1861,10 +1861,10 @@
           "skill": "Classificar uma onda eletromagnética a partir de frequência ou comprimento de onda.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search1"
         },
         {
           "number": 22,
@@ -1874,10 +1874,10 @@
           "skill": "Aplicar conservação da quantidade de movimento em uma interação com massa incorporada.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search1"
         },
         {
           "number": 23,
@@ -1887,10 +1887,10 @@
           "skill": "Analisar forças e aceleração de um sistema com bloco e plano inclinado.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn622691search1"
         },
         {
           "number": 24,
@@ -1900,10 +1900,10 @@
           "skill": "Relacionar pH, disponibilidade de íons metálicos e formação de complexos.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn385258search0"
         },
         {
           "number": 25,
@@ -1913,23 +1913,23 @@
           "skill": "Interpretar a influência da pressão e da temperatura na solubilidade de gases.",
           "officialAnswer": null,
           "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn385258search0"
         },
         {
           "number": 26,
           "discipline": "Química",
           "topic": "Eletroquímica",
           "subtopic": "Baterias de íons de lítio",
-          "skill": "Identificar processos de oxidação e redução em uma bateria durante a descarga.",
+          "skill": "Questão anulada no caderno oficial; não contabilizar como cobrança válida de conteúdo.",
           "officialAnswer": null,
-          "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
-          "confidence": "média",
+          "answerEvidence": "questão identificada expressamente como anulada no caderno oficial",
+          "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "anulada",
-          "sourceEvidence": "PDF oficial UNEB 2025 — 2º dia, versão matriz; indexação temática complementar."
+          "sourceEvidence": "turn385258search0"
         },
         {
           "number": 27,
