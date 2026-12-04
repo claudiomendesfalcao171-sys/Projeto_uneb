@@ -454,7 +454,7 @@
       "questoesComplementares": 9,
       "questoesDificeis": 3,
       "alternativasDeCincoOpcoes": 84,
-      "nota": "Três questões autorais difíceis foram acrescentadas em probabilidade condicional, circuitos elétricos e estequiometria com reagente limitante. A classificação de dificuldade foi recalibrada para não confundir aplicação direta de conceitos com problemas multietapas. Todas as questões adicionadas são inéditas e vinculadas à matriz, sem alegação de incidência histórica. Auditoria pedagógica de 03/12/2026: explicações ampliadas em 27 itens, q54 substituída para eliminar repetição temática com q94 e distribuição de posições do gabarito registrada como pendência de versionamento. Segunda rodada: explicações curtas de q35, q66, q69, q70, q72, q87, q88, q89, q102, q104, q109 e q110 ampliadas; nenhuma explicação do banco ficou abaixo de 100 caracteres. Implementada randomização das alternativas por sessão, com mapeamento para índices canônicos e persistência da ordem em rascunhos de simulados. Nesta rodada, 11 questões introdutórias receberam distratores mais plausíveis e passaram de quatro para cinco alternativas, mantendo os índices dos gabaritos. O banco agora tem 84 questões de cinco alternativas. Auditoria de dificuldade: 16 itens com reconhecimento ou aplicação direta foram reclassificados de intermediário para fácil após aplicação de critérios cognitivos explícitos; nenhum item foi promovido artificialmente a difícil. Distribuição revisada: 99 fáceis, 86 intermediárias e 3 difíceis. Terceira rodada de calibração: mais 20 itens de reconhecimento ou aplicação direta foram reclassificados para Fácil, sem alterar enunciados, alternativas ou gabaritos. Distribuição atual: 119 fáceis, 66 intermediárias e 3 difíceis. Quarta rodada de calibração: 16 questões de reconhecimento conceitual ou aplicação direta foram reclassificadas como fáceis, sem alterar conteúdo ou gabaritos. Distribuição atual: 135 fáceis, 50 intermediárias e 3 difíceis. Quinta rodada: 13 itens de reconhecimento ou aplicação direta foram reclassificados como fáceis. Distribuição atual: 148 fáceis, 37 intermediárias e 3 difíceis. Revisão qualitativa das 37 intermediárias: q67 e q148 reclassificadas como fáceis; q63, q125, q127, q143 e q170 receberam correções de diversidade, estímulo ou raciocínio. Distribuição atual: 150 fáceis, 35 intermediárias e 3 difíceis. Na revisão por área, q69, q101, q169, q179 e q185 foram reclassificadas como fáceis por exigirem aplicação direta ou recuperação de informação, sem encadeamento cognitivo suficiente para nível intermediário. A descrição de apoio da q185 foi corrigida para corresponder ao texto sobre manguezais.",
+      "nota": "Três questões autorais difíceis foram acrescentadas em probabilidade condicional, circuitos elétricos e estequiometria com reagente limitante. A classificação de dificuldade foi recalibrada para não confundir aplicação direta de conceitos com problemas multietapas. Todas as questões adicionadas são inéditas e vinculadas à matriz, sem alegação de incidência histórica. Auditoria pedagógica de 03/12/2026: explicações ampliadas em 27 itens, q54 substituída para eliminar repetição temática com q94 e distribuição de posições do gabarito registrada como pendência de versionamento. Segunda rodada: explicações curtas de q35, q66, q69, q70, q72, q87, q88, q89, q102, q104, q109 e q110 ampliadas; nenhuma explicação do banco ficou abaixo de 100 caracteres. Implementada randomização das alternativas por sessão, com mapeamento para índices canônicos e persistência da ordem em rascunhos de simulados. Nesta rodada, 11 questões introdutórias receberam distratores mais plausíveis e passaram de quatro para cinco alternativas, mantendo os índices dos gabaritos. O banco agora tem 84 questões de cinco alternativas. Auditoria de dificuldade: 16 itens com reconhecimento ou aplicação direta foram reclassificados de intermediário para fácil após aplicação de critérios cognitivos explícitos; nenhum item foi promovido artificialmente a difícil. Distribuição revisada: 99 fáceis, 86 intermediárias e 3 difíceis. Terceira rodada de calibração: mais 20 itens de reconhecimento ou aplicação direta foram reclassificados para Fácil, sem alterar enunciados, alternativas ou gabaritos. Distribuição atual: 119 fáceis, 66 intermediárias e 3 difíceis. Quarta rodada de calibração: 16 questões de reconhecimento conceitual ou aplicação direta foram reclassificadas como fáceis, sem alterar conteúdo ou gabaritos. Distribuição atual: 135 fáceis, 50 intermediárias e 3 difíceis. Quinta rodada: 13 itens de reconhecimento ou aplicação direta foram reclassificados como fáceis. Distribuição atual: 148 fáceis, 37 intermediárias e 3 difíceis. Revisão qualitativa das 37 intermediárias: q67 e q148 reclassificadas como fáceis; q63, q125, q127, q143 e q170 receberam correções de diversidade, estímulo ou raciocínio. Distribuição atual: 150 fáceis, 35 intermediárias e 3 difíceis. Na revisão por área, q69, q101, q169, q179 e q185 foram reclassificadas como fáceis por exigirem aplicação direta ou recuperação de informação, sem encadeamento cognitivo suficiente para nível intermediário. A descrição de apoio da q185 foi corrigida para corresponder ao texto sobre manguezais. Revisão dos três itens classificados como difíceis: q186, q187 e q188 foram reclassificados como intermediários, pois exigem sequências procedimentais padrão, sem complexidade suficiente para sustentar a categoria difícil.",
       "questoesReclassificadasDificuldade": [
         "q24",
         "q28",
@@ -687,8 +687,8 @@
         ],
         "distribuicao": {
           "facil": 155,
-          "intermediaria": 30,
-          "dificil": 3
+          "intermediaria": 33,
+          "dificil": 0
         },
         "ressalva": "Classificação pedagógica interna do banco autoral; não equivale a uma escala oficial da UNEB nem a uma previsão de TRI.",
         "rodadaAdicional": {
@@ -783,6 +783,25 @@
           ],
           "criterio": "A classificação intermediária foi mantida quando o item exige pelo menos duas operações cognitivas articuladas, como interpretar condições, comparar evidências, combinar procedimentos ou relacionar dados e conceitos. Questões resolvidas por aplicação imediata de uma regra ou conversão direta foram reclassificadas como fáceis.",
           "observacao": "A revisão dos 37 itens inicialmente intermediários resultou em sete reclassificações como fáceis (q67, q148, q69, q101, q169, q179 e q185); 30 permanecem intermediários. A distribuição é descritiva, não uma quota, e os itens seguem sujeitos a revisão."
+        },
+        "revisaoQualitativaQuestoesDificeis": {
+          "data": "2026-12-03",
+          "revisadas": [
+            "q186",
+            "q187",
+            "q188"
+          ],
+          "reclassificadasParaIntermediaria": [
+            "q186",
+            "q187",
+            "q188"
+          ],
+          "justificativas": {
+            "q186": "A probabilidade condicional exige reconhecer o espaço amostral condicionado e contar combinações, mas a aplicação de combinações e divisão é um procedimento padrão, sem integração conceitual adicional suficiente para nível difícil.",
+            "q187": "A redução de um ramo em série, uso da tensão comum em paralelo, aplicação da lei de Ohm e cálculo de potência compõem uma sequência intermediária padrão.",
+            "q188": "A conversão de massa para mol, identificação do reagente limitante e cálculo de produto e excesso exigem várias etapas, mas seguem diretamente o algoritmo usual de estequiometria."
+          },
+          "observacao": "Nenhuma questão do banco atual atende, com segurança, ao critério exigente de difícil. A categoria fica temporariamente vazia até a inclusão de itens autorais que demandem integração conceitual e estratégia não imediata."
         }
       }
     }
