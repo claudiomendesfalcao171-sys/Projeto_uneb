@@ -82,3 +82,7 @@ Todos os 55 módulos receberam pré-requisitos sugeridos (decisão pedagógica, 
 ### Curadoria audiovisual — lote piloto de Matemática
 
 Em 04/12/2026, quatro videoaulas gratuitas tiveram páginas do YouTube identificadas e duração aproximada corroborada por páginas de referência. Foram associadas a conjuntos numéricos, razão e proporção, porcentagem e trigonometria no triângulo retângulo. Estado `verified` nesta rodada significa conferência de metadados públicos, não revisão integral do conteúdo. `verificationLevel`, `durationApproximate`, `metadataSourceUrl` e `scopeNote` explicitam essa limitação. Não contabilizar estas quatro aulas como cobertura completa dos 146 objetivos. As demais lacunas permanecem abertas. Testes do commit `cc0c271` aprovados. Próxima prioridade: ampliar a curadoria e criar acompanhamento local de progresso audiovisual.
+
+### Progresso audiovisual e reprodução opcional
+
+Implementados player oficial do YouTube com carregamento sob demanda, domínio de privacidade aprimorada, sem reprodução automática solicitada pela plataforma e alternativa de link externo; marcação manual reversível, contagem de vídeos distintos e armazenamento local isolado por conta. A conclusão não altera XP nem representa domínio curricular. O backup inclui o progresso audiovisual; registros de vídeos retirados do catálogo são preservados, sem contar como disponíveis. Sincronização na nuvem e validação do player em navegador real continuam pendentes. Testes de `3493fcb` aprovados antes da intervenção.
