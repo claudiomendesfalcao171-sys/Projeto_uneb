@@ -2094,7 +2094,22 @@
       "id": "lingua-portuguesa--interpretacao",
       "discipline": "Língua Portuguesa",
       "topic": "Interpretação",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "MR6zpz88fYI",
+          "title": "Resolução detalhada: interpretação e compreensão de textos",
+          "channel": "Professora Pamba",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "exercicios",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=MR6zpz88fYI",
+          "scopeNote": "Exercícios de concursos; recurso complementar, não demonstra padrão específico da UNEB."
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--tipologia-textual",
@@ -2106,7 +2121,36 @@
       "id": "lingua-portuguesa--funcoes-da-linguagem",
       "discipline": "Língua Portuguesa",
       "topic": "Funções da linguagem",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "RMQp0U8NI7E",
+          "title": "Cai no Vestibular — Funções da linguagem",
+          "channel": "TV Brasil — Gab Jardim",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=RMQp0U8NI7E",
+          "scopeNote": "Elementos da comunicação e reconhecimento das funções da linguagem."
+        },
+        {
+          "youtubeId": "9ll9c9LuTqA",
+          "title": "Funções da linguagem na prática",
+          "channel": "Português On-line — Profa. Aline",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "exercicios",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=9ll9c9LuTqA",
+          "scopeNote": "Revisão das seis funções e aplicação em questão comentada."
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--inferencia-e-efeitos-de-sentido",
@@ -2142,7 +2186,22 @@
       "id": "lingua-portuguesa--figuras-de-linguagem",
       "discipline": "Língua Portuguesa",
       "topic": "Figuras de linguagem",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "n0e75nRstcU",
+          "title": "Passo a passo para entender as figuras de linguagem",
+          "channel": "Professor Noslen",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=n0e75nRstcU",
+          "scopeNote": "Primeira aula de duas: denotação, conotação e figuras semânticas. Complementar com outras figuras."
+        }
+      ]
     },
     {
       "id": "lingua-portuguesa--verbos",
@@ -2172,7 +2231,22 @@
       "id": "literatura-brasileira--romantismo-brasileiro",
       "discipline": "Literatura Brasileira",
       "topic": "Romantismo brasileiro",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "HoaCn9VnY2w",
+          "title": "Romantismo Brasil — Prosa",
+          "channel": "Professor Noslen",
+          "durationSeconds": 1225,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://summarizeyou.com/video-22877-romantismo-brasil-prosa-prof-noslen",
+          "scopeNote": "Romance e prosa romântica brasileira; poesia e contexto histórico exigem complementação."
+        }
+      ]
     },
     {
       "id": "literatura-brasileira--realismo-brasileiro",
@@ -2202,7 +2276,22 @@
       "id": "ingles--reading-comprehension",
       "discipline": "Inglês",
       "topic": "Reading comprehension",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "cmp5K7CW_fs",
+          "title": "Estratégias de leitura em inglês — Scanning",
+          "channel": "Doutor Inglês",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=cmp5K7CW_fs",
+          "scopeNote": "Estratégia de localização de informações específicas; não abrange toda a interpretação textual."
+        }
+      ]
     },
     {
       "id": "ingles--main-idea",
@@ -2238,7 +2327,22 @@
       "id": "ingles--vocabulary-in-context",
       "discipline": "Inglês",
       "topic": "Vocabulary in context",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "LLzTw0RQ9lo",
+          "title": "Estratégias de leitura em inglês — Skipping Words",
+          "channel": "Doutor Inglês",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "reforco",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=LLzTw0RQ9lo",
+          "scopeNote": "Leitura seletiva e inferência contextual de vocabulário; complementar com exercícios."
+        }
+      ]
     },
     {
       "id": "ingles--inference",
@@ -2250,7 +2354,22 @@
       "id": "ingles--false-cognates",
       "discipline": "Inglês",
       "topic": "False cognates",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "sOR73UqDsc0",
+          "title": "Falsos cognatos em inglês — Parece mas não é",
+          "channel": "Professora Cyntia",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://www.todoestudo.com.br/ingles/falsos-cognatos-em-ingles",
+          "scopeNote": "Identificado por fonte educacional; acesso direto ao YouTube não confirmado."
+        }
+      ]
     },
     {
       "id": "ingles--phrasal-verbs",
@@ -2322,7 +2441,22 @@
       "id": "historia-atualidades--historia-geral",
       "discipline": "História / Atualidades",
       "topic": "História geral",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "-8gzAYNfeXM",
+          "title": "Toda a História do Mundo para o ENEM",
+          "channel": "Débora Aladim",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "revisao",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=-8gzAYNfeXM",
+          "scopeNote": "Revisão ampla com capítulos identificados na descrição. Não substitui o estudo de História da Bahia nem o edital UNEB."
+        }
+      ]
     },
     {
       "id": "historia-atualidades--conquista-das-americas-e-aliancas-indigenas",
@@ -2340,7 +2474,22 @@
       "id": "historia-atualidades--independencia-da-bahia",
       "discipline": "História / Atualidades",
       "topic": "Independência da Bahia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "eNe1Uh37Kog",
+          "title": "2 de julho: a Independência da Bahia",
+          "channel": "Curso Enem Gratuito — Felipe",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "pending",
+          "free": false,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "candidate",
+          "metadataSourceUrl": "https://blogdoenem.com.br/aula-independencia-da-bahia/",
+          "scopeNote": "Fonte educacional identifica o vídeo; acesso direto ao YouTube não confirmado."
+        }
+      ]
     },
     {
       "id": "historia-atualidades--economia-acucareira-colonial",
@@ -2364,7 +2513,22 @@
       "id": "historia-atualidades--revolucao-industrial",
       "discipline": "História / Atualidades",
       "topic": "Revolução Industrial",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "t6nJNv-pNr8",
+          "title": "Resumo de História — Revolução Industrial",
+          "channel": "Débora Aladim",
+          "durationSeconds": 780,
+          "durationApproximate": true,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://staging.enemhub.com.br/topico/revolucao-industrial/t6nJNv-pNr8",
+          "scopeNote": "Revisão introdutória da Revolução Industrial; aprofundar fases e efeitos sociais."
+        }
+      ]
     },
     {
       "id": "historia-atualidades--revolucao-industrial-e-trabalho",
@@ -2436,7 +2600,22 @@
       "id": "geografia--cartografia-e-escala",
       "discipline": "Geografia",
       "topic": "Cartografia e escala",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "kTuh98rQZeo",
+          "title": "Cartografia — aula completa",
+          "channel": "Professor Ricardo Marcílio",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=kTuh98rQZeo",
+          "scopeNote": "Escalas, projeções, mapas, sensoriamento remoto e curvas de nível."
+        }
+      ]
     },
     {
       "id": "geografia--geopolitica-e-leitura-de-mapas",
@@ -2448,7 +2627,22 @@
       "id": "geografia--climatologia",
       "discipline": "Geografia",
       "topic": "Climatologia",
-      "videos": []
+      "videos": [
+        {
+          "youtubeId": "gEkiek-X1ac",
+          "title": "Climatologia — Fatores do clima",
+          "channel": "Professor Ricardo Marcílio",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "role": "principal",
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-04",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=gEkiek-X1ac",
+          "scopeNote": "Latitude, altitude, massas de ar, correntes marítimas, continentalidade e maritimidade. Complementar com tipos climáticos."
+        }
+      ]
     },
     {
       "id": "geografia--ecologia",

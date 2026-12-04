@@ -80,3 +80,10 @@ test("candidatos não confirmados não são classificados como aulas verificadas
   assert.match(v.metadataSourceUrl,/^https:\/\//);
  }
 });
+
+test("catálogo audiovisual separa exercícios, revisão e cobertura principal",()=>{
+ const verified=catalog.topics.flatMap(t=>t.videos.filter(v=>v.status==="verified"));
+ assert.ok(verified.some(v=>v.role==="exercicios"));
+ assert.ok(verified.some(v=>v.role==="revisao"));
+ for(const t of catalog.topics){assert.ok(t.videos.filter(v=>v.status==="verified"&&v.role==="principal").length<=1);}
+});
