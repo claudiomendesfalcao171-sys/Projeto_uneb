@@ -33,7 +33,33 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "6t3lnCNCB6Q",
+          "stage": "study"
+        },
+        {
+          "videoId": "ibwf_X3498c",
+          "stage": "study"
+        },
+        {
+          "videoId": "RMQp0U8NI7E",
+          "stage": "study"
+        },
+        {
+          "videoId": "IRe1duamo0M",
+          "stage": "study"
+        },
+        {
+          "videoId": "MR6zpz88fYI",
+          "stage": "practice"
+        },
+        {
+          "videoId": "9ll9c9LuTqA",
+          "stage": "practice"
+        }
+      ]
     },
     {
       "id": "mod-lingua-portuguesa-02",
@@ -72,6 +98,20 @@
       ],
       "prerequisites": [
         "mod-lingua-portuguesa-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "qk7_8CqUVgE",
+          "stage": "study"
+        },
+        {
+          "videoId": "iIQU2sb8GZU",
+          "stage": "study"
+        },
+        {
+          "videoId": "AGoRgpivCwM",
+          "stage": "practice"
+        }
       ]
     },
     {
@@ -122,6 +162,44 @@
       ],
       "prerequisites": [
         "mod-lingua-portuguesa-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "Gjv44CgF68Y",
+          "stage": "study"
+        },
+        {
+          "videoId": "T8MB4vzTAv4",
+          "stage": "study"
+        },
+        {
+          "videoId": "SSWbcOQS9hc",
+          "stage": "study"
+        },
+        {
+          "videoId": "bLg5Ug8SBYw",
+          "stage": "study"
+        },
+        {
+          "videoId": "4ZJnTqTk4_Y",
+          "stage": "study"
+        },
+        {
+          "videoId": "iZ7Ryffdoc0",
+          "stage": "study"
+        },
+        {
+          "videoId": "yUpRa62vcSI",
+          "stage": "study"
+        },
+        {
+          "videoId": "l1HOqhpsLZE",
+          "stage": "study"
+        },
+        {
+          "videoId": "n0e75nRstcU",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -150,7 +228,17 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "6fBOVygtNoU",
+          "stage": "study"
+        },
+        {
+          "videoId": "G3F7sRfK9FE",
+          "stage": "study"
+        }
+      ]
     },
     {
       "id": "mod-lingua-portuguesa-05",
@@ -181,6 +269,12 @@
       "prerequisites": [
         "mod-lingua-portuguesa-01",
         "mod-lingua-portuguesa-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "jI8WcHeKPgQ",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -213,7 +307,49 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "HoaCn9VnY2w",
+          "stage": "study"
+        },
+        {
+          "videoId": "iCXp_ic4p_E",
+          "stage": "study"
+        },
+        {
+          "videoId": "WmOICqpg4Rg",
+          "stage": "study"
+        },
+        {
+          "videoId": "YlqUollEjyo",
+          "stage": "study"
+        },
+        {
+          "videoId": "bQiS0HlnuX4",
+          "stage": "study"
+        },
+        {
+          "videoId": "qBFXWIeI3pU",
+          "stage": "study"
+        },
+        {
+          "videoId": "dWmGwQCl32s",
+          "stage": "study"
+        },
+        {
+          "videoId": "IrpO7h-ER7g",
+          "stage": "review"
+        },
+        {
+          "videoId": "oVwPRq1y2vU",
+          "stage": "review"
+        },
+        {
+          "videoId": "O4xTa2aPLpY",
+          "stage": "review"
+        }
+      ]
     },
     {
       "id": "mod-literatura-brasileira-02",
@@ -244,6 +380,16 @@
       ],
       "prerequisites": [
         "mod-literatura-brasileira-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "HoaCn9VnY2w",
+          "stage": "study"
+        },
+        {
+          "videoId": "iCXp_ic4p_E",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -285,6 +431,40 @@
       "prerequisites": [
         "mod-literatura-brasileira-01",
         "mod-literatura-brasileira-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "WmOICqpg4Rg",
+          "stage": "study"
+        },
+        {
+          "videoId": "YlqUollEjyo",
+          "stage": "study"
+        },
+        {
+          "videoId": "qBFXWIeI3pU",
+          "stage": "study"
+        },
+        {
+          "videoId": "bQiS0HlnuX4",
+          "stage": "study"
+        },
+        {
+          "videoId": "dWmGwQCl32s",
+          "stage": "study"
+        },
+        {
+          "videoId": "oVwPRq1y2vU",
+          "stage": "review"
+        },
+        {
+          "videoId": "IrpO7h-ER7g",
+          "stage": "review"
+        },
+        {
+          "videoId": "O4xTa2aPLpY",
+          "stage": "review"
+        }
       ]
     },
     {
@@ -320,7 +500,29 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "c4nLbkGFG3c",
+          "stage": "study"
+        },
+        {
+          "videoId": "cmp5K7CW_fs",
+          "stage": "study"
+        },
+        {
+          "videoId": "LLzTw0RQ9lo",
+          "stage": "study"
+        },
+        {
+          "videoId": "UgEKNRvUHa0",
+          "stage": "study"
+        },
+        {
+          "videoId": "rv7ei8kJAWs",
+          "stage": "study"
+        }
+      ]
     },
     {
       "id": "mod-ingles-02",
@@ -356,6 +558,24 @@
       ],
       "prerequisites": [
         "mod-ingles-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "LLzTw0RQ9lo",
+          "stage": "study"
+        },
+        {
+          "videoId": "WXF060FKLyA",
+          "stage": "study"
+        },
+        {
+          "videoId": "K8s5pLNsdy8",
+          "stage": "study"
+        },
+        {
+          "videoId": "dfXA1D_5ad4",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -390,6 +610,20 @@
       ],
       "prerequisites": [
         "mod-ingles-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "8x4-yfS8GYs",
+          "stage": "study"
+        },
+        {
+          "videoId": "HRHG9rDUvS4",
+          "stage": "study"
+        },
+        {
+          "videoId": "LLzTw0RQ9lo",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -434,6 +668,24 @@
       ],
       "prerequisites": [
         "mod-ingles-05"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "_CppK6z-MXc",
+          "stage": "study"
+        },
+        {
+          "videoId": "N48rGND6xpA",
+          "stage": "study"
+        },
+        {
+          "videoId": "71u-NoY4Ag8",
+          "stage": "study"
+        },
+        {
+          "videoId": "342I1uuugcE",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -485,6 +737,16 @@
       ],
       "prerequisites": [
         "mod-ingles-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "pELuBxTBB4o",
+          "stage": "study"
+        },
+        {
+          "videoId": "5mAiw9goaTc",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -505,7 +767,17 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "qSUysC_Y9Q4",
+          "stage": "study"
+        },
+        {
+          "videoId": "-8gzAYNfeXM",
+          "stage": "review"
+        }
+      ]
     },
     {
       "id": "mod-historia-atualidades-02",
@@ -552,6 +824,28 @@
       "prerequisites": [
         "mod-historia-atualidades-01",
         "mod-historia-atualidades-07"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "1bJCTbekH30",
+          "stage": "study"
+        },
+        {
+          "videoId": "P8G8VEQ9xps",
+          "stage": "study"
+        },
+        {
+          "videoId": "C-faMsc__cw",
+          "stage": "study"
+        },
+        {
+          "videoId": "Ukf2aXi48wA",
+          "stage": "study"
+        },
+        {
+          "videoId": "TNAPsaAs_DU",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -585,6 +879,20 @@
       ],
       "prerequisites": [
         "mod-historia-atualidades-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "t6nJNv-pNr8",
+          "stage": "study"
+        },
+        {
+          "videoId": "ppInSLfkRWo",
+          "stage": "study"
+        },
+        {
+          "videoId": "hApq0SEfJOE",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -618,6 +926,28 @@
       "prerequisites": [
         "mod-historia-atualidades-02",
         "mod-historia-atualidades-03"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "eERlMeLvQlI",
+          "stage": "study"
+        },
+        {
+          "videoId": "9xIx0rAEBAo",
+          "stage": "study"
+        },
+        {
+          "videoId": "KQp_IX5RNgY",
+          "stage": "study"
+        },
+        {
+          "videoId": "ew0FRBxf2eM",
+          "stage": "study"
+        },
+        {
+          "videoId": "TqSEGSxvivc",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -670,6 +1000,24 @@
       "prerequisites": [
         "mod-historia-atualidades-03",
         "mod-historia-atualidades-04"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "kWOYoL0st5M",
+          "stage": "study"
+        },
+        {
+          "videoId": "S5ibiU9xxLI",
+          "stage": "study"
+        },
+        {
+          "videoId": "mlk3LQcbhgY",
+          "stage": "study"
+        },
+        {
+          "videoId": "4PhN6tmLKfo",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -705,6 +1053,24 @@
       ],
       "prerequisites": [
         "mod-historia-atualidades-05"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "1Y5WgGjUKdo",
+          "stage": "study"
+        },
+        {
+          "videoId": "FctjKQqWu8s",
+          "stage": "study"
+        },
+        {
+          "videoId": "Em_BZp8cuNQ",
+          "stage": "study"
+        },
+        {
+          "videoId": "QGvwWyP1S4o",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -735,6 +1101,16 @@
       ],
       "prerequisites": [
         "mod-historia-atualidades-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "CTIs_RSPr84",
+          "stage": "study"
+        },
+        {
+          "videoId": "m2IzyHDT73s",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -764,7 +1140,21 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "kTuh98rQZeo",
+          "stage": "study"
+        },
+        {
+          "videoId": "RAQePDTdCcI",
+          "stage": "study"
+        },
+        {
+          "videoId": "QGvwWyP1S4o",
+          "stage": "study"
+        }
+      ]
     },
     {
       "id": "mod-geografia-02",
@@ -800,6 +1190,32 @@
       ],
       "prerequisites": [
         "mod-geografia-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "E3lOxx6e_D8",
+          "stage": "study"
+        },
+        {
+          "videoId": "gEkiek-X1ac",
+          "stage": "study"
+        },
+        {
+          "videoId": "A2OzBH-PKcA",
+          "stage": "study"
+        },
+        {
+          "videoId": "1Y5WgGjUKdo",
+          "stage": "study"
+        },
+        {
+          "videoId": "FctjKQqWu8s",
+          "stage": "study"
+        },
+        {
+          "videoId": "KKELP-3_Dlk",
+          "stage": "review"
+        }
       ]
     },
     {
@@ -834,6 +1250,32 @@
       ],
       "prerequisites": [
         "mod-geografia-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "0K3t7Kfo7RY",
+          "stage": "study"
+        },
+        {
+          "videoId": "uEXhfeA44W4",
+          "stage": "study"
+        },
+        {
+          "videoId": "8eX1EkICOf8",
+          "stage": "study"
+        },
+        {
+          "videoId": "jPZyKuMrAj4",
+          "stage": "study"
+        },
+        {
+          "videoId": "Em_BZp8cuNQ",
+          "stage": "study"
+        },
+        {
+          "videoId": "QGYh6-i15-o",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -867,6 +1309,24 @@
       "prerequisites": [
         "mod-geografia-01",
         "mod-geografia-03"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "QGvwWyP1S4o",
+          "stage": "study"
+        },
+        {
+          "videoId": "CJfx3XgTjxw",
+          "stage": "study"
+        },
+        {
+          "videoId": "5RrRAsuHicI",
+          "stage": "study"
+        },
+        {
+          "videoId": "JbsIuCFg7Ek",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -903,6 +1363,28 @@
         "mod-geografia-02",
         "mod-geografia-03",
         "mod-geografia-04"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "5RrRAsuHicI",
+          "stage": "study"
+        },
+        {
+          "videoId": "JbsIuCFg7Ek",
+          "stage": "study"
+        },
+        {
+          "videoId": "RAQePDTdCcI",
+          "stage": "study"
+        },
+        {
+          "videoId": "QGvwWyP1S4o",
+          "stage": "study"
+        },
+        {
+          "videoId": "A2OzBH-PKcA",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -946,6 +1428,20 @@
       "prerequisites": [
         "mod-geografia-02",
         "mod-geografia-04"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "ZW7a8pJzUbI",
+          "stage": "study"
+        },
+        {
+          "videoId": "6FFjh9O0KXc",
+          "stage": "study"
+        },
+        {
+          "videoId": "Ec63U16mPsM",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -966,7 +1462,17 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "QE6ruiq632o",
+          "stage": "study"
+        },
+        {
+          "videoId": "9cq5MZu8Pxs",
+          "stage": "practice"
+        }
+      ]
     },
     {
       "id": "mod-matematica-02",
@@ -997,7 +1503,29 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "rDEJDS5zJ3U",
+          "stage": "study"
+        },
+        {
+          "videoId": "PmlNQeBfp7I",
+          "stage": "study"
+        },
+        {
+          "videoId": "mKm-asQ7iLs",
+          "stage": "study"
+        },
+        {
+          "videoId": "TMbTqx8lM4c",
+          "stage": "study"
+        },
+        {
+          "videoId": "bDXW5rjQjh8",
+          "stage": "review"
+        }
+      ]
     },
     {
       "id": "mod-matematica-03",
@@ -1037,6 +1565,40 @@
       ],
       "prerequisites": [
         "mod-matematica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "TMbTqx8lM4c",
+          "stage": "study"
+        },
+        {
+          "videoId": "xC9RNdce-mg",
+          "stage": "study"
+        },
+        {
+          "videoId": "imVRJaTp4lg",
+          "stage": "study"
+        },
+        {
+          "videoId": "Wr8y4tW3SUs",
+          "stage": "study"
+        },
+        {
+          "videoId": "0USK4yzPQ_M",
+          "stage": "study"
+        },
+        {
+          "videoId": "epS6Si2eaBs",
+          "stage": "study"
+        },
+        {
+          "videoId": "AZH67sWDW5w",
+          "stage": "study"
+        },
+        {
+          "videoId": "bDXW5rjQjh8",
+          "stage": "review"
+        }
       ]
     },
     {
@@ -1077,6 +1639,20 @@
       ],
       "prerequisites": [
         "mod-matematica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "Dkq9KMlD5yQ",
+          "stage": "study"
+        },
+        {
+          "videoId": "1laJ-1D372Y",
+          "stage": "study"
+        },
+        {
+          "videoId": "mX3Xeq4QEyQ",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1116,6 +1692,32 @@
       ],
       "prerequisites": [
         "mod-matematica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "WiiX6pcfVUc",
+          "stage": "study"
+        },
+        {
+          "videoId": "oQtjuoApc7c",
+          "stage": "study"
+        },
+        {
+          "videoId": "rtdk7K8Won8",
+          "stage": "study"
+        },
+        {
+          "videoId": "C2vQ9pMkvpU",
+          "stage": "study"
+        },
+        {
+          "videoId": "5WeIHwhyDJA",
+          "stage": "study"
+        },
+        {
+          "videoId": "_WAQOcSU2Co",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1149,6 +1751,24 @@
       ],
       "prerequisites": [
         "mod-matematica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "mKm-asQ7iLs",
+          "stage": "study"
+        },
+        {
+          "videoId": "azedx0uou64",
+          "stage": "study"
+        },
+        {
+          "videoId": "RI1h1KFGvKE",
+          "stage": "study"
+        },
+        {
+          "videoId": "o8uvnk7Flt8",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1171,6 +1791,12 @@
       ],
       "prerequisites": [
         "mod-matematica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "GIzwKJL33_g",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1193,6 +1819,12 @@
       ],
       "prerequisites": [
         "mod-matematica-04"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "D3CoZyutQZE",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1224,6 +1856,20 @@
       ],
       "prerequisites": [
         "mod-matematica-05"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "D-E_A04ReTE",
+          "stage": "study"
+        },
+        {
+          "videoId": "ghn2r-n1pIM",
+          "stage": "study"
+        },
+        {
+          "videoId": "9ngYXYmcZw8",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1261,7 +1907,13 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "A4wFJ_np1Z0",
+          "stage": "study"
+        }
+      ]
     },
     {
       "id": "mod-fisica-02",
@@ -1322,6 +1974,36 @@
       ],
       "prerequisites": [
         "mod-fisica-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "a7RxDGo8Zks",
+          "stage": "study"
+        },
+        {
+          "videoId": "8Odjs6gmMRA",
+          "stage": "study"
+        },
+        {
+          "videoId": "FFh9VYVvifs",
+          "stage": "study"
+        },
+        {
+          "videoId": "46CYw-ZYI40",
+          "stage": "study"
+        },
+        {
+          "videoId": "NWRAAqRnUHs",
+          "stage": "study"
+        },
+        {
+          "videoId": "cyRn0Hla-TM",
+          "stage": "study"
+        },
+        {
+          "videoId": "jQ131Wc8E1I",
+          "stage": "review"
+        }
       ]
     },
     {
@@ -1361,6 +2043,20 @@
       ],
       "prerequisites": [
         "mod-fisica-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "QUvmXOY2WvI",
+          "stage": "study"
+        },
+        {
+          "videoId": "To-x9-ZZrSQ",
+          "stage": "study"
+        },
+        {
+          "videoId": "MOlgEed22Ok",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1392,6 +2088,12 @@
       "prerequisites": [
         "mod-fisica-01",
         "mod-fisica-07"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "QKPj0f3mN5c",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1447,6 +2149,20 @@
       "prerequisites": [
         "mod-fisica-01",
         "mod-fisica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "46nINK2nsX8",
+          "stage": "study"
+        },
+        {
+          "videoId": "eL1hir1vGBY",
+          "stage": "study"
+        },
+        {
+          "videoId": "i3Jc_wVFsQ8",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1488,6 +2204,12 @@
         "mod-fisica-01",
         "mod-fisica-05",
         "mod-fisica-07"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "zQ8az4za-pg",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1527,6 +2249,12 @@
       "prerequisites": [
         "mod-fisica-01",
         "mod-fisica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "0WeaGRPun94",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1572,7 +2300,29 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "N_K3kIx88Nc",
+          "stage": "study"
+        },
+        {
+          "videoId": "FRtMMJuUMGY",
+          "stage": "study"
+        },
+        {
+          "videoId": "mfObV_CKrYo",
+          "stage": "study"
+        },
+        {
+          "videoId": "KtiEiMBpso8",
+          "stage": "study"
+        },
+        {
+          "videoId": "yliBypW94j8",
+          "stage": "study"
+        }
+      ]
     },
     {
       "id": "mod-quimica-02",
@@ -1614,6 +2364,20 @@
       ],
       "prerequisites": [
         "mod-quimica-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "sfSzO-IWn3g",
+          "stage": "study"
+        },
+        {
+          "videoId": "yzWYsZdZThA",
+          "stage": "study"
+        },
+        {
+          "videoId": "ydsWBNtbDSI",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1662,6 +2426,24 @@
       "prerequisites": [
         "mod-quimica-01",
         "mod-quimica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "N_K3kIx88Nc",
+          "stage": "study"
+        },
+        {
+          "videoId": "KtiEiMBpso8",
+          "stage": "study"
+        },
+        {
+          "videoId": "yliBypW94j8",
+          "stage": "study"
+        },
+        {
+          "videoId": "ydsWBNtbDSI",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1724,6 +2506,44 @@
       "prerequisites": [
         "mod-quimica-02",
         "mod-quimica-03"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "n-U31bpF31Q",
+          "stage": "study"
+        },
+        {
+          "videoId": "tvBTdngh-tI",
+          "stage": "study"
+        },
+        {
+          "videoId": "UfQ60Kw6MxQ",
+          "stage": "study"
+        },
+        {
+          "videoId": "FrP6Z2N0X44",
+          "stage": "study"
+        },
+        {
+          "videoId": "qXEYZzMv3os",
+          "stage": "study"
+        },
+        {
+          "videoId": "BPCGXNwjTwo",
+          "stage": "study"
+        },
+        {
+          "videoId": "wCUJQGv9rr8",
+          "stage": "study"
+        },
+        {
+          "videoId": "mV7_RK-8t0U",
+          "stage": "study"
+        },
+        {
+          "videoId": "y8_8CCbWsYU",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1776,6 +2596,20 @@
       "curriculumNote": "Os objetivos de processos industriais são conceituais e ambientais, não instruções de fabricação.",
       "prerequisites": [
         "mod-quimica-04"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "viGHq4B4Epo",
+          "stage": "study"
+        },
+        {
+          "videoId": "MQxau1D7AVI",
+          "stage": "study"
+        },
+        {
+          "videoId": "OxQ32K84jEM",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1821,6 +2655,28 @@
       "prerequisites": [
         "mod-quimica-01",
         "mod-quimica-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "h5uSHi7BnFo",
+          "stage": "study"
+        },
+        {
+          "videoId": "XDCV1tqBOgU",
+          "stage": "study"
+        },
+        {
+          "videoId": "_ihebP_SmbM",
+          "stage": "study"
+        },
+        {
+          "videoId": "luamyKSoHq0",
+          "stage": "study"
+        },
+        {
+          "videoId": "fxowiXQNP1E",
+          "stage": "review"
+        }
       ]
     },
     {
@@ -1862,7 +2718,53 @@
           "status": "mapped-from-mirror"
         }
       ],
-      "prerequisites": []
+      "prerequisites": [],
+      "lessonPlan": [
+        {
+          "videoId": "ofhodyprH4k",
+          "stage": "study"
+        },
+        {
+          "videoId": "N33jWXzV8RU",
+          "stage": "study"
+        },
+        {
+          "videoId": "0F-cI7n-1Og",
+          "stage": "study"
+        },
+        {
+          "videoId": "9Nf0EJtwxn0",
+          "stage": "study"
+        },
+        {
+          "videoId": "0DceyvhL-yY",
+          "stage": "study"
+        },
+        {
+          "videoId": "qw0nCGTXEOM",
+          "stage": "study"
+        },
+        {
+          "videoId": "7Azal8mQjmk",
+          "stage": "study"
+        },
+        {
+          "videoId": "1jMu142iAzw",
+          "stage": "study"
+        },
+        {
+          "videoId": "SDNc_5qXa0Q",
+          "stage": "study"
+        },
+        {
+          "videoId": "V_hAOq5iWvA",
+          "stage": "review"
+        },
+        {
+          "videoId": "fHC6M7xncds",
+          "stage": "review"
+        }
+      ]
     },
     {
       "id": "mod-biologia-02",
@@ -1905,6 +2807,36 @@
       "prerequisites": [
         "mod-biologia-01",
         "mod-biologia-06"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "tUtj4HIg4Wo",
+          "stage": "study"
+        },
+        {
+          "videoId": "Mz63cYySbc4",
+          "stage": "study"
+        },
+        {
+          "videoId": "KAB-ZCP_ie8",
+          "stage": "study"
+        },
+        {
+          "videoId": "Fgz9w0zGUxM",
+          "stage": "study"
+        },
+        {
+          "videoId": "4c3bEWWvA9c",
+          "stage": "study"
+        },
+        {
+          "videoId": "LhfGI54koXI",
+          "stage": "study"
+        },
+        {
+          "videoId": "JbzM3wtWOUU",
+          "stage": "review"
+        }
       ]
     },
     {
@@ -1946,6 +2878,12 @@
       ],
       "prerequisites": [
         "mod-biologia-02"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "WZ-u3NUMkXc",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -1993,6 +2931,20 @@
       "prerequisites": [
         "mod-biologia-01",
         "mod-biologia-03"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "TPb-XICyc8U",
+          "stage": "study"
+        },
+        {
+          "videoId": "qQEFngqVaaA",
+          "stage": "study"
+        },
+        {
+          "videoId": "KKELP-3_Dlk",
+          "stage": "review"
+        }
       ]
     },
     {
@@ -2024,6 +2976,12 @@
       "prerequisites": [
         "mod-biologia-01",
         "mod-biologia-04"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "JloOHKblzL0",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -2063,6 +3021,16 @@
       ],
       "prerequisites": [
         "mod-biologia-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "f5B5sZZ4vuQ",
+          "stage": "study"
+        },
+        {
+          "videoId": "gTn0j304jDk",
+          "stage": "study"
+        }
       ]
     },
     {
@@ -2086,6 +3054,12 @@
       "curriculumNote": "O programa menciona fisiologia vegetal de modo amplo, mas não especifica fitormônios nas páginas consultadas. Manter esse assunto como aprofundamento até conferir a publicação primária.",
       "prerequisites": [
         "mod-biologia-01"
+      ],
+      "lessonPlan": [
+        {
+          "videoId": "uN7ZjHVLQMs",
+          "stage": "study"
+        }
       ]
     }
   ],
@@ -7246,5 +8220,6 @@
       "officialSourceUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
       "totalQuestions": 40
     }
-  ]
+  ],
+  "lessonPlanNotice": "Sequências sugeridas por módulo com teoria e aprofundamento, revisão e exercícios. A ordem considera os recursos disponíveis e não implica cobertura integral do edital. Aulas compartilhadas mantêm o mesmo progresso."
 }
