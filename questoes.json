@@ -229,7 +229,7 @@
       "literal"
     ],
     "a": 1,
-    "e": "Há transformação impossível no plano real: linguagem figurada.",
+    "e": "A expressão não descreve uma transformação geográfica literal. Ela aproxima duas realidades incompatíveis no sentido concreto — sertão e mar — para produzir uma imagem simbólica. Esse deslocamento do significado habitual caracteriza o uso figurado da linguagem, e não o sentido denotativo.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -291,7 +291,7 @@
       "Haviam muitas pessoas."
     ],
     "a": 1,
-    "e": "'Fazer' indicando tempo é impessoal; fica no singular.",
+    "e": "A alternativa correta é “Faz dois anos que cheguei”. O verbo “fazer”, quando indica tempo decorrido, é impessoal e permanece na terceira pessoa do singular, mesmo que a expressão temporal esteja no plural. O verbo “haver”, com sentido de existir, também é impessoal: por isso, “Houveram muitos problemas” e “Haviam muitas pessoas” não seguem a norma-padrão nesse uso.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -322,7 +322,7 @@
       "retorno ao Arcadismo"
     ],
     "a": 1,
-    "e": "A Semana de 22 rompeu com a tradição e buscou uma arte brasileira.",
+    "e": "A Semana de Arte Moderna de 1922 tornou-se um marco da primeira fase modernista por questionar modelos acadêmicos e convenções estéticas. Os modernistas defenderam maior liberdade formal, experimentação da linguagem e diálogo crítico com a cultura brasileira. Isso não significa rejeitar toda influência estrangeira, mas reelaborá-la de modo próprio.",
     "disciplina": "Literatura",
     "dificuldade": "Fácil",
     "ano": null,
@@ -353,7 +353,7 @@
       "dar instruções"
     ],
     "a": 1,
-    "e": "Charge é humor crítico sobre fatos da atualidade.",
+    "e": "A charge combina linguagem verbal e/ou visual para comentar criticamente acontecimentos, comportamentos ou temas de interesse público. O humor, a ironia e a caricatura ajudam a construir uma crítica, muitas vezes dependente do contexto histórico e social. Diferentemente de uma notícia estritamente informativa, a charge apresenta um ponto de vista.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -384,7 +384,7 @@
       "parasita"
     ],
     "a": 2,
-    "e": "Autótrofos sintetizam matéria orgânica a partir de luz, água e CO₂.",
+    "e": "Organismos autótrofos produzem matéria orgânica a partir de substâncias inorgânicas. Nas plantas e em muitos outros organismos fotossintetizantes, a energia luminosa é utilizada para converter água e dióxido de carbono em compostos orgânicos, com liberação de oxigênio. Heterótrofos, por sua vez, obtêm matéria orgânica de outros seres.",
     "disciplina": "Biologia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -477,7 +477,7 @@
       "a erosão costeira"
     ],
     "a": 0,
-    "e": "A emissão de CO₂ reforça o efeito estufa.",
+    "e": "A queima de carvão, petróleo e derivados libera dióxido de carbono, um gás de efeito estufa. O aumento de sua concentração na atmosfera intensifica a retenção de energia térmica e contribui para o aquecimento global. Esse processo não deve ser confundido com a destruição da camada de ozônio, que envolve outros compostos e mecanismos.",
     "disciplina": "Biologia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -539,7 +539,7 @@
       "borracha"
     ],
     "a": 2,
-    "e": "A economia açucareira dominou o litoral nordestino, inclusive o Recôncavo baiano.",
+    "e": "A alternativa correta é o açúcar. Durante a colonização portuguesa, a produção açucareira organizou parte importante da economia do litoral nordestino, baseada em grandes propriedades, trabalho escravizado, engenhos e exportação. Na Bahia, o Recôncavo tornou-se uma região central dessa atividade, articulada ao comércio atlântico.",
     "disciplina": "História",
     "dificuldade": "Fácil",
     "ano": null,
@@ -570,7 +570,7 @@
       "São Paulo"
     ],
     "a": 1,
-    "e": "Salvador foi a primeira capital, de 1549 a 1763.",
+    "e": "Salvador foi fundada em 1549 para sediar o Governo-Geral e permaneceu como capital da América portuguesa até 1763, quando a sede administrativa foi transferida para o Rio de Janeiro. A mudança esteve relacionada à crescente importância econômica e estratégica do Centro-Sul, especialmente pela mineração e pelo controle do território.",
     "disciplina": "História",
     "dificuldade": "Fácil",
     "ano": null,
@@ -601,7 +601,7 @@
       "Pampa"
     ],
     "a": 0,
-    "e": "A Caatinga é exclusivamente brasileira e típica do semiárido.",
+    "e": "A Caatinga é o bioma característico de grande parte do semiárido nordestino e ocorre exclusivamente no território brasileiro. Sua vegetação apresenta adaptações à irregularidade das chuvas e aos períodos de estiagem, como perda sazonal de folhas e espécies resistentes à escassez de água. A região, porém, também apresenta diversidade de ambientes e formas de uso do solo.",
     "disciplina": "Geografia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -632,7 +632,7 @@
       "aleatórios"
     ],
     "a": 1,
-    "e": "Exterioridade, coercitividade e generalidade.",
+    "e": "Para Émile Durkheim, fatos sociais são maneiras coletivas de agir, pensar e sentir que existem fora dos indivíduos e exercem influência sobre eles. A exterioridade indica que não dependem de uma vontade individual; a coercitividade corresponde à pressão social; e a generalidade indica sua presença em determinado grupo. Esses elementos ajudam a distinguir fenômenos sociais de explicações puramente individuais.",
     "disciplina": "Sociologia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -663,7 +663,7 @@
       "Kant"
     ],
     "a": 1,
-    "e": "A expressão “Penso, logo existo” corresponde ao cogito de René Descartes. Ao duvidar de tudo, Descartes identifica o próprio ato de pensar como uma certeza: se pensa, existe enquanto ser pensante.",
+    "e": "A frase é associada a René Descartes e sintetiza um ponto de partida de sua filosofia: mesmo que alguém coloque em dúvida suas percepções e conhecimentos, o próprio ato de pensar evidencia a existência de quem pensa. A ideia integra a busca cartesiana por uma certeza fundamental, alcançada por meio da dúvida metódica.",
     "disciplina": "Filosofia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -694,7 +694,7 @@
       "21 de abril"
     ],
     "a": 1,
-    "e": "2 de Julho de 1823, data da vitória sobre as tropas portuguesas em Salvador.",
+    "e": "A data comemorativa é 2 de julho, que marca a consolidação da Independência na Bahia em 1823, após os conflitos contra as forças portuguesas. A comemoração destaca a participação de diferentes grupos sociais e a importância das lutas ocorridas no território baiano para a separação política do Brasil em relação a Portugal.",
     "disciplina": "História",
     "dificuldade": "Fácil",
     "ano": null,
@@ -973,7 +973,7 @@
       "9"
     ],
     "a": 0,
-    "e": "Ordenando: 1, 3, 5, 7, 9. Valor central: 5.",
+    "e": "Para encontrar a mediana, primeiro organizamos os valores em ordem crescente: 1, 3, 5, 7 e 9. Como há cinco observações, a mediana é o terceiro valor, que ocupa a posição central. Portanto, a mediana é 5; ela não depende da soma de todos os valores, como ocorre com a média.",
     "disciplina": "Matemática",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1004,7 +1004,7 @@
       "4 dias"
     ],
     "a": 0,
-    "e": "Grandezas inversamente proporcionais: 12 ÷ 2 = 6.",
+    "e": "O trabalho total pode ser medido em operário-dias: 5 operários × 12 dias = 60 operário-dias. Se o ritmo de trabalho e a quantidade de serviço permanecem iguais, 10 operários realizam esse trabalho em 60 ÷ 10 = 6 dias. O número de trabalhadores e o tempo são grandezas inversamente proporcionais.",
     "disciplina": "Matemática",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -1035,7 +1035,7 @@
       "poética"
     ],
     "a": 2,
-    "e": "A conativa foca no receptor, buscando persuadir.",
+    "e": "A função conativa, também chamada apelativa, orienta a mensagem para o receptor e procura influenciar seu comportamento ou sua decisão. Por isso, aparece com frequência em propagandas, campanhas e convites, por meio de verbos no imperativo, vocativos e construções persuasivas. O objetivo descrito no enunciado é convencer o leitor.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1159,7 +1159,7 @@
       "exaltação do sentimento e da natureza nacional"
     ],
     "a": 3,
-    "e": "O Romantismo valoriza emoção, subjetividade e identidade nacional.",
+    "e": "O Romantismo brasileiro valorizou a subjetividade, a emoção e a construção de símbolos de identidade nacional. Em diferentes gerações, aparecem a idealização amorosa, a valorização da natureza e a representação do indígena como figura nacional. A alternativa reúne traços importantes do movimento, embora eles não estejam presentes da mesma forma em todos os autores.",
     "disciplina": "Literatura",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1190,7 +1190,7 @@
       "O Cortiço"
     ],
     "a": 1,
-    "e": "Capitães da Areia (1937) se passa em Salvador.",
+    "e": "Capitães da Areia, publicado em 1937, é um romance de Jorge Amado ambientado em Salvador e centrado em meninos em situação de rua. A obra aborda desigualdade, exclusão social e relações de poder na cidade. As demais opções pertencem a outros escritores: Graciliano Ramos, Guimarães Rosa e Aluísio Azevedo, respectivamente.",
     "disciplina": "Literatura",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1221,7 +1221,7 @@
       "dissertativo-argumentativo"
     ],
     "a": 3,
-    "e": "É a estrutura exigida também na redação.",
+    "e": "O texto dissertativo-argumentativo apresenta uma tese — o ponto de vista defendido — e desenvolve argumentos para sustentá-la. Pode mobilizar dados, exemplos, comparações e relações de causa e consequência, articulados por recursos de coesão. A narração organiza acontecimentos; a descrição caracteriza elementos; e a injunção orienta ações.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1252,7 +1252,7 @@
       "antônimas"
     ],
     "a": 2,
-    "e": "Têm grafia e som parecidos, mas sentidos diferentes.",
+    "e": "“Acender” significa pôr fogo ou ligar uma fonte de luz; “ascender” significa subir ou elevar-se. São parônimas porque apresentam semelhança na forma e na pronúncia, mas possuem significados diferentes. Não são sinônimas nem antônimas, pois não expressam sentidos iguais ou opostos.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1283,7 +1283,7 @@
       "fenômeno natural da língua"
     ],
     "a": 3,
-    "e": "Toda língua varia por região, época e contexto.",
+    "e": "A variação regional é um fenômeno natural das línguas: pronúncia, vocabulário e construções podem variar conforme a região e a comunidade. Também existem variações históricas e sociais, além de diferenças ligadas à situação comunicativa. Reconhecer essa diversidade não impede o ensino da norma-padrão, mas evita tratar variedades linguísticas como sinais de inferioridade.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1314,7 +1314,7 @@
       "futuro do presente"
     ],
     "a": 1,
-    "e": "Indica ação condicionada a uma hipótese.",
+    "e": "“Pudesse” está no pretérito imperfeito do subjuntivo e apresenta uma condição hipotética. “Viajaria” está no futuro do pretérito do indicativo e expressa a consequência que ocorreria caso a condição fosse satisfeita. A combinação dos dois tempos é comum em construções condicionais hipotéticas.",
     "disciplina": "Língua Portuguesa",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1345,7 +1345,7 @@
       "complexo golgiense"
     ],
     "a": 2,
-    "e": "Na mitocôndria ocorre a produção de ATP.",
+    "e": "A mitocôndria é o local em que ocorrem etapas centrais da respiração celular aeróbia, incluindo o ciclo de Krebs e a cadeia transportadora de elétrons, associadas à produção de grande parte do ATP. A glicólise ocorre no citosol, portanto não se deve afirmar que todas as etapas da respiração acontecem na mitocôndria.",
     "disciplina": "Biologia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1407,7 +1407,7 @@
       "malária"
     ],
     "a": 1,
-    "e": "Ele também transmite zika e chikungunya.",
+    "e": "A dengue é transmitida principalmente pela picada de fêmeas infectadas do mosquito Aedes aegypti. O vetor também pode transmitir outras doenças, como zika e chikungunya. A leishmaniose é transmitida por flebotomíneos, a doença de Chagas envolve triatomíneos e a malária é transmitida por mosquitos do gênero Anopheles.",
     "disciplina": "Biologia",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1655,7 +1655,7 @@
       "França"
     ],
     "a": 1,
-    "e": "A Inglaterra reuniu capital, carvão e mercado consumidor.",
+    "e": "A Revolução Industrial começou na Inglaterra, na segunda metade do século XVIII. A disponibilidade de capitais, carvão mineral, mão de obra, mercados consumidores e redes comerciais favoreceu a mecanização da produção, inicialmente com destaque para a indústria têxtil. O processo transformou o trabalho, as cidades e as relações econômicas.",
     "disciplina": "História",
     "dificuldade": "Fácil",
     "ano": null,
@@ -1678,17 +1678,17 @@
     "area": "Humanas",
     "topic": "Brasil Império",
     "fonte": "Autoral",
-    "q": "A Lei Áurea, de 1888, determinou:",
+    "q": "Durante o Segundo Reinado, a expressão “parlamentarismo às avessas” descreve um sistema em que:",
     "o": [
-      "a Independência",
-      "o voto feminino",
-      "a abolição da escravidão no Brasil",
-      "a criação da CLT"
+      "o Parlamento escolhia diretamente o imperador e definia os ministros sem interferência da Coroa.",
+      "o presidente do Conselho de Ministros era eleito por voto direto de toda a população.",
+      "o imperador nomeava o presidente do Conselho de Ministros, que então buscava organizar um gabinete com apoio parlamentar.",
+      "as províncias escolhiam os ministros e controlavam o Poder Moderador."
     ],
     "a": 2,
-    "e": "A Lei Áurea, assinada em 13 de maio de 1888, extinguiu legalmente a escravidão no Brasil. A lei não veio acompanhada de medidas amplas de inclusão social, acesso à terra ou reparação para a população liberta.",
+    "e": "No Segundo Reinado, o imperador conservava o Poder Moderador e nomeava o presidente do Conselho de Ministros. Esse presidente organizava o gabinete e buscava apoio na Câmara, mas a Coroa podia interferir na dinâmica política, inclusive com a dissolução da Câmara e a convocação de novas eleições. Por isso, a prática ficou conhecida como “parlamentarismo às avessas”: a escolha do chefe do governo não dependia inicialmente de uma maioria parlamentar formada de modo autônomo.",
     "disciplina": "História",
-    "dificuldade": "Fácil",
+    "dificuldade": "Intermediária",
     "ano": null,
     "instituicao": null,
     "referencia": null,
@@ -1717,7 +1717,7 @@
       "volta do domínio holandês"
     ],
     "a": 1,
-    "e": "Movimento popular, inspirado em ideais iluministas.",
+    "e": "A Conjuração Baiana de 1798, também chamada Revolta dos Alfaiates, reuniu participantes de diferentes grupos sociais e difundiu propostas republicanas, de igualdade e de transformação da ordem colonial. Entre suas reivindicações estavam o fim de privilégios e da escravidão. Seu caráter popular e suas propostas sociais a distinguem de movimentos restritos às elites.",
     "disciplina": "História",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -1841,7 +1841,7 @@
       "racionalização burocrática"
     ],
     "a": 0,
-    "e": "Burguesia e proletariado têm interesses opostos.",
+    "e": "Para Karl Marx, a luta de classes é um elemento central da história das sociedades divididas em classes. No capitalismo, a burguesia controla os meios de produção, enquanto o proletariado depende da venda de sua força de trabalho. A oposição entre esses interesses ajuda a explicar conflitos e transformações sociais; anomia, solidariedade orgânica e burocracia pertencem a outros referenciais teóricos.",
     "disciplina": "Sociologia",
     "dificuldade": "Intermediária",
     "ano": null,
@@ -1934,7 +1934,7 @@
       "Constituição Imperial"
     ],
     "a": 0,
-    "e": "Ampliou direitos civis, políticos e sociais.",
+    "e": "A Constituição de 1988 ficou conhecida como Constituição Cidadã por reafirmar a democracia e ampliar a proteção de direitos civis, políticos e sociais após o regime militar. O texto reconhece garantias individuais, direitos trabalhistas e sociais, além de estabelecer mecanismos de participação e organização dos poderes. O apelido destaca essa ênfase na cidadania.",
     "disciplina": "Filosofia",
     "dificuldade": "Fácil",
     "ano": null,
