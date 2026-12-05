@@ -1148,11 +1148,37 @@ function renderLearn(){
   </div>`);
 }
 function updateLearnSearch(value){learnSearch=value;renderLearn();const input=$("#learn-search");if(input){input.focus();input.setSelectionRange(learnSearch.length,learnSearch.length)}}
+function officialPracticePdf(url,page){
+  if(typeof url!=="string"||!/^https:\/\/vestibular[0-9]{4}\.uneb\.br\/wp-content\/uploads\/[a-zA-Z0-9_./%-]+\.pdf$/.test(url)||
+     !Number.isInteger(page)||page<1)return "";
+  return url+"#page="+page;
+}
+function lessonPractice(l){
+  const items=(Array.isArray(l.officialPractice)?l.officialPractice:[]).map(item=>{
+    if(!item||!Array.isArray(item.solution)||!item.solution.length)return "";
+    const paper=officialPracticePdf(item.paperUrl,item.paperPage);
+    if(!paper)return "";
+    const key=officialPracticePdf(item.keyUrl,item.keyPage);
+    return `<section class="card">
+      <h4>UNEB ${esc(item.year)} · Dia ${esc(item.day)} · Caderno ${esc(item.version)} · Questão ${esc(item.number)}</h4>
+      <a href="${esc(paper)}" target="_blank" rel="noopener noreferrer">${key?"Abrir caderno oficial":"Abrir espelho oficial com a resposta"}</a>
+      <details><summary>Ver dica</summary><p>${esc(item.hint)}</p></details>
+      <details><summary>Ver resolução comentada</summary><ol>${item.solution.map(step=>`<li>${esc(step)}</li>`).join("")}</ol>
+      ${key?`<a href="${esc(key)}" target="_blank" rel="noopener noreferrer">Conferir gabarito definitivo</a>`:""}</details>
+    </section>`;
+  }).join("");
+  const review=l.review;
+  return (items?`<h3>Prática com provas oficiais</h3>${items}`:"")+
+    (typeof review?.prompt==="string"&&Array.isArray(review.solution)&&review.solution.length?
+      `<section class="card"><h3>Revisão rápida</h3><p>${esc(review.prompt)}</p><details><summary>Conferir resolução</summary>
+      <ol>${review.solution.map(step=>`<li>${esc(step)}</li>`).join("")}</ol></details></section>`:"");
+}
 function openLesson(id){
   const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
   const done=isLessonCompleted(id);
   const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;
   shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos assuntos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questões relacionadas</p><h2>${esc(l.title)}</h2><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
+  ${lessonPractice(l)}
   ${noteEditor("lesson:"+l.id,"Notes for this lesson")}<div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Mark as incomplete":"Mark as complete"}</button></div><p class="m" role="status">${done?"This lesson is marked as completed.":"Mark this lesson as completed when you finish studying."}</p></div>`);
 }
 function toggleLessonCompleted(id){const next=!isLessonCompleted(id);if(!setLessonCompleted(id,next)){alert("Unable to save progress on this device. Check your browser storage.");return}openLesson(id)}

@@ -24,7 +24,23 @@
       84
     ],
     "officialAnnouncementUrl": "https://portal.uneb.br/2026/10/05/uneb-divulga-edital-do-vestibular-2027-inscricoes-comecam-em-15-de-setembro/",
-    "primaryPdfVerified": false
+    "primaryPdfVerified": true,
+    "primaryPdfUrl": "https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf",
+    "primaryReview": {
+      "checkedAt": "2026-12-05",
+      "physicalPages": [
+        77,
+        87
+      ],
+      "mathItems": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4"
+      ],
+      "literaryWorkCount": 10,
+      "note": "Conferidos os quatro itens de proporcionalidade e finanças e a lista de obras do Anexo III. O mapeamento dos demais objetivos continua baseado na revisão preliminar da cópia."
+    }
   },
   "baseline": {
     "topics": 123,
@@ -1728,7 +1744,7 @@
     }
   ],
   "nextSteps": [
-    "Confirmar PDF em fonte primária e revisar numeração dos itens anteriormente registrada",
+    "Conferir na fonte primária os subitens além do piloto de proporcionalidade e finanças.",
     "Conferir escopo real das aulas e priorizar lacunas por incidência oficial documentada",
     "Selecionar aulas adequadas e mapear objetivos individualmente",
     "Integrar lacunas verificadas à interface sem alterar IDs de questões e progresso"

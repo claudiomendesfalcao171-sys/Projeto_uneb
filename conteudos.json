@@ -11,7 +11,9 @@
       "Para calcular p% de um valor, multiplique o valor por p/100.",
       "Acréscimo de p%: valor final = valor inicial × (1 + p/100).",
       "Desconto de p%: valor final = valor inicial × (1 − p/100).",
-      "Em alterações sucessivas, cada percentual incide sobre o valor atualizado, não necessariamente sobre o inicial."
+      "Em alterações sucessivas, cada percentual incide sobre o valor atualizado, não necessariamente sobre o inicial.",
+      "Para comparar um valor final com o inicial, divida a diferença pelo valor inicial. Multiplique por 100 para expressar a variação em porcentagem.",
+      "Se você conhece o valor final de um desconto e precisa descobrir o original, divida o preço final pelo fator do desconto."
     ],
     "example": "Um produto custa R$ 200,00 e recebe desconto de 15%.",
     "solution": [
@@ -23,6 +25,40 @@
     "tip": "Atenção: aumentar 20% e depois diminuir 20% não retorna ao valor inicial, pois o segundo percentual é calculado sobre uma base diferente.",
     "matrixTopics": [
       "Porcentagem"
+    ],
+    "officialPractice": [
+      {
+        "year": 2024,
+        "day": 2,
+        "version": "Matriz",
+        "number": 1,
+        "paperUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf",
+        "paperPage": 3,
+        "answer": "A",
+        "hint": "O ano inicial fornece a base da comparação. Descubra a queda em km² antes de calcular a taxa.",
+        "solution": [
+          "A queda é 3.988 − 2.416 = 1.572 km².",
+          "Divida a queda pelo valor de 2022: 1.572 ÷ 3.988 ≈ 0,3942.",
+          "Multiplique por 100. O resultado é cerca de 39%, alternativa A."
+        ]
+      },
+      {
+        "year": 2023,
+        "day": 2,
+        "version": "2",
+        "number": 9,
+        "paperUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+        "paperPage": 4,
+        "keyUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/GAB_DEFINITIVO-UNEB_2_DIA.pdf",
+        "keyPage": 2,
+        "answer": "B",
+        "hint": "Calcule o custo de um litro de mistura com uma média ponderada. Depois encontre o preço de venda a partir da fração que esse custo representa.",
+        "solution": [
+          "Pondere os custos pelas frações da mistura: 0,75 × 2,80 + 0,25 × 1,80 = R$ 2,55 por litro.",
+          "O custo equivale a 40% do preço de venda. Se P é o preço, 0,40 × P = 2,55.",
+          "Divida 2,55 por 0,40: P = R$ 6,375, ou aproximadamente R$ 6,38. Alternativa B."
+        ]
+      }
     ]
   },
   {
@@ -462,7 +498,8 @@
       "Montante nos juros simples: M = C + J.",
       "Juros compostos: M = C(1 + i)^t.",
       "C é o capital inicial, i é a taxa por período e t é o número de períodos.",
-      "Taxa e tempo precisam estar expressos na mesma unidade temporal."
+      "Taxa e tempo precisam estar expressos na mesma unidade temporal.",
+      "Se multa e juros simples incidem sobre o mesmo capital inicial, some os acréscimos antes de calcular o montante."
     ],
     "example": "Um capital de R$ 1.000,00 é aplicado a juros simples de 2% ao mês durante 3 meses.",
     "solution": [
@@ -473,7 +510,34 @@
     "tip": "Não use a fórmula de juros simples em situações de capitalização composta; observe como o enunciado descreve o crescimento.",
     "matrixTopics": [
       "Juros"
-    ]
+    ],
+    "officialPractice": [
+      {
+        "year": 2023,
+        "day": 2,
+        "version": "2",
+        "number": 7,
+        "paperUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf",
+        "paperPage": 4,
+        "keyUrl": "https://vestibular2023.uneb.br/wp-content/uploads/2023/01/GAB_DEFINITIVO-UNEB_2_DIA.pdf",
+        "keyPage": 2,
+        "answer": "C",
+        "hint": "Expresse separadamente a multa única e os juros de cinco meses em função do valor inicial da fatura.",
+        "solution": [
+          "Os juros simples acumulam 5 × 11,20% = 56% do valor inicial.",
+          "A multa é de 10% sobre a mesma base. O valor pago equivale a 100% + 56% + 10% = 166% da fatura inicial.",
+          "Para encontrar a fatura inicial, divida R$ 1.500,00 por 1,66. O resultado é aproximadamente R$ 903,61, ou R$ 904 na alternativa C."
+        ]
+      }
+    ],
+    "review": {
+      "prompt": "Compare o montante de R$ 1.000,00 a 10% ao mês durante dois meses nos regimes simples e composto. Qual é a diferença em reais?",
+      "solution": [
+        "Nos juros simples, o aumento é R$ 100,00 em cada mês. O montante fica em R$ 1.200,00.",
+        "Nos juros compostos, o montante após o primeiro mês é R$ 1.100,00. No segundo, 10% incidem sobre R$ 1.100,00, acrescentando R$ 110,00.",
+        "O montante composto é R$ 1.210,00. A diferença entre os montantes é R$ 10,00."
+      ]
+    }
   },
   {
     "id": "mat-razao-proporcao",
