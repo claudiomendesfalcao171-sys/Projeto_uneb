@@ -4,7 +4,6 @@ on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -47,3 +46,19 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Test Videoaulas in Chromium
         run: npm test
+
+  preview-d1:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: tools/preview/package-lock.json
+      - name: Install Wrangler
+        run: npm --prefix tools/preview ci
+      - name: Verify Pages and isolated D1
+        run: npm --prefix tools/preview test
