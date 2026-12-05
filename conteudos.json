@@ -473,13 +473,18 @@
       "Em equações do 1º grau, reúna os termos com incógnita em um membro e os termos constantes no outro.",
       "O princípio da igualdade permite somar, subtrair, multiplicar ou dividir os dois membros pelo mesmo número não nulo.",
       "Equações do 2º grau podem ser resolvidas por fatoração ou pela fórmula de Bhaskara.",
-      "Ao final, substitua a solução na equação original para verificar."
+      "Ao final, substitua a solução na equação original para verificar.",
+      "Um polinômio em x é uma soma finita de termos aₖxᵏ, com expoentes inteiros não negativos. Seu grau é o maior expoente com coeficiente não nulo.",
+      "Pelo teorema do resto, o resto da divisão de P(x) por x−a é P(a). Assim, x−a é fator se e somente se P(a)=0.",
+      "Para resolver equações polinomiais fatoráveis, iguale cada fator a zero. Uma raiz repetida pode ter multiplicidade maior que um.",
+      "Nas relações de Viète para ax²+bx+c=0, com a≠0, a soma das raízes é −b/a e o produto é c/a."
     ],
     "example": "Resolva 3x − 5 = 16.",
     "solution": [
       "Some 5 aos dois membros: 3x = 21.",
       "Divida os dois membros por 3: x = 7.",
-      "Verifique: 3 · 7 − 5 = 16."
+      "Verifique: 3 · 7 − 5 = 16.",
+      "Revisão de polinômios: P(x)=x³−4x=x(x−2)(x+2). Logo P(x)=0 tem raízes −2, 0 e 2; a substituição confirma as três."
     ],
     "tip": "Leia o enunciado e defina o que a incógnita representa antes de montar a equação.",
     "matrixTopics": [
