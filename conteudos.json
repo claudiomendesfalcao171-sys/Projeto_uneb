@@ -2444,14 +2444,18 @@
       "Permutação simples ordena todos os n elementos distintos: Pₙ = n!.",
       "Arranjo simples seleciona e ordena p elementos dentre n: A(n,p) = n!/(n−p)!.",
       "Combinação simples seleciona p elementos dentre n sem considerar a ordem: C(n,p) = n!/[p!(n−p)!].",
-      "Restrições como repetição, elementos juntos ou posições fixas alteram a contagem e precisam ser incorporadas ao modelo."
+      "Restrições como repetição, elementos juntos ou posições fixas alteram a contagem e precisam ser incorporadas ao modelo.",
+      "Permutação com repetição: divida n! pelo produto dos fatoriais das multiplicidades dos elementos iguais.",
+      "Para manter elementos distintos juntos, trate-os como um bloco e multiplique pelas ordenações internas permitidas.",
+      "No binômio (a+b)^n, o termo de índice k é C(n,k) a^(n−k) b^k, para k de 0 a n.",
+      "Os coeficientes binomiais obedecem à relação de Pascal: C(n,k)=C(n−1,k−1)+C(n−1,k), para 0<k<n."
     ],
-    "example": "Escolher três estudantes entre oito para formar uma comissão sem cargos é combinação: C(8,3) = 56.",
+    "example": "Uma comissão de três pessoas é escolhida entre oito estudantes. Compare com a escolha de presidente, vice e secretário entre os mesmos oito.",
     "solution": [
-      "Defina o que está sendo formado e quais elementos podem ser escolhidos.",
-      "Pergunte se trocar a ordem produz um resultado diferente.",
-      "Se a ordem importa, avalie arranjo ou permutação; se não importa, use combinação.",
-      "Aplique o princípio multiplicativo por etapas e desconte casos proibidos quando houver restrições."
+      "Sem cargos, a ordem não importa: C(8,3)=8×7×6/(3×2×1)=56.",
+      "Com três cargos distintos, a ordem importa: A(8,3)=8×7×6=336.",
+      "Revisão: a palavra BANANA tem 6 letras, com 3 letras A e 2 letras N. Há 6!/(3!×2!)=60 ordenações distintas.",
+      "Revisão: em (x+2)^4, o coeficiente de x² é C(4,2)×2²=24."
     ],
     "tip": "A pergunta decisiva é: se eu trocar a ordem dos escolhidos, obtenho um resultado diferente? Isso ajuda a distinguir arranjo de combinação.",
     "matrixTopics": [
