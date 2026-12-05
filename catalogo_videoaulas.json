@@ -2221,6 +2221,10 @@
           "stage": "study"
         },
         {
+          "videoId": "m21X-MhCyrE",
+          "stage": "study"
+        },
+        {
           "videoId": "o347WMyy4aE",
           "stage": "study"
         },
@@ -2272,6 +2276,7 @@
           "stage": "study",
           "videoIds": [
             "a7RxDGo8Zks",
+            "m21X-MhCyrE",
             "o347WMyy4aE",
             "NuIKXgcBBnY"
           ]
@@ -2404,12 +2409,53 @@
           "stage": "study"
         },
         {
+          "videoId": "dzOy3ypU6K0",
+          "stage": "study"
+        },
+        {
+          "videoId": "8i_GgkLJ2IQ",
+          "stage": "study"
+        },
+        {
+          "videoId": "_O7mg70DWHU",
+          "stage": "study"
+        },
+        {
           "videoId": "gro868gV1CU",
           "stage": "review"
         },
         {
           "videoId": "87dbt1tJ-wY",
           "stage": "review"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-fisica-04-cap-01",
+          "title": "Fundamentos e espelhos esféricos",
+          "stage": "study",
+          "videoIds": [
+            "QKPj0f3mN5c",
+            "dzOy3ypU6K0"
+          ]
+        },
+        {
+          "id": "mod-fisica-04-cap-02",
+          "title": "Lentes e formação de imagens",
+          "stage": "study",
+          "videoIds": [
+            "8i_GgkLJ2IQ",
+            "_O7mg70DWHU"
+          ]
+        },
+        {
+          "id": "mod-fisica-04-cap-03",
+          "title": "Revisão de óptica",
+          "stage": "review",
+          "videoIds": [
+            "gro868gV1CU",
+            "87dbt1tJ-wY"
+          ]
         }
       ]
     },
@@ -2569,6 +2615,10 @@
       ],
       "lessonPlan": [
         {
+          "videoId": "nGG9L58X_eA",
+          "stage": "study"
+        },
+        {
           "videoId": "0WeaGRPun94",
           "stage": "study"
         },
@@ -2579,6 +2629,38 @@
         {
           "videoId": "c4oi1SE2glw",
           "stage": "study"
+        },
+        {
+          "videoId": "Nlxs8r4xvpk",
+          "stage": "study"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-fisica-07-cap-01",
+          "title": "Oscilações e fundamentos das ondas",
+          "stage": "study",
+          "videoIds": [
+            "nGG9L58X_eA",
+            "0WeaGRPun94"
+          ]
+        },
+        {
+          "id": "mod-fisica-07-cap-02",
+          "title": "Fenômenos ondulatórios",
+          "stage": "study",
+          "videoIds": [
+            "QhXWKQ_wN_g",
+            "c4oi1SE2glw"
+          ]
+        },
+        {
+          "id": "mod-fisica-07-cap-03",
+          "title": "Acústica",
+          "stage": "study",
+          "videoIds": [
+            "Nlxs8r4xvpk"
+          ]
         }
       ]
     },
@@ -6679,6 +6761,21 @@
           "scopeNote": "Metadados identificados em resultado público do YouTube. Complementa a interpretação de gráficos de MU e MUV; reprodução não testada.",
           "playbackVerified": false,
           "publishedAt": "2020-08-29"
+        },
+        {
+          "youtubeId": "m21X-MhCyrE",
+          "title": "Movimento uniforme — encontros e ultrapassagens (aula 5)",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-05",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=m21X-MhCyrE",
+          "scopeNote": "Metadados descrevem encontros e ultrapassagens no movimento uniforme. Não substitui a introdução ao MU.",
+          "playbackVerified": false
         }
       ]
     },
@@ -6993,6 +7090,53 @@
           "metadataSourceUrl": "https://pickscribe.com/v/gvUfJXHybIY",
           "scopeNote": "Transcrição indexada indica lei de Snell e refração. A página direta do YouTube não abriu nesta consulta.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "dzOy3ypU6K0",
+          "title": "Espelhos esféricos — estudo analítico (aula 7)",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-05",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=dzOy3ypU6K0",
+          "scopeNote": "Descrição pública confirma estudo analítico de espelhos côncavos e convexos.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "8i_GgkLJ2IQ",
+          "title": "Lentes esféricas — formação de imagens (aula 14)",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": 1200,
+          "durationApproximate": true,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-05",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=8i_GgkLJ2IQ",
+          "scopeNote": "Descrição pública confirma formação de imagens em lentes convergentes e divergentes. Duração aproximada do índice Cursa.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://cursa.app/pt/curso-gratuito/optica-geometrica-geh"
+        },
+        {
+          "youtubeId": "_O7mg70DWHU",
+          "title": "Lentes esféricas — estudo analítico (aula 15)",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": 1260,
+          "durationApproximate": true,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-05",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=_O7mg70DWHU",
+          "scopeNote": "Descrição confirma estudo analítico de lentes e equação dos fabricantes; duração aproximada do índice Cursa.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://cursa.app/pt/curso-gratuito/optica-geometrica-geh"
         }
       ]
     },
@@ -7137,6 +7281,38 @@
           "metadataSourceUrl": "https://www.youtube.com/watch?v=c4oi1SE2glw",
           "scopeNote": "Título e canal constam no resultado indexado do YouTube; reprodução não testada.",
           "playbackVerified": false
+        },
+        {
+          "youtubeId": "nGG9L58X_eA",
+          "title": "Movimento harmônico simples — aula 14",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": 1553,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-05",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://videohighlight.com/v/nGG9L58X_eA?aiFormatted=false&language=pt&mediaType=youtube&summaryType=compressed",
+          "scopeNote": "Índice e transcrição secundária identificam amplitude, período, frequência, pêndulo e massa-mola. Duração informada por índice; página direta não reaberta.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://coursehive.io/courses/fisica-completa-9379"
+        },
+        {
+          "youtubeId": "Nlxs8r4xvpk",
+          "title": "Acústica — conceitos fundamentais (aula 9)",
+          "channel": "Professor Boaro",
+          "role": "reforco",
+          "durationSeconds": 1926,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-05",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://videohighlight.com/v/Nlxs8r4xvpk?language=pt",
+          "scopeNote": "Transcrição indexada aborda ondas sonoras, velocidade, eco e reverberação. Duração do índice CourseHive; link corroborado pelo Todo Estudo. Página direta não reaberta.",
+          "playbackVerified": false,
+          "corroboratingSourceUrl": "https://www.todoestudo.com.br/fisica/reverberacao"
         }
       ]
     },
