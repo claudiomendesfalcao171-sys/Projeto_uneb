@@ -27,7 +27,7 @@ Em Linux, use `npx playwright install --with-deps chromium` se faltarem bibliote
 4. No GitHub, use **Settings → Rules → Rulesets** ou **Settings → Branches** para exigir PR, os dois checks na base atualizada e bloquear force push e exclusão. Aplique a regra a administradores, sem exceção rotineira. Se os checks ainda não estiverem disponíveis na configuração, aguarde sua primeira execução no PR.
 5. Se precisar reverter uma alteração já integrada, crie um PR de reversão e valide a revisão. Para incidentes em produção, confirme o último deploy estável no Cloudflare antes de selecionar um rollback. Preserve o D1.
 
-A CI sozinha sinaliza falhas. O bloqueio de integração depende da regra efetivamente configurada no GitHub. Na verificação desta rodada a API não mostrou rulesets, e a consulta de proteção retornou HTTP 403 para a integração.
+A CI sozinha sinaliza falhas. O bloqueio de integração depende da regra efetivamente configurada no GitHub. Em 05/12/2026, a API confirmou o ruleset 28823343 ativo, com PR obrigatório, base atualizada, bloqueio de exclusão e force push e os três checks security-and-syntax, browser-videoaulas e preview-d1.
 
 ## Banco D1
 
@@ -44,7 +44,7 @@ npm --prefix tools/preview test
 
 Para ativar a prévia hospedada, confirme no painel do Cloudflare que **Preview** tem um binding `DB` com identificador diferente do banco de **Production**. Use apenas dados fictícios. Confirme a disponibilidade sem custo antes de provisionar. Valide o esquema no D1 da prévia antes de executar cenários autenticados.
 
-Para publicar o manifesto de versão, configure o comando de build do Pages como `node tools/preview/build.mjs` e o diretório de saída como `.pages-dist`. O script usa `CF_PAGES_COMMIT_SHA` quando o Pages fornece essa variável. Os arquivos públicos são montados em um diretório separado, com `functions/` na raiz do projeto para compilação pelo Pages. Valide primeiro em prévia. Ao ajustar os checks obrigatórios para a próxima etapa, inclua `preview-d1` após sua primeira execução.
+Para publicar o manifesto de versão, configure o comando de build do Pages como `node tools/preview/build.mjs` e o diretório de saída como `.pages-dist`. O script usa `CF_PAGES_COMMIT_SHA` quando o Pages fornece essa variável. Os arquivos públicos são montados em um diretório separado, com `functions/` na raiz do projeto para compilação pelo Pages. Valide primeiro em prévia. Ao ajustar os checks obrigatórios para a próxima etapa, mantenha `preview-d1` obrigatório (configuração confirmada em 05/12/2026).
 
 Após o deploy, use o SHA do commit esperado no GitHub, independentemente do manifesto servido:
 
