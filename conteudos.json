@@ -473,13 +473,18 @@
       "Em equações do 1º grau, reúna os termos com incógnita em um membro e os termos constantes no outro.",
       "O princípio da igualdade permite somar, subtrair, multiplicar ou dividir os dois membros pelo mesmo número não nulo.",
       "Equações do 2º grau podem ser resolvidas por fatoração ou pela fórmula de Bhaskara.",
-      "Ao final, substitua a solução na equação original para verificar."
+      "Ao final, substitua a solução na equação original para verificar.",
+      "Um polinômio é uma soma finita de potências inteiras não negativas da variável com coeficientes constantes. O grau de um polinômio não nulo é o maior expoente com coeficiente não nulo.",
+      "P(r)=0 significa que r é raiz e que x−r divide P(x). O resto da divisão por x−r é P(r).",
+      "Para resolver uma equação polinomial fatorada, iguale cada fator a zero. Raízes repetidas devem ser consideradas com suas multiplicidades."
     ],
     "example": "Resolva 3x − 5 = 16.",
     "solution": [
       "Some 5 aos dois membros: 3x = 21.",
       "Divida os dois membros por 3: x = 7.",
-      "Verifique: 3 · 7 − 5 = 16."
+      "Verifique: 3 · 7 − 5 = 16.",
+      "Exemplo complementar: x³−4x=0 equivale a x(x−2)(x+2)=0; as raízes são −2, 0 e 2.",
+      "Verificação: P(2)=8−8=0."
     ],
     "tip": "Leia o enunciado e defina o que a incógnita representa antes de montar a equação.",
     "matrixTopics": [
@@ -2388,14 +2393,19 @@
       "Irracionais não podem ser representados como fração de inteiros e possuem representação decimal infinita não periódica, como √2 e π.",
       "Reais (ℝ) reúnem racionais e irracionais; a reta real representa sua ordenação.",
       "A inclusão usual é ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, e os irracionais pertencem a ℝ, mas não a ℚ.",
-      "Intervalos representam subconjuntos da reta real e podem incluir ou excluir extremos conforme colchetes e parênteses."
+      "Intervalos representam subconjuntos da reta real e podem incluir ou excluir extremos conforme colchetes e parênteses.",
+      "Nos complexos, i² = −1 e z = a + bi, com a e b reais. O conjugado é a − bi.",
+      "O módulo de z é √(a²+b²). Para z não nulo, a forma polar é r(cos θ + i sen θ), em que r é o módulo e θ é um argumento.",
+      "Na multiplicação em forma polar, multiplicam-se os módulos e somam-se os argumentos; na divisão por um complexo não nulo, dividem-se os módulos e subtraem-se os argumentos."
     ],
     "example": "O número −3 é inteiro, racional e real; √2 é irracional e real; 0,25 é racional porque equivale a 1/4.",
     "solution": [
       "Observe a forma de representação do número: fração, decimal finito, periódico ou decimal não periódico.",
       "Identifique o menor conjunto numérico ao qual ele pertence.",
       "Use as inclusões para reconhecer também os conjuntos mais amplos que o contêm.",
-      "Ao resolver uma equação, confira se o resultado pertence ao domínio exigido pelo enunciado."
+      "Ao resolver uma equação, confira se o resultado pertence ao domínio exigido pelo enunciado.",
+      "Exemplo complementar: z = 1+i tem módulo √2 e argumento π/4, portanto z = √2(cos π/4 + i sen π/4).",
+      "(1+i)² = 1+2i+i² = 2i."
     ],
     "tip": "Todo inteiro é racional, pois pode ser escrito com denominador 1; nem todo real é racional.",
     "matrixTopics": [
