@@ -2388,14 +2388,18 @@
       "Irracionais não podem ser representados como fração de inteiros e possuem representação decimal infinita não periódica, como √2 e π.",
       "Reais (ℝ) reúnem racionais e irracionais; a reta real representa sua ordenação.",
       "A inclusão usual é ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, e os irracionais pertencem a ℝ, mas não a ℚ.",
-      "Intervalos representam subconjuntos da reta real e podem incluir ou excluir extremos conforme colchetes e parênteses."
+      "Intervalos representam subconjuntos da reta real e podem incluir ou excluir extremos conforme colchetes e parênteses.",
+      "Nos complexos, i² = −1 e z = a + bi, com a e b reais. O conjugado é a − bi.",
+      "O módulo de z é r = √(a²+b²). Para z ≠ 0, a forma polar é r(cos θ + i sen θ), com θ determinado pelo quadrante.",
+      "Na multiplicação em forma polar, multiplicam-se os módulos e somam-se os argumentos; na divisão por complexo não nulo, dividem-se os módulos e subtraem-se os argumentos."
     ],
     "example": "O número −3 é inteiro, racional e real; √2 é irracional e real; 0,25 é racional porque equivale a 1/4.",
     "solution": [
       "Observe a forma de representação do número: fração, decimal finito, periódico ou decimal não periódico.",
       "Identifique o menor conjunto numérico ao qual ele pertence.",
       "Use as inclusões para reconhecer também os conjuntos mais amplos que o contêm.",
-      "Ao resolver uma equação, confira se o resultado pertence ao domínio exigido pelo enunciado."
+      "Ao resolver uma equação, confira se o resultado pertence ao domínio exigido pelo enunciado.",
+      "Revisão de complexos: para z = 1 + i, o módulo é √2 e um argumento é π/4; portanto z = √2(cos π/4 + i sen π/4)."
     ],
     "tip": "Todo inteiro é racional, pois pode ser escrito com denominador 1; nem todo real é racional.",
     "matrixTopics": [
