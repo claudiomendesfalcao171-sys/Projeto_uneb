@@ -53,3 +53,10 @@ node tools/preview/smoke.mjs https://URL-DO-DEPLOY SHA-COMPLETO-DO-GITHUB
 ```
 
 O smoke test é somente leitura. Ele confere o SHA, os hashes do HTML e de dois arquivos de Videoaulas e a resposta anônima da API. Faça os testes que gravam dados apenas no D1 isolado. Se a verificação falhar depois da publicação, confira o SHA anterior no Cloudflare e repita o teste nesse deploy antes de qualquer reversão. A configuração hospedada e a validação da produção exigem acesso ao painel ou à API do Cloudflare.
+
+
+## Sincronizar cadernos oficiais
+
+Em **Provas anteriores**, selecione a edição e o dia. Abra **Sincronizar este caderno** e clique em **Comparar com a nuvem**. Cada diferença mostra a resposta deste dispositivo e a da conta. Escolha qual registro manter. Um campo sem registro não apaga a resposta do outro dispositivo. Uma resposta limpa explicitamente aparece como **Em branco**.
+
+O caderno pode continuar sendo preenchido no navegador quando a conexão estiver indisponível ou quando faltar a migração 3. Os campos deste dispositivo continuam disponíveis na exportação. Gabaritos oficiais verificados e questões anuladas ficam fora da sincronização. Se outro dispositivo gravar depois da comparação, o aplicativo atualiza os valores e pede uma nova escolha. A sincronização usa a API existente e não exige migração adicional.

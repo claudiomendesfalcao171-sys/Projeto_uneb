@@ -44,7 +44,7 @@ jobs:
         run: npm ci
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
-      - name: Test Videoaulas in Chromium
+      - name: Test Videoaulas and Provas anteriores in Chromium
         run: npm test
 
   preview-d1:
