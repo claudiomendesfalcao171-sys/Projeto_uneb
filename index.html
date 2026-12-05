@@ -108,6 +108,8 @@ a,button,input,select,textarea,[tabindex]:not([tabindex="-1"]){scroll-margin-top
 .study-stats b{font-size:23px;line-height:1.25;color:var(--az)}
 .study-stats span{font-size:11px;color:var(--mut)}
 .study-filter-card{margin:0}
+.study-filter-card .section-heading{flex-direction:row;align-items:center}
+.study-filter-card .section-heading button{min-height:44px;padding:6px 10px;font-size:.82em}
 .extra-filters{margin-top:12px}
 .extra-filters summary{width:fit-content;color:var(--az);min-height:44px;padding-block:10px}
 .extra-filters .filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -660,7 +662,7 @@ async function loadLessons(){if(L.length)return true;try{const r=await fetch("/c
 /* ===== ARMAZENAMENTO E FILA OFFLINE (Parte 2) ===== */
 // A função API é declarada após as rotinas da fila local.
 // Part 2: offline queue of respostas pendentes, separated by account.
-const S={d:null,view:"home",quiz:null,user:null,syncing:false};
+const S={d:null,view:"home",quiz:null,user:null,syncing:false,studyFilters:null};
 const QUEUE_PREFIX="rota-uneb-outbox-v2:";
 const UUID_PATTERN=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 function createAttemptId(){
@@ -832,11 +834,35 @@ function studyPool(){
   const level=$("#difficulty")?.value||"",source=$("#source-type")?.value||"",priority=$("#priority-type")?.value||"";
   return Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d)&&(!t||q.topic===t)&&(!level||q.dificuldade===level)&&(!source||(q.origemTipo||"autoral")===source)&&(!priority||(q.prioridadeTreino||"nucleo")===priority)&&(!term||`${q.q} ${q.topic} ${q.disciplina||""} ${q.area} ${q.fonte||""} ${(q.perfilCobranca||[]).join(" ")}`.toLocaleLowerCase("pt-BR").includes(term)));
 }
+const studyFilterDefaults={area:"",discipline:"",topic:"",difficulty:"",quantity:"10",qsearch:"","source-type":"","priority-type":""};
+const advancedStudyFilters=["qsearch","area","source-type","priority-type"];
+function applyStudyFilters(values=studyFilterDefaults){
+  for(const [id,defaultValue] of Object.entries(studyFilterDefaults)){
+    if(id==="topic")continue;
+    const control=$("#"+id),value=values[id]??defaultValue;
+    control.value=control.options&&![...control.options].some(option=>option.value===value)?defaultValue:value;
+  }
+  fillTopics();
+  const topic=$("#topic");
+  if([...topic.options].some(option=>option.value===values.topic))topic.value=values.topic;
+  else topic.value="";
+  updatePoolCount();
+}
+function clearStudyFilters(){
+  applyStudyFilters();
+  $("#discipline").focus();
+}
 function updatePoolCount(){
   const el=$("#pool-count");if(!el)return;
-  const pool=studyPool(),qty=$("#quantity")?.value||"10";
+  const values=Object.fromEntries(Object.keys(studyFilterDefaults).map(id=>[id,$("#"+id).value]));
+  S.studyFilters={owner:S.user,values};
+  const active=advancedStudyFilters.filter(id=>values[id].trim()).length;
+  $("#extra-filter-count").textContent=active?" · "+active+(active===1?" ativo":" ativos"):"";
+  $("#clear-study-filters").hidden=Object.entries(studyFilterDefaults).every(([id,value])=>values[id]===value);
+  const pool=studyPool(),qty=values.quantity;
   const n=qty==="all"?pool.length:Math.min(Number(qty)||10,pool.length);
-  el.textContent=pool.length?`${pool.length} questões correspondem aos filtros. Seu treino terá ${n}.`:"Nenhuma questão encontrada. Altere os filtros ou a busca.";
+  $("#start-study").disabled=pool.length===0;
+  el.textContent=pool.length?`${pool.length} questões correspondem aos filtros. Seu treino terá ${n}.`:"Nenhuma questão encontrada. Altere ou limpe os filtros.";
 }
 function weight(q){
   const r=S.d.s[q.id],acc=areaAcc(q.area);
@@ -882,6 +908,7 @@ async function record(q,selected,elapsedMs,mode="study"){
 
 /* ===== TELAS ===== */
 function login(msg){
+  S.studyFilters=null;
   $("#who").innerHTML="";
   $("#app").innerHTML=`<div class="card auth-card" id="main-content" tabindex="-1"><h1>Prepare-se para a UNEB com um plano adaptado a você</h1>
   <p class="m">Ferramentas gratuitas de estudo com acompanhamento do seu progresso.</p>
@@ -979,9 +1006,9 @@ const studyGroups=[
   ["Acompanhar",["prog","favorites","backup","account"]]
 ];
 const studyShortcuts=Object.keys(studyRoutes).filter(view=>studyRoutes[view][2]);
-function navigateStudy(view){
+function navigateStudy(view,filters){
   if(S.quiz?.finalizing)return;
-  go(view);
+  go(view,filters);
   focusStudyContent();
 }
 function focusStudyContent(){
@@ -1205,7 +1232,7 @@ async function renderVideoTrails(){
   videoTopicSelection=null;
   mod.mountVideoTrails(root,catalog,{matrix:EDITAL_MATRIX,questions:Q,lessons:L,storage:localStorage,user:owner,isActive:active,api:API,initial,
    onLesson:id=>{go("learn");openLesson(id)},
-   onPractice:q=>{go("study");$("#area").value=q.area;$("#discipline").value=q.disciplina;fillTopics();$("#topic").value=q.topic;updatePoolCount()}
+   onPractice:q=>navigateStudy("study",{area:q.area,discipline:q.disciplina,topic:q.topic})
   });
  }catch(error){
   console.error("Rota UNEB: falha nas trilhas de vídeo",error);
@@ -1597,7 +1624,7 @@ function plannerOpenTask(date,index){
   if(!task)return;
   if(task.type==="review"){go("review");return}
   if(task.type==="lesson"){openLesson(task.ref);return}
-  if(task.type==="practice"){go("study");const area=$("#area");if(area){area.value=task.ref;fillTopics();updatePoolCount()}return}
+  if(task.type==="practice")navigateStudy("study",{area:task.ref});
 }
 function renderPlanner(){
   const settings=readPlanner(),plan=settings.plan;
@@ -1883,7 +1910,7 @@ function renderBackup(){
   void mountBackupRestore();
 }
 
-function go(v){
+function go(v,filters){
   if(S.quiz?.finalizing)return;
   if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
   S.view=v;S.quiz=null;
@@ -1891,14 +1918,23 @@ function go(v){
     const accs=AREAS.map(a=>[a,areaAcc(a)]).filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1]);
     const weak=accs[0],due=dueList().length,hoje=S.d.log[today()]||0;
     const completedLessons=L.filter(l=>isLessonCompleted(l.id)).length;
-    const recommendation=due
-      ? `Você tem <b>${due}</b> questões pendentes de revisão. Comece por elas para consolidar o aprendizado.`
-      : weak
-        ? `Seu menor aproveitamento registrado está em <b>${esc(weak[0])}</b> (${Math.round(weak[1]*100)}%). Um treino focado pode reforçar essa área.`
-        : "Conclua seu primeiro treino para identificar pontos fortes e assuntos que precisam de atenção.";
+    const draft=readSimDraft();
+    const pendingSim=draft?summarizeSimDraft(draft):null;
+    const recommendation=pendingSim
+      ? `${pendingSim.progress}${pendingSim.expired||!draft.deadlineAt?" · "+pendingSim.time:""}.`
+      : due
+        ? `Você tem <b>${due}</b> questões pendentes de revisão. Comece por elas para consolidar o aprendizado.`
+        : weak
+          ? `Seu menor aproveitamento registrado está em <b>${esc(weak[0])}</b> (${Math.round(weak[1]*100)}%). Um treino focado pode reforçar essa área.`
+          : "Conclua seu primeiro treino para identificar pontos fortes e assuntos que precisam de atenção.";
+    const heroTitle=pendingSim?(pendingSim.expired?"Simulado com tempo encerrado":"Continue seu simulado"):due?"Hora de revisar":weak?"Reforce sua área prioritária":"Comece seu primeiro treino";
+    const heroAction=pendingSim?"resumeSim()":due?"navigateStudy('review')":'startQuiz("adapt")';
+    const heroLabel=pendingSim?pendingSim.action:due?"Revisar agora":"Iniciar treino adaptativo";
+    const secondaryView=pendingSim&&due?"review":"plan";
+    const secondaryLabel=secondaryView==="review"?"Ver revisões pendentes":"Ver plano de estudos";
     shell(`<div class="dashboard">
       <div class="dashboard-heading"><h1>Painel de estudos</h1><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>
-      <section class="dashboard-hero"><div class="hero-copy"><h2>${due?"Hora de revisar":weak?"Reforce sua área prioritária":"Comece seu primeiro treino"}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${due?"go('review')":'startQuiz("adapt")'}">${due?"Revisar agora":"Iniciar treino adaptativo"}</button><button class="hero-secondary" onclick="go('plan')">Ver plano de estudos</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
+      <section class="dashboard-hero"><div class="hero-copy"><h2>${heroTitle}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${heroAction}">${heroLabel}</button><button class="hero-secondary" onclick="navigateStudy('${secondaryView}')">${secondaryLabel}</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
       <div class="dashboard-metrics">
         <article class="metric-card"><span class="metric-icon" aria-hidden="true">✓</span><div class="n">${hoje}</div><div class="m">Questões hoje</div></article>
         <article class="metric-card"><span class="metric-icon" aria-hidden="true">↗</span><div class="n">${S.d.streak}</div><div class="m">Dias consecutivos</div></article>
@@ -1931,7 +1967,7 @@ function go(v){
       <div><b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b><span>Estilo UNEB</span></div>
     </div>
     <section class="card study-filter-card">
-      <div class="section-heading"><div><h2>Filtros do treino</h2></div></div>
+      <div class="section-heading"><h2>Filtros do treino</h2><button type="button" id="clear-study-filters" onclick="clearStudyFilters()" hidden>Limpar filtros</button></div>
       <div class="filter-grid">
         <label>Disciplina<select id="discipline" aria-label="Disciplina" onchange="fillTopics();updatePoolCount()"><option value="">Todas as disciplinas</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select></label>
         <label>Assunto<select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select></label>
@@ -1939,7 +1975,7 @@ function go(v){
         <label>Quantidade<select id="quantity" aria-label="Número de questões" onchange="updatePoolCount()"><option value="5">5 questões</option><option value="10" selected>10 questões</option><option value="20">20 questões</option><option value="all">Todas disponíveis</option></select></label>
       </div>
       <details class="extra-filters">
-        <summary>Mais filtros</summary>
+        <summary>Mais filtros<span id="extra-filter-count"></span></summary>
         <div class="filter-grid">
           <label class="filter-search">Buscar questões<input id="qsearch" type="search" placeholder="Enunciado ou assunto" aria-label="Buscar questões" oninput="updatePoolCount()"></label>
           <label>Área<select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select></label>
@@ -1947,12 +1983,13 @@ function go(v){
           <label>Prioridade<select id="priority-type" aria-label="Prioridade no edital" onchange="updatePoolCount()"><option value="">Todas as prioridades</option><option value="nucleo">Conteúdo nuclear da UNEB 2027</option><option value="complementar">Conteúdo complementar</option></select></label>
         </div>
       </details>
-      <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" onclick="startQuiz('area')">Iniciar treino</button></div>
+      <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" id="start-study" onclick="startQuiz('area')">Iniciar treino</button></div>
       <p class="m study-note">O treino prioriza questões ainda sem resposta, assuntos com menor aproveitamento e revisões pendentes.</p>
     </section>
     ${renderCoverageMatrix()}
   </div>`);
-    fillTopics();updatePoolCount();
+    const previous=S.studyFilters?.owner===S.user?S.studyFilters.values:undefined;
+    applyStudyFilters(filters??previous);
   }
   if(v==="review")renderReview();
   if(v==="sim")renderSimSetup();
@@ -2039,14 +2076,25 @@ function formatSimTime(ms){
   const seconds=Math.max(0,Math.floor(ms/1000));
   return String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0");
 }
+
+function summarizeSimDraft(draft){
+  const answered=Object.keys(draft.answers).length;
+  const remaining=draft.deadlineAt?Math.max(0,draft.deadlineAt-Date.now()):0;
+  const expired=!!draft.deadlineAt&&remaining===0;
+  return {
+    progress:answered+" de "+draft.items.length+" respondidas",
+    time:expired?"tempo encerrado":draft.deadlineAt?"tempo restante "+formatSimTime(remaining):"sem limite de tempo",
+    expired,
+    action:expired?"Ver resultado do simulado":"Retomar simulado"
+  };
+}
 function renderSimSetup(){
   const draft=readSimDraft();
   let saved="";
   if(!draft&&hasSimDraft())saved='<div class="card" role="alert"><h3>Simulado salvo requer atenção</h3><p>O simulado salvo é incompatível com o banco atual ou não pôde ser lido. O rascunho original foi preservado. Exporte um backup antes de descartá-lo.</p><div class="row"><button onclick="downloadStudyBackup()">Baixar backup</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
   if(draft){
-    const answered=draft.items.filter(id=>Object.prototype.hasOwnProperty.call(draft.answers,id)).length;
-    const remaining=draft.deadlineAt?Math.max(0,draft.deadlineAt-Date.now()):0;
-    saved='<div class="card"><h3>Há um simulado salvo</h3><p>'+draft.items.length+' questions · '+answered+' respondidas · '+draft.marked.length+' marcadas para revisão</p><p class="m">'+(draft.deadlineAt?'Tempo restante salvo: '+formatSimTime(remaining):'Sem limite de tempo')+'</p><div class="row"><button class="p" onclick="resumeSim()">Retomar simulado</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
+    const status=summarizeSimDraft(draft);
+    saved='<div class="card"><h3>Há um simulado salvo</h3><p>'+status.progress+' · '+draft.marked.length+' marcadas para revisão</p><p class="m">'+status.time+'</p><div class="row"><button class="p" onclick="resumeSim()">'+status.action+'</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
   }
   shell('<section class="study-page"><div class="study-heading"><h1>Simulados</h1></div>'+saved+'<section class="card sim-setup"><h2>Simulado personalizado</h2><div class="filter-grid"><label for="sim-quantity">Número de questões<select id="sim-quantity"><option value="10">10 questões</option><option value="20">20 questões</option><option value="40">40 questões</option><option value="60">60 questões</option><option value="'+Q.length+'">Banco completo ('+Q.length+')</option></select></label><label for="sim-duration">Tempo disponível<select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutos</option><option value="60" selected>60 minutos</option><option value="90">90 minutos</option><option value="120">120 minutos</option></select></label></div><p class="m">As questões são distribuídas entre as quatro áreas, sem repetir itens.</p><button class="p" onclick="startSim()">Iniciar simulado</button></section><div class="card"><p class="m">O banco reúne '+Q.length+' questões autorais. Também é possível praticar com a distribuição de questões e o tempo de cada dia da UNEB 2027.</p><div class="card"><h3>Treino no formato UNEB 2027</h3><p><b>Dia 1 · 13/12/2026</b> — 15 questões de Língua Portuguesa e Literatura, 10 de Inglês e 20 de Ciências Humanas. Duração de 4h30.</p><p><b>Dia 2 · 14/12/2026</b> — 15 questões de Matemática e 25 de Ciências da Natureza. Duração de 4h.</p><p class="m">O simulador seleciona questões autorais na proporção disponível no banco. A distribuição por disciplina é própria do simulador. Os cadernos oficiais estão em Provas anteriores.</p><div class="row"><button class="p" onclick="startUnebSim(1)">Iniciar dia 1 · 45 questões</button><button class="p" onclick="startUnebSim(2)">Iniciar dia 2 · 40 questões</button><button onclick="startQuiz(&quot;uneb-style&quot;)">Treinar estilo UNEB · questões autorais</button></div></div><details class="card"><summary>Provas anteriores e fontes oficiais</summary><p>Use past exam papers to become familiar with the exam board style. The platform does not reproduce those papers without permission; questions added to the bank must retain their institution, year, exam, and source reference.</p><ul><li><a href="https://vestibular2022.uneb.br/provas-vestibulares-anteriores/" target="_blank" rel="noopener noreferrer">Acervo oficial de provas anteriores da UNEB</a></li><li><a href="https://vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial do vestibular UNEB e edições anteriores</a></li><li><a href="https://vestibular2024.uneb.br/2023/" target="_blank" rel="noopener noreferrer">UNEB 2024 — publicação oficial do gabarito</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 1º dia (Inglês)</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 2º dia</a></li><li><a href="https://vestibular2025.uneb.br/?p=149" target="_blank" rel="noopener noreferrer">UNEB 2025 — gabaritos definitivos pós-recursos</a></li><li><a href="https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf" target="_blank" rel="noopener noreferrer">UNEB 2025 — caderno oficial de Inglês e Humanas</a></li><li><a href="https://vestibular2026.uneb.br/?p=608" target="_blank" rel="noopener noreferrer">UNEB 2026 — gabaritos definitivos pós-recursos</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 1º dia</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 2º dia</a></li><li><a href="https://www.fuvest.br/acervo-vestibular/" target="_blank" rel="noopener noreferrer">FUVEST — acervo oficial de provas e gabaritos</a></li><li><a href="https://vestibular.unesp.br/index.php" target="_blank" rel="noopener noreferrer">UNESP/VUNESP — arquivo oficial de vestibulares</a></li><li><a href="https://www.revista.vestibular.uerj.br/questao/" target="_blank" rel="noopener noreferrer">UERJ — questões oficiais comentadas</a></li></ul><p class="m">UNESP/VUNESP, FUVEST e UERJ são referências complementares. A seleção deve respeitar o conteúdo do edital da UNEB e o nível de dificuldade: questions muito específicas ou significativamente mais difíceis não entram automaticamente no treino principal.</p></details><details class="card"><summary>Padrões de cobrança para treinar</summary><p>Esta análise inicial utiliza exemplos das provas oficiais de 2024 e 2026. Identifica padrões qualitativos, não um ranking estatístico de todas as edições. A matriz de auditoria está em <code>analise_uneb_historico.json</code>.</p><ul><li><b>Português e Inglês:</b> understand texts, locate information, infer meaning, recognize relationships between sections, and interpret language in context.</li><li><b>História:</b> place processes in time, compare movements, and connect causes, actors, interests, and consequences, with attention to the history of Bahia.</li><li><b>Geografia e Atualidades:</b> interpret maps, scales, charts, and socio-environmental issues; connect territory, population, economy, politics, and the environment.</li><li><b>Matemática:</b> translate problem statements into mathematical relationships, interpret data, and justify methods rather than applying formulas in isolation.</li><li><b>Ciências da Natureza:</b> apply concepts to phenomena, interpret representations, and connect principles from Physics, Chemistry, and Biology.</li></ul><p><b>Padrões observados em 2025 e 2026:</b> reading and inference; English questions combining reading comprehension, vocabulary, and grammar in context; interpretation of maps, images, and historical sources; mathematical modeling; and applying Natural Sciences concepts to real-world situations.</p><p class="m">O treino de padrões de cobrança seleciona apenas questões autorais elaboradas para praticar esses formatos, com cinco alternativas no padrão recente.</p></details></div>'+'<div class="card"><h3>Como funciona</h3><p>Você pode alterar respostas, voltar às questões anteriores, marcar questões para revisão e entregar quando terminar. As respostas entram no progresso após a entrega ou o fim do tempo.</p><p class="m">A tentativa atual é salva neste navegador e pode ser retomada nesta conta e dispositivo.</p></div></section>');
 }
@@ -2105,7 +2153,7 @@ function startSim(){
   S.view="quiz";renderSimQuestion();startSimClock();focusStudyContent();
 }
 function resumeSim(){
-  const d=readSimDraft();if(!d){renderSimSetup();return}
+  const d=readSimDraft();if(!d){navigateStudy("sim");return}
   const byId=new Map(Q.map(q=>[q.id,q])),now=Date.now();
   S.quiz={mode:"sim",items:d.items.map(id=>restoreQuestionOptions(byId.get(id),d.optionShuffleVersion===1?d.optionOrders[id]:byId.get(id).o.map((_,i)=>i))),answers:d.answers,attemptIds:d.attemptIds,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,examLabel:d.examLabel||"",examDay:d.examDay||null,currentEnteredAt:now,done:false,finalizing:false};
   S.view="quiz";
@@ -2237,7 +2285,7 @@ function startQuiz(mode){
   if(mode==="uneb-style"){pool=Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-"));n=Math.min(10,pool.length)}
    if(mode==="review")pool=dueList();
   const items=pick(pool,n);
-  if(!items.length){if(mode==="area"){updatePoolCount();$("#pool-count").textContent="No questions match the selected filters.";}return;}
+  if(!items.length){if(mode==="area")updatePoolCount();return;}
   S.quiz={mode,items,i:0,ok:0,ans:[],t0:Date.now(),done:false};
   S.view="quiz";renderQ();
 }
@@ -2282,7 +2330,8 @@ function finish(){
   const pending=readQueue().length;
   shell(`<div class="card"><h2>Resultado: ${z.ok} de ${z.items.length}</h2><p class="m">Tempo: ${m||"<1"} min</p>${pending?`<p class="m" role="status">${pending} respostas aguardando sincronização. Estão salvas neste dispositivo.</p>`:""}
   ${Object.entries(por).map(([a,v])=>`<p>${a}: ${v[0]}/${v[1]}</p>`).join("")}
-  <div class="row"><button class="p" onclick="startQuiz('${z.mode==="sim"?"sim":"adapt"}')">Mais um</button><button onclick="go('home')">Início</button></div></div>`);
+  <div class="row">${z.mode==="area"?'<button class="p" onclick="navigateStudy(&quot;study&quot;)">Voltar aos filtros</button>':'<button class="p" onclick="startQuiz(&quot;adapt&quot;)">Mais um</button>'}<button onclick="navigateStudy('home')">Início</button></div></div>`);
+  focusStudyContent();
   S.view="done";
 }
 
@@ -2324,7 +2373,7 @@ function prog(){
       <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} vistas</span></div>
       <div class="m">${v.avgSeconds==null?"Average time unavailable":"Average time: "+(v.avgSeconds<60?Math.round(v.avgSeconds)+" s":Math.floor(v.avgSeconds/60)+" min "+Math.round(v.avgSeconds%60)+" s")+" per question"}</div>
       <div class="bar"><i style="width:${v.acc==null?0:Math.round(v.acc*100)}%"></i></div>
-      <button style="margin-top:7px" onclick='go("study");document.querySelector("#area").value=${JSON.stringify(v.area)};document.querySelector("#discipline").value=${JSON.stringify(v.discipline)};fillTopics();updatePoolCount()'>Praticar disciplina</button>
+      <button style="margin-top:7px" onclick="navigateStudy('study',${esc(JSON.stringify({area:v.area,discipline:v.discipline}))})">Praticar disciplina</button>
     </div>`).join("")}</div>`;
 
   const T={};

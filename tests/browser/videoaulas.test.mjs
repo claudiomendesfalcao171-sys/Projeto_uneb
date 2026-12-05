@@ -348,7 +348,7 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
       await questionNav.click();
       assert.equal(await questionNav.getAttribute("aria-current"), "page");
       assert.equal(await content.evaluate(section => section === document.activeElement), true);
-      const filters = content.getByText("Mais filtros", { exact: true });
+      const filters = content.locator(".extra-filters summary");
       const area = page.getByLabel("Área", { exact: true });
       assert.equal(await area.isVisible(), false);
       await filters.click();
@@ -369,6 +369,31 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
       assert.equal(await page.evaluate(() => window.scrollY), 0);
       await hasNoHorizontalScroll();
 
+      if (width === 390) {
+        for (let index = 2; index <= 5; index++) {
+          await options.first().click();
+          await content.getByRole("button", { name: index < 5 ? "Próxima" : "Ver resultado", exact: true }).click();
+        }
+        await content.getByRole("button", { name: "Voltar aos filtros" }).click();
+      } else {
+        await questionNav.click();
+      }
+      assert.equal(await page.getByLabel("Disciplina", { exact: true }).inputValue(), "Matemática");
+      assert.equal(await page.getByLabel("Número de questões").inputValue(), "5");
+      assert.match(await filters.textContent(), /1 ativo/);
+      await filters.click();
+      assert.equal(await area.inputValue(), "Matemática");
+      await page.getByLabel("Buscar questões").fill("termo que não existe no banco");
+      const startStudy = content.getByRole("button", { name: "Iniciar treino", exact: true });
+      assert.equal(await startStudy.isDisabled(), true);
+      await content.getByRole("button", { name: "Limpar filtros" }).click();
+      assert.equal(await area.inputValue(), "");
+      assert.equal(await page.getByLabel("Disciplina", { exact: true }).inputValue(), "");
+      assert.equal(await page.getByLabel("Buscar questões").inputValue(), "");
+      assert.equal(await page.getByLabel("Número de questões").inputValue(), "10");
+      assert.equal(await startStudy.isEnabled(), true);
+      assert.equal(await page.getByLabel("Disciplina", { exact: true }).evaluate(select => select === document.activeElement), true);
+
       await openNavigation(page, "Simulados");
       const start = content.getByRole("button", { name: "Iniciar simulado", exact: true });
       assert.ok((await start.boundingBox()).y < height);
@@ -386,7 +411,28 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
       await openNavigation(page, "Simulados");
       await content.getByRole("button", { name: "Retomar simulado" }).click();
       await content.getByText(/questão 2 de 10/).waitFor();
+      await openNavigation(page, "Início");
+      await content.getByRole("heading", { name: "Continue seu simulado" }).waitFor();
+      await content.getByText(/1 de 10 respondidas/).waitFor();
+      await page.reload();
+      await content.getByRole("button", { name: "Retomar simulado", exact: true }).click();
+      await content.getByText(/questão 2 de 10/).waitFor();
+      const firstQuestion = content.getByRole("button", { name: "Ir para a questão 1, respondida", exact: true });
+      assert.equal(await firstQuestion.count(), 1);
       await hasNoHorizontalScroll();
+      if (width === 390) {
+        await openNavigation(page, "Início");
+        await page.evaluate(() => {
+          const key = "rota-uneb-sim-draft-v1:teste-video";
+          const draft = JSON.parse(localStorage.getItem(key));
+          draft.deadlineAt = Date.now() - 1;
+          localStorage.setItem(key, JSON.stringify(draft));
+        });
+        await page.reload();
+        await content.getByRole("heading", { name: "Simulado com tempo encerrado" }).waitFor();
+        await content.getByRole("button", { name: "Ver resultado do simulado", exact: true }).click();
+        await content.getByRole("heading", { name: "Resultado do simulado" }).waitFor();
+      }
       assert.deepEqual(errors, []);
     });
   }
