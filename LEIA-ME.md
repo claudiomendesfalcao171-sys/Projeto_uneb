@@ -60,3 +60,9 @@ O smoke test é somente leitura. Ele confere o SHA, os hashes do HTML e de dois 
 Em **Provas anteriores**, selecione a edição e o dia. Abra **Sincronizar este caderno** e clique em **Comparar com a nuvem**. Cada diferença mostra a resposta deste dispositivo e a da conta. Escolha qual registro manter. Um campo sem registro não apaga a resposta do outro dispositivo. Uma resposta limpa explicitamente aparece como **Em branco**.
 
 O caderno pode continuar sendo preenchido no navegador quando a conexão estiver indisponível ou quando faltar a migração 3. Os campos deste dispositivo continuam disponíveis na exportação. Gabaritos oficiais verificados e questões anuladas ficam fora da sincronização. Se outro dispositivo gravar depois da comparação, o aplicativo atualiza os valores e pede uma nova escolha. A sincronização usa a API existente e não exige migração adicional.
+
+## Restaurar folhas do acervo oficial
+
+Em **Exportar dados**, selecione o JSON da mesma conta em **Restaurar folhas do acervo oficial**. Revise as contagens e confirme em **Importar campos faltantes**. A restauração usa o formato de backup versão 1 e preenche apenas campos sem registro. Preserva os registros locais, inclusive respostas deixadas em branco, e ignora questões indisponíveis, anuladas e gabaritos oficiais.
+
+O processo grava somente neste navegador, sem enviar o arquivo à API. Para compartilhar os campos recuperados entre dispositivos, use separadamente a comparação com a nuvem no acervo. A restauração cobre respostas e gabaritos manuais das provas oficiais. Os demais dados do backup ainda não têm importação.
