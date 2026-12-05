@@ -73,4 +73,21 @@ test("Pages local usa D1 descartável e serve o SHA esperado", { timeout: 90000 
     assert.equal(response.status, 200, path + " " + await response.clone().text());
     assert.equal((await response.json()).user, "teste-previa", path);
   }
+
+  const write = await fetch(local + "/api/official-progress", {
+    method: "POST",
+    headers: { Origin: local, "Content-Type": "application/json", Cookie: cookie },
+    body: JSON.stringify({
+      expectedUser: "teste-previa", paperId: "uneb-2026:day1", number: 1,
+      field: "answer", value: "B", expectedVersion: 0
+    }),
+    signal: AbortSignal.timeout(10000)
+  });
+  assert.equal(write.status, 200, await write.clone().text());
+  const check = await fetch(local + "/api/official-progress", {
+    headers: { Cookie: cookie }, signal: AbortSignal.timeout(10000)
+  });
+  assert.deepEqual((await check.json()).fields, [{
+    paper_id: "uneb-2026:day1", question_number: 1, field: "answer", value: "B", version: 1
+  }]);
 });
