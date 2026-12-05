@@ -184,7 +184,14 @@
       "Área do retângulo: base × altura.",
       "Área do triângulo: (base × altura)/2.",
       "Área do círculo: πr²; comprimento da circunferência: 2πr.",
-      "Converta as medidas para a mesma unidade antes de calcular."
+      "Converta as medidas para a mesma unidade antes de calcular.",
+      "Triângulos congruentes têm lados e ângulos correspondentes iguais; critérios usuais: LLL, LAL e ALA.",
+      "Triângulos semelhantes têm ângulos correspondentes iguais e lados proporcionais. Para razão de semelhança k, a razão entre áreas é k².",
+      "Retas no espaço podem ser concorrentes, paralelas, coincidentes ou reversas. Planos distintos podem ser paralelos ou secantes.",
+      "Área total de um prisma reto: 2 vezes a área da base mais o perímetro da base multiplicado pela altura. Volume: área da base vezes altura.",
+      "Cilindro circular reto: área total 2πr² + 2πrh e volume πr²h. Cone circular reto: área total πr² + πrg, com geratriz g = √(r²+h²), e volume πr²h/3.",
+      "Esfera: área 4πr² e volume 4πr³/3. Pirâmide: volume igual a um terço do produto da área da base pela altura.",
+      "Exemplo: um cilindro de raio 3 cm e altura 4 cm tem área total 18π + 24π = 42π cm² e volume 36π cm³."
     ],
     "example": "Um retângulo tem 8 cm de base e 5 cm de altura. Calcule sua área e seu perímetro.",
     "solution": [
@@ -2604,7 +2611,11 @@
       "A distância entre A(x₁,y₁) e B(x₂,y₂) é d = √[(x₂−x₁)²+(y₂−y₁)²].",
       "A fórmula da distância decorre do teorema de Pitágoras aplicado a um triângulo retângulo formado pelas diferenças das coordenadas.",
       "O ponto médio de um segmento tem coordenadas ((x₁+x₂)/2, (y₁+y₂)/2).",
-      "Em mapas e problemas aplicados, a escala pode ser necessária para converter uma distância no plano em uma distância real."
+      "Em mapas e problemas aplicados, a escala pode ser necessária para converter uma distância no plano em uma distância real.",
+      "Para dois pontos com abscissas distintas, o coeficiente angular da reta é m = (y₂−y₁)/(x₂−x₁). A equação ponto-inclinação é y−y₁ = m(x−x₁). Retas verticais têm equação x = constante.",
+      "Retas não verticais distintas são paralelas se seus coeficientes angulares forem iguais; são perpendiculares se o produto dos coeficientes for −1. Retas verticais são perpendiculares às horizontais.",
+      "Circunferência de centro (a,b) e raio r > 0: (x−a)²+(y−b)² = r². Compare a distância ao centro com r para classificar um ponto como interno, externo ou pertencente à circunferência.",
+      "Exemplo: a reta que passa por (1,2) e (3,6) tem m = 2 e equação y = 2x. A circunferência de centro (1,2) e raio 3 tem equação (x−1)²+(y−2)² = 9."
     ],
     "example": "Entre A(1,2) e B(4,6), d=√[(4−1)²+(6−2)²]=√(9+16)=5.",
     "solution": [
