@@ -2267,6 +2267,14 @@
         {
           "videoId": "jQ131Wc8E1I",
           "stage": "review"
+        },
+        {
+          "videoId": "Bfn2Bed6nxk",
+          "stage": "study"
+        },
+        {
+          "videoId": "pQlCv40jTCc",
+          "stage": "review"
         }
       ],
       "chapters": [
@@ -2316,6 +2324,22 @@
           "videoIds": [
             "F2EPLymC_h4",
             "jQ131Wc8E1I"
+          ]
+        },
+        {
+          "id": "mod-fisica-02-cap-06",
+          "title": "Hidrostática: pressão e Stevin",
+          "stage": "study",
+          "videoIds": [
+            "Bfn2Bed6nxk"
+          ]
+        },
+        {
+          "id": "mod-fisica-02-cap-07",
+          "title": "Hidrostática: revisão e exercícios",
+          "stage": "review",
+          "videoIds": [
+            "pQlCv40jTCc"
           ]
         }
       ]
@@ -6947,6 +6971,36 @@
           "verificationLevel": "metadata",
           "metadataSourceUrl": "https://www.youtube.com/watch?v=F2EPLymC_h4",
           "scopeNote": "Retomada temática das leis de Newton; escopo detalhado e reprodução ainda não conferidos.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "Bfn2Bed6nxk",
+          "title": "Pressão hidrostática e teorema de Stevin",
+          "channel": "Professor Boaro",
+          "role": "principal",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-05",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=Bfn2Bed6nxk",
+          "scopeNote": "Pressão hidrostática e teorema de Stevin.",
+          "playbackVerified": false
+        },
+        {
+          "youtubeId": "pQlCv40jTCc",
+          "title": "Hidrostática: revisão completa e exercícios",
+          "channel": "Professor Boaro",
+          "role": "revisao",
+          "durationSeconds": null,
+          "durationApproximate": false,
+          "status": "verified",
+          "free": true,
+          "checkedAt": "2026-12-05",
+          "verificationLevel": "metadata",
+          "metadataSourceUrl": "https://www.youtube.com/watch?v=pQlCv40jTCc",
+          "scopeNote": "Densidade, pressão, Stevin, Pascal e Arquimedes; revisão com exercícios.",
           "playbackVerified": false
         }
       ]
