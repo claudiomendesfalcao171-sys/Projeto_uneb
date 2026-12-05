@@ -2395,6 +2395,25 @@
           "videoId": "MOlgEed22Ok",
           "stage": "study"
         }
+      ],
+      "chapters": [
+        {
+          "id": "mod-fisica-03-cap-01",
+          "title": "Fundamentos de termologia",
+          "stage": "study",
+          "videoIds": [
+            "QUvmXOY2WvI"
+          ]
+        },
+        {
+          "id": "mod-fisica-03-cap-02",
+          "title": "Transferência de calor",
+          "stage": "study",
+          "videoIds": [
+            "To-x9-ZZrSQ",
+            "MOlgEed22Ok"
+          ]
+        }
       ]
     },
     {
@@ -2549,6 +2568,25 @@
         {
           "videoId": "i3Jc_wVFsQ8",
           "stage": "study"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "mod-fisica-05-cap-01",
+          "title": "Fundamentos de carga elétrica",
+          "stage": "study",
+          "videoIds": [
+            "46nINK2nsX8"
+          ]
+        },
+        {
+          "id": "mod-fisica-05-cap-02",
+          "title": "Associação de resistores",
+          "stage": "study",
+          "videoIds": [
+            "eL1hir1vGBY",
+            "i3Jc_wVFsQ8"
+          ]
         }
       ]
     },
