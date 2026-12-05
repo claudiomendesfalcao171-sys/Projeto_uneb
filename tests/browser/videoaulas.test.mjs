@@ -236,7 +236,8 @@ test("Acervo recupera campos de um backup exportado sem substituir edições", {
   await second.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("A");
   await second.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("");
   await second.getByRole("button", { name: "Exportar dados", exact: true }).click();
-  const input = second.getByLabel("Arquivo de backup (.json)", { exact: true });
+  const input = second.getByLabel("Arquivo de backup (.json)", { exact: true })
+    .and(second.locator("input:enabled"));
   const apply = second.getByRole("button", { name: "Importar campos faltantes" });
   const status = second.locator("[data-archive-restore-status]");
   const updateFile = buffer => input.setInputFiles({ name: "backup.json", mimeType: "application/json", buffer });
