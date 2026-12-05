@@ -438,16 +438,19 @@ function archiveDiagnosis(progress=readArchiveProgress()){
  const priorities=topicRows.filter(row=>row.n>=3&&row.c/row.n<0.7).slice(0,5);
  return {totals,papers,subjects:subjectRows,topics:topicRows,priorities};
 }
+async function loadArchiveCatalogue(){
+ if(HISTORICAL_QUESTION_DATA)return;
+ const response=await fetch("/historico_questoes.json",{cache:"no-store"});
+ if(!response.ok)throw new Error("Não foi possível carregar o catálogo de provas oficiais.");
+ const data=await response.json();
+ if(!Array.isArray(data.editions))throw new Error("O catálogo de provas oficiais está inválido.");
+ HISTORICAL_QUESTION_DATA=data;
+}
 async function loadArchiveDiagnosis(){
  const target=document.getElementById("official-diagnosis");if(!target)return;
  const owner=S.user;
  try{
-  if(!HISTORICAL_QUESTION_DATA){
-   const response=await fetch("/historico_questoes.json",{cache:"no-store"});
-   if(!response.ok)throw new Error("catalogue unavailable");
-   const data=await response.json();if(!Array.isArray(data.editions))throw new Error("invalid catalogue");
-   HISTORICAL_QUESTION_DATA=data;
-  }
+  await loadArchiveCatalogue();
   if(S.user!==owner||S.view!=="prog"||document.getElementById("official-diagnosis")!==target)return;
   const d=archiveDiagnosis(),s=d.totals;
   const ratio=(c,n)=>n?Math.round(c/n*100)+"% ("+c+"/"+n+")":"Sem respostas corrigidas";
@@ -540,7 +543,7 @@ async function renderArchive(){
  if(!HISTORICAL_QUESTION_DATA){
   const owner=S.user;
   shell('<section class="card"><h2>Acervo de provas oficiais</h2><p role="status">Carregando o catálogo de provas oficiais…</p></section>');
-  try{const response=await fetch("/historico_questoes.json",{cache:"no-store"});if(!response.ok)throw new Error("catalogue unavailable");const data=await response.json();if(!Array.isArray(data.editions))throw new Error("invalid catalogue");HISTORICAL_QUESTION_DATA=data}catch{}
+  try{await loadArchiveCatalogue()}catch{}
   if(S.view!=="archive"||S.user!==owner)return;
  }
  const editions=archiveEditions();
@@ -1724,6 +1727,30 @@ function downloadStudyBackup(){
     if(status)status.textContent="Could not create the backup. Check the available storage on this device.";
   }
 }
+async function mountBackupRestore(){
+ const root=document.getElementById("archive-backup-restore"),owner=S.user;
+ if(!root||!owner)return;
+ const active=()=>S.view==="backup"&&S.user===owner&&document.getElementById("archive-backup-restore")===root;
+ try{
+  const {mountArchiveRestore}=await import("/assets/archive-backup.mjs");
+  if(!active())return;
+  mountArchiveRestore(root,{storage:localStorage,key:archiveStorageKey(),user:owner,active,
+   async loadPapers(){
+    await loadArchiveCatalogue();
+    const papers=new Map();
+    for(const exam of archiveEditions())for(const day of exam.days){
+     const paper=archivePaper(exam.id,day.id);
+     if(paper?.questions.size)papers.set(exam.id+":"+day.id,paper.questions);
+    }
+    if(!papers.size)throw new Error("Nenhum caderno oficial está disponível para validar o backup.");
+    return papers;
+   }
+  });
+  root.querySelector("[data-archive-file]").disabled=false;
+ }catch{
+  if(active())root.querySelector("[data-archive-restore-status]").textContent="Não foi possível abrir a restauração. Reabra esta tela.";
+ }
+}
 function renderBackup(){
   const queue=readQueue().length;
   const rejected=readExportLocal(exportAccountKey("rota-uneb-rejected-v1"),[]);
@@ -1733,7 +1760,7 @@ function renderBackup(){
   const cards=readFlashData().customCards.length;
   shell(`<section class="card">
     <h2>Exportar seus dados de estudo</h2>
-    <p>Download a JSON file containing the synced progress loaded in this session and this account’s local data: completed lessons, planner, flashcards pessoais and assessments, favorites, notes, unsynced answers, and mock exam draft.</p>
+    <p>Baixe um arquivo JSON com o progresso sincronizado carregado nesta sessão e os dados locais desta conta, incluindo aulas concluídas, planejador, flashcards, favoritos, anotações, respostas pendentes e rascunho de simulado.</p>
     <div class="grid">
       <div class="card"><b>${favorites}</b><div class="m">favoritos locais</div></div>
       <div class="card"><b>${notes}</b><div class="m">anotações salvas</div></div>
@@ -1744,6 +1771,14 @@ function renderBackup(){
     <button type="button" class="p" onclick="downloadStudyBackup()">Baixar backup de estudos (.json)</button>
     <p id="backup-status" class="m" role="status" aria-live="polite"></p>
   </section>
+  <section class="card" id="archive-backup-restore">
+    <h3>Restaurar folhas do acervo oficial</h3>
+    <p>Use um backup exportado pela conta conectada. A importação preenche campos que ainda não têm registro neste navegador. Respostas e gabaritos já registrados são preservados, inclusive os campos deixados em branco.</p>
+    <label for="archive-backup-file">Arquivo de backup (.json)</label>
+    <input type="file" id="archive-backup-file" data-archive-file accept=".json,application/json" disabled>
+    <button type="button" data-archive-apply disabled>Importar campos faltantes</button>
+    <p class="m" role="status" data-archive-restore-status></p>
+  </section>
   <section class="card">
     <h3>O que você precisa saber</h3>
     <ul>
@@ -1751,10 +1786,11 @@ function renderBackup(){
       <li>O backup inclui apenas os dados disponíveis neste navegador e o progresso sincronizado recebido nesta sessão.</li>
       <li>Respostas na fila offline são incluídas separadamente; conecte-se à internet para sincronizar o progresso da conta.</li>
       <li>Respostas rejeitadas e o progresso nas provas oficiais também são incluídos. Respostas rejeitadas não entram nas estatísticas sincronizadas.</li>
-      <li>Este recurso cria um backup, mas ainda não permite restauração automática.</li>
+      <li>A restauração local está disponível para as folhas do acervo oficial. Os outros dados permanecem no arquivo de backup.</li>
       <li>Senhas, cookies, tokens de sessão e credenciais não são exportados.</li>
     </ul>
   </section>`);
+  void mountBackupRestore();
 }
 
 function go(v){

@@ -188,3 +188,86 @@ test("Acervo compara e sincroniza campos por escolha explícita", { timeout: 300
   assert.deepEqual(progress[paperId], { 1: { answer: "" }, 2: { answer: "B" }, 3: { answer: "E" } });
   assert.deepEqual(errors, []);
 });
+
+test("Acervo recupera campos de um backup exportado sem substituir edições", { timeout: 30000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const storageKey = "rota-uneb-official-exams-v1:teste-video";
+  const paperId = "uneb-2026:day1";
+  const errors = [];
+  const apiRequests = [];
+
+  async function open() {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    page.setDefaultTimeout(5000);
+    t.after(() => page.close());
+    page.on("pageerror", error => errors.push(error.stack));
+    page.on("request", request => {
+      const path = new URL(request.url()).pathname;
+      if (path.startsWith("/api/")) apiRequests.push(path);
+    });
+    await page.route("**/*", route => route.request().url().startsWith(origin + "/")
+      ? route.continue() : route.abort());
+    await page.goto(origin);
+    return page;
+  }
+
+  const first = await open();
+  await first.getByRole("button", { name: "Provas anteriores", exact: true }).click();
+  await first.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("D");
+  await first.getByLabel("Sua resposta à questão 2", { exact: true }).selectOption("B");
+  await first.getByLabel("Sua resposta à questão 3", { exact: true }).selectOption("C");
+  await first.getByRole("button", { name: "Exportar dados", exact: true }).click();
+  const [file] = await Promise.all([
+    first.waitForEvent("download"),
+    first.getByRole("button", { name: "Baixar backup de estudos (.json)", exact: true }).click()
+  ]);
+  const backup = await readFile(await file.path());
+
+  const second = await open();
+  await second.getByRole("button", { name: "Provas anteriores", exact: true }).click();
+  await second.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("A");
+  await second.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("");
+  await second.getByRole("button", { name: "Exportar dados", exact: true }).click();
+  const input = second.getByLabel("Arquivo de backup (.json)", { exact: true })
+    .and(second.locator("input:enabled"));
+  const apply = second.getByRole("button", { name: "Importar campos faltantes" });
+  const status = second.locator("[data-archive-restore-status]");
+  const updateFile = buffer => input.setInputFiles({ name: "backup.json", mimeType: "application/json", buffer });
+  const getProgress = () => second.evaluate(key => JSON.parse(localStorage.getItem(key)), storageKey);
+
+  await updateFile(Buffer.from(JSON.stringify({ ...JSON.parse(backup), account: "outra-conta" })));
+  await status.filter({ hasText: "conta conectada" }).waitFor();
+  assert.equal(await apply.isDisabled(), true);
+  await updateFile(backup);
+  await status.filter({ hasText: "2 para importar" }).waitFor();
+  assert.deepEqual((await getProgress())[paperId], { 1: { answer: "" } });
+
+  // Uma edição concorrente deve invalidar a revisão e exigir nova confirmação.
+  await second.evaluate(({ storageKey, paperId }) => {
+    const data = JSON.parse(localStorage.getItem(storageKey));
+    data[paperId][2] = { answer: "A" };
+    localStorage.setItem(storageKey, JSON.stringify(data));
+  }, { storageKey, paperId });
+  await apply.click();
+  await status.filter({ hasText: "O progresso local mudou." }).waitFor();
+  assert.deepEqual((await getProgress())[paperId], { 1: { answer: "" }, 2: { answer: "A" } });
+
+  await apply.click();
+  await status.filter({ hasText: "1 campo(s) importado(s)" }).waitFor();
+  await second.reload();
+  await second.getByRole("button", { name: "Provas anteriores", exact: true }).click();
+  assert.equal(await second.getByLabel("Sua resposta à questão 1", { exact: true }).inputValue(), "");
+  assert.equal(await second.getByLabel("Sua resposta à questão 2", { exact: true }).inputValue(), "A");
+  assert.equal(await second.getByLabel("Sua resposta à questão 3", { exact: true }).inputValue(), "C");
+  assert.ok(apiRequests.length >= 2);
+  assert.deepEqual([...new Set(apiRequests)], ["/api/me"]);
+  assert.deepEqual(errors, []);
+});
