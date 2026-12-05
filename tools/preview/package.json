@@ -1,0 +1,6 @@
+{
+  "name": "rota-uneb-preview",
+  "private": true,
+  "scripts": { "test": "node --test preview.test.mjs" },
+  "devDependencies": { "wrangler": "4.171.0" }
+}
