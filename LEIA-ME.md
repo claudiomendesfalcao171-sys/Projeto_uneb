@@ -1,42 +1,34 @@
-# Rota UNEB — Parte 4
+# Rota UNEB
 
-## O que esta entrega acrescenta
-- Painel de desempenho com tentativas registradas, aproveitamento geral e cobertura do banco.
-- Diagnóstico dos assuntos praticados, ordenados pelo menor aproveitamento.
-- Botão para iniciar um treino focado diretamente em cada assunto.
-- Recomendação do próximo passo com base no histórico disponível.
-- Mantém autenticação, correção no servidor, filtros, revisão espaçada, simulado e fila offline.
+Plataforma de preparação objetiva para o vestibular da UNEB. A interface é em português, com inglês como língua estrangeira. O projeto usa Cloudflare Pages, Pages Functions e D1.
 
-## Arquivos e caminhos no GitHub
-- `index.html`: substituir na raiz do repositório.
-- `functions/api/[[path]].js`: colocar neste caminho (crie as pastas `functions/api`).
-- `schema.sql`: referência do esquema completo; não é necessário executá-lo nesta parte.
-- `questoes.json`: manter na raiz, sem alterações.
+- `index.html` é a entrada da interface. `assets/` contém os módulos de aprendizagem.
+- `functions/api/[[path]].js` implementa a API e requer um binding D1 chamado `DB`.
+- Os JSONs da raiz contêm questões, aulas, matriz curricular, acervo oficial e catálogo audiovisual.
+- [AGENTS.md](AGENTS.md) registra o protocolo permanente. [PLANEJAMENTO.md](PLANEJAMENTO.md) é a referência para status e prioridades.
 
-## Atenção ao arquivo de API que aparece atualmente na raiz
-Na captura do repositório, `[[path]].js` aparece na raiz. Para Cloudflare Pages Functions, o endpoint `/api/...` deve ficar em `functions/api/[[path]].js`.
-1. Crie as pastas `functions/api` na raiz.
-2. Adicione nelas o arquivo `[[path]].js` fornecido neste pacote.
-3. Depois de confirmar que o deploy está funcionando, remova o antigo `[[path]].js` da raiz para evitar confusão. O arquivo na raiz não é o caminho convencional de Pages Functions.
+## Verificação local com Node 22
+
+```sh
+BASE_SHA="$(git rev-parse origin/main)" node --test tests/*.test.mjs
+npm --prefix tests/browser ci
+cd tests/browser
+npx playwright install chromium
+npm test
+```
+
+Em Linux, use `npx playwright install --with-deps chromium` se faltarem bibliotecas do navegador. Com Chromium de sistema disponível, use `CHROMIUM_PATH=/caminho/do/chromium npm test`. O teste abre a interface real em servidor efêmero, com sessão fictícia e sem acesso ao D1 ou ao YouTube. Confere a sala de aula e a persistência local em duas larguras de tela.
+
+## Integração
+
+1. Atualize as referências remotas e crie uma branch de trabalho a partir de `origin/main`.
+2. Execute as verificações locais. Abra um PR para `main` com resultados, limitações e forma de reversão.
+3. Exija os jobs `security-and-syntax` e `browser-videoaulas` do workflow **Automated checks** antes da integração. Atualize o PR com a base e repita a CI se a `main` mudar.
+4. No GitHub, use **Settings → Rules → Rulesets** ou **Settings → Branches** para exigir PR, os dois checks na base atualizada e bloquear force push e exclusão. Aplique a regra a administradores, sem exceção rotineira. Se os checks ainda não estiverem disponíveis na configuração, aguarde sua primeira execução no PR.
+5. Se precisar reverter uma alteração já integrada, crie um PR de reversão e valide a revisão. Para incidentes em produção, confirme o último deploy estável no Cloudflare antes de selecionar um rollback. Preserve o D1.
+
+A CI sozinha sinaliza falhas. O bloqueio de integração depende da regra efetivamente configurada no GitHub. Na verificação desta rodada a API não mostrou rulesets, e a consulta de proteção retornou HTTP 403 para a integração.
 
 ## Banco D1
-Esta parte não altera tabelas e não exige migração. Não apague nem recrie o banco. Se as migrações das partes anteriores ainda não foram aplicadas, siga a ordem indicada nas instruções dessas partes antes de testar respostas sincronizadas.
 
-## Testes
-Validação sintática do JavaScript embutido no HTML e da API. Não foi realizado teste de ponta a ponta em uma implantação Cloudflare Pages/D1 real.
-
-## Migração 3 — acervo oficial
-
-Aplique `migration_part3.sql` no D1 existente (`rota-uneb-db`) antes de ativar a sincronização da interface. O comando é aditivo e idempotente; não exclui tabelas nem altera XP ou histórico autoral. A API `/api/official-progress` usa versões por campo para rejeitar sobrescritas conflitantes e mantém respostas em branco como registros explícitos. Até a integração da interface, o acervo continua salvando localmente. Se a tabela estiver ausente, apenas a nova rota informa `OFFICIAL_MIGRATION_REQUIRED`; as demais funções permanecem independentes.
-
-## Migração 4 — perfil opcional
-
-Execute `migration_part4.sql` no D1 existente. É aditiva e pode ser repetida. A seção Minha conta permite enviar, carregar e limpar nome de exibição e objetivo na nuvem após confirmação. Foto permanece no navegador. Sem a migração, a conta local permanece utilizável; a rota de perfil informa `PROFILE_MIGRATION_REQUIRED`.
-
-## Planejamento estratégico e módulos audiovisuais
-
-Consulte `PLANEJAMENTO.md` para a ordem de desenvolvimento e `catalogo_videoaulas.json` para a estrutura inicial de trilhas baseada na matriz curricular. O catálogo começa sem vídeos: IDs e vínculos estão preparados, mas a curadoria e a conferência primária do edital permanecem pendentes.
-
-### Migração 5 — progresso audiovisual
-
-No D1 existente, execute o conteúdo de `migration_part5.sql` uma vez (pode repetir com segurança). A rota `/api/video-progress` prepara a sincronização por vídeo, com proteção por conta e versão. A interface de Videoaulas permite consultar a nuvem, comparar diferenças e escolher individualmente o registro local ou remoto. Aplicar a migração não envia automaticamente dados dos dispositivos. Sem migração, os registros locais continuam funcionando.
+Use `schema.sql` para banco novo. Em banco existente, confirme o estado do esquema e valide `migration_part1.sql` a `migration_part5.sql` em ambiente isolado antes de aplicar as pendências. As duas primeiras migrações dão suporte ao histórico de respostas, limites de autenticação e índices. As partes 3, 4 e 5 criam as tabelas do acervo oficial, do perfil opcional e do progresso audiovisual. Sem essas tabelas, as respectivas rotas indicam migração pendente. Antes de qualquer alteração remota, confirme o binding, o ambiente e a forma de recuperação.
