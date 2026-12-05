@@ -9,7 +9,7 @@ Plataforma de preparação objetiva para o vestibular da UNEB. A interface é em
 
 ## Navegação de estudo
 
-No celular, a barra inferior dá acesso direto a Início, Aulas, Videoaulas e Questões. Abra **Mais** para acessar Simulados, Provas anteriores e as preferências de exibição. No PC, a barra lateral reúne todas as seções. No Banco de questões, disciplina, assunto, dificuldade e quantidade ficam à vista. Abra **Mais filtros** para buscar por texto ou filtrar por área, fonte e prioridade. Os filtros ficam disponíveis enquanto a sessão está aberta e podem ser restaurados com **Limpar filtros**. Com um simulado salvo, o painel inicial mostra o progresso e oferece a retomada direta.
+No celular, a barra inferior dá acesso direto a Início, Aulas, Videoaulas e Questões. Abra **Mais** para acessar Simulados, Provas anteriores e as preferências de exibição. No PC, a barra lateral reúne todas as seções. No Banco de questões, disciplina, assunto, dificuldade e quantidade ficam à vista. Abra **Mais filtros** para buscar por texto ou filtrar por área, fonte e prioridade. Os filtros ficam disponíveis enquanto a sessão está aberta e podem ser restaurados com **Limpar filtros**. Com um simulado salvo, o painel inicial mostra o progresso e oferece a retomada direta. **Continue estudando** abre a última aula escrita ou videoaula selecionada nesta conta e neste navegador.
 
 ## Verificação local com Node 22
 

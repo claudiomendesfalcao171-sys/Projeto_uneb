@@ -91,6 +91,44 @@ test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular",
       await classroom.getByRole("heading", { name: "Teorema de Stevin", exact: true }).first().waitFor();
       assert.equal(await classroom.getByRole("button", { name: "Concluída · desmarcar" })
         .getAttribute("aria-pressed"), "true");
+
+      await openNavigation(page, "Aulas");
+      await page.getByRole("searchbox").fill("Porcentagem: parte, todo e variação");
+      const lessonTitle = "Porcentagem: parte, todo e variação";
+      await page.locator(".lesson-card").filter({ has: page.getByRole("heading", { name: lessonTitle, exact: true }) })
+        .getByRole("button", { name: /Estudar conteúdo/ }).click();
+      const lesson = page.locator(".written-lesson");
+      await lesson.getByRole("heading", { name: lessonTitle, level: 1 }).waitFor();
+      await lesson.getByText("Anotações", { exact: true }).click();
+      const notes = lesson.getByLabel("Anotações sobre a aula", { exact: true });
+      await notes.fill("Exemplo para revisar");
+      await lesson.getByRole("button", { name: "Marcar como concluída" }).click();
+      assert.equal(await lesson.getByRole("status").getByText("Aula concluída.").count(), 1);
+      assert.equal(await notes.inputValue(), "Exemplo para revisar");
+      if (viewport.width === 390) {
+        await page.evaluate(() => {
+          const key = "rota-uneb-classroom-v1:teste-video";
+          const saved = JSON.parse(localStorage.getItem(key));
+          delete saved.title;
+          localStorage.setItem(key, JSON.stringify(saved));
+        });
+      }
+
+      await page.reload();
+      const recent = page.getByRole("region", { name: "Continue estudando" });
+      await recent.getByRole("button", { name: /Retomar aula escrita.*Porcentagem/ }).click();
+      await lesson.getByRole("heading", { name: lessonTitle, level: 1 }).waitFor();
+      assert.equal(await lesson.getByRole("button", { name: "Marcar como concluída" }).getAttribute("aria-pressed"), "true");
+
+      await openNavigation(page, "Início");
+      const videoLabel = viewport.width === 390 ? /Retomar videoaula.*Última videoaula selecionada/ : /Retomar videoaula.*Teorema de Stevin/;
+      await recent.getByRole("button", { name: videoLabel }).click();
+      classroom = page.locator("#video-classroom");
+      const title = classroom.getByRole("heading", { name: "Teorema de Stevin", exact: true, level: 3 });
+      await title.waitFor();
+      assert.equal(await title.evaluate(heading => document.activeElement === heading), true);
+      assert.equal(await classroom.locator("iframe").count(), 0);
+
       await page.getByRole("button", { name: "Banco de questões", exact: true }).click();
       assert.ok(await page.locator("#topic option").count() > 1);
       assert.deepEqual(errors, []);

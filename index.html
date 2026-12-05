@@ -85,6 +85,16 @@ a,button,input,select,textarea,[tabindex]:not([tabindex="-1"]){scroll-margin-top
 .quick-title{font-size:.96em;font-weight:800;line-height:1.3}
 .quick-description{margin-top:4px;color:var(--mut);font-size:.81em;line-height:1.4}
 .quick-link{color:var(--az);font-weight:800}
+.recent-lessons h2{font-size:1.25rem;margin:0 0 8px}
+.recent-lessons-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px}
+.recent-lesson{min-height:68px;align-items:center}
+.written-lesson{max-width:840px;margin-inline:auto}
+.written-lesson :is(h2,h3){margin-top:1.25em}
+.written-lesson li+li{margin-top:.4em}
+.written-lesson button,.lesson-notes summary{min-height:44px}
+.lesson-notes summary{padding-block:10px;width:fit-content}
+.lesson-actions{margin-top:14px}
+#lesson-complete[aria-pressed="true"]{background:color-mix(in srgb,var(--ok) 12%,var(--card));border-color:var(--ok)}
 .dashboard-lower{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr);gap:14px}
 .dashboard-lower>.card{margin:0}
 .area-progress{margin:15px 0}
@@ -629,7 +639,34 @@ let EDITAL_MATRIX=null;
 let learnArea="All";
 let learnDiscipline="All";
 let learnSearch="";
-let currentLesson=null;
+function lastWrittenLessonKey(){return "rota-uneb-last-written-lesson-v1:"+encodeURIComponent(S.user)}
+function readLastWrittenLesson(){
+  try{
+    const id=localStorage.getItem(lastWrittenLessonKey());
+    return L.find(lesson=>lesson.id===id);
+  }catch{return undefined}
+}
+function readLastVideoLesson(){
+  try{
+    const cursor=JSON.parse(localStorage.getItem("rota-uneb-classroom-v1:"+encodeURIComponent(S.user))||"null");
+    if(typeof cursor?.moduleId!=="string"||!cursor.moduleId||typeof cursor.videoId!=="string"||!/^[\w-]{11}$/.test(cursor.videoId))return null;
+    return typeof cursor.title==="string"&&cursor.title.trim()?cursor.title.trim().slice(0,180):"Última videoaula selecionada";
+  }catch{return null}
+}
+function resumeWrittenLesson(){
+  const lesson=readLastWrittenLesson();
+  if(lesson)openLesson(lesson.id);
+  else navigateStudy("learn");
+}
+function recentLessonLinks(){
+  const written=readLastWrittenLesson(),video=readLastVideoLesson();
+  if(!written&&!video)return "";
+  const shortcut=(title,label,action,icon)=>`<button type="button" class="quick-card recent-lesson" onclick="${action}"><span class="quick-icon" aria-hidden="true">${icon}</span><span><span class="quick-title">${label}</span><span class="quick-description">${esc(title)}</span></span><span class="quick-link" aria-hidden="true">→</span></button>`;
+  return `<section class="recent-lessons" aria-labelledby="recent-lessons-title"><h2 id="recent-lessons-title">Continue estudando</h2><div class="recent-lessons-grid">
+    ${written?shortcut(written.title,"Retomar aula escrita","resumeWrittenLesson()",studyRoutes.learn[1]):""}
+    ${video?shortcut(video,"Retomar videoaula","navigateStudy('videos',{resumeClassroom:true})",studyRoutes.videos[1]):""}
+  </div></section>`;
+}
 function learnProgressKey(){return "rota-uneb-lessons-v1:"+encodeURIComponent(S.user||"anon")}
 function readLearnProgress(){try{const data=JSON.parse(localStorage.getItem(learnProgressKey())||"{}");return data&&typeof data==="object"&&!Array.isArray(data)?data:{}}catch{return {}}}
 function isLessonCompleted(id){return readLearnProgress()[id]===true}
@@ -1006,9 +1043,9 @@ const studyGroups=[
   ["Acompanhar",["prog","favorites","backup","account"]]
 ];
 const studyShortcuts=Object.keys(studyRoutes).filter(view=>studyRoutes[view][2]);
-function navigateStudy(view,filters){
+function navigateStudy(view,options){
   if(S.quiz?.finalizing)return;
-  go(view,filters);
+  go(view,options);
   focusStudyContent();
 }
 function focusStudyContent(){
@@ -1220,7 +1257,7 @@ async function loadVideoRecommendations(){
   if(active())target.innerHTML='<h3>Videoaulas recomendadas</h3><p role="alert">Não foi possível carregar as recomendações. Seus dados de estudo foram preservados.</p><button onclick="go(\'videos\')">Abrir catálogo</button>';
  }
 }
-async function renderVideoTrails(){
+async function renderVideoTrails(resumeClassroom=false){
  const owner=S.user;
  shell('<section class="card" id="video-trails-root"><h1>Videoaulas</h1><p role="status">Carregando trilhas de aprendizagem…</p></section>');
  const root=document.getElementById("video-trails-root");
@@ -1231,8 +1268,8 @@ async function renderVideoTrails(){
   const initial=videoTopicSelection?.owner===owner?videoTopicSelection:null;
   videoTopicSelection=null;
   mod.mountVideoTrails(root,catalog,{matrix:EDITAL_MATRIX,questions:Q,lessons:L,storage:localStorage,user:owner,isActive:active,api:API,initial,
-   onLesson:id=>{go("learn");openLesson(id)},
-   onPractice:q=>navigateStudy("study",{area:q.area,discipline:q.disciplina,topic:q.topic})
+   resumeClassroom,onLesson:openLesson,
+   onPractice:q=>navigateStudy("study",{filters:{area:q.area,discipline:q.disciplina,topic:q.topic}})
   });
  }catch(error){
   console.error("Rota UNEB: falha nas trilhas de vídeo",error);
@@ -1243,7 +1280,8 @@ async function renderVideoTrails(){
 function renderLearn(){
   const areas=["All",...AREAS];
   const disciplines=["All",...[...new Set(L.map(l=>l.disciplina))].sort((a,b)=>a.localeCompare(b,"pt-BR"))];
-  const completed=L.filter(l=>isLessonCompleted(l.id)).length;
+  const progress=readLearnProgress();
+  const completed=L.filter(l=>progress[l.id]===true).length;
   const percent=Math.round(completed/Math.max(1,L.length)*100);
   const term=learnSearch.trim().toLocaleLowerCase("pt-BR");
   const list=L.filter(l=>(learnArea==="All"||l.area===learnArea)&&(learnDiscipline==="All"||l.disciplina===learnDiscipline)&&(!term||[l.title,l.topic,l.summary,l.disciplina,...l.concepts].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
@@ -1259,7 +1297,7 @@ function renderLearn(){
       </div>
     </section>
     <div class="learn-results-heading"><div><p class="eyebrow">TRILHAS DE ESTUDO</p><h2>Conteúdo disponível</h2></div><span class="m">${list.length} de ${L.length} assuntos</span></div>
-    <div class="grid lesson-grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} questões relacionadas</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Estudar conteúdo"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
+    <div class="grid lesson-grid">${list.map(l=>{const done=progress[l.id]===true;const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} questões relacionadas</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Estudar conteúdo"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
     ${list.length?"":'<div class="card learn-empty"><h3>Nenhum conteúdo encontrado</h3><p class="m">Altere a área, disciplina ou termo de busca.</p><button onclick="learnArea=\u0027All\u0027;learnDiscipline=\u0027All\u0027;learnSearch=\u0027\u0027;renderLearn()">Limpar filtros</button></div>'}
     <p class="m learn-footnote">O progresso das aulas é salvo neste dispositivo, separado por conta. As respostas das questões continuam sincronizadas.</p>
   </div>`);
@@ -1291,14 +1329,28 @@ function lessonPractice(l){
       <ol>${review.solution.map(step=>`<li>${esc(step)}</li>`).join("")}</ol></details></section>`:"");
 }
 function openLesson(id){
-  const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
+  const l=L.find(x=>x.id===id);
+  if(!l)return navigateStudy("learn");
+  S.view="learn";
+  try{localStorage.setItem(lastWrittenLessonKey(),id)}catch{}
   const done=isLessonCompleted(id);
   const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;
-  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos assuntos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questões relacionadas</p><h2>${esc(l.title)}</h2><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
+  shell(`<article class="card written-lesson"><button type="button" onclick="navigateStudy('learn')">← Voltar aos assuntos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questões relacionadas</p><h1>${esc(l.title)}</h1><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h2>Conceitos essenciais</h2><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h2>Exemplo resolvido</h2><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
   ${lessonPractice(l)}
-  ${noteEditor("lesson:"+l.id,"Notes for this lesson")}<div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Mark as incomplete":"Mark as complete"}</button></div><p class="m" role="status">${done?"This lesson is marked as completed.":"Mark this lesson as completed when you finish studying."}</p></div>`);
+  <details class="lesson-notes"><summary>Anotações</summary>${noteEditor("lesson:"+l.id,"Anotações sobre a aula")}</details><div class="row lesson-actions">${related?`<button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button>`:""}<button type="button" id="lesson-complete" aria-pressed="${done}" onclick="toggleLessonCompleted('${esc(l.id)}')">Marcar como concluída</button></div><p class="m" id="lesson-completion-status" role="status">${done?"Aula concluída.":""}</p></article>`);
+  focusStudyContent();
 }
-function toggleLessonCompleted(id){const next=!isLessonCompleted(id);if(!setLessonCompleted(id,next)){alert("Unable to save progress on this device. Check your browser storage.");return}openLesson(id)}
+function toggleLessonCompleted(id){
+  const next=!isLessonCompleted(id);
+  const button=$("#lesson-complete"),status=$("#lesson-completion-status");
+  if(!button||!status)return;
+  if(!setLessonCompleted(id,next)){
+    status.textContent="Não foi possível salvar a conclusão. Confira o espaço disponível no navegador.";
+    return;
+  }
+  button.setAttribute("aria-pressed",String(next));
+  status.textContent=next?"Aula concluída.":"Aula marcada como pendente.";
+}
 function dueList(){return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.due<=Date.now()})}
 function errorList(){
   return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.n>r.c})
@@ -1624,7 +1676,7 @@ function plannerOpenTask(date,index){
   if(!task)return;
   if(task.type==="review"){go("review");return}
   if(task.type==="lesson"){openLesson(task.ref);return}
-  if(task.type==="practice")navigateStudy("study",{area:task.ref});
+  if(task.type==="practice")navigateStudy("study",{filters:{area:task.ref}});
 }
 function renderPlanner(){
   const settings=readPlanner(),plan=settings.plan;
@@ -1910,14 +1962,15 @@ function renderBackup(){
   void mountBackupRestore();
 }
 
-function go(v,filters){
+function go(v,options={}){
   if(S.quiz?.finalizing)return;
   if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
   S.view=v;S.quiz=null;
   if(v==="home"){
     const accs=AREAS.map(a=>[a,areaAcc(a)]).filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1]);
     const weak=accs[0],due=dueList().length,hoje=S.d.log[today()]||0;
-    const completedLessons=L.filter(l=>isLessonCompleted(l.id)).length;
+    const progress=readLearnProgress();
+    const completedLessons=L.filter(l=>progress[l.id]===true).length;
     const draft=readSimDraft();
     const pendingSim=draft?summarizeSimDraft(draft):null;
     const recommendation=pendingSim
@@ -1935,6 +1988,7 @@ function go(v,filters){
     shell(`<div class="dashboard">
       <div class="dashboard-heading"><h1>Painel de estudos</h1><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>
       <section class="dashboard-hero"><div class="hero-copy"><h2>${heroTitle}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${heroAction}">${heroLabel}</button><button class="hero-secondary" onclick="navigateStudy('${secondaryView}')">${secondaryLabel}</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
+      ${recentLessonLinks()}
       <div class="dashboard-metrics">
         <article class="metric-card"><span class="metric-icon" aria-hidden="true">✓</span><div class="n">${hoje}</div><div class="m">Questões hoje</div></article>
         <article class="metric-card"><span class="metric-icon" aria-hidden="true">↗</span><div class="n">${S.d.streak}</div><div class="m">Dias consecutivos</div></article>
@@ -1952,7 +2006,7 @@ function go(v,filters){
   if(v==="account")renderAccount();
   if(v==="plan")renderPlanner();
   if(v==="learn")renderLearn();
-  if(v==="videos")void renderVideoTrails();
+  if(v==="videos")void renderVideoTrails(options.resumeClassroom===true);
   if(v==="formulas")renderFormulas();
   if(v==="glossary")renderGlossary();
   if(v==="favorites")renderFavorites();
@@ -1989,7 +2043,7 @@ function go(v,filters){
     ${renderCoverageMatrix()}
   </div>`);
     const previous=S.studyFilters?.owner===S.user?S.studyFilters.values:undefined;
-    applyStudyFilters(filters??previous);
+    applyStudyFilters(options.filters??previous);
   }
   if(v==="review")renderReview();
   if(v==="sim")renderSimSetup();
@@ -2373,7 +2427,7 @@ function prog(){
       <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} vistas</span></div>
       <div class="m">${v.avgSeconds==null?"Average time unavailable":"Average time: "+(v.avgSeconds<60?Math.round(v.avgSeconds)+" s":Math.floor(v.avgSeconds/60)+" min "+Math.round(v.avgSeconds%60)+" s")+" per question"}</div>
       <div class="bar"><i style="width:${v.acc==null?0:Math.round(v.acc*100)}%"></i></div>
-      <button style="margin-top:7px" onclick="navigateStudy('study',${esc(JSON.stringify({area:v.area,discipline:v.discipline}))})">Praticar disciplina</button>
+      <button style="margin-top:7px" onclick="navigateStudy('study',${esc(JSON.stringify({filters:{area:v.area,discipline:v.discipline}}))})">Praticar disciplina</button>
     </div>`).join("")}</div>`;
 
   const T={};

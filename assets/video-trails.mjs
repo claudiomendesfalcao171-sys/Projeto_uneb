@@ -202,4 +202,5 @@ export function mountVideoTrails(root,catalog,options){
  library=mountVideoLibrary(root.querySelector("#video-personal-library"),catalog,{storage:options.storage,user:options.user,active:options.isActive,getProgress:()=>progress,onOpen:openCourseModule,onChange:()=>classroom?.refresh()});
  reviewCenter=mountReviewCenter(root.querySelector("#video-review-center"),catalog,{storage:options.storage,user:options.user,active:options.isActive,getProgress:()=>progress,topicResources:t=>topicResources(t,options.matrix,options.questions,options.lessons),onOpen:openCourseModule,onPractice:id=>{const t=catalog.topics.get(id);if(!t)return;const r=topicResources(t,options.matrix,options.questions,options.lessons);if(r.questions.length)options.onPractice(r.questions[0]);},onAssessment:id=>{const m=catalog.modules.find(x=>x.id===id);if(m){directory?.show(m.discipline);classroom?.openAssessment(id);}}});
  mountPriorities(root.querySelector("#video-curricular-priorities"),catalog,{active:options.isActive||(()=>true),onModule:openCourseModule});
+ if(options.resumeClassroom)classroom.resume();
 }
