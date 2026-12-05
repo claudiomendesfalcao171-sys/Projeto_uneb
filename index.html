@@ -1740,7 +1740,8 @@ function go(v){
   if(v==="glossary")renderGlossary();
   if(v==="favorites")renderFavorites();
   if(v==="flash")renderFlashcards(); 
-  if(v==="study")shell(`<div class="study-page">
+  if(v==="study"){
+    shell(`<div class="study-page">
     <div class="study-heading"><div><p class="eyebrow">TREINO PERSONALIZADO</p><h1>Banco de questões</h1><p class="m">Encontre questões alinhadas ao edital, escolha o foco do treino e receba feedback.</p></div><div class="study-total"><b>${Q.length}</b><span>questões no banco</span></div></div>
     <div class="study-stats">
       <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b><span>Oficiais da UNEB</span></div>
@@ -1766,6 +1767,7 @@ function go(v){
     ${renderCoverageMatrix()}
   </div>`);
     fillTopics();updatePoolCount();
+  }
   if(v==="review")renderReview();
   if(v==="sim")renderSimSetup();
   if(v==="prog")prog();
