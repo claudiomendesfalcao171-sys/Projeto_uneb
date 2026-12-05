@@ -14,13 +14,23 @@ const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;
 export function isVerifiedVideo(v){
  return !!v&&youtubePattern.test(v.youtubeId||"")&&v.status==="verified"&&v.free===true&&typeof v.title==="string"&&!!v.title.trim()&&typeof v.channel==="string"&&!!v.channel.trim()&&(v.durationSeconds===null||(Number.isInteger(v.durationSeconds)&&v.durationSeconds>0))&&/^\d{4}-\d{2}-\d{2}$/.test(v.checkedAt||"")&&["principal","reforco","revisao","exercicios"].includes(v.role);
 }
+function validatedVideos(entries,context){
+ const videos=entries.filter(isVerifiedVideo);
+ const seen=new Set();
+ for(const {youtubeId} of videos){
+  if(seen.has(youtubeId))throw Error(`${context} — ID de vídeo repetido no mesmo registro: ${youtubeId}.`);
+  seen.add(youtubeId);
+ }
+ const main=videos.filter(v=>v.role==="principal");
+ if(main.length>1)throw Error(`${context} — no máximo um vídeo principal verificado; encontrados: ${main.map(v=>v.youtubeId).join(", ")}.`);
+ return videos;
+}
 export function prepareCatalog(raw){
  if(raw?.schemaVersion!==1||!Array.isArray(raw.modules)||!Array.isArray(raw.topics))throw Error("Catálogo inválido.");
  const topics=new Map(),ids=new Set();
  for(const t of raw.topics){
   if(!t||!idPattern.test(t.id||"")||topics.has(t.id)||typeof t.discipline!=="string"||typeof t.topic!=="string"||!Array.isArray(t.videos))throw Error("Assunto inválido.");
-  const videos=t.videos.filter(isVerifiedVideo);
-  if(new Set(videos.map(v=>v.youtubeId)).size!==videos.length||videos.filter(v=>v.role==="principal").length>1)throw Error("Vídeos duplicados.");
+  const videos=validatedVideos(t.videos,`Assunto "${t.topic}" (${t.id})`);
   topics.set(t.id,{id:t.id,discipline:t.discipline,topic:t.topic,videos});
  }
  const referenced=new Set();
@@ -51,8 +61,7 @@ export function prepareCatalog(raw){
  const reading=raw.literaryReading?.works??[];
  if(!Array.isArray(reading)||new Set(reading.map(w=>w.id)).size!==reading.length||reading.some(w=>!idPattern.test(w.id||"")||typeof w.title!=="string"||typeof w.author!=="string"||!Array.isArray(w.videos)))throw Error("Lista literária inválida.");
  const works=reading.map(w=>{
-  const videos=w.videos.filter(isVerifiedVideo);
-  if(new Set(videos.map(v=>v.youtubeId)).size!==videos.length||videos.filter(v=>v.role==="principal").length>1)throw Error("Vídeos literários duplicados.");
+  const videos=validatedVideos(w.videos,`Obra "${w.title}" (${w.id})`);
   return {...w,videos};
  });
  const literarySources=(raw.literaryReading?.curationSources??[]).filter(s=>s&&s.status==="source-discovery"&&typeof s.title==="string"&&typeof s.note==="string"&&s.announcementUrl==="https://www.ba.gov.br/educacao/noticias/2024-10/556/uneb-realiza-projeto-de-leituras-de-obras-comentadas-do-vestibular-2025"&&s.channelUrl==="https://www.youtube.com/@pro-reitoriadeensinodegrad2601");
@@ -105,13 +114,13 @@ export function mountVideoTrails(root,catalog,options){
  try{progress=readVideoProgress(options.storage,options.user)}catch{progressError="Não foi possível ler o progresso local. O registro original foi preservado."}
  const completion=()=>videoCompletion(catalog,progress);
  const literary=literaryCoverage(catalog);
- const renderResources=videos=>videos.map(v=>'<article class="video-resource"><div><span class="m">'+roles[v.role]+' · '+(v.durationSeconds===null?'duração não confirmada':(v.durationApproximate?'aprox. ':'')+duration(v.durationSeconds))+'</span><h4>'+esc(v.title)+'</h4><p class="m">'+esc(v.channel)+' · metadados conferidos em '+esc(v.checkedAt)+'</p>'+(v.scopeNote?'<p class="m">'+esc(v.scopeNote)+'</p>':'')+'</div><div class="row"><button type="button" data-play="'+esc(v.youtubeId)+'">Reproduzir aqui</button><a href="https://www.youtube.com/watch?v='+esc(v.youtubeId)+'" target="_blank" rel="noopener noreferrer">Abrir no YouTube</a>'+playlistLink(v)+'<button type="button" data-complete="'+esc(v.youtubeId)+'" aria-pressed="'+String(progress[v.youtubeId]===true)+'" '+(progressError?'disabled':'')+'>'+(progress[v.youtubeId]===true?'Concluída · desmarcar':'Marcar como concluída')+'</button></div><div class="video-player" hidden></div></article>').join("");
+ const renderResources=videos=>videos.map(v=>'<article class="video-resource"><div><span class="m">'+roles[v.role]+' · '+(v.durationSeconds===null?'duração não confirmada':(v.durationApproximate?'aprox. ':'')+duration(v.durationSeconds))+'</span><h4>'+esc(v.title)+'</h4><p class="m">'+esc(v.channel)+' · '+(v.verificationLevel==="educational-reference"?"referência educacional conferida em ":"metadados conferidos em ")+esc(v.checkedAt)+'</p>'+(v.scopeNote?'<p class="m">'+esc(v.scopeNote)+'</p>':'')+'</div><div class="row"><button type="button" data-play="'+esc(v.youtubeId)+'">Reproduzir aqui</button><a href="https://www.youtube.com/watch?v='+esc(v.youtubeId)+'" target="_blank" rel="noopener noreferrer">Abrir no YouTube</a>'+playlistLink(v)+'<button type="button" data-complete="'+esc(v.youtubeId)+'" aria-pressed="'+String(progress[v.youtubeId]===true)+'" '+(progressError?'disabled':'')+'>'+(progress[v.youtubeId]===true?'Concluída · desmarcar':'Marcar como concluída')+'</button></div><div class="video-player" hidden></div></article>').join("");
  root.innerHTML='<div class="video-page"><div class="section-heading"><div><p class="eyebrow">TRILHAS DE APRENDIZAGEM</p><h1>Videoaulas</h1><p class="m">Estude por disciplina, eixo e assunto, com aulas gratuitas selecionadas.</p></div></div>'+
  '<section class="card course-directory" id="video-course-directory"></section>'+
  '<details class="card" id="video-personal-library"><summary>Minha biblioteca — favoritos e anotações</summary></details>'+
  '<details class="card" id="video-review-center"><summary>Minha revisão — recomendações pelas avaliações</summary></details>'+
  '<section class="card video-classroom" id="video-classroom"></section>'+
- '<div class="grid video-metrics">'+[["Módulos",counts.modules],["Assuntos catalogados",counts.topics],["Assuntos com aula inicial",counts.covered+"/"+counts.topics],["Vídeos com metadados conferidos",counts.videos]].map(([label,n])=>'<article class="card"><div class="n">'+n+'</div><div class="m">'+label+'</div></article>').join("")+'</div>'+
+ '<div class="grid video-metrics">'+[["Módulos",counts.modules],["Assuntos catalogados",counts.topics],["Assuntos com aula inicial",counts.covered+"/"+counts.topics],["Vídeos disponíveis no catálogo",counts.videos]].map(([label,n])=>'<article class="card"><div class="n">'+n+'</div><div class="m">'+label+'</div></article>').join("")+'</div>'+
  '<section class="card"><h2>Meu progresso em videoaulas</h2><p id="video-completion" role="status"></p><div class="bar"><i id="video-progress-bar" style="width:0%"></i></div><p class="m">Marque a aula como concluída após estudar. Abrir um vídeo não registra conclusão. O progresso fica neste dispositivo, separado por conta e sem alterar XP.</p><p id="video-progress-status" class="m" role="status">'+esc(progressError)+'</p><details id="video-sync"><summary>Sincronizar entre dispositivos</summary><p class="m">Compare os registros antes de escolher qual manter. Nenhum dado é enviado ou substituído automaticamente.</p><button type="button" data-sync-load>Consultar progresso na nuvem</button><p class="m" data-sync-status role="status"></p><div data-sync-list></div></details></section>'+
  '<details class="card" id="video-curricular-priorities"><summary>Prioridades de estudo — incidência histórica da UNEB</summary></details>'+
  '<details class="card" id="video-catalog-browser"><summary>Explorar catálogo completo e buscar assuntos</summary><section><p class="m">Estrutura derivada da matriz curricular atual; a conferência integral do edital ainda está pendente. Só são exibidos vídeos gratuitos com metadados verificados. Isso não significa que toda a aula foi assistida ou todo o objetivo curricular foi coberto. Ausência de vídeo não significa ausência do assunto no edital.</p><div class="video-filters">'+
