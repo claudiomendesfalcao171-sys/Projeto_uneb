@@ -153,7 +153,13 @@
       "Contradomínio: conjunto de chegada definido para a função.",
       "Imagem: valores que a função efetivamente assume.",
       "Em f(x), x é a variável independente e f(x) representa o valor associado.",
-      "No gráfico, cada valor de x deve corresponder a um único y para representar uma função."
+      "No gráfico, cada valor de x deve corresponder a um único y para representar uma função.",
+      "Função modular: |u| = u quando u ≥ 0 e |u| = −u quando u < 0. Exemplo: |x − 2| = 3 implica x = 5 ou x = −1.",
+      "Função exponencial: f(x) = a^x, com a > 0 e a ≠ 1. O domínio é R e a imagem é (0, +∞). É crescente se a > 1 e decrescente se 0 < a < 1.",
+      "Função logarítmica: log_a(x) = y equivale a a^y = x, com x > 0, a > 0 e a ≠ 1. Exemplo: log_2(8) = 3.",
+      "Inequações exponenciais e logarítmicas: ao comparar expressões de mesma base entre 0 e 1, inverta o sentido da desigualdade; para base maior que 1, mantenha-o. Verifique o domínio dos logaritmos.",
+      "Exemplo de inequação modular: |x − 2| < 3 equivale a −3 < x − 2 < 3, portanto −1 < x < 5.",
+      "Exemplo de inequação logarítmica: log_2(x − 1) ≥ 2 exige x > 1 e x − 1 ≥ 4, portanto x ≥ 5."
     ],
     "example": "Considere f(x) = 2x + 3. Determine a imagem de 4.",
     "solution": [
