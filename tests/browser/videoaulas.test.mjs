@@ -7,6 +7,15 @@ import { chromium } from "playwright";
 const root = new URL("../../", import.meta.url);
 const mimeTypes = { html: "text/html", json: "application/json", mjs: "text/javascript" };
 
+
+async function openNavigation(page, name) {
+  await page.locator("#main-content").waitFor();
+  const destination = page.getByRole("button", { name, exact: true });
+  const more = page.getByRole("button", { name: "Mais", exact: true });
+  if (!await destination.isVisible() && await more.isVisible()) await more.click();
+  await destination.click();
+}
+
 function localServer() {
   return createServer(async (req, res) => {
     const { pathname } = new URL(req.url, "http://localhost");
@@ -135,7 +144,7 @@ test("Acervo compara e sincroniza campos por escolha explícita", { timeout: 300
     return route.fulfill({ json: { saved: true, user: "teste-video", current } });
   });
   await page.goto(origin);
-  await page.getByRole("button", { name: "Provas anteriores", exact: true }).click();
+  await openNavigation(page, "Provas anteriores");
   await page.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("D");
   await page.getByLabel("Sua resposta à questão 3", { exact: true }).selectOption("E");
   assert.equal(reads, 0);
@@ -220,11 +229,11 @@ test("Acervo recupera campos de um backup exportado sem substituir edições", {
   }
 
   const first = await open();
-  await first.getByRole("button", { name: "Provas anteriores", exact: true }).click();
+  await openNavigation(first, "Provas anteriores");
   await first.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("D");
   await first.getByLabel("Sua resposta à questão 2", { exact: true }).selectOption("B");
   await first.getByLabel("Sua resposta à questão 3", { exact: true }).selectOption("C");
-  await first.getByRole("button", { name: "Exportar dados", exact: true }).click();
+  await openNavigation(first, "Exportar dados");
   const [file] = await Promise.all([
     first.waitForEvent("download"),
     first.getByRole("button", { name: "Baixar backup de estudos (.json)", exact: true }).click()
@@ -232,10 +241,10 @@ test("Acervo recupera campos de um backup exportado sem substituir edições", {
   const backup = await readFile(await file.path());
 
   const second = await open();
-  await second.getByRole("button", { name: "Provas anteriores", exact: true }).click();
+  await openNavigation(second, "Provas anteriores");
   await second.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("A");
   await second.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("");
-  await second.getByRole("button", { name: "Exportar dados", exact: true }).click();
+  await openNavigation(second, "Exportar dados");
   const input = second.getByLabel("Arquivo de backup (.json)", { exact: true })
     .and(second.locator("input:enabled"));
   const apply = second.getByRole("button", { name: "Importar campos faltantes" });
@@ -263,11 +272,122 @@ test("Acervo recupera campos de um backup exportado sem substituir edições", {
   await apply.click();
   await status.filter({ hasText: "1 campo(s) importado(s)" }).waitFor();
   await second.reload();
-  await second.getByRole("button", { name: "Provas anteriores", exact: true }).click();
+  await openNavigation(second, "Provas anteriores");
   assert.equal(await second.getByLabel("Sua resposta à questão 1", { exact: true }).inputValue(), "");
   assert.equal(await second.getByLabel("Sua resposta à questão 2", { exact: true }).inputValue(), "A");
   assert.equal(await second.getByLabel("Sua resposta à questão 3", { exact: true }).inputValue(), "C");
   assert.ok(apiRequests.length >= 2);
   assert.deepEqual([...new Set(apiRequests)], ["/api/me"]);
   assert.deepEqual(errors, []);
+});
+
+test("Navegação, treino e simulados se adaptam ao espaço disponível", { timeout: 60000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+  const origin = "http://127.0.0.1:" + server.address().port;
+
+  for (const width of [320, 390, 768, 1440]) {
+    await t.test("largura " + width, { timeout: 15000 }, async t => {
+      const height = width < 761 ? 700 : 900;
+      const page = await browser.newPage({ viewport: { width, height }, colorScheme: width === 320 ? "dark" : "light" });
+      t.after(() => page.close());
+      page.setDefaultTimeout(4500);
+      const errors = [];
+      page.on("pageerror", error => errors.push(error.message));
+      await page.route("**/*", route => route.request().url().startsWith(origin + "/")
+        ? route.continue() : route.abort());
+      await page.goto(origin);
+      const content = page.locator("#main-content");
+      const mainMenu = page.locator("#app-menu");
+      const shortcuts = page.locator(".app-shortcuts");
+      const more = shortcuts.getByRole("button", { name: "Mais" });
+      const hasNoHorizontalScroll = async () => assert.equal(await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth), true);
+
+      await content.getByRole("heading", { name: "Painel de estudos" }).waitFor();
+      await hasNoHorizontalScroll();
+      if (width < 761) {
+        assert.equal(await mainMenu.isVisible(), false);
+        assert.equal(await shortcuts.getByRole("button").count(), 5);
+        const bounds = await shortcuts.boundingBox();
+        assert.equal(Math.round(bounds.y + bounds.height), height);
+        for (const target of await shortcuts.getByRole("button").all()) {
+          assert.ok((await target.boundingBox()).height >= 44);
+        }
+        await more.press("Enter");
+        assert.equal(await more.getAttribute("aria-expanded"), "true");
+        assert.equal(await page.evaluate(() => document.activeElement.textContent.includes("Plano de estudos")), true);
+        await page.keyboard.press("Escape");
+        assert.equal(await mainMenu.isVisible(), false);
+        assert.equal(await more.evaluate(button => button === document.activeElement), true);
+        await more.click();
+      } else {
+        assert.equal(await shortcuts.isVisible(), false);
+        const side = await mainMenu.boundingBox();
+        const body = await content.boundingBox();
+        assert.ok(side.x + side.width < body.x);
+        assert.ok(side.y + side.height < height);
+      }
+      await mainMenu.getByText("Preferências de exibição", { exact: true }).click();
+      const initialFont = await page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize));
+      await mainMenu.getByRole("button", { name: "Aumentar tamanho do texto" }).click();
+      assert.ok(await page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize)) > initialFont);
+      await mainMenu.getByRole("button", { name: "Modo foco" }).click();
+      assert.equal(await mainMenu.isVisible(), false);
+      assert.equal(await shortcuts.isVisible(), false);
+      await page.getByRole("button", { name: "Sair do modo foco" }).click();
+      if (width < 761) assert.equal(await more.getAttribute("aria-expanded"), "false");
+
+      const questionNav = page.getByRole("button", { name: "Banco de questões", exact: true });
+      await questionNav.click();
+      assert.equal(await questionNav.getAttribute("aria-current"), "page");
+      assert.equal(await content.evaluate(section => section === document.activeElement), true);
+      const filters = content.getByText("Mais filtros", { exact: true });
+      const area = page.getByLabel("Área", { exact: true });
+      assert.equal(await area.isVisible(), false);
+      await filters.click();
+      await area.selectOption("Matemática");
+      await filters.click();
+      await page.getByLabel("Disciplina", { exact: true }).selectOption("Matemática");
+      await page.getByLabel("Número de questões").selectOption("5");
+      await page.getByRole("button", { name: "Iniciar treino", exact: true }).click();
+      await content.getByText("Questão 1 de 5", { exact: true }).waitFor();
+      assert.equal(await content.getByRole("progressbar", { name: "Progresso do treino" }).getAttribute("aria-valuenow"), "1");
+      const options = content.locator("#opts button");
+      assert.ok(await options.count() >= 4);
+      assert.ok((await options.first().boundingBox()).height >= 44);
+      await options.first().click();
+      await content.locator("#fb .exp").waitFor();
+      await content.getByRole("button", { name: "Próxima", exact: true }).click();
+      await content.getByText("Questão 2 de 5", { exact: true }).waitFor();
+      assert.equal(await page.evaluate(() => window.scrollY), 0);
+      await hasNoHorizontalScroll();
+
+      await openNavigation(page, "Simulados");
+      const start = content.getByRole("button", { name: "Iniciar simulado", exact: true });
+      assert.ok((await start.boundingBox()).y < height);
+      assert.equal(await content.getByRole("link", { name: "Portal oficial do vestibular UNEB e edições anteriores" }).isVisible(), false);
+      await start.click();
+      const exam = content.locator(".practice-card");
+      const palette = content.locator(".exam-sidebar");
+      await palette.getByRole("heading", { name: "Navegação da prova" }).waitFor();
+      assert.equal((await palette.boundingBox()).x > (await exam.boundingBox()).x, width >= 1100);
+      if (width < 1100) assert.ok((await palette.boundingBox()).y > (await exam.boundingBox()).y);
+      await exam.locator("#opts button").first().click();
+      assert.equal(await exam.locator("#opts button").first().getAttribute("aria-pressed"), "true");
+      await content.getByRole("button", { name: "Próxima", exact: true }).click();
+      await content.getByText(/questão 2 de 10/).waitFor();
+      await openNavigation(page, "Simulados");
+      await content.getByRole("button", { name: "Retomar simulado" }).click();
+      await content.getByText(/questão 2 de 10/).waitFor();
+      await hasNoHorizontalScroll();
+      assert.deepEqual(errors, []);
+    });
+  }
 });

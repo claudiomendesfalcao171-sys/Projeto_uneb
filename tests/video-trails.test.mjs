@@ -40,7 +40,7 @@ test("relação com aulas e questões respeita disciplina e assunto",()=>{
 });
 test("página de videoaulas é carregada sob demanda e integra o menu",()=>{
  const app=readFileSync(new URL("../index.html",import.meta.url),"utf8");
- assert.ok(app.includes('["videos","Videoaulas"]'));
+ assert.ok(app.includes('videos:["Videoaulas"'));
  assert.ok(app.includes('if(v==="videos")void renderVideoTrails()'));
  assert.ok(app.includes('await import("/assets/video-trails.mjs")'));
 });

@@ -272,7 +272,7 @@ test("idioma do documento, login e navegação em português",()=>{
   assert.match(app, /<title>Rota UNEB — Preparação para o vestibular<\/title>/);
   assert.match(app, /Ir para o conteúdo principal/);
   assert.match(app, /Prepare-se para a UNEB com um plano adaptado a você/);
-  for(const label of ["Visão geral","Aprendizagem","Prática","Progresso","Biblioteca","Banco de questões","Provas anteriores","Exportar dados","Minha conta"])assert.ok(app.includes(label),label);
+  for(const label of ["Estudar","Praticar","Consultar","Acompanhar","Banco de questões","Provas anteriores","Exportar dados","Minha conta"])assert.ok(app.includes(label),label);
 });
 
 test("rejeição definitiva preserva a resposta e libera a próxima", async () => {

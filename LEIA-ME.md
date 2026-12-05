@@ -7,6 +7,10 @@ Plataforma de preparação objetiva para o vestibular da UNEB. A interface é em
 - Os JSONs da raiz contêm questões, aulas, matriz curricular, acervo oficial e catálogo audiovisual.
 - [AGENTS.md](AGENTS.md) registra o protocolo permanente. [PLANEJAMENTO.md](PLANEJAMENTO.md) é a referência para status e prioridades.
 
+## Navegação de estudo
+
+No celular, a barra inferior dá acesso direto a Início, Aulas, Videoaulas e Questões. Abra **Mais** para acessar Simulados, Provas anteriores e as preferências de exibição. No PC, a barra lateral reúne todas as seções. No Banco de questões, disciplina, assunto, dificuldade e quantidade ficam à vista. Abra **Mais filtros** para buscar por texto ou filtrar por área, fonte e prioridade.
+
 ## Verificação local com Node 22
 
 ```sh
@@ -17,7 +21,7 @@ npx playwright install chromium
 npm test
 ```
 
-Em Linux, use `npx playwright install --with-deps chromium` se faltarem bibliotecas do navegador. Com Chromium de sistema disponível, use `CHROMIUM_PATH=/caminho/do/chromium npm test`. O teste abre a interface real em servidor efêmero, com sessão fictícia e sem acesso ao D1 ou ao YouTube. Confere a sala de aula e a persistência local em duas larguras de tela.
+Em Linux, use `npx playwright install --with-deps chromium` se faltarem bibliotecas do navegador. Com Chromium de sistema disponível, use `CHROMIUM_PATH=/caminho/do/chromium npm test`. O teste abre a interface real em servidor efêmero, com sessão fictícia e sem acesso ao D1 ou ao YouTube. Confere Videoaulas, Provas anteriores, navegação, treino e retomada de simulados, com cenários a 320, 390, 768 e 1440 px.
 
 ## Integração
 

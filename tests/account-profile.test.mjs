@@ -24,7 +24,7 @@ test("foto permite apenas JPEG local e rejeita conteúdo externo ou executável"
  assert.equal(f.normalizeProfile({photo:"data:image/jpeg;base64,AAAA"}).photo,"data:image/jpeg;base64,AAAA");
 });
 test("seção de conta está integrada à navegação e tem controles de privacidade",()=>{
- assert.ok(app.includes('["account","Minha conta"]'));
+ assert.ok(app.includes('account:["Minha conta"'));
  assert.ok(app.includes('if(v==="account")renderAccount()'));
  assert.ok(app.includes('onclick="removeProfilePhoto()"'));
  assert.ok(app.includes('onclick="clearProfile()"'));
