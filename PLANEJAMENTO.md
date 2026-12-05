@@ -6,7 +6,7 @@ O objetivo é preparar para a prova objetiva da UNEB com questões oficiais, tre
 |---|---|---|
 | P0 | Corrigir Videoaulas e controlar a integração | Catálogo e sala de aula carregam. Uma aula principal por assunto. Capítulos e IDs preservados. Suíte automatizada e teste no navegador aprovados. Branch protegida por PR e checks obrigatórios. |
 | P1 | Tornar o deploy verificável e reversível | Prévia Pages com D1 isolado, migrações testadas em instalação e atualização, smoke tests de conta e estudo, SHA publicado identificável e rollback documentado. |
-| P1 | Preservar progresso entre dispositivos | Validar a sincronização explícita do acervo na prévia hospedada, automatizar conflitos resolvíveis de vídeo e validar exportação/restauração antes de estender a sincronização a outros recursos locais. |
+| P1 | Preservar progresso entre dispositivos | Validar a sincronização explícita do acervo na prévia hospedada, automatizar conflitos resolvíveis de vídeo e validar o ciclo de exportação e restauração das folhas e planejar a recuperação dos demais dados locais. |
 | P1 | Validar um piloto pedagógico | Confirmar edital e obras na fonte primária. Para objetivos escolhidos, conferir teoria, exemplo, prática e revisão. Medir cobertura por objetivo e registrar as lacunas. |
 | P2 | Expandir acervo, curadoria e diagnóstico | Conferir gabarito final e versão por caderno. Vincular resoluções exatas, priorizar assuntos pela evidência histórica disponível e testar recomendações com amostras suficientes. |
 | P2 | Reduzir custo de manutenção | Modularizar por fluxo coberto pelos testes, concluir recuperação e exclusão de conta, revisar retenção e validar acessibilidade e desempenho em celular. |
@@ -17,7 +17,7 @@ O objetivo é preparar para a prova objetiva da UNEB com questões oficiais, tre
 - As referências de ensino corroboram o escopo introdutório de [Dinâmica](https://cesecmvb.webnode.page/estudos-orientados/ensino-medio/fisica-medio/), a indicação de [Stevin pela EEAA](https://www.eeaaonline.net/base-comum/f%C3%ADsica/profa-iara/1%C2%BA-ano) e o tema geral de [Estática e hidrostática no Colégio Belo Futuro](https://sites.google.com/colegiobelofuturo.com.br/projetoenem/roteiro-de-estudos/semana-10). A consulta direta ao YouTube ficou indisponível nesta rodada. Canal e duração dos dois recursos de hidrostática, reprodução dos três vídeos e presença de exercícios no vídeo de revisão seguem pendentes.
 - A suíte local com Node 22 aprovou 285 testes. O Chromium confirmou catálogo, sala, capítulo de Stevin, persistência da conclusão após recarregar e acesso ao banco de questões em 1440 e 390 px. O teste também revelou e cobriu uma chamada prematura aos filtros do banco fora da tela de questões.
 - A proteção da `main` permanece pendente até confirmação da regra no GitHub. O PR e os resultados de CI registram a evidência da correção.
-- As migrações, o binding e o SHA de produção continuam sem confirmação. A sincronização do acervo usa a API existente e depende da tabela da migração 3. A exportação disponível ainda carece de restauração.
+- As migrações, o binding e o SHA de produção continuam sem confirmação. A sincronização do acervo usa a API existente e depende da tabela da migração 3. O backup permite restaurar as folhas do acervo oficial na interface em validação. Os demais dados ainda aguardam importação.
 - Os 55 módulos e 146 objetivos são um mapeamento preliminar. A contagem de aulas cadastradas mede disponibilidade no catálogo. A avaliação de cobertura exige conferir o conteúdo contra cada objetivo e a fonte primária.
 
 **Próxima prioridade:** configurar a barreira de integração e, com a correção validada na CI, preparar prévia Pages/D1 isolada com teste de instalação, atualização e identificação do SHA.
@@ -28,8 +28,13 @@ O objetivo é preparar para a prova objetiva da UNEB com questões oficiais, tre
 - O ambiente local usa Pages Functions e D1 descartável. Foram adicionados testes para banco novo, migrações com dados legados fictícios, verificação da versão e rotas de conta e progresso no emulador.
 - Pendências remotas: confirmar binding da prévia separado de produção, aplicar esquema à prévia hospedada, ativar o comando de build que emite o manifesto, incluir `preview-d1` nos checks exigidos e executar o smoke test contra a publicação com o SHA esperado.
 
-
 ## Sincronização do acervo
 
 - Implementada comparação por edição, dia, questão e campo. A escolha é explícita, preserva a folha local em caso de erro e verifica versão e conta antes de gravar. A exportação mantém o formato atual.
 - Validar a integração no Pages com D1 de prévia quando o binding estiver disponível. A publicação continua condicionada aos critérios de proteção e validação dos PRs anteriores.
+
+## Restauração das folhas oficiais
+
+- O importador lê o backup versão 1 da conta conectada, compara os campos com o acervo atual e preenche os registros ausentes após confirmação. Se o dispositivo mudar entre a revisão e a confirmação, a interface recalcula a comparação.
+- O teste em navegador exporta o arquivo em um contexto e restaura em outro, preservando campos existentes. A importação é local e não exige migração. A reversão do recurso é feita na interface, preservando a chave de armazenamento usada pelo acervo.
+- Os demais dados do backup ainda aguardam importação. A publicação hospedada permanece sujeita à proteção da branch e à validação com D1 isolado.
