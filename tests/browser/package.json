@@ -1,0 +1,10 @@
+{
+  "name": "rota-uneb-browser-tests",
+  "private": true,
+  "scripts": {
+    "test": "node --test videoaulas.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.55.1"
+  }
+}

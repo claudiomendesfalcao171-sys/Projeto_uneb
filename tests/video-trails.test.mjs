@@ -51,3 +51,36 @@ test("duração desconhecida é explícita e não impede exibir aula com metadad
  assert.equal(isVerifiedVideo({...v,durationSeconds:undefined}),false);
  assert.equal(isVerifiedVideo({...v,durationSeconds:-1}),false);
 });
+
+const dynamicsId="fisica--dinamica-e-leis-de-newton";
+const dynamicsVideo="8Odjs6gmMRA";
+const stevinVideo="Bfn2Bed6nxk";
+
+test("Dinâmica mantém uma principal e os capítulos de hidrostática continuam navegáveis",()=>{
+ const catalog=prepareCatalog(raw);
+ const topic=catalog.topics.get(dynamicsId);
+ assert.deepEqual(topic.videos.filter(v=>v.role==="principal").map(v=>v.youtubeId),[dynamicsVideo]);
+ assert.equal(topic.videos.find(v=>v.youtubeId===stevinVideo)?.role,"reforco");
+ const module=catalog.modules.find(m=>m.id==="mod-fisica-02");
+ assert.deepEqual(module.chapters.find(ch=>ch.id==="mod-fisica-02-cap-06")?.videoIds,[stevinVideo]);
+ assert.deepEqual(module.chapters.find(ch=>ch.id==="mod-fisica-02-cap-07")?.videoIds,["pQlCv40jTCc"]);
+ assert.ok(module.lessonPlan.some(v=>v.videoId===stevinVideo && v.stage==="study"));
+});
+
+test("duas aulas principais identificam o assunto, a regra e ambos os IDs",()=>{
+ const copy=structuredClone(raw);
+ const topic=copy.topics.find(t=>t.id===dynamicsId);
+ topic.videos.find(v=>v.youtubeId===stevinVideo).role="principal";
+ assert.throws(()=>prepareCatalog(copy),{
+  message:`Assunto "Dinâmica e leis de Newton" (${dynamicsId}) — no máximo um vídeo principal verificado; encontrados: ${dynamicsVideo}, ${stevinVideo}.`
+ });
+});
+
+test("ID repetido no mesmo assunto informa a regra e o vídeo",()=>{
+ const copy=structuredClone(raw);
+ const topic=copy.topics.find(t=>t.id===dynamicsId);
+ topic.videos.push({...topic.videos.find(v=>v.youtubeId===stevinVideo)});
+ assert.throws(()=>prepareCatalog(copy),{
+  message:`Assunto "Dinâmica e leis de Newton" (${dynamicsId}) — ID de vídeo repetido no mesmo registro: ${stevinVideo}.`
+ });
+});

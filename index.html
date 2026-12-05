@@ -512,6 +512,30 @@ async function loadOfficialResolutions(paper){
   }
  }catch{if(active())target.textContent="Não foi possível carregar as resoluções. O caderno e a folha de respostas continuam disponíveis."}
 }
+async function mountArchiveSync(paper){
+ const root=document.getElementById("archive-sync"),owner=S.user;
+ if(!root||!owner)return;
+ const active=()=>S.view==="archive"&&S.user===owner&&document.getElementById("archive-sync")===root;
+ const button=root.querySelector("[data-official-load]");
+ try{
+  const {mountOfficialProgressSync}=await import("/assets/official-progress-sync.mjs");
+  if(!active())return;
+  const {exam,day,questions}=paper;
+  mountOfficialProgressSync(root,{storage:localStorage,storageKey:archiveStorageKey(),
+   user:owner,paperId:exam.id+":"+day.id,questions,api:API,active,
+   onApply(number,field,row){
+    const select=document.getElementById((field==="answer"?"archive-a-":"archive-k-")+number);
+    if(select)select.value=row[field];
+    const status=document.getElementById("archive-status-"+number);
+    if(status)status.textContent=archiveRowStatus(questions.get(number),row);
+    updateArchiveScore(exam.id,day.id);
+   }
+  });
+  button.disabled=false;
+ }catch{
+  if(active())root.querySelector("[data-official-status]").textContent="Não foi possível abrir a sincronização. Reabra o acervo para tentar novamente.";
+ }
+}
 async function renderArchive(){
  if(!HISTORICAL_QUESTION_DATA){
   const owner=S.user;
@@ -534,6 +558,10 @@ async function renderArchive(){
  '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Abrir caderno oficial (PDF)</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">Consultar publicação do gabarito oficial</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Site da edição</a></div>'+
  '<p class="m">'+esc(day.answerInfo)+' O portal oficial pode exigir autenticação para exibir o gabarito individual. Esta plataforma não armazena nem solicita suas credenciais.</p>'+
  '<p class="m">Somente questões objetivas. Os gabaritos verificados correspondem ao caderno vinculado. Gabaritos manuais são contabilizados separadamente. Questões anuladas não entram no aproveitamento.</p>'+
+ (paper.questions.size?'<details id="archive-sync"><summary>Sincronizar este caderno</summary>'+
+ '<p class="m">Compare suas respostas e seus gabaritos manuais antes de escolher o que manter. Cada escolha se aplica a um campo.</p>'+
+ '<button type="button" data-official-load disabled>Comparar com a nuvem</button>'+
+ '<p class="m" role="status" data-official-status></p><ul data-official-differences></ul></details>':'')+
  '<section class="card"><h3>Cobertura dos gabaritos deste caderno</h3><p>'+keyCoverage.verified+' verificados · '+keyCoverage.pending+' pendentes · '+keyCoverage.annulled+' anulados</p>'+(audit?'<p class="m">Publicação definitiva identificada em '+esc(audit.publishedAt)+'. '+esc(audit.note)+'</p><a href="'+esc(audit.publicationUrl)+'" target="_blank" rel="noopener noreferrer">Ver anúncio oficial do gabarito definitivo</a>':'')+'</section><h3>Folha de respostas</h3><p id="archive-video-summary" class="m" role="status">Consultando resoluções em vídeo…</p><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
  Array.from({length:day.questions},(_,i)=>{
   const n=i+1,x=data[n]||{},q=paper.questions.get(n),k=archiveKey(q,x);
@@ -544,8 +572,8 @@ async function renderArchive(){
    (k.kind==="verified"?'<p class="m">Gabarito oficial (verificado)</p>':'<label class="m" for="archive-k-'+n+'">Gabarito manual</label><select id="archive-k-'+n+'" aria-label="Gabarito manual da questão '+n+'" onchange="'+handler("key")+'"><option value="">Não informado</option>'+opts("key")+'</select>'))+
    '<p class="m" id="archive-status-'+n+'" aria-live="polite">'+esc(archiveRowStatus(q,x))+'</p><div id="archive-video-'+n+'"></div></div>';
  }).join("")+
- '</div><p class="m">As respostas são salvas neste dispositivo para a conta conectada. Entram no backup de estudos, mas ainda não são sincronizadas na nuvem.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
- shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();void loadOfficialResolutions(paper);
+ '</div><p class="m">As respostas deste dispositivo entram no backup de estudos. Use a comparação com a nuvem para sincronizar os campos que escolher.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
+ shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();void loadOfficialResolutions(paper);void mountArchiveSync(paper);
 }
 
 /* ===== BANCO DE QUESTÕES AUTORAIS ===== */
@@ -1766,7 +1794,8 @@ function go(v){
   if(v==="glossary")renderGlossary();
   if(v==="favorites")renderFavorites();
   if(v==="flash")renderFlashcards(); 
-  if(v==="study")shell(`<div class="study-page">
+  if(v==="study"){
+    shell(`<div class="study-page">
     <div class="study-heading"><div><p class="eyebrow">TREINO PERSONALIZADO</p><h1>Banco de questões</h1><p class="m">Encontre questões alinhadas ao edital, escolha o foco do treino e receba feedback.</p></div><div class="study-total"><b>${Q.length}</b><span>questões no banco</span></div></div>
     <div class="study-stats">
       <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b><span>Oficiais da UNEB</span></div>
@@ -1792,6 +1821,7 @@ function go(v){
     ${renderCoverageMatrix()}
   </div>`);
     fillTopics();updatePoolCount();
+  }
   if(v==="review")renderReview();
   if(v==="sim")renderSimSetup();
   if(v==="prog")prog();
