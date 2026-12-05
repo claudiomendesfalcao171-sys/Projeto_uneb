@@ -32,3 +32,24 @@ A CI sozinha sinaliza falhas. O bloqueio de integração depende da regra efetiv
 ## Banco D1
 
 Use `schema.sql` para banco novo. Em banco existente, confirme o estado do esquema e valide `migration_part1.sql` a `migration_part5.sql` em ambiente isolado antes de aplicar as pendências. As duas primeiras migrações dão suporte ao histórico de respostas, limites de autenticação e índices. As partes 3, 4 e 5 criam as tabelas do acervo oficial, do perfil opcional e do progresso audiovisual. Sem essas tabelas, as respectivas rotas indicam migração pendente. Antes de qualquer alteração remota, confirme o binding, o ambiente e a forma de recuperação.
+
+## Prévia isolada e verificação pós-deploy
+
+O job `preview-d1` exercita a aplicação com Pages Functions e D1 em armazenamento temporário local. Ele cria uma conta fictícia, verifica as rotas autenticadas de progresso e confirma o SHA servido. A suíte principal também testa atualização a partir do [esquema legado](tests/fixtures/legacy-schema.sql), preservação de dados de exemplo e reaplicação das cinco migrações. A origem do esquema inicial é o commit `27cb12d`.
+
+```sh
+npm --prefix tools/preview ci
+npm --prefix tools/preview test
+```
+
+Para ativar a prévia hospedada, confirme no painel do Cloudflare que **Preview** tem um binding `DB` com identificador diferente do banco de **Production**. Use apenas dados fictícios. Confirme a disponibilidade sem custo antes de provisionar. Valide o esquema no D1 da prévia antes de executar cenários autenticados.
+
+Para publicar o manifesto de versão, configure o comando de build do Pages como `node tools/preview/build.mjs` e o diretório de saída como `.pages-dist`. O script usa `CF_PAGES_COMMIT_SHA` quando o Pages fornece essa variável. Os arquivos públicos são montados em um diretório separado, com `functions/` na raiz do projeto para compilação pelo Pages. Valide primeiro em prévia. Ao ajustar os checks obrigatórios para a próxima etapa, inclua `preview-d1` após sua primeira execução.
+
+Após o deploy, use o SHA do commit esperado no GitHub, independentemente do manifesto servido:
+
+```sh
+node tools/preview/smoke.mjs https://URL-DO-DEPLOY SHA-COMPLETO-DO-GITHUB
+```
+
+O smoke test é somente leitura. Ele confere o SHA, os hashes do HTML e de dois arquivos de Videoaulas e a resposta anônima da API. Faça os testes que gravam dados apenas no D1 isolado. Se a verificação falhar depois da publicação, confira o SHA anterior no Cloudflare e repita o teste nesse deploy antes de qualquer reversão. A configuração hospedada e a validação da produção exigem acesso ao painel ou à API do Cloudflare.

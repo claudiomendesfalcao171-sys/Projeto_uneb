@@ -21,3 +21,9 @@ O objetivo é preparar para a prova objetiva da UNEB com questões oficiais, tre
 - Os 55 módulos e 146 objetivos são um mapeamento preliminar. A contagem de aulas cadastradas mede disponibilidade no catálogo. A avaliação de cobertura exige conferir o conteúdo contra cada objetivo e a fonte primária.
 
 **Próxima prioridade:** configurar a barreira de integração e, com a correção validada na CI, preparar prévia Pages/D1 isolada com teste de instalação, atualização e identificação do SHA.
+
+## Infraestrutura de prévia
+
+- O trabalho de prévia segue em branch dependente do PR #1 para preservar seu progresso e facilitar revisão separada. O gate da `main` e o check do Pages do PR #1 são verificados antes de promover a correção.
+- O ambiente local usa Pages Functions e D1 descartável. Foram adicionados testes para banco novo, migrações com dados legados fictícios, verificação da versão e rotas de conta e progresso no emulador.
+- Pendências remotas: confirmar binding da prévia separado de produção, aplicar esquema à prévia hospedada, ativar o comando de build que emite o manifesto, incluir `preview-d1` nos checks exigidos e executar o smoke test contra a publicação com o SHA esperado.
