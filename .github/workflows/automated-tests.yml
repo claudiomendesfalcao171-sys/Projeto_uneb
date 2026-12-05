@@ -28,7 +28,7 @@ jobs:
         run: node --test tests/*.test.mjs
 
   browser-videoaulas:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: tests/browser
