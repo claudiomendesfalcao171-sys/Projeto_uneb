@@ -241,7 +241,12 @@
       "Mediana: valor central após ordenar os dados; com quantidade par, é a média dos dois centrais.",
       "Moda: valor que aparece com maior frequência.",
       "Valores extremos podem alterar bastante a média.",
-      "Gráficos e tabelas devem ser lidos observando título, escala, legenda e unidade."
+      "Gráficos e tabelas devem ser lidos observando título, escala, legenda e unidade.",
+      "Amplitude: diferença entre o maior e o menor valor.",
+      "Variância populacional: média dos quadrados dos desvios em relação à média; desvio padrão: raiz quadrada da variância, na unidade original.",
+      "Exemplo: para 2, 4 e 6, a média é 4, a amplitude é 4, a variância populacional é 8/3 e o desvio padrão é √(8/3).",
+      "Frequência relativa é a frequência absoluta dividida pelo total de observações.",
+      "Gráficos de barras comparam categorias; histogramas representam intervalos numéricos; gráficos de linhas mostram evolução; setores representam partes de um total."
     ],
     "example": "Considere os valores 2, 4, 4, 6 e 9. Determine média, mediana e moda.",
     "solution": [
@@ -2526,7 +2531,12 @@
       "A matriz dos coeficientes organiza os números que multiplicam as incógnitas; a matriz aumentada inclui também os termos independentes.",
       "Um sistema pode ser possível e determinado (uma solução), possível e indeterminado (infinitas soluções) ou impossível (nenhuma solução).",
       "O determinante da matriz dos coeficientes, em sistemas quadrados, ajuda a identificar solução única quando é diferente de zero.",
-      "A interpretação contextual exige associar cada incógnita a uma quantidade e verificar se os valores obtidos são compatíveis com o problema."
+      "A interpretação contextual exige associar cada incógnita a uma quantidade e verificar se os valores obtidos são compatíveis com o problema.",
+      "Matrizes de mesma dimensão podem ser somadas ou subtraídas elemento a elemento; multiplicação por escalar atua em todos os elementos.",
+      "O produto AB existe quando o número de colunas de A coincide com o número de linhas de B; cada elemento resulta do produto escalar da linha pela coluna correspondente.",
+      "Para uma matriz 2×2 com linhas (a,b) e (c,d), det = ad−bc. Exemplo: linhas (2,1) e (3,4) dão det = 8−3 = 5.",
+      "Determinantes de ordem 3 podem ser calculados por expansão de cofatores; o sinal do cofator na posição (i,j) é (−1)^(i+j).",
+      "Uma matriz quadrada é invertível exatamente quando seu determinante é não nulo."
     ],
     "example": "No sistema x+y=10 e x−y=2, somando as equações obtém-se 2x=12, então x=6 e y=4.",
     "solution": [
@@ -2554,7 +2564,13 @@
       "Ângulos notáveis de 30°, 45° e 60° possuem razões trigonométricas que podem ser obtidas por triângulos especiais.",
       "A lei dos senos relaciona lados e senos dos ângulos opostos: a/sen A = b/sen B = c/sen C.",
       "A lei dos cossenos generaliza Pitágoras: a²=b²+c²−2bc·cos A.",
-      "A escolha da razão trigonométrica depende dos lados conhecidos e do lado ou ângulo que se deseja determinar."
+      "A escolha da razão trigonométrica depende dos lados conhecidos e do lado ou ângulo que se deseja determinar.",
+      "Uma volta completa corresponde a 360° ou 2π radianos; para converter graus em radianos, multiplique por π/180.",
+      "No círculo unitário, cos x e sen x são as coordenadas horizontal e vertical do ponto associado ao ângulo x.",
+      "Seno e cosseno têm período 2π e imagem [−1,1]; tangente tem período π e não está definida quando cos x=0.",
+      "A identidade fundamental sen²x+cos²x=1 permite relacionar as razões trigonométricas.",
+      "Exemplo de equação: sen x=1/2 tem soluções π/6 e 5π/6 em [0,2π); as soluções gerais somam 2kπ, com k inteiro.",
+      "Na função y=A·sen(Bx+C)+D, com A e B não nulos, a amplitude é |A|, o período é 2π/|B| e a linha média é y=D."
     ],
     "example": "Em um triângulo retângulo, se o cateto oposto a 30° mede 5 cm, a hipotenusa é 5/sen30° = 10 cm.",
     "solution": [
