@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rota UNEB — Preparação para o vestibular</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eef3f1;--card:#fff;--ink:#12303b;--mut:#5b7480;--az:#1d4e9e;--de:#e8a317;--ok:#1e8e5a;--no:#c23b3b;--bd:#d3dedb}
 @media(prefers-color-scheme:dark){:root{--bg:#0e1c24;--card:#152a35;--ink:#e6f0ee;--mut:#8fa8b2;--az:#6ea0f0;--de:#f0b53a;--ok:#4cc68c;--no:#ef7a7a;--bd:#25414f}}
@@ -67,10 +67,6 @@ a,button,input,select,textarea,[tabindex]:not([tabindex="-1"]){scroll-margin-top
 .hero-secondary{background:transparent;color:#fff;border-color:#8194c2}
 .hero-primary:hover{background:#e8fff0}
 .hero-secondary:hover{background:#ffffff18}
-.hero-mark{position:relative;flex:0 0 144px;width:144px;height:144px;display:grid;place-items:center;border:1px solid #b1c1ff52;border-radius:50%;background:#aabaff15}
-.hero-mark span{font-size:78px;font-weight:850;color:#e3edff;line-height:1}
-.hero-mark i,.hero-mark b{position:absolute;inset:12%;border-radius:50%;border:1px solid #d3fbdf;transform:rotate(-31deg) scaleY(.48)}
-.hero-mark b{inset:4%;border-color:#b5c7ff;transform:rotate(46deg) scaleY(.54)}
 .dashboard-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .metric-card{position:relative;min-width:0;padding:16px;border:1px solid var(--bd);border-radius:15px;background:var(--card);box-shadow:var(--shadow)}
 .metric-icon{display:inline-grid;place-items:center;width:28px;height:28px;margin-bottom:8px;border-radius:9px;background:var(--surface);color:var(--az);font-weight:800}
@@ -103,8 +99,8 @@ a,button,input,select,textarea,[tabindex]:not([tabindex="-1"]){scroll-margin-top
 .next-card h2{font-size:1.25rem}
 .next-number{font-size:34px;font-weight:850;line-height:1.2;color:var(--az)}
 .next-divider{height:1px;margin:18px 0;background:var(--bd)}
-@media(max-width:850px){.dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-mark{flex-basis:110px;width:110px;height:110px}.hero-mark span{font-size:60px}}
-@media(max-width:560px){.dashboard-heading{align-items:flex-start;flex-direction:column;gap:6px}.dashboard-date{white-space:normal}.dashboard-hero{min-height:0;padding:22px 18px}.hero-mark{display:none}.quick-grid{grid-template-columns:1fr}.dashboard-lower{grid-template-columns:1fr}.section-heading{align-items:flex-start;flex-direction:column;gap:8px}}
+@media(max-width:850px){.dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.dashboard-heading{align-items:flex-start;flex-direction:column;gap:6px}.dashboard-date{white-space:normal}.dashboard-hero{min-height:0;padding:22px 18px}.quick-grid{grid-template-columns:1fr}.dashboard-lower{grid-template-columns:1fr}.section-heading{align-items:flex-start;flex-direction:column;gap:8px}}
 @media(max-width:360px){.quick-grid{grid-template-columns:1fr}.dashboard-metrics{gap:8px}.metric-card{padding:12px}}
 
 .study-page{display:flex;flex-direction:column;gap:15px}
@@ -403,10 +399,21 @@ button.p,.sim-nav.current{color:var(--on-accent)}
 @media(max-width:1000px){.planner-layout{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.planner-task{flex-wrap:wrap}.planner-task label{flex:1 1 100%}.planner-task button{margin-inline-start:calc(1.13em + 8px)}}
 </style>
+<link rel="stylesheet" href="/assets/study-design.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Ir para o conteúdo principal</a>
-<header><b>Rota UNEB</b><span id="who"></span></header>
+<header class="site-header">
+  <div class="header-inner">
+    <b class="site-brand"><span class="brand-mark" aria-hidden="true"><i></i></span>Rota UNEB</b>
+    <form class="site-search" role="search" aria-label="Biblioteca de aulas" onsubmit="searchStudyLibrary(event)">
+      <label class="visually-hidden" for="site-search-input">Pesquisar na biblioteca</label>
+      <input id="site-search-input" type="search" name="query" maxlength="160" placeholder="Pesquisar aulas">
+      <button type="submit" aria-label="Pesquisar aulas"><span class="search-mark" aria-hidden="true"></span></button>
+    </form>
+    <span id="who"></span>
+  </div>
+</header>
 <main id="app"></main>
 <script>
 /* ===== ACERVO DE PROVAS OFICIAIS E FOLHA DE RESPOSTAS ===== */
@@ -648,7 +655,7 @@ async function mountArchiveSync(paper){
 async function renderArchive(){
  if(!HISTORICAL_QUESTION_DATA){
   const owner=S.user;
-  shell('<section class="card"><h2>Acervo de provas oficiais</h2><p role="status">Carregando o catálogo de provas oficiais…</p></section>');
+  shell('<section class="card"><h1>Acervo de provas oficiais</h1><p role="status">Carregando o catálogo de provas oficiais…</p></section>');
   try{await loadArchiveCatalogue()}catch{}
   if(S.view!=="archive"||S.user!==owner)return;
  }
@@ -659,29 +666,30 @@ async function renderArchive(){
  const paper=archivePaper(exam.id,day.id);
  const data=readArchiveProgress()[exam.id+":"+day.id]||{};
  const keyCoverage=archiveKeyCoverage(paper),audit=paper.answerKeyAudit;
- const html='<section class="card"><h2>Acervo de provas oficiais</h2>'+
- '<p>Use o caderno original da UNEB e registre suas respostas aqui. Os PDFs e páginas são fontes oficiais externas; a plataforma não reproduz conteúdo protegido das provas.</p>'+
+ const html='<div class="archive-page"><div class="archive-heading"><h1>Acervo de provas oficiais</h1>'+
+ '<p class="m">Abra o caderno da UNEB e registre suas respostas na folha abaixo.</p></div>'+
+ '<section class="card archive-controls" aria-label="Caderno e gabarito">'+
  (!HISTORICAL_QUESTION_DATA?'<p role="alert">Não foi possível carregar o catálogo. As folhas manuais continuam disponíveis; reabra esta página para tentar novamente.</p>':'')+
- '<div class="row"><label for="archive-exam">Edição</label><select id="archive-exam" onchange="renderArchive()">'+editions.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===exam.id?'selected':'')+'>'+esc(x.title)+'</option>').join("")+'</select>'+
- '<label for="archive-day">Dia</label><select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===day.id?'selected':'')+'>'+esc(x.label)+'</option>').join("")+'</select></div>'+
- '<div class="row"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Abrir caderno oficial (PDF)</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">Consultar publicação do gabarito oficial</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Site da edição</a></div>'+
+ '<div class="archive-edition"><label for="archive-exam">Edição<select id="archive-exam" onchange="renderArchive()">'+editions.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===exam.id?'selected':'')+'>'+esc(x.title)+'</option>').join("")+'</select></label>'+
+ '<label for="archive-day">Dia<select id="archive-day" onchange="renderArchive()">'+exam.days.map(x=>'<option value="'+esc(x.id)+'" '+(x.id===day.id?'selected':'')+'>'+esc(x.label)+'</option>').join("")+'</select></label></div>'+
+ '<div class="row archive-links"><a class="p" href="'+esc(day.pdf)+'" target="_blank" rel="noopener noreferrer">Abrir caderno oficial (PDF)</a><a href="'+esc(day.answerUrl)+'" target="_blank" rel="noopener noreferrer">Consultar publicação do gabarito oficial</a><a href="'+esc(exam.source)+'" target="_blank" rel="noopener noreferrer">Site da edição</a></div>'+
  '<p class="m">'+esc(day.answerInfo)+' O portal oficial pode exigir autenticação para exibir o gabarito individual. Esta plataforma não armazena nem solicita suas credenciais.</p>'+
  '<p class="m">Somente questões objetivas. Os gabaritos verificados correspondem ao caderno vinculado. Gabaritos manuais são contabilizados separadamente. Questões anuladas não entram no aproveitamento.</p>'+
  (paper.questions.size?'<details id="archive-sync"><summary>Sincronizar este caderno</summary>'+
  '<p class="m">Compare suas respostas e seus gabaritos manuais antes de escolher o que manter. Cada escolha se aplica a um campo.</p>'+
  '<button type="button" data-official-load disabled>Comparar com a nuvem</button>'+
  '<p class="m" role="status" data-official-status></p><ul data-official-differences></ul></details>':'')+
- '<section class="card"><h3>Cobertura dos gabaritos deste caderno</h3><p>'+keyCoverage.verified+' verificados · '+keyCoverage.pending+' pendentes · '+keyCoverage.annulled+' anulados</p>'+(audit?'<p class="m">Publicação definitiva identificada em '+esc(audit.publishedAt)+'. '+esc(audit.note)+'</p><a href="'+esc(audit.publicationUrl)+'" target="_blank" rel="noopener noreferrer">Ver anúncio oficial do gabarito definitivo</a>':'')+'</section><h3>Folha de respostas</h3><p id="archive-video-summary" class="m" role="status">Consultando resoluções em vídeo…</p><p id="archive-score" class="m" aria-live="polite"></p><div class="grid">'+
+ '<details class="archive-coverage"><summary>Cobertura dos gabaritos</summary><p>'+keyCoverage.verified+' verificados · '+keyCoverage.pending+' pendentes · '+keyCoverage.annulled+' anulados</p>'+(audit?'<p class="m">Publicação definitiva identificada em '+esc(audit.publishedAt)+'. '+esc(audit.note)+'</p><a href="'+esc(audit.publicationUrl)+'" target="_blank" rel="noopener noreferrer">Ver anúncio oficial do gabarito definitivo</a>':'')+'</details></section><section class="card archive-sheet"><h2>Folha de respostas</h2><p id="archive-video-summary" class="m" role="status">Consultando resoluções em vídeo…</p><p id="archive-score" class="m" aria-live="polite"></p><div class="grid archive-grid">'+
  Array.from({length:day.questions},(_,i)=>{
   const n=i+1,x=data[n]||{},q=paper.questions.get(n),k=archiveKey(q,x);
   const opts=(field)=>["A","B","C","D","E"].map(v=>'<option value="'+v+'" '+(x[field]===v?'selected':'')+'>'+v+'</option>').join("");
   const handler=field=>'saveArchiveField(\''+exam.id+'\',\''+day.id+'\','+n+',\''+field+'\',this.value)';
-  return '<div class="card" style="padding:9px;margin:0"><b>Questão '+n+'</b>'+(q?'<p class="m">'+esc(q.discipline)+' · '+esc(q.topic)+'</p>':'')+
+  return '<div class="archive-question"><b>Questão '+n+'</b>'+(q?'<p class="m">'+esc(q.discipline)+' · '+esc(q.topic)+'</p>':'')+
    (k.kind==="annulled"?'<p>Anulada</p>':'<label class="m" for="archive-a-'+n+'">Sua resposta</label><select id="archive-a-'+n+'" aria-label="Sua resposta à questão '+n+'" onchange="'+handler("answer")+'"><option value="">Em branco</option>'+opts("answer")+'</select>'+
    (k.kind==="verified"?'<p class="m">Gabarito oficial (verificado)</p>':'<label class="m" for="archive-k-'+n+'">Gabarito manual</label><select id="archive-k-'+n+'" aria-label="Gabarito manual da questão '+n+'" onchange="'+handler("key")+'"><option value="">Não informado</option>'+opts("key")+'</select>'))+
    '<p class="m" id="archive-status-'+n+'" aria-live="polite">'+esc(archiveRowStatus(q,x))+'</p><div id="archive-video-'+n+'"></div></div>';
  }).join("")+
- '</div><p class="m">As respostas deste dispositivo entram no backup de estudos. Use a comparação com a nuvem para sincronizar os campos que escolher.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel();
+ '</div><p class="m">As respostas deste dispositivo entram no backup de estudos. Use a comparação com a nuvem para sincronizar os campos que escolher.</p></section>'+renderHistoricalPatterns()+historicalQuestionPanel()+'</div>';
  shell(html);updateArchiveScore(exam.id,day.id);loadHistoricalQuestionAnalysis();void loadOfficialResolutions(paper);void mountArchiveSync(paper);
 }
 
@@ -1084,7 +1092,7 @@ function toggleFocus(){
 }
 const studyRoutes={
   home:["Início","⌂","Início"],plan:["Plano de estudos","▦"],
-  learn:["Aulas","▤","Aulas"],videos:["Videoaulas","▶","Vídeos"],study:["Banco de questões","✎","Questões"],
+  learn:["Aulas","▤","Aulas"],videos:["Videoaulas","▸","Vídeos"],study:["Banco de questões","✎","Questões"],
   sim:["Simulados","◷"],review:["Revisões","↻"],flash:["Flashcards","▣"],
   formulas:["Fórmulas","ƒ"],glossary:["Glossário","≡"],archive:["Provas anteriores","▧"],
   prog:["Desempenho","▥"],favorites:["Favoritos","☆"],backup:["Exportar dados","⇩"],account:["Minha conta","○"]
@@ -1100,6 +1108,21 @@ function navigateStudy(view,options){
   if(S.quiz?.finalizing)return;
   go(view,options);
   focusStudyContent();
+}
+function searchStudyLibrary(event){
+  event.preventDefault();
+  if(!S.user||S.quiz?.finalizing)return;
+  const input=event.currentTarget.elements.query;
+  const search=input.value.trim();
+  if(!search){input.focus();return}
+  S.learnFilters={search};
+  navigateStudy("learn");
+  $("#learn-search")?.focus({preventScroll:true});
+}
+function openLearningArea(area){
+  if(!AREAS.includes(area))return;
+  S.learnFilters={area};
+  navigateStudy("learn");
 }
 function focusStudyContent(){
   $("#main-content")?.focus({preventScroll:true});
@@ -2125,6 +2148,17 @@ function renderBackup(){
   void mountBackupRestore();
 }
 
+function dashboardAreas(progress){
+  const symbols=["∑","Aa","+","◎"];
+  return AREAS.map((area,index)=>{
+    const lessons=L.filter(lesson=>lesson.area===area);
+    const done=lessons.filter(lesson=>progress[lesson.id]===true).length;
+    return `<button type="button" class="area-card" data-area="${esc(area)}" aria-label="Estudar ${esc(area)}" onclick="openLearningArea(this.dataset.area)">
+      <span class="area-cover" aria-hidden="true"><span>${symbols[index]}</span></span>
+      <span class="area-info"><strong>${esc(area)}</strong><small>${done} de ${lessons.length} aulas concluídas</small><span class="area-arrow" aria-hidden="true">→</span></span>
+    </button>`;
+  }).join("");
+}
 function go(v,options={}){
   if(S.quiz?.finalizing)return;
   if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
@@ -2149,12 +2183,21 @@ function go(v,options={}){
     const secondaryView=pendingSim&&due?"review":"plan";
     const secondaryLabel=secondaryView==="review"?"Ver revisões pendentes":"Ver plano de estudos";
     shell(`<div class="dashboard">
-      <div class="dashboard-heading"><h1>Painel de estudos</h1><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>
-      <section class="dashboard-hero"><div class="hero-copy"><h2>${heroTitle}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${heroAction}">${heroLabel}</button><button class="hero-secondary" onclick="navigateStudy('${secondaryView}')">${secondaryLabel}</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
+      <div class="dashboard-heading"><h1>Painel de estudos</h1><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{timeZone:"America/Bahia",weekday:"long",day:"2-digit",month:"long"})}</span></div>
+      <section class="dashboard-hero">
+        <div class="hero-copy"><h2>${heroTitle}</h2><p>${recommendation}</p><div class="row">
+          <button class="hero-primary" onclick="${heroAction}">${heroLabel} <span aria-hidden="true">→</span></button>
+          <button class="hero-secondary" onclick="navigateStudy('${secondaryView}')">${secondaryLabel}</button>
+        </div></div>
+      </section>
       ${recentLessonLinks()}
+      <section class="dashboard-areas" aria-labelledby="areas-title">
+        <div class="section-heading"><h2 id="areas-title">Estudar por área</h2><button type="button" onclick="navigateStudy('learn')">Ver todas as aulas <span aria-hidden="true">→</span></button></div>
+        <div class="area-grid">${dashboardAreas(progress)}</div>
+      </section>
       <div class="dashboard-metrics">
         <article class="metric-card"><span class="metric-icon" aria-hidden="true">✓</span><div class="n">${hoje}</div><div class="m">Questões hoje</div></article>
-        <article class="metric-card"><span class="metric-icon" aria-hidden="true">↗</span><div class="n">${S.d.streak}</div><div class="m">Dias consecutivos</div></article>
+        <article class="metric-card"><span class="metric-icon" aria-hidden="true">↑</span><div class="n">${S.d.streak}</div><div class="m">Dias consecutivos</div></article>
         <article class="metric-card"><span class="metric-icon" aria-hidden="true">✦</span><div class="n">${S.d.xp}</div><div class="m">Pontos acumulados</div></article>
         <article class="metric-card"><span class="metric-icon" aria-hidden="true">▤</span><div class="n">${completedLessons}<small> / ${L.length}</small></div><div class="m">Aulas concluídas</div></article>
       </div>
@@ -2162,7 +2205,7 @@ function go(v,options={}){
         <div class="section-heading"><h2 id="quick-title">Ferramentas de estudo</h2></div>
         <div class="quick-grid">${[["learn","Teoria e exemplos resolvidos."],["videos","Trilhas organizadas pelo edital."],["study","Listas por assunto e dificuldade."],["sim","Prática cronometrada no formato da prova."],["review","Questões pendentes e erros anteriores."],["flash","Conceitos com repetição espaçada."]].map(([view,description])=>{const [title,icon]=studyRoutes[view];return `<button type="button" class="quick-card" onclick="navigateStudy('${view}')"><span class="quick-icon" aria-hidden="true">${icon}</span><span><span class="quick-title">${title}</span><span class="quick-description">${description}</span></span><span class="quick-link" aria-hidden="true">→</span></button>`}).join("")}</div>
       </section>
-      <section class="dashboard-lower"><div class="card"><div class="section-heading"><div><p class="eyebrow">PROGRESSO</p><h2>Áreas de estudo</h2></div><button onclick="go('prog')">Ver progresso</button></div>${accs.length?accs.map(([area,value])=>`<div class="area-progress"><div><b>${esc(area)}</b><span>${Math.round(value*100)}%</span></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,value*100))}%"></i></div></div>`).join(""):'<p class="m">Seu desempenho por área aparecerá após as primeiras respostas.</p>'}</div>
+      <section class="dashboard-lower"><div class="card"><div class="section-heading"><div><p class="eyebrow">PROGRESSO</p><h2>Desempenho por área</h2></div><button onclick="go('prog')">Ver progresso</button></div>${accs.length?accs.map(([area,value])=>`<div class="area-progress"><div><b>${esc(area)}</b><span>${Math.round(value*100)}%</span></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,value*100))}%"></i></div></div>`).join(""):'<p class="m">Seu desempenho por área aparecerá após as primeiras respostas.</p>'}</div>
       <div class="card next-card"><p class="eyebrow">SUA ROTINA</p><h2>Planejador de estudos</h2><p>Organize assuntos, acompanhe tarefas e mantenha uma rotina sustentável.</p><button class="p" onclick="go('plan')">Abrir plano de estudos</button><div class="next-divider"></div><p class="eyebrow">REVISÕES PENDENTES</p><div class="next-number">${due}</div><p class="m">${due?"questões prontas para revisão":"Nenhuma revisão pendente agora"}</p><button onclick="go('review')">Abrir revisões</button></div></section>
     </div>`);
   }
