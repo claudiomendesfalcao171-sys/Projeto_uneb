@@ -15,6 +15,8 @@ Na biblioteca **Aulas**, busque por título ou conceito com ou sem acentos. Use 
 
 Em **Videoaulas**, busque por assunto ou título no topo da tela e abra um resultado diretamente na sala de aula. A seção **Explorar catálogo completo** reúne objetivos, recursos e filtros por disponibilidade.
 
+Em **Plano de estudos**, a tela abre nas tarefas de hoje quando a data está no calendário. Use **Semana** ou selecione um dia para consultar o mesmo plano. **Configurar plano** permite escolher a data de início, os dias disponíveis e o tempo de estudo antes de gerar um novo calendário.
+
 ## Verificação local com Node 22
 
 ```sh

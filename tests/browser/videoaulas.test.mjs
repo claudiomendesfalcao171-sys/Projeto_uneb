@@ -535,3 +535,70 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
     });
   }
 });
+
+test("Plano de estudos consulta outras semanas sem substituir tarefas", { timeout: 45000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+  const origin = "http://127.0.0.1:" + server.address().port;
+
+  for (const width of [390, 1440]) {
+    await t.test("largura " + width, { timeout: 15000 }, async t => {
+      const page = await browser.newPage({ viewport: { width, height: 844 } });
+      t.after(() => page.close());
+      page.setDefaultTimeout(4500);
+      const errors = [];
+      page.on("pageerror", error => errors.push(error.message));
+      await page.route("**/*", route => route.request().url().startsWith(origin + "/")
+        ? route.continue() : route.abort());
+      await page.clock.setFixedTime(new Date("2026-12-07T15:00:00Z"));
+      await page.goto(origin);
+      await openNavigation(page, "Plano de estudos");
+      const clearPlan = page.getByRole("heading", { name: "Crie seu calendário" });
+      await clearPlan.waitFor();
+      await page.getByRole("button", { name: "Gerar plano", exact: true }).click();
+
+      const schedule = page.locator("#planner-schedule");
+      const title = schedule.locator("#planner-day-title");
+      const week = schedule.getByRole("combobox", { name: "Semana" });
+      const checkbox = schedule.getByRole("checkbox").first();
+      const readPlan = () => page.evaluate(() => localStorage.getItem("rota-uneb-planner-v1:teste-video"));
+      assert.match(await title.textContent(), /07/);
+      assert.equal(await week.locator("option").count(), 4);
+      assert.equal(await schedule.locator(".planner-date-list button").count(), 7);
+      await checkbox.check();
+      assert.equal(await checkbox.isChecked(), true);
+      assert.equal(await checkbox.evaluate(input => input === document.activeElement), true);
+      const saved = await readPlan();
+
+      await week.selectOption({ index: 1 });
+      assert.match(await title.textContent(), /14/);
+      assert.equal(await checkbox.isChecked(), false);
+      assert.equal(await readPlan(), saved);
+      await schedule.getByRole("button", { name: /Sáb\..*19.*Livre/ }).click();
+      await schedule.getByText("Sem tarefas neste dia.", { exact: true }).waitFor();
+      await schedule.getByRole("button", { name: "Ir para o próximo dia de estudo" }).click();
+      assert.match(await title.textContent(), /21/);
+      assert.equal(await week.inputValue(), "2026-12-21");
+      assert.equal(await readPlan(), saved);
+      await schedule.getByRole("button", { name: "Voltar para hoje" }).click();
+      assert.equal(await checkbox.isChecked(), true);
+      assert.equal(await readPlan(), saved);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+
+      await schedule.getByRole("button", { name: "Abrir treino" }).click();
+      await page.getByRole("heading", { name: "Banco de questões", level: 1 }).waitFor();
+      assert.equal(await page.locator("#area").inputValue(), "Matemática");
+      await page.reload();
+      await openNavigation(page, "Plano de estudos");
+      assert.equal(await checkbox.isChecked(), true);
+      assert.equal(await readPlan(), saved);
+      assert.deepEqual(errors, []);
+    });
+  }
+});
