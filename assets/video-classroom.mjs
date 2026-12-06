@@ -163,5 +163,13 @@ export function mountClassroom(root,catalog,options){
  discipline.field.addEventListener("change",()=>{const m=modules.find(x=>x.discipline===discipline.field.value);if(m)showModule(m.id)});
  moduleSelect.field.addEventListener("change",()=>showModule(moduleSelect.field.value));
  if(module)showModule(module.id,{restore:!initial,persist:false});
- return {refresh,openAssessment(id){if(showModule(id)){assessmentRoot.scrollIntoView?.({block:"start"});assessmentRoot.tabIndex=-1;assessmentRoot.focus();}},openModule(id,videoId=null){if(showModule(id,{videoId})){root.scrollIntoView?.({block:"start"});discipline.field.focus();}},resume(){heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView?.({block:"start"});}};
+ function focusVideo(){
+  heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView?.({block:"start"});
+ }
+ return {refresh,openAssessment(id){if(showModule(id)){assessmentRoot.scrollIntoView?.({block:"start"});assessmentRoot.tabIndex=-1;assessmentRoot.focus();}},
+  openModule(id,videoId=null){
+   if(!showModule(id,{videoId}))return;
+   if(videoId)focusVideo();
+   else{root.scrollIntoView?.({block:"start"});discipline.field.focus()}
+  },resume:focusVideo};
 }

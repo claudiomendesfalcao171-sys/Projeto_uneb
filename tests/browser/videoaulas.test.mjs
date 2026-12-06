@@ -69,12 +69,18 @@ test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular",
       const openCatalog = async () => {
         await page.getByRole("button", { name: "Videoaulas", exact: true }).click();
         await page.getByRole("heading", { name: "Minha trilha de estudos" }).waitFor();
-        assert.equal(await page.locator("details[data-module]").count(), 55);
         return page.locator("#video-classroom");
       };
 
       await page.goto(origin);
       let classroom = await openCatalog();
+      const fullCatalog = page.locator("#video-catalog-browser");
+      assert.equal(await fullCatalog.locator("details[data-module]").count(), 0);
+      const catalogToggle = fullCatalog.locator(":scope > summary");
+      await catalogToggle.click();
+      await fullCatalog.locator("details[data-module]").first().waitFor();
+      assert.equal(await fullCatalog.locator("details[data-module]").count(), 55);
+      await catalogToggle.click();
       await classroom.locator("label").filter({ hasText: /^Disciplina/ }).locator("select").selectOption("Física");
       await classroom.locator("label").filter({ hasText: /^Módulo/ }).locator("select").selectOption("mod-fisica-02");
       await classroom.locator("summary").filter({ hasText: "Hidrostática: pressão e Stevin" }).click();
@@ -161,6 +167,27 @@ test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular",
       await title.waitFor();
       assert.equal(await title.evaluate(heading => document.activeElement === heading), true);
       assert.equal(await classroom.locator("iframe").count(), 0);
+
+      const quickSearch = page.getByRole("searchbox", { name: "Assunto ou título", exact: true });
+      assert.ok((await quickSearch.boundingBox()).y < viewport.height);
+      await quickSearch.fill("assunto que nao existe no catalogo");
+      await page.getByText("Nenhuma videoaula encontrada.", { exact: true }).waitFor();
+      await quickSearch.fill("teorema stevin");
+      const quickResults = page.getByRole("list", { name: "Resultados da busca" });
+      const result = quickResults.getByRole("button", { name: /Teorema de Stevin.*Concluída/ });
+      await result.click();
+      assert.equal(await title.evaluate(heading => document.activeElement === heading), true);
+      assert.equal(await classroom.locator("iframe").count(), 0);
+      await page.getByRole("button", { name: "Limpar busca" }).click();
+      assert.equal(await quickSearch.inputValue(), "");
+      assert.equal(await quickSearch.evaluate(input => document.activeElement === input), true);
+      await page.getByLabel("Disciplina da busca de videoaulas").selectOption("Física");
+      assert.equal(await quickResults.getByRole("button").count(), 8);
+      await page.getByRole("button", { name: "Mostrar mais videoaulas" }).click();
+      const identifiers = await quickResults.getByRole("button").evaluateAll(buttons => buttons.map(button => button.dataset.findVideo));
+      assert.ok(identifiers.length > 8);
+      assert.equal(new Set(identifiers).size, identifiers.length);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
 
       await page.getByRole("button", { name: "Banco de questões", exact: true }).click();
       assert.ok(await page.locator("#topic option").count() > 1);

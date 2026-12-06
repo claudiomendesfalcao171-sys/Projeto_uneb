@@ -13,6 +13,8 @@ No celular, a barra inferior dá acesso direto a Início, Aulas, Videoaulas e Qu
 
 Na biblioteca **Aulas**, busque por título ou conceito com ou sem acentos. Use **Situação** para exibir pendentes ou concluídas. Área, disciplina, busca e situação são mantidas até o fim da sessão.
 
+Em **Videoaulas**, busque por assunto ou título no topo da tela e abra um resultado diretamente na sala de aula. A seção **Explorar catálogo completo** reúne objetivos, recursos e filtros por disponibilidade.
+
 ## Verificação local com Node 22
 
 ```sh
