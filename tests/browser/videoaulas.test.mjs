@@ -42,6 +42,48 @@ function localServer() {
   });
 }
 
+test("A revisão de matrizes revela a resolução sob demanda", { timeout: 30000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
+    await t.test(`largura ${viewport.width}`, { timeout: 10000 }, async t => {
+      const page = await browser.newPage({ viewport });
+      t.after(() => page.close());
+      page.setDefaultTimeout(5000);
+      await page.route("**/*", route => route.request().url().startsWith(origin + "/")
+        ? route.continue()
+        : route.abort());
+      await page.goto(origin);
+      await openNavigation(page, "Aulas");
+      await page.getByRole("searchbox", { name: "Buscar aulas" }).fill("determinante");
+      const title = "Sistemas lineares e matrizes";
+      await page.locator(".lesson-card").filter({ has: page.getByRole("heading", { name: title, exact: true }) })
+        .getByRole("button", { name: /Abrir aula/ }).click();
+      const review = page.locator(".written-lesson section").filter({
+        has: page.getByRole("heading", { name: "Revisão rápida", exact: true })
+      });
+      const toggle = review.getByText("Conferir resolução", { exact: true });
+      const answer = review.getByText(/x, 5 − 2x/);
+      await toggle.waitFor();
+      assert.equal(await answer.count(), 1);
+      assert.equal(await answer.isVisible(), false);
+      await toggle.click();
+      await answer.waitFor();
+      assert.match(await answer.textContent(), /0 = 1/);
+      await toggle.click();
+      assert.equal(await answer.isVisible(), false);
+    });
+  }
+});
+
 test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular", { timeout: 45000 }, async (t) => {
   const server = localServer();
   await new Promise((resolve, reject) => {

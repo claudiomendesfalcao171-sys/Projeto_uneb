@@ -19,4 +19,6 @@ A integração pode ser revertida por PR sem migração. Os IDs de aulas, quest�
 
 A aula escrita **Sistemas lineares e matrizes** aborda dimensões, operações entrada a entrada, produto linha por coluna e determinantes. O exemplo autoral usa os preços de dois kits para montar e resolver um sistema. Na seção **Revisão rápida**, calcule entradas de uma soma e de um produto, encontre um determinante nulo e compare os casos de infinitas soluções e de sistema incompatível. Abra **Conferir resolução** após tentar. No banco, as questões autorais q158 e q226 exercitam modelagem e eliminação.
 
-A [auditoria curricular](auditoria_lacunas_curriculares.json) associa a lacuna 08 ao item 3.5. A consulta ao PDF oficial retornou HTTP 403. A conferência direta do item e a revisão audiovisual continuam pendentes. O aprofundamento e a revisão da aula podem ser revertidos por PR sem migração.
+A [auditoria curricular](auditoria_lacunas_curriculares.json) associa a lacuna 08 ao item 3.5 do Anexo II, na [página física 77 da republicação da UNEB](https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf#page=77). O proxy do ambiente retornou HTTP 403 ao tentar acessar o PDF. A conferência direta do item e a revisão audiovisual continuam pendentes.
+
+A suíte de navegador verifica em 390 e 1440 px se a busca por “determinante” encontra a aula e se a resolução pode ser exibida e recolhida. O aprofundamento e a revisão da aula podem ser revertidos por PR sem migração.
