@@ -64,7 +64,7 @@ Após o deploy, use o SHA do commit esperado no GitHub, independentemente do man
 node tools/preview/smoke.mjs https://URL-DO-DEPLOY SHA-COMPLETO-DO-GITHUB
 ```
 
-O smoke test é somente leitura. Ele confere o SHA, os hashes do HTML e de dois arquivos de Videoaulas e a resposta anônima da API. Faça os testes que gravam dados apenas no D1 isolado. Se a verificação falhar depois da publicação, confira o SHA anterior no Cloudflare e repita o teste nesse deploy antes de qualquer reversão. A configuração hospedada e a validação da produção exigem acesso ao painel ou à API do Cloudflare.
+O smoke test é somente leitura. Ele confere o SHA, os hashes do HTML, das aulas escritas, do banco de questões e de dois arquivos de Videoaulas, além da resposta anônima da API. Faça os testes que gravam dados apenas no D1 isolado. Se a verificação falhar depois da publicação, confira o SHA anterior no Cloudflare e repita o teste nesse deploy antes de qualquer reversão. A configuração hospedada exige acesso ao painel ou à API do Cloudflare.
 
 
 ## Sincronizar cadernos oficiais

@@ -20,7 +20,7 @@ export async function verifyRelease(origin, expectedSha) {
   }
   const manifest = await (await get("/release.json")).json();
   assert.equal(manifest.sha, expectedSha, "SHA servido");
-  for (const file of ["index.html", "catalogo_videoaulas.json", "assets/video-trails.mjs"]) {
+  for (const file of ["index.html", "conteudos.json", "questoes.json", "catalogo_videoaulas.json", "assets/video-trails.mjs"]) {
     assert.match(manifest.files?.[file] ?? "", /^[a-f0-9]{64}$/, file);
     const route = file === "index.html" ? "/" : "/" + file;
     const bytes = Buffer.from(await (await get(route)).arrayBuffer());
