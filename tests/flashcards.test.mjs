@@ -25,6 +25,7 @@ function makeFlashcardHarness(initial = {}) {
     },
     alert() {},
     shell() {},
+    $: () => ({ focus() {} }),
     Date, Math, JSON, Number, String, Array, Object, Set, encodeURIComponent
   };
   runInNewContext(

@@ -1563,22 +1563,36 @@ function errorList(){
 }
 function renderReview(){
   const due=dueList(),errors=errorList();
-  const errorHtml=errors.length
-    ? `<div class="card"><h3>Caderno de erros · ${errors.length} questões</h3>
-      <p class="m">Questões com pelo menos um erro no histórico. A taxa inclui todas as tentativas registradas.</p>
-      ${errors.slice(0,12).map(q=>{const r=S.d.s[q.id],wrong=r.n-r.c,rate=Math.round(r.c/r.n*100);return `<div style="padding:10px 0;border-bottom:1px solid var(--bd)">
-        <b>${esc(q.topic)}</b><div class="m">${esc(q.area)} · ${esc(q.disciplina)} · ${wrong} erros em ${r.n} tentativas · ${rate}% de acertos</div>
-        <p>${esc(q.q)}</p><div class="exp">${esc(q.e)}</div>
-      </div>`}).join("")}
-      ${errors.length>12?`<p class="m">Mostrando 12 de ${errors.length} questões. O treino seleciona até 10 questões do caderno completo.</p>`:""}
-      <button class="p" onclick="startErrorQuiz()">Praticar questões que errei (${Math.min(10,errors.length)})</button>
-    </div>`
-    : `<div class="card"><h3>Caderno de erros vazio</h3><p>Quando você errar uma questão, ela aparecerá aqui para revisão.</p></div>`;
-  shell(`<div class="card"><h2>Revisão inteligente</h2>
-    <p>As questões pendentes seguem intervalos de repetição espaçada. O caderno de erros reúne questões que você já errou.</p>
-    <p><b>${due.length}</b> questões pendentes de revisão · <b>${errors.length}</b> questões com erros registrados</p>
-    ${due.length?`<button class="p" onclick="startQuiz('review')">Revisar agora (${Math.min(10,due.length)} no treino)</button>`:`<p class="m">Nenhuma revisão pendente no momento.</p>`}
-  </div>${errorHtml}`);
+  shell(`<div class="study-page review-page">
+    <div class="study-heading"><div><h1>Revisões</h1><p class="m">Revise questões no prazo e retome aquelas que você errou.</p></div></div>
+    <div class="review-choices">
+      <section class="card" aria-labelledby="due-title">
+        <h2 id="due-title">Revisão espaçada</h2>
+        <p class="review-count">${due.length} ${due.length===1?"questão pendente":"questões pendentes"}</p>
+        ${due.length?`<button class="p" onclick="startQuiz('review')">Revisar agora (${Math.min(10,due.length)} no treino)</button>`:
+          '<p class="m">As questões aparecem aqui quando chega a data de revisão.</p>'}
+      </section>
+      <section class="card" aria-labelledby="error-title">
+        <h2 id="error-title">Caderno de erros</h2>
+        <p class="review-count">${errors.length} ${errors.length===1?"questão com erro":"questões com erros"}</p>
+        ${errors.length?`<button onclick="startErrorQuiz()">Praticar questões que errei (${Math.min(10,errors.length)})</button>`:
+          '<p class="m">Quando você errar uma questão, ela aparecerá aqui para revisão.</p>'}
+      </section>
+    </div>
+    ${errors.length?`<section class="card" aria-labelledby="error-list-title">
+      <h2 id="error-list-title">Questões para retomar</h2>
+      <p class="m">Mostrando ${Math.min(12,errors.length)} de ${errors.length}. O aproveitamento inclui todas as tentativas registradas.</p>
+      <div class="review-error-list">${errors.slice(0,12).map(q=>{
+        const result=S.d.s[q.id],rate=Math.round(result.c/result.n*100);
+        return `<article>
+          <h3>${esc(q.topic)}</h3>
+          <p class="m">${esc(q.disciplina)} · ${rate}% de acertos em ${result.n} ${result.n===1?"tentativa":"tentativas"}</p>
+          <p>${esc(q.q)}</p>
+          <details><summary>Ver explicação</summary><p class="exp">${esc(q.e)}</p></details>
+        </article>`;
+      }).join("")}</div>
+    </section>`:""}
+  </div>`);
 }
 function startErrorQuiz(){
   const pool=errorList();
@@ -1651,7 +1665,7 @@ function flashcardLibrary(){
   const data=readFlashData();
   data.customCards.forEach(card=>cards.push({
     id:card.id,area:card.area||"Geral",discipline:"Cartão pessoal",
-    topic:card.topic||"My cards",front:card.front,back:card.back,builtIn:false
+    topic:card.topic||"Meus cartões",front:card.front,back:card.back,builtIn:false
   }));
   return cards;
 }
@@ -1662,58 +1676,78 @@ function flashDue(card,data){
 function renderFlashcards(){
   const data=readFlashData(),all=flashcardLibrary();
   const due=all.filter(c=>flashDue(c,data)).length;
-  const fresh=all.filter(c=>!data.progress[c.id]).length;
-  const completed=all.filter(c=>data.progress[c.id]&&data.progress[c.id].reps>0).length;
-  const term=flashSearch.trim().toLocaleLowerCase("pt-BR");
-  const visible=all.filter(c=>(flashArea==="All"||c.area===flashArea)&&(!term||(c.front+" "+c.back+" "+c.topic+" "+c.discipline).toLocaleLowerCase("pt-BR").includes(term)));
-  const areas=["All",...AREAS,"Geral"];
-  const custom=data.customCards;
-  const editing=custom.find(card=>card.id===editingFlashcardId)||null;
+  const completed=all.filter(c=>data.progress[c.id]?.reps>0).length;
+  const editing=data.customCards.find(card=>card.id===editingFlashcardId);
   const selectedArea=editing?.area||"Geral";
-  shell("<div class=\"card\"><h2>Flashcards</h2><p>Pratique a recuperação ativa: tente responder antes de revelar o verso. Sua avaliação define a próxima revisão.</p>"
-     +"<div class=\"grid\"><div><div class=\"n\">"+all.length+"</div><div class=\"m\">cartões disponíveis</div></div>"
-     +"<div><div class=\"n\">"+due+"</div><div class=\"m\">novos ou pendentes</div></div>"
-     +"<div><div class=\"n\">"+completed+"</div><div class=\"m\">já revisados</div></div></div>"
-     +"<div class=\"row\"><button class=\"p\" onclick=\"startFlashcardSession('due')\">Estudar cartões pendentes e novos ("+Math.min(20,due)+")</button>"
-     +"<button onclick=\"startFlashcardSession('all')\">Estudar coleção</button></div>"
-     +"<p class=\"m\">Os intervalos de revisão e cartões pessoais são salvos neste navegador, separados por conta. Ainda não são sincronizados entre dispositivos.</p></div>"
-     +"<div class=\"card\"><h3>"+(editing?"Edit my flashcard":"Create a flashcard")+"</h3><label for=\"fc-topic\">Assunto</label><input id=\"fc-topic\" maxlength=\"80\" placeholder=\"e.g. Newton’s laws\" value=\""+esc(editing?.topic||"")+"\">"
-     +"<label for=\"fc-area\">Área</label><select id=\"fc-area\"><option value=\"Geral\" "+(selectedArea==="Geral"?"selected":"")+">Geral</option>"+AREAS.map(a=>"<option "+(selectedArea===a?"selected":"")+">"+esc(a)+"</option>").join("")+"</select>"
-     +"<label for=\"fc-front\">Frente · pergunta</label><textarea id=\"fc-front\" maxlength=\"500\" rows=\"3\" placeholder=\"Write a question or concept to remember\">"+esc(editing?.front||"")+"</textarea>"
-     +"<label for=\"fc-back\">Verso · resposta</label><textarea id=\"fc-back\" maxlength=\"1500\" rows=\"4\" placeholder=\"Write the answer or explanation\">"+esc(editing?.back||"")+"</textarea>"
-     +"<button class=\"p\" onclick=\"createFlashcard()\">"+(editing?"Save changes":"Save flashcard")+"</button>"+(editing?" <button onclick=\"cancelFlashcardEdit()\">Cancelar edição</button>":"")+"</div>"
-     +"<div class=\"card\"><h3>Biblioteca de cartões</h3><div class=\"row\"><select id=\"fc-filter\" onchange=\"flashArea=this.value;renderFlashcards()\">"
-     +areas.map(a=>"<option value=\""+esc(a)+"\" "+(a===flashArea?"selected":"")+">"+esc(a)+"</option>").join("")
-     +"</select></div><input id=\"fc-search\" type=\"search\" maxlength=\"100\" placeholder=\"Search cards\" value=\""+esc(flashSearch)+"\" oninput=\"updateFlashSearch(this.value)\">"
-     +"<p class=\"m\">"+visible.length+" card(s) found · "+custom.length+" created by you.</p>"
-     +visible.slice(0,30).map(c=>"<div style=\"padding:9px 0;border-bottom:1px solid var(--bd)\"><b>"+esc(c.topic)+"</b><div class=\"m\">"+esc(c.area)+" · "+(c.builtIn?"From lesson":"Personal")+"</div><p>"+esc(c.front)+"</p>"+(!c.builtIn?"<div class=\"row\"><button onclick=\"editFlashcard('"+esc(c.id)+"')\">Editar</button><button onclick=\"deleteFlashcard('"+esc(c.id)+"')\">Excluir</button></div>":"")+"</div>").join("")
-     +(visible.length>30?"<p class=\"m\">Exibindo os primeiros 30 resultados. Use a busca para encontrar outros cartões.</p>":"")
-     +"</div>");
+  shell(`<div class="study-page flash-page">
+    <div class="study-heading"><div><h1>Flashcards</h1><p class="m">Tente responder de memória antes de virar cada cartão.</p></div></div>
+    <section class="card flash-start" aria-labelledby="flash-study-title">
+      <h2 id="flash-study-title">Sua revisão</h2>
+      <div class="study-stats"><div><b>${all.length}</b><span>Na biblioteca</span></div>
+        <div><b>${due}</b><span>Novos ou pendentes</span></div><div><b>${completed}</b><span>Já revisados</span></div></div>
+      <div class="row">
+        <button class="p" onclick="startFlashcardSession('due')" ${due?"":"disabled"}>Estudar cartões pendentes e novos (${Math.min(20,due)})</button>
+        <button onclick="startFlashcardSession('all')" ${all.length?"":"disabled"}>Estudar coleção</button>
+      </div>
+      <p class="m">Suas revisões e seus cartões pessoais ficam salvos neste navegador.</p>
+    </section>
+    <details class="card flash-editor" ${editing?"open":""}>
+      <summary id="fc-editor-title">${editing?"Editar cartão pessoal":"Criar cartão pessoal"}</summary>
+      <div class="flash-fields">
+        <label for="fc-topic">Assunto</label><input id="fc-topic" maxlength="80" value="${esc(editing?.topic||"")}">
+        <label for="fc-area">Área</label><select id="fc-area">${["Geral",...AREAS].map(area=>`<option ${area===selectedArea?"selected":""}>${esc(area)}</option>`).join("")}</select>
+        <label for="fc-front">Frente · pergunta</label><textarea id="fc-front" maxlength="500" rows="3">${esc(editing?.front||"")}</textarea>
+        <label for="fc-back">Verso · resposta</label><textarea id="fc-back" maxlength="1500" rows="4">${esc(editing?.back||"")}</textarea>
+      </div>
+      <div class="row"><button class="p" onclick="createFlashcard()">${editing?"Salvar alterações":"Salvar cartão"}</button>
+        ${editing?'<button onclick="cancelFlashcardEdit()">Cancelar edição</button>':""}</div>
+    </details>
+    <section class="card flash-library" aria-labelledby="flash-library-title">
+      <h2 id="flash-library-title">Biblioteca de cartões</h2>
+      <div class="filter-grid">
+        <label>Área<select id="fc-filter" onchange="flashArea=this.value;updateFlashResults()">${["All",...AREAS,"Geral"].map(area=>
+          `<option value="${esc(area)}" ${area===flashArea?"selected":""}>${area==="All"?"Todas as áreas":esc(area)}</option>`).join("")}</select></label>
+        <label>Buscar cartões<input id="fc-search" type="search" maxlength="100" value="${esc(flashSearch)}" oninput="flashSearch=this.value;updateFlashResults()"></label>
+      </div>
+      <p class="m" id="fc-count" role="status"></p>
+      <div id="fc-results" class="flash-results"></div>
+    </section>
+  </div>`);
+  updateFlashResults(all);
 }
-function updateFlashSearch(value){
-  flashSearch=value;
-  renderFlashcards();
-  const input=$("#fc-search");
-  if(input){input.focus();input.setSelectionRange(flashSearch.length,flashSearch.length)}
+function updateFlashResults(cards=flashcardLibrary()){
+  const term=flashSearch.trim().toLocaleLowerCase("pt-BR");
+  const visible=cards.filter(c=>
+    (flashArea==="All"||c.area===flashArea)&&
+    (!term||(c.front+" "+c.back+" "+c.topic+" "+c.discipline).toLocaleLowerCase("pt-BR").includes(term)));
+  $("#fc-count").textContent=visible.length
+    ?(visible.length>30?`Mostrando 30 de ${visible.length} cartões.`:
+      visible.length===1?"1 cartão encontrado":`${visible.length} cartões encontrados`)
+    :"Nenhum cartão encontrado.";
+  $("#fc-results").innerHTML=visible.slice(0,30).map(c=>`<article><h3>${esc(c.topic)}</h3>
+    <p class="m">${esc(c.area)} · ${c.builtIn?"Da aula":"Pessoal"}</p><p>${esc(c.front)}</p>
+    ${c.builtIn?"":`<div class="row"><button onclick="editFlashcard('${esc(c.id)}')">Editar</button><button onclick="deleteFlashcard('${esc(c.id)}')">Excluir</button></div>`}
+    </article>`).join("");
 }
 function createFlashcard(){
-  const topic=$("#fc-topic").value.trim()||"My cards";
+  const topic=$("#fc-topic").value.trim()||"Meus cartões";
   const area=$("#fc-area").value;
   const front=$("#fc-front").value.trim(),back=$("#fc-back").value.trim();
-  if(!front||!back){alert("Fill in both the front and back of the card.");return}
+  if(!front||!back){alert("Preencha a frente e o verso do cartão.");return}
   const data=readFlashData();
   const existing=editingFlashcardId?data.customCards.find(card=>card.id===editingFlashcardId):null;
-  if(editingFlashcardId&&!existing){editingFlashcardId=null;alert("This card is no longer available. Refresh the library.");renderFlashcards();return}
+  if(editingFlashcardId&&!existing){editingFlashcardId=null;alert("Este cartão já não está disponível.");renderFlashcards();return}
   if(existing){
     Object.assign(existing,{topic,area,front,back,updated:Date.now()});
     delete data.progress[existing.id];
   }else{
-    if(data.customCards.length>=500){alert("You have reached the limit of 500 personal cards.");return}
+    if(data.customCards.length>=500){alert("Você atingiu o limite de 500 cartões pessoais.");return}
     const id="custom:"+((crypto.randomUUID&&crypto.randomUUID())||Date.now()+"-"+Math.random().toString(16).slice(2));
     data.customCards.push({id,topic,area,front,back,created:Date.now()});
   }
   if(!writeFlashData(data)){alert("Não foi possível salvar. Confira o espaço disponível no navegador.");return}
   editingFlashcardId=null;flashSearch="";flashArea="All";renderFlashcards();
+  $("#fc-editor-title")?.focus();
 }
 function editFlashcard(id){
   const card=readFlashData().customCards.find(item=>item.id===id);
@@ -1721,14 +1755,17 @@ function editFlashcard(id){
   editingFlashcardId=id;flashSearch="";flashArea="All";renderFlashcards();
   $("#fc-topic")?.focus();
 }
-function cancelFlashcardEdit(){editingFlashcardId=null;renderFlashcards()}
+function cancelFlashcardEdit(){
+  editingFlashcardId=null;renderFlashcards();
+  $("#fc-editor-title")?.focus();
+}
 function deleteFlashcard(id){
-  if(!confirm("Delete this personal flashcard? This will also remove its review schedule."))return;
+  if(!confirm("Excluir este cartão pessoal e o agendamento de revisão?"))return;
   const data=readFlashData();
   data.customCards=data.customCards.filter(c=>c.id!==id);
   delete data.progress[id];
   if(editingFlashcardId===id)editingFlashcardId=null;
-  if(!writeFlashData(data)){alert("Unable to delete the card.");return}
+  if(!writeFlashData(data)){alert("Não foi possível excluir o cartão.");return}
   renderFlashcards();
 }
 function startFlashcardSession(mode){
@@ -1745,20 +1782,28 @@ function renderFlashcard(){
   if(!session)return renderFlashcards();
   if(session.index>=session.cards.length){
     FC.session=null;
-    shell("<div class=\"card\"><h2>Sessão concluída!</h2><p>Você revisou "+session.reviewed+" cartão(ões). As próximas revisões foram agendadas conforme suas avaliações.</p><button class=\"p\" onclick=\"renderFlashcards()\">Voltar aos flashcards</button></div>");
-    return;
+    shell(`<section class="card flash-session"><h1 id="flash-card-title" tabindex="-1">Sessão concluída</h1>
+      <p>Você revisou ${session.reviewed} ${session.reviewed===1?"cartão":"cartões"}.</p>
+      <button class="p" onclick="navigateStudy('flash')">Voltar aos flashcards</button></section>`);
+  }else{
+    const card=session.cards[session.index],progress=readFlashData().progress[card.id];
+    const current=session.index+1,total=session.cards.length;
+    shell(`<section class="card flash-session">
+      <div class="practice-meta"><strong>Cartão ${current} de ${total}</strong><span>${esc(card.topic)} · ${esc(card.area)}</span></div>
+      <progress class="flash-progress" value="${current}" max="${total}" aria-label="Progresso da sessão"></progress>
+      <div class="flash-face">
+        <p class="m">${FC.flipped?"Verso · resposta":"Frente · tente lembrar"}</p>
+        <h1 id="flash-card-title" tabindex="-1">${esc(FC.flipped?card.back:card.front)}</h1>
+      </div>
+      ${FC.flipped?`<p>Quanto você conseguiu lembrar?</p><div class="row">
+        <button onclick="gradeFlashcard('again')">De novo</button><button onclick="gradeFlashcard('hard')">Difícil</button>
+        <button class="p" onclick="gradeFlashcard('good')">Bom</button><button onclick="gradeFlashcard('easy')">Fácil</button>
+      </div>`:'<button class="p" onclick="FC.flipped=true;renderFlashcard()">Revelar resposta</button>'}
+      <p class="m">${progress?.reps?`Revisões anteriores com avanço: ${progress.reps}`:"Cartão sem revisão concluída"}</p>
+      <button class="flash-end" onclick="FC.session=null;navigateStudy('flash')">Encerrar sessão</button>
+    </section>`);
   }
-  const card=session.cards[session.index],progress=readFlashData().progress[card.id];
-  const side=FC.flipped?"Verso · resposta":"Front · try to remember";
-  const body=FC.flipped?card.back:card.front;
-  shell("<div class=\"card\"><div class=\"row\" style=\"justify-content:space-between\"><span class=\"m\">Flashcard "+(session.index+1)+" of "+session.cards.length+"</span><span class=\"m\">"+esc(card.topic)+" · "+esc(card.area)+"</span></div>"
-    +"<div class=\"bar\"><i style=\"width:"+Math.round(session.index/session.cards.length*100)+"%\"></i></div>"
-    +"<div class=\"card\" style=\"min-height:190px;display:flex;flex-direction:column;justify-content:center;text-align:center\"><div class=\"m\">"+side+"</div><h2>"+esc(body)+"</h2></div>"
-    +(FC.flipped
-      ?"<p>Quanto você conseguiu lembrar?</p><div class=\"row\"><button onclick=\"gradeFlashcard('again')\">De novo</button><button onclick=\"gradeFlashcard('hard')\">Difícil</button><button class=\"p\" onclick=\"gradeFlashcard('good')\">Bom</button><button onclick=\"gradeFlashcard('easy')\">Fácil</button></div>"
-      :"<button class=\"p\" onclick=\"FC.flipped=true;renderFlashcard()\">Revelar resposta</button>")
-    +"<p class=\"m\">"+(progress&&progress.reps?"Previous reviews: "+progress.reps:"First review of this card")+"</p>"
-    +"<button onclick=\"FC.session=null;renderFlashcards()\">Encerrar sessão</button></div>");
+  $("#flash-card-title").focus();
 }
 function gradeFlashcard(grade){
   const session=FC.session;
@@ -1776,7 +1821,7 @@ function gradeFlashcard(grade){
     reps++;
     data.progress[card.id]={reps,interval,ease,lapses,due:now+interval*86400000,last:now,lastGrade:grade};
   }
-  if(!writeFlashData(data)){alert("Unable to save this rating. Please try again.");return}
+  if(!writeFlashData(data)){alert("Não foi possível salvar a avaliação. Tente novamente.");return}
   session.reviewed++;
   session.index++;
   FC.flipped=false;
@@ -2749,9 +2794,14 @@ function prog(){
   const correct=answered.reduce((n,q)=>n+S.d.s[q.id].c,0);
   const accuracy=attempts?Math.round(correct/attempts*100):null;
   const coverage=Math.round(answered.length/Math.max(1,Q.length)*100);
-  const rows=AREAS.map(a=>{
-    const x=areaAcc(a),tot=Q.filter(q=>q.area===a),vis=tot.filter(q=>S.d.s[q.id]).length;
-    return `<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(a)}</b><span class="m">${x==null?"Sem dados":Math.round(x*100)+"% de acertos"} · ${vis}/${tot.length} questões vistas</span></div><div class="bar"><i style="width:${x==null?0:Math.round(x*100)}%"></i></div></div>`;
+  const rows=AREAS.map(area=>{
+    const accuracy=areaAcc(area),items=Q.filter(q=>q.area===area);
+    const seen=items.filter(q=>S.d.s[q.id]).length;
+    const percent=accuracy==null?null:Math.round(accuracy*100);
+    return `<div class="progress-area"><h3>${esc(area)}</h3>
+      <p>${percent==null?"Sem tentativas":percent+"% de acertos"}</p>
+      <p class="m">${seen} de ${items.length} questões vistas</p>
+      ${percent==null?"":`<div class="bar" aria-hidden="true"><i style="width:${percent}%"></i></div>`}</div>`;
   }).join("");
 
   const disciplines={};
@@ -2766,14 +2816,14 @@ function prog(){
   });
   const disciplineRows=Object.entries(disciplines).map(([key,v])=>({key,...v,acc:v.n?v.c/v.n:null,avgSeconds:v.timeAttempts?Math.round(v.totalMs/v.timeAttempts/1000):null}))
     .sort((a,b)=>(a.acc==null?-1:a.acc)-(b.acc==null?-1:b.acc));
-  const disciplineHtml=`<div class="card"><h3>Desempenho por disciplina</h3>
+  const disciplineHtml=`<details class="card"><summary>Desempenho por disciplina</summary>
     <p class="m">O percentual inclui todas as tentativas registradas. “Sem dados” indica que você ainda não respondeu questões desta disciplina.</p>
     ${disciplineRows.map(v=>`<div style="padding:9px 0;border-bottom:1px solid var(--bd)">
       <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} vistas</span></div>
       <div class="m">${v.avgSeconds==null?"Tempo médio indisponível":"Tempo médio: "+(v.avgSeconds<60?v.avgSeconds+" s":Math.floor(v.avgSeconds/60)+" min "+(v.avgSeconds%60)+" s")+" por questão"}</div>
       <div class="bar"><i style="width:${v.acc==null?0:Math.round(v.acc*100)}%"></i></div>
       <button style="margin-top:7px" onclick="navigateStudy('study',${esc(JSON.stringify({filters:{area:v.area,discipline:v.discipline}}))})">Praticar disciplina</button>
-    </div>`).join("")}</div>`;
+    </div>`).join("")}</details>`;
 
   const T={};
   Q.forEach(q=>{
@@ -2827,21 +2877,24 @@ function prog(){
   const mx=Math.max(1,...dias.map(d=>d.count));
   const recentTotal=dias.reduce((sum,d)=>sum+d.count,0);
   const recentActive=dias.filter(d=>d.count>0).length;
-  const chart=`<div role="img" aria-label="Atividade diária nos últimos 30 dias: ${recentTotal} questões em ${recentActive} dias ativos" style="display:flex;align-items:flex-end;gap:3px;height:100px;margin-top:12px">${dias.map((d,i)=>`<div title="${d.date}: ${d.count} question(s)" style="flex:1;min-width:2px;height:${Math.max(3,d.count/mx*72)}px;background:var(--az);opacity:${d.count?1:.22};border-radius:3px 3px 0 0"></div>`).join("")}</div>
+  const chart=`<div role="img" aria-label="Atividade diária nos últimos 30 dias: ${recentTotal} questões em ${recentActive} dias ativos" style="display:flex;align-items:flex-end;gap:3px;height:100px;margin-top:12px">${dias.map((d,i)=>`<div title="${d.date}: ${d.count} questões" style="flex:1;min-width:2px;height:${Math.max(3,d.count/mx*72)}px;background:var(--az);opacity:${d.count?1:.22};border-radius:3px 3px 0 0"></div>`).join("")}</div>
   <div class="row" style="justify-content:space-between"><span class="m">${dias[0].date.slice(5)}</span><span class="m">${dias[14].date.slice(5)}</span><span class="m">Hoje</span></div>`;
-  shell(`<h2>Visão geral do progresso</h2>
-  <div class="grid">
-    <div class="card"><div class="n">${attempts}</div><div class="m">tentativas registradas</div></div>
-    <div class="card"><div class="n">${accuracy==null?"—":accuracy+"%"}</div><div class="m">aproveitamento geral</div></div>
-    <div class="card"><div class="n">${coverage}%</div><div class="m">do banco de questões explorado</div></div>
-    <div class="card"><div class="n">${mastered.length}</div><div class="m">assuntos com domínio estimado</div></div>
+  shell(`<div class="study-page progress-page">
+  <div class="study-heading"><div><h1>Desempenho</h1><p class="m">Acompanhe sua prática e escolha o próximo passo.</p></div></div>
+  <div class="study-stats progress-totals">
+    <div><b>${attempts}</b><span>Tentativas registradas</span></div>
+    <div><b>${accuracy==null?"Sem dados":accuracy+"%"}</b><span>Aproveitamento geral</span></div>
+    <div><b>${coverage}%</b><span>Do banco de questões explorado</span></div>
+    <div><b>${mastered.length}</b><span>Assuntos com domínio estimado</span></div>
   </div>
-  <div class="card"><h3>Seu próximo passo</h3><p>${next}</p>
+  <section class="card progress-next"><h2>Seu próximo passo</h2><p>${next}</p>
     <p class="m">${untouched} questões ainda não respondidas · ${due} revisões pendentes.</p>
-    <div class="row"><button class="p" onclick="startQuiz('adapt')">Treino adaptativo</button><button onclick="go('review')">Abrir revisões</button></div>
-  </div>
-  <div class="card"><h3>Desempenho por área</h3><p class="m">Compare seu aproveitamento e o número de questões que tentou em cada área.</p></div>
-  ${rows}
+    <div class="row"><button class="p" onclick="startQuiz('adapt')">Treino adaptativo</button><button onclick="navigateStudy('review')">Abrir revisões</button></div>
+  </section>
+  <section class="card" aria-labelledby="progress-areas-title">
+    <h2 id="progress-areas-title">Desempenho por área</h2>
+    <div class="progress-areas">${rows}</div>
+  </section>
   ${disciplineHtml}
   <section class="card" id="official-diagnosis"><h3>Desempenho nas provas oficiais da UNEB</h3><p role="status">Carregando progresso nas provas oficiais…</p></section>
   ${weakHtml}
@@ -2849,7 +2902,7 @@ function prog(){
   ${lessonHtml}
   <section class="card" id="video-recommendations"><h3>Videoaulas recomendadas</h3><p role="status">Carregando recomendações…</p></section>
   <div class="card"><h3>Atividade nos últimos 30 dias</h3><p class="m">${recentTotal} questões respondidas em ${recentActive} dias ativos. Cada barra representa um dia; passe o cursor para ver o número de questões.</p>${chart}</div>
-  <div class="card"><b>Como interpretar este diagnóstico</b><p class="m">Recommendations are automatic rules based on your answer history, questions already seen, and completed lessons. The system cannot yet determine on its own whether an error comes from a content gap, reading difficulty, a calculation mistake, or distraction.</p></div>`);
+  <div class="card"><b>Como interpretar este diagnóstico</b><p class="m">As recomendações usam seu histórico de respostas, as questões já vistas e as aulas concluídas. Use-as para escolher o próximo estudo e observe, durante a resolução, se a dificuldade está no conteúdo, na leitura ou no cálculo.</p></div></div>`);
   void loadArchiveDiagnosis();
   void loadVideoRecommendations();
 }
