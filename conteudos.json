@@ -492,7 +492,7 @@
       "O princípio da igualdade permite somar, subtrair, multiplicar ou dividir os dois membros pelo mesmo número não nulo.",
       "Equações do 2º grau podem ser resolvidas por fatoração ou pela fórmula de Bhaskara.",
       "Ao final, substitua a solução na equação original para verificar.",
-      "Um polinômio em x é uma soma finita de termos aₖxᵏ, com expoentes inteiros não negativos. Seu grau é o maior expoente com coeficiente não nulo.",
+      "Um polinômio em x é uma soma finita de termos aₖxᵏ, com expoentes inteiros não negativos. O grau de um polinômio não nulo é o maior expoente com coeficiente não nulo.",
       "Pelo teorema do resto, o resto da divisão de P(x) por x−a é P(a). Assim, x−a é fator se e somente se P(a)=0.",
       "Para resolver equações polinomiais fatoráveis, iguale cada fator a zero. Uma raiz repetida pode ter multiplicidade maior que um.",
       "Nas relações de Viète para ax²+bx+c=0, com a≠0, a soma das raízes é −b/a e o produto é c/a."
@@ -2580,6 +2580,14 @@
       "Se o triângulo não for retângulo, avalie a lei dos senos ou dos cossenos e confira a unidade e a plausibilidade do resultado."
     ],
     "tip": "Os nomes oposto e adjacente dependem do ângulo de referência; a hipotenusa é sempre o lado oposto ao ângulo reto.",
+    "review": {
+      "prompt": "Duas equipes observam um marco a partir dos pontos A e B, separados por 12 km. No triângulo ABC, com C no marco, os ângulos internos em A e B medem 45° e 60°, respectivamente. Qual é a distância de B até o marco?",
+      "solution": [
+        "A soma dos ângulos internos é 180°, então o ângulo em C mede 180° − 45° − 60° = 75°.",
+        "O lado BC é oposto a 45° e o lado AB, de 12 km, é oposto a 75°. Pela lei dos senos, BC/sen 45° = 12/sen 75°.",
+        "Assim, BC = 12 · sen 45°/sen 75° ≈ 8,8 km. O resultado é menor que 12 km, coerente com o fato de 45° ser menor que 75°."
+      ]
+    },
     "matrixTopics": [
       "Trigonometria",
       "Trigonometria no triângulo retângulo"
