@@ -5,7 +5,7 @@ import test from "node:test";
 import { chromium } from "playwright";
 
 const root = new URL("../../", import.meta.url);
-const mimeTypes = { html: "text/html", json: "application/json", mjs: "text/javascript" };
+const mimeTypes = { html: "text/html", json: "application/json", mjs: "text/javascript", css: "text/css", webp: "image/webp" };
 
 
 async function openNavigation(page, name) {
@@ -28,7 +28,7 @@ function localServer() {
       return;
     }
     const path = pathname === "/" ? "/index.html" : pathname;
-    if (!/^\/(?:assets\/[a-z-]+\.mjs|index\.html|[a-z_-]+\.json)$/.test(path)) {
+    if (!/^\/(?:assets\/[a-z-]+\.(?:mjs|css|webp)|index\.html|[a-z_-]+\.json)$/.test(path)) {
       res.writeHead(404).end();
       return;
     }
@@ -41,6 +41,60 @@ function localServer() {
     }
   });
 }
+
+test("Painel abre áreas e a busca superior encontra aulas", { timeout: 30000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+
+  for (const width of [390, 1440]) {
+    await t.test(`largura ${width}`, async t => {
+      const page = await browser.newPage({ viewport: { width, height: 900 } });
+      t.after(() => page.close());
+      page.setDefaultTimeout(5000);
+      await page.route("**/*", route => route.request().url().startsWith(origin + "/")
+        ? route.continue()
+        : route.abort());
+      const photo = page.waitForResponse(response => response.url().endsWith("/assets/study-desk.webp"));
+      await page.goto(origin);
+      await page.getByRole("heading", { name: "Estudar por área" }).waitFor();
+      assert.equal((await photo).status(), 200);
+      assert.equal(await page.locator(".area-grid .area-card").count(), 4);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+
+      const search = page.getByRole("searchbox", { name: "Pesquisar na biblioteca" });
+      if (width > 760) {
+        await search.fill("determinante");
+        await search.press("Enter");
+        await page.getByRole("heading", { name: "Sistemas lineares e matrizes" }).waitFor();
+        assert.equal(await page.getByRole("searchbox", { name: "Buscar aulas" }).inputValue(), "determinante");
+        await openNavigation(page, "Início");
+      } else {
+        assert.equal(await search.isVisible(), false);
+      }
+
+      await page.getByRole("button", { name: "Estudar Matemática", exact: true }).click();
+      assert.equal(await page.getByLabel("Área", { exact: true }).inputValue(), "Matemática");
+      assert.equal(await page.getByRole("searchbox", { name: "Buscar aulas" }).inputValue(), "");
+      await openNavigation(page, "Videoaulas");
+      await page.locator(".course-directory-grid").getByRole("button", { name: "Matemática", exact: true }).click();
+      await page.locator(".course-directory-detail").getByRole("heading", { name: "Matemática", exact: true }).waitFor();
+      assert.ok(await page.locator(".course-module-card").count() > 0);
+      assert.equal(await page.locator(".course-directory-grid").isVisible(), false);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+      await page.locator(".course-directory-detail").getByRole("button", { name: "Todas as disciplinas" }).click();
+      const mathTile = page.locator(".course-directory-grid").getByRole("button", { name: "Matemática", exact: true });
+      await mathTile.waitFor();
+      assert.equal(await mathTile.evaluate(button => document.activeElement === button), true);
+    });
+  }
+});
 
 test("A revisão de matrizes revela a resolução sob demanda", { timeout: 30000 }, async t => {
   const server = localServer();
@@ -141,7 +195,7 @@ test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular",
         .getAttribute("aria-pressed"), "true");
 
       await openNavigation(page, "Aulas");
-      await page.getByRole("searchbox").fill("Porcentagem: parte, todo e variação");
+      await page.getByRole("searchbox", { name: "Buscar aulas" }).fill("Porcentagem: parte, todo e variação");
       const lessonTitle = "Porcentagem: parte, todo e variação";
       await page.locator(".lesson-card").filter({ has: page.getByRole("heading", { name: lessonTitle, exact: true }) })
         .getByRole("button", { name: /Abrir aula/ }).click();
@@ -285,6 +339,9 @@ test("Acervo compara e sincroniza campos por escolha explícita", { timeout: 300
   });
   await page.goto(origin);
   await openNavigation(page, "Provas anteriores");
+  await page.getByRole("heading", { name: "Acervo de provas oficiais", level: 1 }).waitFor();
+  await page.getByRole("heading", { name: "Folha de respostas", level: 2 }).waitFor();
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   await page.getByLabel("Sua resposta à questão 1", { exact: true }).selectOption("D");
   await page.getByLabel("Sua resposta à questão 3", { exact: true }).selectOption("E");
   assert.equal(reads, 0);

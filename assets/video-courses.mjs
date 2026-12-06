@@ -17,7 +17,7 @@ export function mountCourseDirectory(root,catalog,{getProgress,onModule,onResume
  const btn=(txt,fn)=>{const b=make("button",txt);b.type="button";b.addEventListener("click",fn);return b};
  function meter(parent,label){const text=make("p",undefined,"m"),bar=make("progress");bar.max=100;bar.value=0;bar.setAttribute("aria-label",label);parent.append(text,bar);return {text,bar}}
  const header=make("div",undefined,"course-directory-header"),title=make("div");
- title.append(make("p","CENTRAL DE CURSOS","eyebrow"),make("h2","Escolha sua disciplina"),make("p","Siga os módulos na ordem sugerida ou retome sua aula. O progresso é de videoaulas concluídas, não de domínio do edital.","m"));
+ title.append(make("h2","Cursos por disciplina"));
  header.append(title,btn("Retomar última aula",()=>onResume?.()));
  const grid=make("div",undefined,"course-directory-grid"),detail=make("section",undefined,"course-directory-detail");detail.hidden=true;
  const detailTitle=make("h3"),detailText=make("p",undefined,"m"),moduleGrid=make("div",undefined,"course-module-grid");
@@ -28,6 +28,7 @@ export function mountCourseDirectory(root,catalog,{getProgress,onModule,onResume
  let selected=null;
  for(const [name,modules] of groups){
   const card=make("article",undefined,"course-directory-card"),b=btn("",()=>show(name,true));
+  card.dataset.subject=subjectCodes[name]??"";
   b.className="course-directory-select";b.setAttribute("aria-pressed","false");
   const mark=make("span",subjectCodes[name]??"•","course-subject-code");mark.setAttribute("aria-hidden","true");
   const heading=make("span",shortNames[name]??name,"course-subject-name");
@@ -48,12 +49,12 @@ export function mountCourseDirectory(root,catalog,{getProgress,onModule,onResume
   if(name!==null&&!groups.has(name))return;
   const previous=selected;selected=name;
   for(const [key,{b,card}] of cards){b.setAttribute("aria-pressed",String(key===name));card.classList.toggle("selected",key===name)}
-  detail.hidden=!name;moduleCards.clear();moduleGrid.replaceChildren();
+  grid.hidden=!!name;detail.hidden=!name;moduleCards.clear();moduleGrid.replaceChildren();
   if(!name){if(focus)cards.get(previous)?.b.focus();return}
   detailTitle.textContent=shortNames[name]??name;
   const modules=groups.get(name);
-  modules.forEach((m,i)=>{
-   const card=make("article",undefined,"course-module-card");card.append(make("p","MÓDULO "+String(i+1).padStart(2,"0"),"eyebrow"),make("h4",m.axis));
+  modules.forEach(m=>{
+   const card=make("article",undefined,"course-module-card");card.append(make("h4",m.axis));
    if(m.chapters?.length)card.append(make("p",m.chapters.length+" capítulos temáticos","m"));
    const p=meter(card,"Videoaulas concluídas no módulo "+m.axis);
    const prereq=m.prerequisites.map(id=>catalog.modules.find(x=>x.id===id)?.axis).filter(Boolean);
