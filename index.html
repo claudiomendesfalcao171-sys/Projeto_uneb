@@ -366,6 +366,42 @@ button.p,.sim-nav.current{color:var(--on-accent)}
 }
 .sim-setup button{min-height:44px}
 .sim-setup .filter-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));max-width:620px}
+
+/* Plano de estudos */
+.planner-page{display:grid;gap:16px}
+.planner-heading h1{margin:.1em 0}
+.planner-heading p{margin:.35em 0 0}
+.planner-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(248px,.43fr);gap:14px;align-items:start}
+.planner-layout>.card,.planner-page>.card{margin:0}
+.planner-summary{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 12px;margin-bottom:12px}
+.planner-summary h2,.planner-calendar h2{margin:0}
+.planner-summary p,.planner-calendar p{margin:.3em 0 0}
+.planner-day-status{color:var(--az);font-size:.88em;font-weight:750}
+.planner-task-list,.planner-date-list{list-style:none;margin:12px 0 0;padding:0}
+.planner-task{gap:8px 12px;align-items:center;padding:12px 0}
+.planner-task label{min-height:44px;align-items:center;cursor:pointer}
+.planner-task input[type=checkbox]{flex:none;width:1.13em;height:1.13em;accent-color:var(--az)}
+.planner-task button,.planner-settings button,.planner-calendar button{min-height:44px}
+.planner-task button{background:var(--surface)}
+.planner-task label .m{display:block}
+.planner-calendar label{display:grid;gap:4px;margin-top:14px;color:var(--mut);font-size:.9em;font-weight:700}
+.planner-calendar select{width:100%;min-height:44px}
+.planner-date-list{display:grid;gap:5px}
+.planner-date-list button{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;padding:6px 9px;text-align:left}
+.planner-date-list button[aria-pressed=true]{border-color:var(--az);background:var(--accent-soft);font-weight:750}
+.planner-calendar .bar{margin-top:8px}
+.planner-calendar .planner-jump{margin-top:10px}
+.planner-settings fieldset{min-width:0;margin:0 0 12px;padding:0;border:0}
+.planner-settings legend,.planner-settings label:not(.planner-day){font-weight:700}
+.planner-settings .planner-days{margin:8px 0}
+.planner-settings .planner-day{min-height:44px;padding:6px 10px;gap:7px;cursor:pointer}
+.planner-fields{display:flex;align-items:flex-start;flex-wrap:wrap;gap:8px 12px;margin:12px 0}
+.planner-fields label{display:grid;gap:4px;min-width:min(100%,165px)}
+.planner-fields :is(select,input){min-height:44px;width:100%;margin:0}
+.planner-settings [role=status]{margin:8px 0 0;color:var(--no)}
+.planner-settings [role=status]:empty{margin:0}
+@media(max-width:1000px){.planner-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.planner-task{flex-wrap:wrap}.planner-task label{flex:1 1 100%}.planner-task button{margin-inline-start:calc(1.13em + 8px)}}
 </style>
 </head>
 <body>
@@ -714,7 +750,7 @@ async function loadLessons(){if(L.length)return true;try{const r=await fetch("/c
 /* ===== ARMAZENAMENTO E FILA OFFLINE (Parte 2) ===== */
 // A função API é declarada após as rotinas da fila local.
 // Part 2: offline queue of respostas pendentes, separated by account.
-const S={d:null,view:"home",quiz:null,user:null,syncing:false,studyFilters:null,learnFilters:null};
+const S={d:null,view:"home",quiz:null,user:null,syncing:false,studyFilters:null,learnFilters:null,plannerDate:null};
 const QUEUE_PREFIX="rota-uneb-outbox-v2:";
 const UUID_PATTERN=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 function createAttemptId(){
@@ -962,6 +998,7 @@ async function record(q,selected,elapsedMs,mode="study"){
 function login(msg){
   S.studyFilters=null;
   S.learnFilters=null;
+  S.plannerDate=null;
   $("#who").innerHTML="";
   $("#app").innerHTML=`<div class="card auth-card" id="main-content" tabindex="-1"><h1>Prepare-se para a UNEB com um plano adaptado a você</h1>
   <p class="m">Ferramentas gratuitas de estudo com acompanhamento do seu progresso.</p>
@@ -1650,7 +1687,7 @@ function gradeFlashcard(grade){
 
 
 /* ===== PLANEJAMENTO SEMANAL ===== */
-const PLAN_DAYS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const PLAN_DAYS=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
 function plannerKey(){return "rota-uneb-planner-v1:"+encodeURIComponent(S.user||"anon")}
 function defaultPlanner(){return {days:[1,2,3,4,5],minutes:90,plan:null}}
 function readPlanner(){
@@ -1667,9 +1704,11 @@ function writePlanner(data){
   try{localStorage.setItem(plannerKey(),JSON.stringify(data));return true}
   catch{return false}
 }
-function plannerDateLabel(date){
+function plannerDateLabel(date,short=false){
   const [y,m,d]=date.split("-").map(Number);
-  return new Intl.DateTimeFormat("en-US",{weekday:"long",day:"2-digit",month:"short"}).format(new Date(y,m-1,d,12));
+  const format=short?{day:"2-digit",month:"short"}:{weekday:"short",day:"2-digit",month:"short"};
+  const label=new Intl.DateTimeFormat("pt-BR",format).format(new Date(y,m-1,d,12));
+  return label.charAt(0).toUpperCase()+label.slice(1);
 }
 function plannerTaskId(day,type,ref){return day+"|"+type+"|"+(ref||"")}
 function plannerTasksForDay(date,minutes,lessonIndex){
@@ -1687,10 +1726,10 @@ function plannerTasksForDay(date,minutes,lessonIndex){
   }
   const lessonMinutes=Math.min(30,Math.max(15,Math.round(minutes*.35)));
   if(lesson){
-    tasks.push({type:"lesson",ref:lesson.id,title:"Study: "+lesson.title,detail:lesson.disciplina+" · "+lesson.area,minutes:lessonMinutes,done:false});
+    tasks.push({type:"lesson",ref:lesson.id,title:"Estudar "+lesson.title,detail:lesson.disciplina+" · "+lesson.area,minutes:lessonMinutes,done:false});
     remaining-=lessonMinutes;
   }
-  tasks.push({type:"practice",ref:area,title:"Practice: "+area,detail:"Smart practice prioritizing topics with lower accuracy",minutes:Math.max(10,remaining),done:false});
+  tasks.push({type:"practice",ref:area,title:"Praticar "+area,detail:"Questões da área no Banco de questões",minutes:Math.max(10,remaining),done:false});
   const total=tasks.reduce((sum,t)=>sum+t.minutes,0);
   if(total>minutes)tasks[tasks.length-1].minutes=Math.max(5,tasks[tasks.length-1].minutes-(total-minutes));
   return tasks;
@@ -1700,9 +1739,9 @@ function plannerAddDays(date,offset){
   return new Date(Date.UTC(year,month-1,day+offset)).toISOString().slice(0,10);
 }
 function generatePlanner(startDate=today()){
-  if(typeof startDate!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(startDate)){alert("Invalid start date.");return}
+  if(typeof startDate!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(startDate)){plannerSettingsMessage("Informe uma data de início válida.");return}
   const settings=readPlanner();
-  if(!settings.days.length){alert("Select at least one study day.");return}
+  if(!settings.days.length){plannerSettingsMessage("Selecione pelo menos um dia de estudo.");return}
   const old=settings.plan,oldDone=new Set();
   if(old)old.days.forEach(day=>day.tasks.forEach(task=>{if(task.done)oldDone.add(plannerTaskId(day.date,task.type,task.ref))}));
   const days=[];
@@ -1715,18 +1754,28 @@ function generatePlanner(startDate=today()){
     days.push({date,tasks});
   }
   settings.plan={weekStart:startDate,startDate,periodDays:28,generatedAt:Date.now(),days};
-  if(!writePlanner(settings)){alert("Unable to save your study plan in this browser.");return}
+  if(!writePlanner(settings)){plannerSettingsMessage("Não foi possível salvar o plano neste navegador.");return}
+  S.plannerDate=null;
   renderPlanner();
+  $("#planner-day-title")?.focus();
+}
+function plannerSettingsMessage(message){
+  const status=$("#planner-settings-status");if(status)status.textContent=message;
 }
 function plannerToggleDay(day){
   const settings=readPlanner(),index=settings.days.indexOf(day);
   if(index>=0)settings.days.splice(index,1);else settings.days.push(day);
   settings.days.sort((a,b)=>a-b);
-  writePlanner(settings);
+  if(!writePlanner(settings))plannerSettingsMessage("Não foi possível salvar os dias de estudo.");
+  else plannerSettingsMessage("");
 }
 function plannerSetMinutes(value){
   const settings=readPlanner(),minutes=Number(value);
-  if(Number.isInteger(minutes)&&minutes>=30&&minutes<=240){settings.minutes=minutes;writePlanner(settings)}
+  if(Number.isInteger(minutes)&&minutes>=30&&minutes<=240){
+    settings.minutes=minutes;
+    if(!writePlanner(settings))plannerSettingsMessage("Não foi possível salvar o tempo por dia.");
+    else plannerSettingsMessage("");
+  }
 }
 function plannerToggleTask(date,index){
   const settings=readPlanner();
@@ -1734,36 +1783,84 @@ function plannerToggleTask(date,index){
   const day=settings.plan.days.find(item=>item.date===date),task=day?.tasks[index];
   if(!task)return;
   task.done=!task.done;
-  if(!writePlanner(settings)){alert("Unable to save task progress.");return}
-  renderPlanner();
+  if(!writePlanner(settings)){alert("Não foi possível salvar o progresso da tarefa.");}
+  renderPlannerSchedule(readPlanner().plan,"planner-task-"+index);
 }
 function plannerOpenTask(date,index){
   const settings=readPlanner(),day=settings.plan?.days.find(item=>item.date===date),task=day?.tasks[index];
   if(!task)return;
-  if(task.type==="review"){go("review");return}
+  if(task.type==="review"){navigateStudy("review");return}
   if(task.type==="lesson"){openLesson(task.ref);return}
   if(task.type==="practice")navigateStudy("study",{filters:{area:task.ref}});
 }
+function renderPlannerSchedule(plan,focusId){
+  const host=$("#planner-schedule");
+  if(!host||!plan)return;
+  const start=plan.startDate||plan.weekStart||today();
+  const length=Math.max(1,Math.min(28,Number(plan.periodDays)||7));
+  const end=plannerAddDays(start,length-1),now=today();
+  const dates=new Map(plan.days.map(day=>[day.date,day.tasks]));
+  const inside=date=>typeof date==="string"&&date>=start&&date<=end;
+  const date=inside(S.plannerDate)?S.plannerDate:now<start?start:now>end?end:now;
+  S.plannerDate=date;
+  const weekStarts=Array.from({length:Math.ceil(length/7)},(_,index)=>plannerAddDays(start,index*7));
+  const weekStart=weekStarts.findLast(value=>value<=date);
+  const weekDates=Array.from({length:7},(_,index)=>plannerAddDays(weekStart,index)).filter(inside);
+  const tasks=dates.get(date)||[];
+  const completed=tasks.filter(task=>task.done).length;
+  const allTasks=plan.days.flatMap(day=>day.tasks);
+  const totalDone=allTasks.filter(task=>task.done).length;
+  const percent=allTasks.length?Math.round(totalDone/allTasks.length*100):0;
+  const totalMinutes=allTasks.reduce((sum,task)=>sum+task.minutes,0);
+  const options=weekStarts.map((value,index)=>`<option value="${value}" ${value===weekStart?"selected":""}>Semana ${index+1} · ${esc(plannerDateLabel(value,true))}</option>`).join("");
+  const days=weekDates.map(value=>{
+    const dayTasks=dates.get(value)||[],dayDone=dayTasks.filter(task=>task.done).length;
+    return `<li><button type="button" aria-pressed="${value===date}" onclick="plannerShowDate('${value}','planner-day-title')"><span>${esc(plannerDateLabel(value))}${value===now?" · Hoje":""}</span><span class="m">${dayTasks.length?dayDone+"/"+dayTasks.length:"Livre"}</span></button></li>`;
+  }).join("");
+  const rows=tasks.map((task,index)=>{
+    const action=task.type==="lesson"?"Abrir aula":task.type==="review"?"Abrir revisões":"Abrir treino";
+    const title=task.title.replace(/^Study: /,"Estudar ").replace(/^Practice: /,"Praticar ");
+    const detail=task.type==="practice"?"Questões da área no Banco de questões":task.detail;
+    return `<li class="planner-task"><label><input id="planner-task-${index}" type="checkbox" ${task.done?"checked":""} onchange="plannerToggleTask('${date}',${index})"><span class="${task.done?"planner-done":""}"><b>${esc(title)}</b><span class="m">${esc(detail)} · ${task.minutes} min</span></span></label><button type="button" onclick="plannerOpenTask('${date}',${index})">${action}</button></li>`;
+  }).join("");
+  const next=plan.days.find(day=>day.date>date&&day.tasks.length);
+  const empty=next?`<p>Sem tarefas neste dia.</p><button class="p" type="button" onclick="plannerShowDate('${next.date}','planner-day-title')">Ir para o próximo dia de estudo</button>`:'<p>Sem tarefas neste dia.</p>';
+  host.innerHTML=`<div class="planner-layout">
+    <section class="card" aria-labelledby="planner-day-title">
+      <div class="planner-summary"><div><span class="planner-day-status">${date===now?"Hoje":"Tarefas do dia"}</span><h2 id="planner-day-title" tabindex="-1">${esc(plannerDateLabel(date))}</h2></div><p class="m" role="status">${tasks.length?completed+" de "+tasks.length+" concluídas":""}</p></div>
+      ${rows?`<ul class="planner-task-list">${rows}</ul>`:empty}
+    </section>
+    <section class="card planner-calendar" aria-labelledby="planner-calendar-title">
+      <h2 id="planner-calendar-title">Calendário</h2><p class="m">${totalDone} de ${allTasks.length} tarefas concluídas · ${totalMinutes} min planejados</p>
+      <div class="bar" role="progressbar" aria-label="Progresso do plano" aria-valuemin="0" aria-valuemax="${Math.max(1,allTasks.length)}" aria-valuenow="${totalDone}"><i style="width:${percent}%"></i></div>
+      <label for="planner-week">Semana<select id="planner-week" aria-label="Semana" onchange="plannerShowDate(this.value,'planner-week')">${options}</select></label>
+      <ul class="planner-date-list">${days}</ul>
+      ${inside(now)&&date!==now?`<button class="planner-jump" type="button" onclick="plannerShowDate('${now}','planner-day-title')">Voltar para hoje</button>`:""}
+    </section>
+  </div>`;
+  if(focusId)document.getElementById(focusId)?.focus({preventScroll:focusId!=="planner-day-title"});
+}
+function plannerShowDate(date,focusId){
+  S.plannerDate=date;
+  renderPlannerSchedule(readPlanner().plan,focusId);
+}
 function renderPlanner(){
   const settings=readPlanner(),plan=settings.plan;
-  const selectedDays=PLAN_DAYS.map((name,index)=>'<label class="planner-day"><input type="checkbox" '+(settings.days.includes(index)?"checked":"")+' onchange="plannerToggleDay('+index+');renderPlanner()">'+name+'</label>').join("");
-  const progress=plan?plan.days.reduce((sum,day)=>sum+day.tasks.filter(task=>task.done).length,0):0;
-  const total=plan?plan.days.reduce((sum,day)=>sum+day.tasks.length,0):0;
-  const pct=total?Math.round(progress/total*100):0;
-  const periodStart=plan?(plan.startDate||plan.weekStart||today()):today();
-  const daysHtml=plan?Array.from({length:Math.ceil((plan.periodDays||7)/7)},(_,weekIndex)=>{
-    const weekStart=plannerAddDays(periodStart,weekIndex*7),weekEnd=plannerAddDays(weekStart,6);
-    const weekDays=plan.days.filter(day=>day.date>=weekStart&&day.date<=weekEnd);
-    const content=weekDays.map(day=>{
-      const completed=day.tasks.filter(task=>task.done).length;
-      return '<section class="card planner-date"><div class="row" style="justify-content:space-between"><h3>'+esc(plannerDateLabel(day.date))+'</h3><span class="m">'+completed+'/'+day.tasks.length+' completed</span></div>'+day.tasks.map((task,index)=>{
-        const action=task.type==="lesson"?"Open lesson":task.type==="review"?"Abrir revisões":"Open practice";
-        return '<div class="planner-task"><label><input type="checkbox" '+(task.done?"checked":"")+' onchange="plannerToggleTask(\''+day.date+'\','+index+')"> <span class="'+(task.done?"planner-done":"")+'"><b>'+esc(task.title)+'</b><span class="m">'+esc(task.detail)+' · '+task.minutes+' min</span></span></label><button onclick="plannerOpenTask(\''+day.date+'\','+index+')">'+action+'</button></div>';
-      }).join("")+'</section>';
-    }).join("");
-    return '<section class="card"><h3>Week '+(weekIndex+1)+' · '+esc(weekStart)+' to '+esc(weekEnd)+'</h3>'+ (content||'<p class="m">Nenhum dia de estudo selecionado nesta semana.</p>')+'</section>';
-  }).join(""):'<div class="card"><p>Seu calendário ainda não foi gerado. Defina os dias disponíveis e crie as próximas quatro semanas.</p></div>';
-  shell('<div class="card"><h2>Planejador de estudos</h2><p>Organize as próximas quatro semanas com metas realistas, aulas, questões e revisões pendentes. O plano é editável: marque tarefas concluídas e ajuste sua disponibilidade.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutos</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Gerar / atualizar 4 semanas</button>'+(plan?'<button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Período anterior</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Próximas 4 semanas</button>':'')+'</div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta do período</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutos previstos</p><p class="m">Início do período: '+esc(plan.startDate||plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema agenda aulas não concluídas, treino nas áreas de menor aproveitamento e revisões pendentes. Tarefas e configurações são salvas neste navegador, separadas por conta.</p><p class="m">Concluir uma tarefa do calendário não substitui o registro de respostas ou a conclusão de uma aula. Abra a atividade e registre o estudo normalmente.</p></div>');
+  const selectedDays=PLAN_DAYS.map((name,index)=>`<label class="planner-day"><input type="checkbox" ${settings.days.includes(index)?"checked":""} onchange="plannerToggleDay(${index})">${name}</label>`).join("");
+  const minutes=[...new Set([30,45,60,90,120,150,180,240,settings.minutes])].sort((a,b)=>a-b);
+  const minuteOptions=minutes.map(n=>`<option value="${n}" ${settings.minutes===n?"selected":""}>${n} minutos</option>`).join("");
+  const config=`<form class="planner-settings" onsubmit="event.preventDefault();generatePlanner(this.elements['planner-start'].value)">
+    <fieldset><legend>Dias de estudo</legend><div class="planner-days">${selectedDays}</div></fieldset>
+    <div class="planner-fields"><label for="planner-minutes">Tempo por dia<select id="planner-minutes" onchange="plannerSetMinutes(this.value)">${minuteOptions}</select></label>
+    <label for="planner-start">Início do período<input id="planner-start" name="planner-start" type="date" required value="${esc(plan?.startDate||plan?.weekStart||today())}"></label></div>
+    ${plan?'<p class="m">Gerar um plano substitui o calendário atual. O progresso de tarefas que permanecerem no mesmo dia é preservado.</p>':""}
+    <button class="p" type="submit">${plan?"Gerar novo calendário":"Gerar plano"}</button><p role="status" id="planner-settings-status"></p></form>`;
+  shell(`<section class="planner-page">
+    <div class="planner-heading"><h1>Plano de estudos</h1><p class="m">Organize aulas, questões e revisões em um calendário de quatro semanas.</p></div>
+    <div id="planner-schedule" ${plan?"":"hidden"}></div>
+    ${plan?`<details class="card"><summary>Configurar plano</summary>${config}</details>`:`<section class="card"><h2>Crie seu calendário</h2>${config}</section>`}
+  </section>`);
+  renderPlannerSchedule(plan);
 }
 
 /* ===== FAVORITOS ===== */

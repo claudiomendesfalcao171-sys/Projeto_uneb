@@ -258,8 +258,7 @@ test("planejamento gera e navega em períodos completos de quatro semanas", () =
   assert.match(app, /function generatePlanner\(startDate=today\(\)\)/);
   assert.match(app, /for\(let offset=0;offset<28;offset\+\+\)/);
   assert.match(app, /periodDays:28/);
-  assert.match(app, /plannerAddDays\(\(readPlanner\(\)\.plan\?\.startDate\|\|readPlanner\(\)\.plan\?\.weekStart\|\|today\(\)\),28\)/);
-  assert.match(app, /Week '\+\(weekIndex\+1\)/);
+  assert.match(app, /plannerShowDate\(this\.value/);
 });
 
 test("regenerar o planejamento preserva tarefas concluídas nas mesmas datas", () => {
