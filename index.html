@@ -805,7 +805,7 @@ function writeQueue(list,user=S.user){
     if(user===S.user)updateSyncStatus();
     return true;
   }catch(error){
-    throw new Error("Não foi possível salvar suas respostas neste dispositivo.",{cause:error});
+    throw new Error("Não foi possível salvar suas respostas neste dispositivo. Verifique o armazenamento do navegador.",{cause:error});
   }
 }
 function updateSyncStatus(){
@@ -2456,7 +2456,7 @@ async function finalizeSim(timeExpired){
   try{writeQueue(queue)}
   catch(error){
     z.finalizing=false;
-    shell('<div class="card"><h2>Não foi possível salvar o envio</h2><p>'+esc(error.message||"Não foi possível salvar as respostas.")+'</p><p>A tentativa permanece salva neste navegador. Libere espaço e tente novamente.</p><button class="p" onclick="renderSimQuestion();startSimClock()">Voltar ao simulado</button></div>');
+    shell('<div class="card"><h2>Não foi possível salvar o envio</h2><p>'+esc(error.message||"Não foi possível salvar as respostas.")+'</p><p>A tentativa permanece salva neste navegador. Volte ao simulado para tentar enviar novamente.</p><button class="p" onclick="renderSimQuestion();startSimClock()">Voltar ao simulado</button></div>');
     return;
   }
   clearSimDraft();
