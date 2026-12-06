@@ -19,4 +19,14 @@ A integração pode ser revertida por PR sem migração. Os IDs de aulas, quest�
 
 Na aula **Equações: encontrar valores desconhecidos**, a revisão pede que o estudante fatore um polinômio cúbico e encontre as três raízes. Em **Conjuntos numéricos e propriedades operatórias**, a revisão pede a conversão de um número complexo para a forma polar e a verificação de seu quadrado pela forma algébrica. Nas duas aulas, a resolução fica disponível em **Conferir resolução**.
 
-A cobertura é parcial. A conferência direta dos objetivos no edital e a revisão audiovisual seguem pendentes. A mudança preserva os IDs e pode ser revertida por PR sem migração.
+## Extensão do piloto — operações matriciais
+
+A aula escrita **Sistemas lineares e matrizes** aborda dimensões, operações entrada a entrada, produto linha por coluna e determinantes. O exemplo autoral usa os preços de dois kits para montar e resolver um sistema. Na seção **Revisão rápida**, calcule entradas de uma soma e de um produto, encontre um determinante nulo e compare os casos de infinitas soluções e de sistema incompatível. Abra **Conferir resolução** após tentar. No banco, as questões autorais q158 e q226 exercitam modelagem e eliminação.
+
+A [auditoria curricular](auditoria_lacunas_curriculares.json) associa a lacuna 08 ao item 3.5 do Anexo II, na [página física 77 da republicação da UNEB](https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf#page=77). A suíte de navegador verifica em 390 e 1440 px se a busca por “determinante” encontra a aula e se a resolução pode ser exibida e recolhida.
+
+## Prática de Trigonometria
+
+Na aula **Trigonometria: razões e resolução de triângulos**, a revisão usa a lei dos senos para calcular uma distância. O treino do assunto inclui cinco questões autorais (q227–q231) sobre círculo trigonométrico, identidade fundamental, funções periódicas, equações e lei dos cossenos.
+
+A cobertura das extensões acima é parcial. A conferência direta dos objetivos no edital e a revisão audiovisual seguem pendentes. O proxy do ambiente retornou HTTP 403 ao tentar acessar o PDF. A integração pode ser revertida por PR sem migração, preservando no manifesto os IDs e revisões de questões já publicados.
