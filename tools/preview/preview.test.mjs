@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync, spawn } from "node:child_process";
+import { createHash } from "node:crypto";
 import { once } from "node:events";
 import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -18,6 +19,34 @@ const databaseId = "aef51e3e-252c-427a-82bf-a9d5d245df21";
 function runNode(env, ...args) {
   execFileSync(process.execPath, args, { cwd: root, env, stdio: "inherit", timeout: 30000 });
 }
+
+test("verificação da publicação rejeita aulas ou questões divergentes do manifesto", async t => {
+  const sha = "a".repeat(40);
+  const files = {
+    "index.html": "<h1>Rota UNEB</h1>",
+    "catalogo_videoaulas.json": "[]",
+    "assets/video-trails.mjs": "export {};",
+    "conteudos.json": '[{"id":"aula-atual"}]',
+    "questoes.json": '[{"id":"questao-atual"}]'
+  };
+  const manifest = Object.fromEntries(Object.entries(files).map(([file, body]) => [
+    file, createHash("sha256").update(body).digest("hex")
+  ]));
+  let staleFile;
+  t.mock.method(globalThis, "fetch", async url => {
+    if (url.pathname === "/release.json") return Response.json({ sha, files: manifest });
+    if (url.pathname === "/api/me") return Response.json({ error: "Sessão expirada" }, { status: 401 });
+    const file = url.pathname === "/" ? "index.html" : url.pathname.slice(1);
+    return new Response(file === staleFile ? "[]" : files[file]);
+  });
+  await verifyRelease(local, sha);
+  for (const file of ["conteudos.json", "questoes.json"]) {
+    staleFile = file;
+    await assert.rejects(verifyRelease(local, sha), error =>
+      error.code === "ERR_ASSERTION" && error.message.split("\n")[0] === "/" + file &&
+      error.expected === manifest[file]);
+  }
+});
 
 test("Pages local usa D1 descartável e serve o SHA esperado", { timeout: 90000 }, async t => {
   const state = await mkdtemp(join(tmpdir(), "rota-pages-"));
