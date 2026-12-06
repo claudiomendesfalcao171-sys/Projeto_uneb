@@ -35,8 +35,8 @@ Em Linux, use `npx playwright install --with-deps chromium` se faltarem bibliote
 
 1. Atualize as referências remotas e crie uma branch de trabalho a partir de `origin/main`.
 2. Execute as verificações locais. Abra um PR para `main` com resultados, limitações e forma de reversão.
-3. Exija os jobs `security-and-syntax` e `browser-videoaulas` do workflow **Automated checks** antes da integração. Atualize o PR com a base e repita a CI se a `main` mudar.
-4. No GitHub, use **Settings → Rules → Rulesets** ou **Settings → Branches** para exigir PR, os dois checks na base atualizada e bloquear force push e exclusão. Aplique a regra a administradores, sem exceção rotineira. Se os checks ainda não estiverem disponíveis na configuração, aguarde sua primeira execução no PR.
+3. Exija os jobs `security-and-syntax`, `browser-videoaulas` e `preview-d1` do workflow **Automated checks** antes da integração. Atualize o PR com a base e repita a CI se a `main` mudar.
+4. No GitHub, use **Settings → Rules → Rulesets** ou **Settings → Branches** para exigir PR, os três checks na base atualizada e bloquear force push e exclusão. Aplique a regra a administradores, sem exceção rotineira. Se os checks ainda não estiverem disponíveis na configuração, aguarde sua primeira execução no PR.
 5. Se precisar reverter uma alteração já integrada, crie um PR de reversão e valide a revisão. Para incidentes em produção, confirme o último deploy estável no Cloudflare antes de selecionar um rollback. Preserve o D1.
 
 A CI sozinha sinaliza falhas. O bloqueio de integração depende da regra efetivamente configurada no GitHub. Em 05/12/2026, a API confirmou o ruleset 28823343 ativo, com PR obrigatório, base atualizada, bloqueio de exclusão e force push e os três checks security-and-syntax, browser-videoaulas e preview-d1.
