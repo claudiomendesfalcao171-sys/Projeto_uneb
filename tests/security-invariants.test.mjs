@@ -258,8 +258,7 @@ test("planejamento gera e navega em períodos completos de quatro semanas", () =
   assert.match(app, /function generatePlanner\(startDate=today\(\)\)/);
   assert.match(app, /for\(let offset=0;offset<28;offset\+\+\)/);
   assert.match(app, /periodDays:28/);
-  assert.match(app, /plannerAddDays\(\(readPlanner\(\)\.plan\?\.startDate\|\|readPlanner\(\)\.plan\?\.weekStart\|\|today\(\)\),28\)/);
-  assert.match(app, /Week '\+\(weekIndex\+1\)/);
+  assert.match(app, /plannerShowDate\(this\.value/);
 });
 
 test("regenerar o planejamento preserva tarefas concluídas nas mesmas datas", () => {
@@ -272,7 +271,7 @@ test("idioma do documento, login e navegação em português",()=>{
   assert.match(app, /<title>Rota UNEB — Preparação para o vestibular<\/title>/);
   assert.match(app, /Ir para o conteúdo principal/);
   assert.match(app, /Prepare-se para a UNEB com um plano adaptado a você/);
-  for(const label of ["Visão geral","Aprendizagem","Prática","Progresso","Biblioteca","Banco de questões","Provas anteriores","Exportar dados","Minha conta"])assert.ok(app.includes(label),label);
+  for(const label of ["Estudar","Praticar","Consultar","Acompanhar","Banco de questões","Provas anteriores","Exportar dados","Minha conta"])assert.ok(app.includes(label),label);
 });
 
 test("rejeição definitiva preserva a resposta e libera a próxima", async () => {
