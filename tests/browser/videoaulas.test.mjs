@@ -124,6 +124,12 @@ test("A revisão de matrizes revela a resolução sob demanda", { timeout: 30000
       const review = page.locator(".written-lesson section").filter({
         has: page.getByRole("heading", { name: "Revisão rápida", exact: true })
       });
+      const outline = page.getByRole("navigation", { name: "Nesta aula" });
+      assert.equal(await outline.getByRole("link", { name: "Prática com provas oficiais" }).count(), 0);
+      const reviewHeading = review.getByRole("heading", { name: "Revisão rápida" });
+      await outline.getByRole("link", { name: "Revisão rápida" }).press("Enter");
+      assert.equal(await reviewHeading.evaluate(heading => heading === document.activeElement), true);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       const toggle = review.getByText("Conferir resolução", { exact: true });
       const answer = review.getByText(/x, 5 − 2x/);
       await toggle.waitFor();
@@ -202,6 +208,8 @@ test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular",
       const lesson = page.locator(".written-lesson");
       await lesson.getByRole("heading", { name: lessonTitle, level: 1 }).waitFor();
       await lesson.getByText("Anotações", { exact: true }).click();
+      assert.deepEqual(await lesson.getByRole("navigation", { name: "Nesta aula" }).getByRole("link").allTextContents(),
+        ["Conceitos essenciais", "Exemplo resolvido", "Prática com provas oficiais"]);
       const notes = lesson.getByLabel("Anotações sobre a aula", { exact: true });
       await notes.fill("Exemplo para revisar");
       await lesson.getByRole("button", { name: "Marcar como concluída" }).click();
@@ -553,7 +561,10 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
       await filters.click();
       await page.getByLabel("Disciplina", { exact: true }).selectOption("Matemática");
       await page.getByLabel("Número de questões").selectOption("5");
-      await page.getByRole("button", { name: "Iniciar treino", exact: true }).click();
+      const summary = content.getByRole("region", { name: "Seu treino" });
+      assert.match(await summary.locator("#pool-count").textContent(), /^5 questões no treino/);
+      await hasNoHorizontalScroll();
+      await summary.getByRole("button", { name: "Iniciar treino", exact: true }).click();
       await content.getByText("Questão 1 de 5", { exact: true }).waitFor();
       assert.equal(await content.getByRole("progressbar", { name: "Progresso do treino" }).getAttribute("aria-valuenow"), "1");
       const options = content.locator("#opts button");
@@ -583,6 +594,7 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
       await page.getByLabel("Buscar questões").fill("termo que não existe no banco");
       const startStudy = content.getByRole("button", { name: "Iniciar treino", exact: true });
       assert.equal(await startStudy.isDisabled(), true);
+      assert.match(await summary.locator("#pool-count").textContent(), /^Nenhuma questão encontrada/);
       await content.getByRole("button", { name: "Limpar filtros" }).click();
       assert.equal(await area.inputValue(), "");
       assert.equal(await page.getByLabel("Disciplina", { exact: true }).inputValue(), "");
@@ -595,6 +607,10 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
       const start = content.getByRole("button", { name: "Iniciar simulado", exact: true });
       assert.ok((await start.boundingBox()).y < height);
       assert.equal(await content.getByRole("link", { name: "Portal oficial do vestibular UNEB e edições anteriores" }).isVisible(), false);
+      const unebFormat = content.getByRole("region", { name: "Treino no formato UNEB 2027" });
+      assert.equal(await unebFormat.getByRole("button", { name: "Iniciar dia 1 · 45 questões" }).count(), 1);
+      assert.equal(await unebFormat.getByRole("button", { name: "Iniciar dia 2 · 40 questões" }).count(), 1);
+      await hasNoHorizontalScroll();
       await start.click();
       const exam = content.locator(".practice-card");
       const palette = content.locator(".exam-sidebar");
@@ -631,6 +647,12 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
         await content.getByRole("button", { name: "Ver resultado do simulado", exact: true }).click();
         await content.getByRole("heading", { name: "Resultado do simulado" }).waitFor();
         await content.getByText(/^Questão 2 · Em branco · Marcada para revisão · /).waitFor();
+        await openNavigation(page, "Simulados");
+        await unebFormat.getByRole("button", { name: "Iniciar dia 2 · 40 questões" }).click();
+        await exam.getByText("Vestibular UNEB 2027 · Dia 2 · questão 1 de 40", { exact: true }).waitFor();
+        const duration = await page.evaluate(() =>
+          JSON.parse(localStorage.getItem("rota-uneb-sim-draft-v1:teste-video")).durationMinutes);
+        assert.equal(duration, 240);
       }
       assert.deepEqual(errors, []);
     });
@@ -672,7 +694,10 @@ test("Plano de estudos consulta outras semanas sem substituir tarefas", { timeou
       assert.match(await title.textContent(), /07/);
       assert.equal(await week.locator("option").count(), 4);
       assert.equal(await schedule.locator(".planner-date-list button").count(), 7);
+      const dayTotals = schedule.getByRole("status");
+      assert.match(await dayTotals.textContent(), /\d+ min\s+0 de \d+ concluídas/);
       await checkbox.check();
+      assert.match(await dayTotals.textContent(), /1 de \d+ concluídas/);
       assert.equal(await checkbox.isChecked(), true);
       assert.equal(await checkbox.evaluate(input => input === document.activeElement), true);
       const saved = await readPlan();

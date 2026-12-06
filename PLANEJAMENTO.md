@@ -7,8 +7,8 @@ O objetivo é preparar para a prova objetiva da UNEB com questões oficiais, tre
 O redesenho segue uma identidade própria do Rota UNEB. O padrão da plataforma combina navegação lateral no desktop, atalhos no celular, uma ação de estudo em destaque e cartões por área ou disciplina. Cada fase deve preservar as rotas, a acessibilidade por teclado e o progresso dos estudantes.
 
 1. Estrutura compartilhada, painel, cursos e acervo redesenhados na primeira entrega. Conferir buscas, filtros, retorno de foco e ausência de rolagem horizontal.
-2. Aplicar a mesma hierarquia ao banco, às aulas, aos simulados e ao plano. Priorizar legibilidade durante a resolução e reduzir elementos repetidos.
-3. Conferir navegação com teclado, contraste dos temas, texto ampliado e estados com pouco ou muito conteúdo. Validar a prévia hospedada antes de integrar.
+2. A segunda entrega organiza o banco em filtros e resumo do treino, inclui um índice navegável nas aulas e separa o simulado personalizado dos dois dias no formato UNEB. O plano destaca minutos previstos e tarefas concluídas por data. Critérios de integração: verificar a seleção e os estados vazios, a persistência, a navegação por teclado e as larguras de 320 a 1440 px. Os PRs registram as evidências e a publicação de cada fase.
+3. Próxima etapa visual: revisar foco, contraste nos temas claro e escuro, texto ampliado e estados com pouco ou muito conteúdo, começando por autenticação, revisão, cartões e progresso. Validar a prévia hospedada antes de integrar.
 4. Retomar a trilha pedagógica e a recuperação dos dados locais conforme a tabela abaixo. A ampliação do piloto financeiro fica em branch separada até a retomada.
 
 | Prioridade | Entrega | Critério de conclusão |
