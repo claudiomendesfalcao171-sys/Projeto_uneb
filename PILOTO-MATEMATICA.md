@@ -14,3 +14,9 @@ A [prova de 2023, caderno 2, página física 4](https://vestibular2023.uneb.br/w
 As dez obras e os respectivos autores do catálogo foram confrontados com a [página física 87, Anexo III](https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf#page=87). A conferência cobre a lista de obras e a seção 5 de Matemática. Os demais objetivos continuam em revisão. A validação de escopo dos vídeos também permanece pendente.
 
 A integração pode ser revertida por PR sem migração. Os IDs de aulas, questões, módulos e obras permanecem os mesmos.
+
+## Revisão de polinômios e números complexos
+
+Na aula **Equações: encontrar valores desconhecidos**, a revisão pede que o estudante fatore um polinômio cúbico e encontre as três raízes. Em **Conjuntos numéricos e propriedades operatórias**, a revisão pede a conversão de um número complexo para a forma polar e a verificação de seu quadrado pela forma algébrica. Nas duas aulas, a resolução fica disponível em **Conferir resolução**.
+
+A cobertura é parcial. A conferência direta dos objetivos no edital e a revisão audiovisual seguem pendentes. A mudança preserva os IDs e pode ser revertida por PR sem migração.
