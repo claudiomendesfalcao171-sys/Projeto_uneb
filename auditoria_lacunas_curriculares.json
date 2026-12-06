@@ -87,6 +87,14 @@
         "reviewedAt": "2026-12-04",
         "youtubeIds": [],
         "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-conjuntos-numericos"
+        ],
+        "reviewedAt": "2026-12-05",
+        "note": "Teoria disponível no catálogo textual; cobertura integral por objetivo, prática e revisão audiovisual ainda não certificadas."
       }
     },
     {
@@ -109,6 +117,14 @@
           "epS6Si2eaBs"
         ],
         "note": "Recursos complementares associados a componentes deste grupo por título e escopo cadastrado; não implica cobertura integral ou reprodução validada."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-analise-combinatoria"
+        ],
+        "reviewedAt": "2026-12-05",
+        "note": "Teoria disponível no catálogo textual; cobertura integral por objetivo, prática e revisão audiovisual ainda não certificadas."
       }
     },
     {
@@ -127,6 +143,14 @@
         "reviewedAt": "2026-12-04",
         "youtubeIds": [],
         "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-equacoes"
+        ],
+        "reviewedAt": "2026-12-05",
+        "note": "Teoria disponível no catálogo textual; cobertura integral por objetivo, prática e revisão audiovisual ainda não certificadas."
       }
     },
     {
@@ -145,6 +169,14 @@
         "reviewedAt": "2026-12-04",
         "youtubeIds": [],
         "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-funcoes"
+        ],
+        "reviewedAt": "2026-12-05",
+        "note": "Teoria disponível no catálogo textual; cobertura integral por objetivo, prática e revisão audiovisual ainda não certificadas."
       }
     },
     {
@@ -163,6 +195,14 @@
         "reviewedAt": "2026-12-04",
         "youtubeIds": [],
         "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-geometria"
+        ],
+        "reviewedAt": "2026-12-05",
+        "note": "Teoria disponível no catálogo textual; cobertura integral por objetivo, prática e revisão audiovisual ainda não certificadas."
       }
     },
     {
@@ -184,6 +224,14 @@
           "_WAQOcSU2Co"
         ],
         "note": "Recursos associados a parte deste grupo; não implica cobertura integral ou reprodução validada."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-plano-cartesiano-distancia"
+        ],
+        "reviewedAt": "2026-12-05",
+        "note": "Teoria disponível no catálogo textual; cobertura integral por objetivo, prática e revisão audiovisual ainda não certificadas."
       }
     },
     {
@@ -202,6 +250,14 @@
         "reviewedAt": "2026-12-04",
         "youtubeIds": [],
         "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-estatistica"
+        ],
+        "reviewedAt": "2026-12-05",
+        "note": "Teoria disponível no catálogo textual; cobertura integral por objetivo, prática e revisão audiovisual ainda não certificadas."
       }
     },
     {
@@ -220,6 +276,14 @@
         "reviewedAt": "2026-12-04",
         "youtubeIds": [],
         "note": "Sem associação complementar nesta rodada; não significa ausência de aulas."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-sistemas-lineares"
+        ],
+        "reviewedAt": "2026-12-05",
+        "note": "Teoria disponível no catálogo textual; cobertura integral por objetivo, prática e revisão audiovisual ainda não certificadas."
       }
     },
     {
@@ -240,6 +304,14 @@
           "9ngYXYmcZw8"
         ],
         "note": "Recursos associados a parte deste grupo; não implica cobertura integral ou reprodução validada."
+      },
+      "textualReview": {
+        "status": "partial-textual-coverage",
+        "contentIds": [
+          "mat-trigonometria"
+        ],
+        "reviewedAt": "2026-12-06",
+        "note": "A aula mat-trigonometria apresenta a teoria e uma revisão autoral com a lei dos senos. As questões autorais q227–q231 exercitam círculo trigonométrico, identidade fundamental, funções periódicas, equações e lei dos cossenos. A cobertura por objetivo no edital, a prática com questões oficiais e a revisão audiovisual seguem pendentes."
       }
     },
     {
@@ -1747,7 +1819,8 @@
     "Conferir na fonte primária os subitens além do piloto de proporcionalidade e finanças.",
     "Conferir escopo real das aulas e priorizar lacunas por incidência oficial documentada",
     "Selecionar aulas adequadas e mapear objetivos individualmente",
-    "Integrar lacunas verificadas à interface sem alterar IDs de questões e progresso"
+    "Integrar lacunas verificadas à interface sem alterar IDs de questões e progresso",
+    "Revisar a cobertura textual dos nove grupos de Matemática por objetivo, complementar exercícios e verificar recursos audiovisuais sem alterar o status de revisão de vídeos."
   ],
   "reviewedDisciplines": [
     "Língua Portuguesa",

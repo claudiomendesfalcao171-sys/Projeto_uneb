@@ -153,7 +153,13 @@
       "Contradomínio: conjunto de chegada definido para a função.",
       "Imagem: valores que a função efetivamente assume.",
       "Em f(x), x é a variável independente e f(x) representa o valor associado.",
-      "No gráfico, cada valor de x deve corresponder a um único y para representar uma função."
+      "No gráfico, cada valor de x deve corresponder a um único y para representar uma função.",
+      "Função modular: |u| = u quando u ≥ 0 e |u| = −u quando u < 0. Exemplo: |x − 2| = 3 implica x = 5 ou x = −1.",
+      "Função exponencial: f(x) = a^x, com a > 0 e a ≠ 1. O domínio é R e a imagem é (0, +∞). É crescente se a > 1 e decrescente se 0 < a < 1.",
+      "Função logarítmica: log_a(x) = y equivale a a^y = x, com x > 0, a > 0 e a ≠ 1. Exemplo: log_2(8) = 3.",
+      "Inequações exponenciais e logarítmicas: ao comparar expressões de mesma base entre 0 e 1, inverta o sentido da desigualdade; para base maior que 1, mantenha-o. Verifique o domínio dos logaritmos.",
+      "Exemplo de inequação modular: |x − 2| < 3 equivale a −3 < x − 2 < 3, portanto −1 < x < 5.",
+      "Exemplo de inequação logarítmica: log_2(x − 1) ≥ 2 exige x > 1 e x − 1 ≥ 4, portanto x ≥ 5."
     ],
     "example": "Considere f(x) = 2x + 3. Determine a imagem de 4.",
     "solution": [
@@ -178,7 +184,14 @@
       "Área do retângulo: base × altura.",
       "Área do triângulo: (base × altura)/2.",
       "Área do círculo: πr²; comprimento da circunferência: 2πr.",
-      "Converta as medidas para a mesma unidade antes de calcular."
+      "Converta as medidas para a mesma unidade antes de calcular.",
+      "Triângulos congruentes têm lados e ângulos correspondentes iguais; critérios usuais: LLL, LAL e ALA.",
+      "Triângulos semelhantes têm ângulos correspondentes iguais e lados proporcionais. Para razão de semelhança k, a razão entre áreas é k².",
+      "Retas no espaço podem ser concorrentes, paralelas, coincidentes ou reversas. Planos distintos podem ser paralelos ou secantes.",
+      "Área total de um prisma reto: 2 vezes a área da base mais o perímetro da base multiplicado pela altura. Volume: área da base vezes altura.",
+      "Cilindro circular reto: área total 2πr² + 2πrh e volume πr²h. Cone circular reto: área total πr² + πrg, com geratriz g = √(r²+h²), e volume πr²h/3.",
+      "Esfera: área 4πr² e volume 4πr³/3. Pirâmide: volume igual a um terço do produto da área da base pela altura.",
+      "Exemplo: um cilindro de raio 3 cm e altura 4 cm tem área total 18π + 24π = 42π cm² e volume 36π cm³."
     ],
     "example": "Um retângulo tem 8 cm de base e 5 cm de altura. Calcule sua área e seu perímetro.",
     "solution": [
@@ -228,7 +241,12 @@
       "Mediana: valor central após ordenar os dados; com quantidade par, é a média dos dois centrais.",
       "Moda: valor que aparece com maior frequência.",
       "Valores extremos podem alterar bastante a média.",
-      "Gráficos e tabelas devem ser lidos observando título, escala, legenda e unidade."
+      "Gráficos e tabelas devem ser lidos observando título, escala, legenda e unidade.",
+      "Amplitude: diferença entre o maior e o menor valor.",
+      "Variância populacional: média dos quadrados dos desvios em relação à média; desvio padrão: raiz quadrada da variância, na unidade original.",
+      "Exemplo: para 2, 4 e 6, a média é 4, a amplitude é 4, a variância populacional é 8/3 e o desvio padrão é √(8/3).",
+      "Frequência relativa é a frequência absoluta dividida pelo total de observações.",
+      "Gráficos de barras comparam categorias; histogramas representam intervalos numéricos; gráficos de linhas mostram evolução; setores representam partes de um total."
     ],
     "example": "Considere os valores 2, 4, 4, 6 e 9. Determine média, mediana e moda.",
     "solution": [
@@ -473,7 +491,11 @@
       "Em equações do 1º grau, reúna os termos com incógnita em um membro e os termos constantes no outro.",
       "O princípio da igualdade permite somar, subtrair, multiplicar ou dividir os dois membros pelo mesmo número não nulo.",
       "Equações do 2º grau podem ser resolvidas por fatoração ou pela fórmula de Bhaskara.",
-      "Ao final, substitua a solução na equação original para verificar."
+      "Ao final, substitua a solução na equação original para verificar.",
+      "Um polinômio em x é uma soma finita de termos aₖxᵏ, com expoentes inteiros não negativos. O grau de um polinômio não nulo é o maior expoente com coeficiente não nulo.",
+      "Pelo teorema do resto, o resto da divisão de P(x) por x−a é P(a). Assim, x−a é fator se e somente se P(a)=0.",
+      "Para resolver equações polinomiais fatoráveis, iguale cada fator a zero. Uma raiz repetida pode ter multiplicidade maior que um.",
+      "Nas relações de Viète para ax²+bx+c=0, com a≠0, a soma das raízes é −b/a e o produto é c/a."
     ],
     "example": "Resolva 3x − 5 = 16.",
     "solution": [
@@ -482,6 +504,13 @@
       "Verifique: 3 · 7 − 5 = 16."
     ],
     "tip": "Leia o enunciado e defina o que a incógnita representa antes de montar a equação.",
+    "review": {
+      "prompt": "Fatore P(x) = x³ − 4x e encontre todas as raízes.",
+      "solution": [
+        "Coloque x em evidência e fatore a diferença de quadrados: P(x) = x(x² − 4) = x(x − 2)(x + 2).",
+        "O produto é zero quando algum fator é zero. As raízes são −2, 0 e 2."
+      ]
+    },
     "matrixTopics": [
       "Equações"
     ]
@@ -2388,7 +2417,10 @@
       "Irracionais não podem ser representados como fração de inteiros e possuem representação decimal infinita não periódica, como √2 e π.",
       "Reais (ℝ) reúnem racionais e irracionais; a reta real representa sua ordenação.",
       "A inclusão usual é ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, e os irracionais pertencem a ℝ, mas não a ℚ.",
-      "Intervalos representam subconjuntos da reta real e podem incluir ou excluir extremos conforme colchetes e parênteses."
+      "Intervalos representam subconjuntos da reta real e podem incluir ou excluir extremos conforme colchetes e parênteses.",
+      "Nos complexos, i² = −1 e z = a + bi, com a e b reais. O conjugado é a − bi.",
+      "O módulo de z é r = √(a²+b²). Para z não nulo, a forma polar é r(cos θ + i sen θ). O argumento θ deve satisfazer cos θ = a/r e sen θ = b/r.",
+      "Na multiplicação em forma polar, multiplicam-se os módulos e somam-se os argumentos; na divisão por um complexo não nulo, dividem-se os módulos e subtraem-se os argumentos."
     ],
     "example": "O número −3 é inteiro, racional e real; √2 é irracional e real; 0,25 é racional porque equivale a 1/4.",
     "solution": [
@@ -2398,6 +2430,13 @@
       "Ao resolver uma equação, confira se o resultado pertence ao domínio exigido pelo enunciado."
     ],
     "tip": "Todo inteiro é racional, pois pode ser escrito com denominador 1; nem todo real é racional.",
+    "review": {
+      "prompt": "Escreva z = 1 + i na forma polar. Depois calcule z² e confira o resultado na forma algébrica.",
+      "solution": [
+        "O módulo é √(1² + 1²) = √2. Como as duas componentes são positivas e iguais, um argumento é π/4. Assim, z = √2(cos π/4 + i sen π/4).",
+        "Ao elevar ao quadrado, o módulo fica 2 e o argumento passa a π/2. Logo, z² = 2i. Pela forma algébrica, (1 + i)² = 1 + 2i + i² = 2i."
+      ]
+    },
     "matrixTopics": [
       "Conjuntos numéricos"
     ]
@@ -2504,16 +2543,32 @@
       "A matriz dos coeficientes organiza os números que multiplicam as incógnitas; a matriz aumentada inclui também os termos independentes.",
       "Um sistema pode ser possível e determinado (uma solução), possível e indeterminado (infinitas soluções) ou impossível (nenhuma solução).",
       "O determinante da matriz dos coeficientes, em sistemas quadrados, ajuda a identificar solução única quando é diferente de zero.",
-      "A interpretação contextual exige associar cada incógnita a uma quantidade e verificar se os valores obtidos são compatíveis com o problema."
+      "A interpretação contextual exige associar cada incógnita a uma quantidade e verificar se os valores obtidos são compatíveis com o problema.",
+      "Some ou subtraia matrizes de mesma dimensão entrada a entrada. Para multiplicar por um número, multiplique cada entrada por esse número.",
+      "Se A tem dimensão m × n e B tem dimensão n × p, o produto AB tem dimensão m × p. A entrada (i, j) é a soma dos produtos dos termos correspondentes da linha i de A e da coluna j de B.",
+      "A ordem do produto importa: AB e BA podem ter dimensões diferentes, e um deles pode nem estar definido.",
+      "O determinante da matriz 2 × 2 com linhas (a, b) e (c, d) é ad − bc. Em uma matriz triangular quadrada, multiplique os elementos da diagonal principal.",
+      "Se o determinante dos coeficientes de um sistema quadrado é zero, examine o sistema aumentado. Uma linha 0 = k, com k diferente de zero, indica incompatibilidade. Sem contradição, uma variável livre indica infinitas soluções.",
+      "Para calcular um determinante de ordem 3 por cofatores, escolha uma linha e some os produtos de cada entrada pelo seu cofator. O cofator (i, j) é o determinante 2 × 2 que sobra ao excluir a linha i e a coluna j, multiplicado por (−1)^(i+j).",
+      "Uma matriz quadrada é invertível exatamente quando seu determinante é não nulo."
     ],
-    "example": "No sistema x+y=10 e x−y=2, somando as equações obtém-se 2x=12, então x=6 e y=4.",
+    "example": "Dois kits usam 2 cadernos e 1 caneta por kit A e 1 caderno e 2 canetas por kit B. Os preços unitários dos kits são R$ 11 e R$ 10. Quanto custam um caderno e uma caneta?",
     "solution": [
-      "Defina as incógnitas e escreva as relações do enunciado como equações lineares.",
-      "Escolha substituição ou eliminação para reduzir o número de incógnitas.",
-      "Resolva o sistema e substitua os valores nas equações originais para verificar.",
-      "Interprete os resultados no contexto e avalie se são possíveis, como quantidades não negativas ou inteiras."
+      "Chame os preços do caderno e da caneta de x e y. A matriz A tem linhas (2, 1) e (1, 2). Ao multiplicá-la pela coluna dos preços unitários, obtemos a coluna dos preços dos kits: 2x + y = 11 e x + 2y = 10.",
+      "Calcule det(A) = 2 × 2 − 1 × 1 = 3. Como é diferente de zero, o sistema tem uma única solução.",
+      "Subtraia a segunda equação do dobro da primeira. Assim, 3x = 12, então x = 4 e y = 11 − 2 × 4 = 3.",
+      "Verifique os dois preços pelo produto linha por coluna: (2 × 4 + 1 × 3, 1 × 4 + 2 × 3) = (11, 10). O caderno custa R$ 4 e a caneta, R$ 3."
     ],
     "tip": "Um par de valores que satisfaz apenas uma das equações não resolve o sistema; deve satisfazer todas simultaneamente.",
+    "review": {
+      "prompt": "Considere A com linhas (2, 1) e (4, 2) e B com linhas (1, 0) e (1, 2). a) Calcule a primeira linha de A + B. b) Calcule a primeira linha de AB. c) Calcule det(A) e classifique os sistemas formados pelas equações 2x + y = 5 e 4x + 2y = k nos casos k = 10 e k = 11.",
+      "solution": [
+        "a) Some as entradas correspondentes. A primeira linha de A + B é (2 + 1, 1 + 0) = (3, 1).",
+        "b) Multiplique a primeira linha de A pelas colunas de B. A primeira linha de AB é (2 × 1 + 1 × 1, 2 × 0 + 1 × 2) = (3, 2).",
+        "c) det(A) = 2 × 2 − 1 × 4 = 0. Subtraindo o dobro da primeira equação da segunda, obtemos 0 = k − 10.",
+        "Se k = 10, a segunda equação repete a mesma relação e há infinitas soluções da forma (x, 5 − 2x). Se k = 11, obtemos 0 = 1 e o sistema não tem solução."
+      ]
+    },
     "matrixTopics": [
       "Sistemas lineares e matrizes"
     ]
@@ -2532,7 +2587,13 @@
       "Ângulos notáveis de 30°, 45° e 60° possuem razões trigonométricas que podem ser obtidas por triângulos especiais.",
       "A lei dos senos relaciona lados e senos dos ângulos opostos: a/sen A = b/sen B = c/sen C.",
       "A lei dos cossenos generaliza Pitágoras: a²=b²+c²−2bc·cos A.",
-      "A escolha da razão trigonométrica depende dos lados conhecidos e do lado ou ângulo que se deseja determinar."
+      "A escolha da razão trigonométrica depende dos lados conhecidos e do lado ou ângulo que se deseja determinar.",
+      "Uma volta completa corresponde a 360° ou 2π radianos; para converter graus em radianos, multiplique por π/180.",
+      "No círculo unitário, cos x e sen x são as coordenadas horizontal e vertical do ponto associado ao ângulo x.",
+      "Seno e cosseno têm período 2π e imagem [−1,1]; tangente tem período π e não está definida quando cos x=0.",
+      "A identidade fundamental sen²x+cos²x=1 permite relacionar as razões trigonométricas.",
+      "Exemplo de equação: sen x=1/2 tem soluções π/6 e 5π/6 em [0,2π); as soluções gerais somam 2kπ, com k inteiro.",
+      "Na função y=A·sen(Bx+C)+D, com A e B não nulos, a amplitude é |A|, o período é 2π/|B| e a linha média é y=D."
     ],
     "example": "Em um triângulo retângulo, se o cateto oposto a 30° mede 5 cm, a hipotenusa é 5/sen30° = 10 cm.",
     "solution": [
@@ -2542,6 +2603,14 @@
       "Se o triângulo não for retângulo, avalie a lei dos senos ou dos cossenos e confira a unidade e a plausibilidade do resultado."
     ],
     "tip": "Os nomes oposto e adjacente dependem do ângulo de referência; a hipotenusa é sempre o lado oposto ao ângulo reto.",
+    "review": {
+      "prompt": "Duas equipes observam um marco a partir dos pontos A e B, separados por 12 km. No triângulo ABC, com C no marco, os ângulos internos em A e B medem 45° e 60°, respectivamente. Qual é a distância de B até o marco?",
+      "solution": [
+        "A soma dos ângulos internos é 180°, então o ângulo em C mede 180° − 45° − 60° = 75°.",
+        "O lado BC é oposto a 45° e o lado AB, de 12 km, é oposto a 75°. Pela lei dos senos, BC/sen 45° = 12/sen 75°.",
+        "Assim, BC = 12 · sen 45°/sen 75° ≈ 8,8 km. O resultado é menor que 12 km, coerente com o fato de 45° ser menor que 75°."
+      ]
+    },
     "matrixTopics": [
       "Trigonometria",
       "Trigonometria no triângulo retângulo"
@@ -2589,7 +2658,11 @@
       "A distância entre A(x₁,y₁) e B(x₂,y₂) é d = √[(x₂−x₁)²+(y₂−y₁)²].",
       "A fórmula da distância decorre do teorema de Pitágoras aplicado a um triângulo retângulo formado pelas diferenças das coordenadas.",
       "O ponto médio de um segmento tem coordenadas ((x₁+x₂)/2, (y₁+y₂)/2).",
-      "Em mapas e problemas aplicados, a escala pode ser necessária para converter uma distância no plano em uma distância real."
+      "Em mapas e problemas aplicados, a escala pode ser necessária para converter uma distância no plano em uma distância real.",
+      "Para dois pontos com abscissas distintas, o coeficiente angular da reta é m = (y₂−y₁)/(x₂−x₁). A equação ponto-inclinação é y−y₁ = m(x−x₁). Retas verticais têm equação x = constante.",
+      "Retas não verticais distintas são paralelas se seus coeficientes angulares forem iguais; são perpendiculares se o produto dos coeficientes for −1. Retas verticais são perpendiculares às horizontais.",
+      "Circunferência de centro (a,b) e raio r > 0: (x−a)²+(y−b)² = r². Compare a distância ao centro com r para classificar um ponto como interno, externo ou pertencente à circunferência.",
+      "Exemplo: a reta que passa por (1,2) e (3,6) tem m = 2 e equação y = 2x. A circunferência de centro (1,2) e raio 3 tem equação (x−1)²+(y−2)² = 9."
     ],
     "example": "Entre A(1,2) e B(4,6), d=√[(4−1)²+(6−2)²]=√(9+16)=5.",
     "solution": [
