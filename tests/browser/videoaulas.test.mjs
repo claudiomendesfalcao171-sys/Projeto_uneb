@@ -519,6 +519,7 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
       assert.equal(await firstQuestion.count(), 1);
       await hasNoHorizontalScroll();
       if (width === 390) {
+        await exam.getByRole("button", { name: "Marcar para revisão", exact: true }).click();
         await openNavigation(page, "Início");
         await page.evaluate(() => {
           const key = "rota-uneb-sim-draft-v1:teste-video";
@@ -530,6 +531,7 @@ test("Navegação, treino e simulados se adaptam ao espaço disponível", { time
         await content.getByRole("heading", { name: "Simulado com tempo encerrado" }).waitFor();
         await content.getByRole("button", { name: "Ver resultado do simulado", exact: true }).click();
         await content.getByRole("heading", { name: "Resultado do simulado" }).waitFor();
+        await content.getByText(/^Questão 2 · Em branco · Marcada para revisão · /).waitFor();
       }
       assert.deepEqual(errors, []);
     });
