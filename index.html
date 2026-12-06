@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rota UNEB — Preparação para o vestibular</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -44,13 +44,6 @@ a,button,input,select,textarea,[tabindex]:not([tabindex="-1"]){scroll-margin-top
 :focus-visible{outline:3px solid var(--de)!important;outline-offset:3px!important}
 .skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:var(--card);color:var(--ink);padding:10px 14px;border:2px solid var(--az);border-radius:8px}
 .skip-link:focus{top:12px}
-.settings-toolbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0}
-.settings-toolbar button{padding:6px 10px;font-size:.9em}
-.settings-toolbar .setting-label{font-size:.85em;color:var(--mut);align-self:center}
-.focus-exit{display:none;margin:8px 0}
-body.focus-mode nav,body.focus-mode .settings-toolbar{display:none}
-body.focus-mode .focus-exit{display:block}
-@media(max-width:520px){header{align-items:flex-start;flex-direction:column}header #who{width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:5px}main{padding:10px}nav button{flex:1 1 auto}.settings-toolbar button{flex:1 1 auto}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 
@@ -59,30 +52,49 @@ body.focus-mode .focus-exit{display:block}
 .dashboard-heading h1{margin:.1em 0;font-size:clamp(1.7rem,3vw,2.35rem);letter-spacing:-.05em}
 .eyebrow{margin:0 0 5px;color:var(--az);font-size:10px;font-weight:850;letter-spacing:.13em}
 .dashboard-date{padding:7px 11px;border:1px solid var(--bd);border-radius:999px;background:var(--card);color:var(--mut);font-size:12px;white-space:nowrap}
-.dashboard-hero{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow:hidden;min-height:218px;padding:28px 32px;border:1px solid color-mix(in srgb,var(--az) 28%,var(--bd));border-radius:22px;background:linear-gradient(115deg,color-mix(in srgb,var(--az) 13%,var(--card)),var(--card) 72%);box-shadow:var(--shadow)}
+
+.dashboard-hero{
+  position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow:hidden;
+  min-height:200px;padding:26px 28px;border-radius:21px;
+  background:radial-gradient(ellipse at 86% 18%,#344d9b,transparent 56%),linear-gradient(120deg,#111e38,#1c3060);
+  color:#f4f7ff;box-shadow:var(--shadow)
+}
 .hero-copy{position:relative;z-index:1;max-width:650px}
-.hero-kicker{font-size:10px;font-weight:850;letter-spacing:.14em;color:var(--az)}
-.dashboard-hero h2{margin:7px 0;font-size:clamp(1.4rem,2.8vw,2rem);letter-spacing:-.04em}
-.dashboard-hero p{max-width:620px;color:var(--mut)}
-.hero-primary,.hero-secondary{margin-top:8px;padding:11px 16px;font-weight:750}
-.hero-primary{background:var(--az);color:white;border-color:var(--az)}
-.hero-secondary{background:var(--card)}
-.hero-mark{position:relative;flex:0 0 150px;width:150px;height:150px;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--az) 25%,transparent);border-radius:50%;background:color-mix(in srgb,var(--az) 8%,transparent)}
-.hero-mark span{font-size:82px;font-weight:850;letter-spacing:-.1em;color:color-mix(in srgb,var(--az) 35%,var(--card))}
-.hero-mark i,.hero-mark b{position:absolute;display:block;border-radius:50%;border:2px solid var(--de);width:105px;height:105px;transform:rotate(-28deg) scaleY(.45)}
-.hero-mark b{width:128px;height:128px;border-color:var(--az);transform:rotate(48deg) scaleY(.45)}
+.dashboard-hero h2{margin:0;font-size:clamp(1.55rem,3vw,2.45rem);letter-spacing:-.04em}
+.dashboard-hero p{margin:9px 0 14px;color:#d9e3f7}
+.hero-primary,.hero-secondary{min-height:44px;padding:10px 14px;font-weight:750}
+.hero-primary{background:#d3fbdf;color:#152c2b;border-color:#d3fbdf}
+.hero-secondary{background:transparent;color:#fff;border-color:#8194c2}
+.hero-primary:hover{background:#e8fff0}
+.hero-secondary:hover{background:#ffffff18}
+.hero-mark{position:relative;flex:0 0 144px;width:144px;height:144px;display:grid;place-items:center;border:1px solid #b1c1ff52;border-radius:50%;background:#aabaff15}
+.hero-mark span{font-size:78px;font-weight:850;color:#e3edff;line-height:1}
+.hero-mark i,.hero-mark b{position:absolute;inset:12%;border-radius:50%;border:1px solid #d3fbdf;transform:rotate(-31deg) scaleY(.48)}
+.hero-mark b{inset:4%;border-color:#b5c7ff;transform:rotate(46deg) scaleY(.54)}
 .dashboard-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .metric-card{position:relative;min-width:0;padding:16px;border:1px solid var(--bd);border-radius:15px;background:var(--card);box-shadow:var(--shadow)}
 .metric-icon{display:inline-grid;place-items:center;width:28px;height:28px;margin-bottom:8px;border-radius:9px;background:var(--surface);color:var(--az);font-weight:800}
 .metric-card .n{font-size:28px}.metric-card .n small{font-size:14px;color:var(--mut)}
 .section-heading{margin:6px 0 10px}.section-heading h2{margin:0;font-size:1.3rem}
 .quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.quick-card{display:flex;flex-direction:column;align-items:flex-start;min-height:165px;padding:17px;text-align:left;border:1px solid var(--bd);border-radius:15px;background:var(--card);box-shadow:var(--shadow)}
-.quick-card:hover{border-color:var(--az);transform:translateY(-2px);box-shadow:0 12px 25px rgba(28,48,82,.1)}
-.quick-icon{display:grid;place-items:center;width:34px;height:34px;margin-bottom:10px;border-radius:10px;background:color-mix(in srgb,var(--az) 10%,var(--card));color:var(--az);font-size:18px;font-weight:800}
-.quick-title{font-size:15px;font-weight:800;color:var(--ink)}
-.quick-description{margin-top:4px;color:var(--mut);font-size:12px;line-height:1.45}
-.quick-link{display:flex;gap:7px;align-items:center;margin-top:auto;padding-top:12px;color:var(--az);font-size:12px;font-weight:800}
+
+.quick-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:start;min-height:96px;padding:13px;text-align:left;box-shadow:var(--shadow)}
+.quick-card:hover{border-color:var(--az);background:var(--surface)}
+.quick-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--az);font-size:18px;font-weight:800}
+.quick-title,.quick-description{display:block}
+.quick-title{font-size:.96em;font-weight:800;line-height:1.3}
+.quick-description{margin-top:4px;color:var(--mut);font-size:.81em;line-height:1.4}
+.quick-link{color:var(--az);font-weight:800}
+.recent-lessons h2{font-size:1.25rem;margin:0 0 8px}
+.recent-lessons-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px}
+.recent-lesson{min-height:68px;align-items:center}
+.written-lesson{max-width:840px;margin-inline:auto}
+.written-lesson :is(h2,h3){margin-top:1.25em}
+.written-lesson li+li{margin-top:.4em}
+.written-lesson button,.lesson-notes summary{min-height:44px}
+.lesson-notes summary{padding-block:10px;width:fit-content}
+.lesson-actions{margin-top:14px}
+#lesson-complete[aria-pressed="true"]{background:color-mix(in srgb,var(--ok) 12%,var(--card));border-color:var(--ok)}
 .dashboard-lower{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr);gap:14px}
 .dashboard-lower>.card{margin:0}
 .area-progress{margin:15px 0}
@@ -92,7 +104,7 @@ body.focus-mode .focus-exit{display:block}
 .next-number{font-size:34px;font-weight:850;line-height:1.2;color:var(--az)}
 .next-divider{height:1px;margin:18px 0;background:var(--bd)}
 @media(max-width:850px){.dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-mark{flex-basis:110px;width:110px;height:110px}.hero-mark span{font-size:60px}}
-@media(max-width:560px){.dashboard-heading{align-items:flex-start;flex-direction:column;gap:6px}.dashboard-date{white-space:normal}.dashboard-hero{min-height:0;padding:20px}.hero-mark{display:none}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-card{min-height:155px;padding:13px}.dashboard-lower{grid-template-columns:1fr}.section-heading{align-items:flex-start;flex-direction:column;gap:8px}}
+@media(max-width:560px){.dashboard-heading{align-items:flex-start;flex-direction:column;gap:6px}.dashboard-date{white-space:normal}.dashboard-hero{min-height:0;padding:22px 18px}.hero-mark{display:none}.quick-grid{grid-template-columns:1fr}.dashboard-lower{grid-template-columns:1fr}.section-heading{align-items:flex-start;flex-direction:column;gap:8px}}
 @media(max-width:360px){.quick-grid{grid-template-columns:1fr}.dashboard-metrics{gap:8px}.metric-card{padding:12px}}
 
 .study-page{display:flex;flex-direction:column;gap:15px}
@@ -106,7 +118,12 @@ body.focus-mode .focus-exit{display:block}
 .study-stats b{font-size:23px;line-height:1.25;color:var(--az)}
 .study-stats span{font-size:11px;color:var(--mut)}
 .study-filter-card{margin:0}
-.filter-tag{padding:6px 10px;border:1px solid var(--bd);border-radius:999px;background:var(--surface);color:var(--mut);font-size:11px;font-weight:700;white-space:nowrap}
+.study-filter-card .section-heading{flex-direction:row;align-items:center}
+.study-filter-card .section-heading button{min-height:44px;padding:6px 10px;font-size:.82em}
+.extra-filters{margin-top:12px}
+.extra-filters summary{width:fit-content;color:var(--az);min-height:44px;padding-block:10px}
+.extra-filters .filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.extra-filters .filter-search{grid-column:1/-1}
 .filter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .filter-grid label{display:flex;flex-direction:column;gap:5px;color:var(--mut);font-size:12px;font-weight:750}
 .filter-grid select,.filter-grid input{width:100%;min-width:0;margin:0;color:var(--ink);font-weight:500}
@@ -117,65 +134,48 @@ body.focus-mode .focus-exit{display:block}
 .study-note{margin:14px 0 0}
 .study-page>details.card{margin:0}
 @media(max-width:850px){.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.study-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.study-heading{align-items:flex-start}.study-total{min-width:82px;padding:9px}.study-total b{font-size:24px}.filter-grid{grid-template-columns:1fr}.filter-grid .filter-search{grid-column:auto}.pool-summary{align-items:stretch;flex-direction:column}.pool-summary button{width:100%}}
+@media(max-width:560px){.study-heading{align-items:flex-start}.study-total{min-width:82px;padding:9px}.study-total b{font-size:24px}.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pool-summary{align-items:stretch;flex-direction:column}.pool-summary button{width:100%}}
+
 
 .learn-page{display:flex;flex-direction:column;gap:16px}
-.learn-heading,.learn-results-heading{display:flex;align-items:center;justify-content:space-between;gap:18px}
 .learn-heading h1{margin:.1em 0;font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.05em}
-.learn-progress{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:126px;padding:12px;border:1px solid var(--bd);border-radius:16px;background:var(--card);box-shadow:var(--shadow)}
-.learn-progress b{font-size:30px;line-height:1.2;color:var(--az)}
-.learn-progress span{font-size:11px;color:var(--mut)}
+.learn-heading p{margin:.4em 0 0}
 .learn-controls{margin:0}
-.learn-progress-line{margin-bottom:20px;padding:0 0 17px;border-bottom:1px solid var(--bd)}
-.learn-progress-line>div:first-child{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px;font-size:13px}
-.learn-progress-line>div:first-child span{color:var(--mut)}
-.learn-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.learn-filters label{display:flex;flex-direction:column;gap:5px;color:var(--mut);font-size:12px;font-weight:750}
-.learn-filters select,.learn-filters input{width:100%;min-width:0;margin:0}
-.learn-results-heading{margin:5px 0 0}
+.learn-progress-line{margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--bd)}
+.learn-progress-line>div:first-child{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin-bottom:8px}
+.learn-progress-line .m{font-variant-numeric:tabular-nums}
+.learn-filters{display:grid;grid-template-columns:minmax(0,1.55fr) repeat(3,minmax(0,1fr));gap:12px}
+.learn-filters label{display:flex;flex-direction:column;gap:5px;min-width:0;color:var(--mut);font-size:.82em;font-weight:750}
+.learn-filters select,.learn-filters input{width:100%;min-width:0;min-height:44px;margin:0;font-weight:500}
+.learn-results-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 12px}
 .learn-results-heading h2{margin:0;font-size:1.35rem}
+.learn-results-heading [role="status"]{margin:0}
+#learn-clear{min-height:44px;padding:6px 11px;font-size:.84em}
 .lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
 .lesson-card{display:flex;flex-direction:column;gap:10px;margin:0;min-width:0}
-.lesson-tags{display:flex;flex-wrap:wrap;gap:6px}
-.lesson-tags span{padding:4px 8px;border-radius:999px;background:var(--surface);color:var(--mut);font-size:10px;font-weight:750}
-.lesson-card-title{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
-.lesson-card-title h3{margin:0}
-.lesson-state{flex:0 0 auto;padding:4px 7px;border-radius:999px;font-size:10px;font-weight:800}
-.lesson-state.is-done{background:color-mix(in srgb,var(--ok) 12%,var(--card));color:var(--ok)}
+.lesson-tags{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px 8px;color:var(--mut);font-size:.76em}
+.lesson-card h3{margin:0}
+.lesson-state{padding:3px 7px;border-radius:999px;font-size:.94em;font-weight:750}
+.lesson-state.is-done{background:color-mix(in srgb,var(--ok) 12%,var(--card));color:var(--ink)}
 .lesson-state.is-open{background:var(--surface);color:var(--mut)}
-.lesson-card>p{margin:0;color:var(--mut);font-size:13px}
-.lesson-card-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:13px;border-top:1px solid var(--bd)}
-.lesson-card-footer button{flex:0 0 auto;padding:8px 10px;font-size:12px}
-.learn-empty{text-align:center;padding:28px}
+.lesson-card>p{margin:0;color:var(--mut);font-size:.86em}
+.lesson-card-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--bd)}
+.lesson-card-footer button{min-height:44px;padding:8px 10px;font-size:.86em}
+.learn-empty{margin:0;text-align:center;padding:28px}
+.learn-empty p{margin-inline:auto}
 .learn-footnote{margin:0}
-@media(max-width:780px){.learn-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.learn-filters .learn-search{grid-column:span 2}}
-@media(max-width:560px){.learn-heading{align-items:flex-start}.learn-progress{min-width:90px;padding:9px}.learn-progress b{font-size:24px}.learn-progress-line>div:first-child{flex-direction:column;gap:2px}.learn-filters{grid-template-columns:1fr}.learn-filters .learn-search{grid-column:auto}.lesson-grid{grid-template-columns:1fr}.lesson-card-footer{align-items:flex-start;flex-direction:column}.lesson-card-footer button{width:100%}}
+@media(max-width:1020px){.learn-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.lesson-grid{grid-template-columns:minmax(0,1fr)}}
 /* ===== DESIGN SYSTEM / EXPERIÊNCIA DE NAVEGAÇÃO ===== */
 :root{--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff;--shadow:0 8px 24px rgba(28,48,82,.06);--radius:16px}
 :root[data-theme="light"]{color-scheme:light;--bg:#f3f6fb;--card:#fff;--ink:#172b4d;--mut:#64748b;--az:#315fce;--de:#e7a93b;--ok:#16845b;--no:#c2414b;--bd:#e1e8f0;--surface:#f8faff}
 :root[data-theme="dark"]{color-scheme:dark;--bg:#0b1422;--card:#111f32;--ink:#e6edf8;--mut:#a3b2c8;--az:#82a8ff;--de:#e9bd64;--ok:#4ac69a;--no:#ff858d;--bd:#293b54;--surface:#17263a;--shadow:0 8px 24px rgba(0,0,0,.18)}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6}
+body{background:var(--bg);color:var(--ink);font-size:calc(16px * var(--font-scale));line-height:1.6}
 header{position:sticky;top:0;z-index:30;min-height:68px;padding:12px max(18px,calc((100vw - 1440px)/2));border:0;border-bottom:1px solid var(--bd);background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(14px)}
 header b{font-size:22px;letter-spacing:-.04em}
 header b:before{content:"";display:inline-block;width:10px;height:10px;margin:0 10px 2px 0;border-radius:4px;background:var(--az);box-shadow:5px 5px 0 var(--de)}
 #who{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
-#app{width:min(1440px,100%);max-width:1440px;min-height:calc(100vh - 68px);margin:0 auto;padding:22px 24px 48px;display:grid;grid-template-columns:224px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:26px;align-items:start}
-#app>nav{grid-column:1;grid-row:1/4;position:sticky;top:88px;display:flex;flex-direction:column;align-items:stretch;gap:5px;margin:0;padding:14px 10px;border:1px solid var(--bd);border-radius:18px;background:var(--card);box-shadow:var(--shadow)}
-#app>nav:before{content:"SUA JORNADA";padding:5px 10px 10px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.14em}
-.nav-group{display:flex;flex-direction:column;gap:3px}
-.nav-group-label{padding:8px 10px 3px;color:var(--mut);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-.nav-group+.nav-group{margin-top:5px;padding-top:7px;border-top:1px solid var(--bd)}
-
-#app>nav button{width:100%;min-height:42px;padding:9px 12px;text-align:left;border:1px solid transparent;border-radius:10px;background:transparent;color:var(--mut);font-size:14px;font-weight:650;transition:background .18s ease,color .18s ease,transform .18s ease}
-#app>nav button:hover{background:var(--surface);color:var(--ink);transform:translateX(2px)}
-#app>nav button.on{background:color-mix(in srgb,var(--az) 12%,var(--card));color:var(--az);border-color:color-mix(in srgb,var(--az) 22%,var(--bd));box-shadow:inset 3px 0 0 var(--az)}
-.settings-toolbar{grid-column:2;grid-row:1;justify-content:flex-end;margin:0 0 14px;padding:8px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--card)}
-.settings-toolbar button{border-radius:9px;background:var(--surface);border-color:var(--bd);font-size:12px}
-.settings-toolbar button:hover{border-color:var(--az);color:var(--az)}
-.settings-toolbar .setting-label{font-size:11px;font-weight:700;letter-spacing:.04em}
-.focus-exit{grid-column:2;grid-row:2}
-#app>.app-content{grid-column:2;grid-row:2/4;min-width:0}
 .card{padding:20px;margin:0 0 16px;border:1px solid var(--bd);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
 .card h2{font-size:clamp(1.35rem,2.4vw,1.8rem);letter-spacing:-.035em}
 .card h3{font-size:1.08rem;letter-spacing:-.02em}
@@ -203,89 +203,118 @@ th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.05em
 a{color:var(--az);text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--de)!important;outline-offset:3px!important}
-@media(min-width:1100px){#app>.app-content>.card:first-child{padding:26px}}
-@media(max-width:900px){#app{grid-template-columns:190px minmax(0,1fr);column-gap:16px;padding:16px}#app>nav{padding:10px 7px}}
-@media(max-width:680px){
- header{position:relative;min-height:0;padding:12px 14px;flex-direction:row;align-items:center}
- header b{font-size:20px}
- #who{justify-content:flex-end}
- #app{display:flex;flex-direction:column;gap:12px;padding:12px 12px 32px}
- #app>nav{position:sticky;top:0;z-index:20;width:100%;flex-direction:row;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;padding:7px;border-radius:13px;box-shadow:0 5px 16px rgba(28,48,82,.08);scrollbar-width:thin}
- #app>nav:before{display:none}
- #app>nav .nav-group{flex:0 0 auto;flex-direction:row;align-items:center;gap:5px}
- #app>nav .nav-group-label{display:none}
- #app>nav .nav-group+.nav-group{margin:0;padding:0;border:0}
 
- #app>nav button{flex:0 0 auto;width:auto;min-height:38px;padding:8px 11px;text-align:center;font-size:12px}
- #app>nav button:hover{transform:none}
- #app>nav button.on{box-shadow:inset 0 -3px 0 var(--az)}
- .settings-toolbar{width:100%;justify-content:flex-start;margin:0;padding:7px 9px}
- #app>.app-content{width:100%}
- .card{padding:16px;border-radius:14px}
- .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:10px}
- .row{align-items:stretch}
- .row>*{min-width:0;max-width:100%}
+/* Study navigation and responsive app frame */
+:root{--accent-soft:color-mix(in srgb,var(--az) 10%,var(--card));--on-accent:#fff}
+:root[data-theme="dark"]{--on-accent:#101c2f}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme]){color-scheme:dark;--bg:#0b1422;--card:#111f32;--ink:#e6edf8;--mut:#a3b2c8;--az:#82a8ff;--de:#e9bd64;--ok:#4ac69a;--no:#ff858d;--bd:#293b54;--surface:#17263a;--on-accent:#101c2f}
 }
-@media(max-width:390px){#who{font-size:11px}header b{font-size:18px}.settings-toolbar .setting-label{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-/* ===== DESKTOP REFINEMENT: CLEARER APP FRAME AND READING WIDTH ===== */
-@media(min-width:1280px){
-  body{background:var(--bg)}
-  header{min-height:76px;padding:14px max(28px,calc((100vw - 1500px)/2));}
-  header b{font-size:23px}
-  #app{
-    width:min(100%,1540px);max-width:1540px;min-height:calc(100vh - 76px);
-    padding:30px 34px 64px;grid-template-columns:252px minmax(0,1fr);
-    column-gap:32px;row-gap:0;
-  }
-  #app>nav{
-    top:96px;max-height:calc(100vh - 120px);overflow-y:auto;
-    padding:18px 12px;border-radius:20px;
-  }
-  #app>nav:before{padding:7px 12px 14px}
-  #app>nav button{min-height:44px;padding:10px 13px;font-size:13px}
-  .settings-toolbar{margin-bottom:20px;padding:9px 13px}
-  #app>.app-content{width:100%;max-width:1120px;justify-self:center}
-  #app>.app-content>.card:first-child{padding:30px}
+#app{
+  width:min(100%,1480px);max-width:none;min-height:calc(100vh - 68px);
+  display:grid;grid-template-columns:clamp(180px,18vw,234px) minmax(0,1fr);
+  gap:clamp(16px,2.3vw,34px);align-items:start;margin:auto;padding:24px clamp(16px,2.5vw,36px) 52px
+}
+#app-menu{
+  grid-column:1;position:sticky;top:84px;display:flex;flex-flow:column nowrap;gap:6px;
+  max-height:calc(100dvh - 104px);overflow-y:auto;scrollbar-width:thin;
+  margin:0;padding:10px;border:1px solid var(--bd);border-radius:16px;background:var(--card);box-shadow:var(--shadow)
+}
+.nav-group{display:grid;gap:2px}
+.nav-group-label{padding:5px 8px;color:var(--mut);font-size:.73em;font-weight:750}
+#app-menu .nav-entry{
+  width:100%;min-height:42px;display:flex;align-items:center;gap:8px;padding:7px 8px;
+  text-align:left;border-color:transparent;background:none;color:var(--ink);font-size:.88em;font-weight:650
+}
+.nav-symbol{flex:0 0 1.4em;text-align:center;color:var(--az);font-size:1.1em}
+#app-menu .nav-entry:hover{background:var(--surface)}
+#app-menu .nav-entry[aria-current="page"]{background:var(--accent-soft);color:var(--az);border-color:color-mix(in srgb,var(--az) 23%,var(--bd))}
+.settings-menu{border-top:1px solid var(--bd);margin-top:2px;padding:5px 3px 0}
+.settings-menu summary{min-height:44px;padding:10px 6px;font-size:.88em;color:var(--mut)}
+.settings-toolbar{display:flex;gap:6px;flex-wrap:wrap;padding:4px 2px 8px}
+.settings-toolbar button{min-height:44px;padding:6px 9px;font-size:.84em}
+.app-shortcuts,.focus-exit,.menu-scrim{display:none}
+#app>.app-content{grid-column:2;min-width:0;width:100%;overflow-wrap:anywhere}
+#app>.auth-card{grid-column:1/-1;width:min(100%,500px);margin:clamp(12px,4vw,56px) auto}
+.auth-card label{display:block;font-weight:700}
+body.focus-mode #app{grid-template-columns:minmax(0,1fr);row-gap:10px}
+body.focus-mode #app :is(#app-menu,.app-shortcuts,.menu-scrim){display:none}
+body.focus-mode #app:has(.app-shortcuts){padding-bottom:30px}
+body.focus-mode #app :is(.focus-exit,.app-content){grid-column:1;width:min(100%,900px);margin-inline:auto}
+body.focus-mode .focus-exit{display:block;margin-bottom:10px}
+@media(min-width:761px){
+  html{scroll-padding-top:76px}
+  #app>.app-content h1:not(.question-title){font-size:clamp(1.85rem,2.6vw,2.55rem);letter-spacing:-.045em}
+  #app>.app-content p{max-width:76ch}
+}
+@media(min-width:1200px){
   .dashboard{gap:22px}
-  .dashboard-hero{min-height:236px;padding:34px 38px}
-  .dashboard-metrics{gap:16px}
+  .dashboard-hero{min-height:224px;padding:30px 36px}
+  .dashboard-metrics,.quick-grid{gap:16px}
   .metric-card{padding:19px}
-  .quick-grid{gap:16px}
-  .quick-card{min-height:178px;padding:20px}
-  .dashboard-lower{gap:18px}
-  .study-page,.learn-page{gap:22px}
-  .study-stats{gap:14px}
-  .study-stats>div{padding:16px 18px}
-  .study-filter-card,.learn-controls{padding:24px}
-  .filter-grid,.learn-filters{gap:16px}
-  .filter-grid label,.learn-filters label{font-size:13px}
-  .filter-grid select,.filter-grid input,.learn-filters select,.learn-filters input{min-height:46px}
-  .pool-summary{padding:16px 18px}
-  .lesson-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-  .lesson-card{padding:22px;min-height:245px}
-  .lesson-card-footer{align-items:flex-start;flex-wrap:wrap}
-  .opt{min-height:58px;padding:16px 18px;font-size:15px}
-  .sim-palette{grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px}
-  .sim-nav{min-height:42px}
+  .study-page,.learn-page{gap:20px}
+  .lesson-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
-@media(min-width:681px) and (max-width:1279px){
-  #app{width:100%;max-width:100%;grid-template-columns:205px minmax(0,1fr);column-gap:18px;padding:18px}
-  #app>nav{top:84px;max-height:calc(100vh - 100px);overflow-y:auto}
-  #app>.app-content{min-width:0;width:100%}
-  .settings-toolbar{justify-content:flex-start;flex-wrap:wrap}
-  .dashboard-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){
+  header{position:relative;min-height:60px;padding:8px 12px;gap:10px;z-index:auto}
+  header b{font-size:19px;white-space:nowrap}
+  #who{min-width:0;justify-content:flex-end;gap:4px}
+  #who .sync-pill[data-pending="false"][data-offline="false"][data-error="false"]{position:absolute;width:1px;height:1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%)}
+  #who button{max-width:100%;min-height:40px;padding:5px 8px}
+  .account-shortcut span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15ch}
+  #app{display:block;padding:14px 12px 30px}
+  #app:has(.app-shortcuts){padding-bottom:calc(var(--shortcut-height) + env(safe-area-inset-bottom) + 22px)}
+  :root{--shortcut-height:64px}
+  html:has(.app-shortcuts){scroll-padding-bottom:calc(var(--shortcut-height) + env(safe-area-inset-bottom) + 12px)}
+  .app-shortcuts{
+    position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+    align-items:center;gap:2px;padding:5px 6px calc(5px + env(safe-area-inset-bottom));
+    min-height:calc(var(--shortcut-height) + env(safe-area-inset-bottom));margin:0;
+    border-top:1px solid var(--bd);background:var(--card);box-shadow:0 -5px 20px rgba(23,43,77,.09)
+  }
+  .app-shortcuts button{min-width:0;min-height:48px;padding:4px 2px;display:grid;place-items:center;align-content:center;gap:2px;background:none;border-color:transparent;color:var(--mut);font-size:.72rem;font-weight:750}
+  .app-shortcuts .nav-symbol{height:20px;font-size:1.2rem;line-height:1}
+  #app .app-shortcuts button:is([aria-current=page],[aria-expanded=true],.on){background:var(--accent-soft);color:var(--az);border-color:transparent}
+  #app-menu{
+    display:none;position:fixed;inset:auto 10px calc(var(--shortcut-height) + env(safe-area-inset-bottom) + 8px);
+    z-index:29;max-height:calc(100dvh - var(--shortcut-height) - env(safe-area-inset-bottom) - 28px);
+    box-shadow:0 5px 20px rgba(23,43,77,.19);padding:10px;overscroll-behavior:contain
+  }
+  #app:has(#app-menu[data-mobile-open]) .menu-scrim{display:block;position:fixed;inset:0;z-index:28;background:#111e3840}
+  #app-menu[data-mobile-open]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:8px}
+  #app-menu .nav-group{border:1px solid var(--bd);padding:5px;border-radius:12px;min-width:0}
+  #app-menu .nav-entry[data-shortcut]{display:none}
+  #app-menu .nav-entry{padding:6px 5px;line-height:1.25;min-height:44px}
+  #app-menu .nav-symbol{flex-basis:1.1em}
+  .settings-menu{grid-column:1/-1}
+  .card{padding:16px;border-radius:14px}
+  .row>*{min-width:0;max-width:100%}
+  .dashboard-lower{grid-template-columns:minmax(0,1fr)}
+  .study-heading{align-items:flex-start}
+  .study-filter-card select,.study-filter-card input,.learn-controls select,.learn-controls input,.video-filters :is(select,input){min-height:44px;font-size:1rem}
 }
-@media(min-width:681px){
-  #app>.app-content{min-width:0}
-  #app>.app-content h1{font-size:clamp(1.85rem,2.6vw,2.55rem);letter-spacing:-.045em}
-  #app>.app-content p{max-width:82ch}
-  #app>.app-content .card p{max-width:78ch}
+@media(max-width:375px){.metric-card .m{font-size:.8em}.account-shortcut span{max-width:12ch}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.account-page{max-width:920px;margin:auto}.account-page .card{padding:20px}.account-page label{display:block;margin:12px 0 5px;font-weight:600}.account-page input:not([type=file]){width:100%;max-width:480px}.account-page .row{margin-top:12px}.profile-head{display:flex;gap:16px;align-items:center;margin-bottom:20px}.profile-avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--bd);flex-shrink:0}.profile-initial{display:grid;place-items:center;background:var(--bg);font-size:32px;font-weight:800;color:var(--az)}.account-page input[type=file]{max-width:100%;margin:8px 0}
+
+.video-finder-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.video-finder-heading h2{margin:0}
+.video-finder-controls{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px;margin-top:14px}
+.video-finder-controls label{display:grid;gap:5px;align-content:start;min-width:0;color:var(--mut);font-size:.84em;font-weight:750}
+.video-finder-controls :is(input,select){width:100%;min-width:0;min-height:44px;margin:0;color:var(--ink);font-size:1rem;font-weight:500}
+.video-finder :is(#video-quick-clear,#video-quick-more){min-height:44px;padding:7px 11px}
+#video-quick-count{margin:12px 0 8px}
+#video-quick-count:empty,.video-finder-results:empty{margin:0}
+.video-finder-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;margin:0 0 10px;padding:0}
+.video-finder-results button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;height:100%;min-height:62px;text-align:left;background:var(--surface)}
+.video-finder-results button:hover{border-color:var(--az)}
+.video-finder-results small{display:block;margin-top:3px;color:var(--mut)}
+.video-finder-arrow{flex:none;color:var(--az);font-weight:800}
+@media(max-width:600px){
+ .video-finder-controls,.video-finder-results{grid-template-columns:minmax(0,1fr)}
+ .video-finder-heading button{font-size:.82em}
 }
 
-.account-page{max-width:920px;margin:auto}.account-page .card{padding:20px}.account-page label{display:block;margin:12px 0 5px;font-weight:600}.account-page input:not([type=file]){width:100%;max-width:480px}.account-page .row{margin-top:12px}.profile-head{display:flex;gap:16px;align-items:center;margin-bottom:20px}.profile-avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--bd);flex-shrink:0}.profile-initial{display:grid;place-items:center;background:var(--bg);font-size:32px;font-weight:800;color:var(--az)}.account-page input[type=file]{max-width:100%;margin:8px 0}
 .video-page{min-width:0}.video-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}.video-filters label{display:grid;gap:6px;font-weight:600}.video-filters input,.video-filters select{width:100%;min-width:0}.video-metrics .card{margin:0}.video-module summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px}.video-module summary h3{margin:4px 0}.video-topic-list{margin-top:14px;display:grid;gap:12px}.video-topic{border:1px solid var(--bd);border-radius:10px;padding:14px;min-width:0}.video-topic h4{margin:0 0 8px}.video-resource{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--bd)}.video-resource a{color:var(--az);font-weight:600;overflow-wrap:anywhere}@media(max-width:680px){.video-module summary{align-items:flex-start;flex-direction:column}.video-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .course-directory{min-width:0}.course-directory-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}.course-directory-header h2,.course-directory-header h3{margin:4px 0 8px}.course-directory-header>div:first-child{flex:1 1 250px;min-width:0}.course-directory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px;margin-top:16px}.course-directory-card,.course-module-card{min-width:0;border:1px solid var(--bd);border-radius:12px;padding:14px;display:grid;gap:9px;align-content:start}.course-directory-card.selected{border-color:var(--az);box-shadow:inset 0 0 0 1px var(--az)}.course-directory-select{display:flex;align-items:center;gap:12px;text-align:left;width:100%;white-space:normal;min-width:0;overflow-wrap:anywhere}.course-subject-code{display:grid;place-items:center;flex:0 0 38px;height:38px;border:1px solid var(--bd);border-radius:10px;color:var(--az);font-weight:800;font-size:.9rem}.course-subject-name{font-weight:700;min-width:0}.course-directory-card p,.course-module-card p,.course-module-card h4{margin:0}.course-directory progress{width:100%;height:9px;accent-color:var(--az)}.course-directory-detail{margin-top:20px;padding-top:16px;border-top:1px solid var(--bd)}.course-directory-detail[hidden]{display:none}.course-module-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}.course-module-card h4{overflow-wrap:anywhere}.course-module-card button{margin-top:6px;width:100%;white-space:normal}.course-directory-header .row{flex-wrap:wrap}@media(max-width:600px){.course-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.course-directory-card{padding:10px;gap:6px}.course-directory-select{flex-direction:column;align-items:flex-start;gap:6px;padding:8px}.course-subject-code{flex-basis:auto;width:32px;height:32px}.course-module-grid{grid-template-columns:minmax(0,1fr)}}@media(max-width:340px){.course-directory-grid{grid-template-columns:minmax(0,1fr)}}
 #video-personal-library>summary{cursor:pointer;font-weight:700}#video-personal-library>.video-filters{margin:14px 0}.personal-video-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px;margin-top:12px}.personal-video-card{border:1px solid var(--bd);border-radius:12px;padding:14px;min-width:0;display:grid;gap:8px;align-content:start}.personal-video-card h4,.personal-video-card p{margin:0;overflow-wrap:anywhere}.personal-video-card .row{flex-wrap:wrap}.personal-video-card summary{cursor:pointer;font-weight:600}.personal-note-text{white-space:pre-wrap;max-height:280px;overflow:auto;padding:10px 0}.video-classroom-viewer>button[aria-pressed="true"]{border-color:var(--az);font-weight:700}@media(max-width:480px){.personal-video-list{grid-template-columns:minmax(0,1fr)}.personal-video-card{padding:10px}}
@@ -296,6 +325,83 @@ a:hover{text-decoration-thickness:2px}
 .video-classroom{min-width:0}.video-classroom-header h2{margin:4px 0 8px}.video-classroom>.video-filters{margin:16px 0}.video-classroom progress{width:100%;height:10px;accent-color:var(--az);margin-bottom:16px}.video-classroom-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(250px,1fr);gap:18px;align-items:start}.video-classroom-viewer,.video-classroom-sidebar{min-width:0}.video-classroom-viewer{border:1px solid var(--bd);padding:16px;border-radius:12px}.video-classroom-viewer h3{margin:0 0 8px;overflow-wrap:anywhere}.video-classroom-viewer .video-resource{display:block}.video-classroom-viewer .video-resource>.row{margin:12px 0;flex-wrap:wrap}.video-classroom-viewer>.row{margin-top:12px;flex-wrap:wrap}.video-classroom-sidebar{border:1px solid var(--bd);border-radius:12px;padding:12px}.video-classroom-sidebar h3{margin:0 0 12px}.video-classroom-outline{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-height:520px;overflow:auto}.video-classroom-outline section{min-width:0}.video-classroom-outline section h4{font-size:.9rem;margin:8px 0;font-weight:700}.video-classroom-outline section ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}.video-classroom-practice{border-top:1px solid var(--bd);margin-top:14px;padding-top:12px;display:grid;gap:8px}.video-classroom-practice h4,.video-classroom-practice p{margin:0}.video-classroom-practice button{width:100%;text-align:left;white-space:normal;overflow-wrap:anywhere}.video-classroom-outline .video-chapter{min-width:0;margin:0;border:1px solid var(--bd);border-radius:10px;padding:10px}.video-chapter summary{display:list-item;cursor:pointer;font-weight:700;overflow-wrap:anywhere;line-height:1.4}.video-chapter summary small{display:block;margin-top:5px;font-weight:400}.video-chapter progress{width:100%;height:7px;margin:8px 0;accent-color:var(--az)}.video-chapter ol{list-style:none;display:grid;gap:7px;margin:4px 0 0;padding:0}.video-chapter[open]{border-color:var(--az)}.video-chapter button[aria-current="step"]{outline:1px solid var(--az);outline-offset:1px}
 .video-classroom-outline button{width:100%;text-align:left;display:grid;gap:5px;padding:10px;white-space:normal;overflow-wrap:anywhere;line-height:1.4}.video-classroom-outline button[aria-current="step"]{border:2px solid var(--az)}.video-classroom-outline [data-lesson-state]{font-weight:600}.video-classroom-sidebar details{margin-top:12px}.video-classroom-sidebar details ul{padding-left:20px}.video-classroom-sidebar summary{cursor:pointer}.video-classroom-viewer .video-player{max-width:none}.video-classroom-viewer .video-player iframe{display:block}.video-classroom-viewer button:disabled{opacity:.5;cursor:not-allowed}#video-catalog-browser>summary{cursor:pointer;font-weight:600}#video-catalog-browser>section{margin-top:12px}@media(max-width:900px){.video-classroom-layout{grid-template-columns:minmax(0,1fr)}.video-classroom-outline{max-height:330px}.video-classroom-viewer{padding:12px}}@media(max-width:480px){.video-classroom-viewer .row button{flex:1 1 auto}.video-classroom-sidebar{padding:10px}}
 .video-player{flex:1 0 100%;width:100%;max-width:760px;min-width:0}.video-player[hidden]{display:none}.video-player iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#000}.video-resource button[aria-pressed="true"]{border-color:var(--az);font-weight:700}
+
+/* Practice and exam reading layouts */
+button.p,.sim-nav.current{color:var(--on-accent)}
+.pool-summary button,.auth-card button{min-height:44px}
+.practice-card{max-width:840px;margin-inline:auto}
+.practice-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px 14px;margin-bottom:9px}
+.practice-meta span,.practice-source{color:var(--mut);font-size:.84em}
+.practice-source{margin-top:10px}
+.question-title{font-size:clamp(1.12em,2.2vw,1.45em);line-height:1.45;letter-spacing:-.015em;margin:14px 0}
+.practice-card figure{margin-inline:0}
+.practice-options{display:grid;gap:8px}
+.practice-options .opt{display:flex;align-items:flex-start;gap:10px;min-height:52px;margin:0;padding:10px 12px}
+.option-letter{flex:0 0 1.85em;min-height:1.85em;display:grid;place-items:center;border-radius:7px;background:var(--accent-soft);color:var(--az);font-weight:800}
+.option-text{min-width:0;align-self:center;white-space:pre-wrap}
+.practice-options .opt:disabled{opacity:1;cursor:default}
+.practice-options .opt.ok,.practice-options .opt.no{background:color-mix(in srgb,var(--answer-color) 11%,var(--card));color:var(--ink);border-color:var(--answer-color)}
+.practice-options .opt.ok{--answer-color:var(--ok)}
+.practice-options .opt.no{--answer-color:var(--no)}
+.practice-options .opt:is(.ok,.no) .option-letter{color:var(--ink);background:color-mix(in srgb,var(--answer-color) 22%,var(--card))}
+.practice-tools,.exam-actions{margin-top:16px;padding-top:12px;border-top:1px solid var(--bd)}
+.practice-tools button,.exam-actions button,.sim-nav,.exam-sidebar .p{min-height:44px}
+.practice-tools details{margin-top:10px}
+.practice-tools summary{width:fit-content}
+.exam-layout{display:grid;gap:14px;align-items:start}
+.exam-layout>.card{width:100%;margin:0}
+.exam-sidebar h2{font-size:1.17em}
+@media(min-width:1100px){
+  .exam-layout{grid-template-columns:minmax(0,1fr) minmax(218px,28%)}
+  .exam-sidebar{position:sticky;top:84px;max-height:calc(100dvh - 104px);overflow:auto}
+}
+@media(max-width:560px){
+  .dashboard-heading{flex-direction:row;align-items:center;flex-wrap:wrap;gap:6px}.dashboard-heading h1{margin:0}
+  .quick-card{min-height:70px}
+  .metric-card{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:3px 9px;padding:12px}
+  .metric-card .metric-icon{margin:0}
+  .metric-card .m{grid-column:1/-1}
+  .hero-copy .row{display:grid;grid-template-columns:1fr}
+  .exam-actions>*{flex:1 1 40%}
+}
+.sim-setup button{min-height:44px}
+.sim-setup .filter-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));max-width:620px}
+
+/* Plano de estudos */
+.planner-page{display:grid;gap:16px}
+.planner-heading h1{margin:.1em 0}
+.planner-heading p{margin:.35em 0 0}
+.planner-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(248px,.43fr);gap:14px;align-items:start}
+.planner-layout>.card,.planner-page>.card{margin:0}
+.planner-summary{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 12px;margin-bottom:12px}
+.planner-summary h2,.planner-calendar h2{margin:0}
+.planner-summary p,.planner-calendar p{margin:.3em 0 0}
+.planner-day-status{color:var(--az);font-size:.88em;font-weight:750}
+.planner-task-list,.planner-date-list{list-style:none;margin:12px 0 0;padding:0}
+.planner-task{gap:8px 12px;align-items:center;padding:12px 0}
+.planner-task label{min-height:44px;align-items:center;cursor:pointer}
+.planner-task input[type=checkbox]{flex:none;width:1.13em;height:1.13em;accent-color:var(--az)}
+.planner-task button,.planner-settings button,.planner-calendar button{min-height:44px}
+.planner-task button{background:var(--surface)}
+.planner-task label .m{display:block}
+.planner-calendar label{display:grid;gap:4px;margin-top:14px;color:var(--mut);font-size:.9em;font-weight:700}
+.planner-calendar select{width:100%;min-height:44px}
+.planner-date-list{display:grid;gap:5px}
+.planner-date-list button{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;padding:6px 9px;text-align:left}
+.planner-date-list button[aria-pressed=true]{border-color:var(--az);background:var(--accent-soft);font-weight:750}
+.planner-calendar .bar{margin-top:8px}
+.planner-calendar .planner-jump{margin-top:10px}
+.planner-settings fieldset{min-width:0;margin:0 0 12px;padding:0;border:0}
+.planner-settings legend,.planner-settings label:not(.planner-day){font-weight:700}
+.planner-settings .planner-days{margin:8px 0}
+.planner-settings .planner-day{min-height:44px;padding:6px 10px;gap:7px;cursor:pointer}
+.planner-fields{display:flex;align-items:flex-start;flex-wrap:wrap;gap:8px 12px;margin:12px 0}
+.planner-fields label{display:grid;gap:4px;min-width:min(100%,165px)}
+.planner-fields :is(select,input){min-height:44px;width:100%;margin:0}
+.planner-settings [role=status]{margin:8px 0 0;color:var(--no)}
+.planner-settings [role=status]:empty{margin:0}
+@media(max-width:1000px){.planner-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.planner-task{flex-wrap:wrap}.planner-task label{flex:1 1 100%}.planner-task button{margin-inline-start:calc(1.13em + 8px)}}
 </style>
 </head>
 <body>
@@ -584,10 +690,34 @@ const AREAS=["Matemática","Linguagens","Natureza","Humanas"];
 let Q=[];
 let L=[];
 let EDITAL_MATRIX=null;
-let learnArea="All";
-let learnDiscipline="All";
-let learnSearch="";
-let currentLesson=null;
+function lastWrittenLessonKey(){return "rota-uneb-last-written-lesson-v1:"+encodeURIComponent(S.user)}
+function readLastWrittenLesson(){
+  try{
+    const id=localStorage.getItem(lastWrittenLessonKey());
+    return L.find(lesson=>lesson.id===id);
+  }catch{return undefined}
+}
+function readLastVideoLesson(){
+  try{
+    const cursor=JSON.parse(localStorage.getItem("rota-uneb-classroom-v1:"+encodeURIComponent(S.user))||"null");
+    if(typeof cursor?.moduleId!=="string"||!cursor.moduleId||typeof cursor.videoId!=="string"||!/^[\w-]{11}$/.test(cursor.videoId))return null;
+    return typeof cursor.title==="string"&&cursor.title.trim()?cursor.title.trim().slice(0,180):"Última videoaula selecionada";
+  }catch{return null}
+}
+function resumeWrittenLesson(){
+  const lesson=readLastWrittenLesson();
+  if(lesson)openLesson(lesson.id);
+  else navigateStudy("learn");
+}
+function recentLessonLinks(){
+  const written=readLastWrittenLesson(),video=readLastVideoLesson();
+  if(!written&&!video)return "";
+  const shortcut=(title,label,action,icon)=>`<button type="button" class="quick-card recent-lesson" onclick="${action}"><span class="quick-icon" aria-hidden="true">${icon}</span><span><span class="quick-title">${label}</span><span class="quick-description">${esc(title)}</span></span><span class="quick-link" aria-hidden="true">→</span></button>`;
+  return `<section class="recent-lessons" aria-labelledby="recent-lessons-title"><h2 id="recent-lessons-title">Continue estudando</h2><div class="recent-lessons-grid">
+    ${written?shortcut(written.title,"Retomar aula escrita","resumeWrittenLesson()",studyRoutes.learn[1]):""}
+    ${video?shortcut(video,"Retomar videoaula","navigateStudy('videos',{resumeClassroom:true})",studyRoutes.videos[1]):""}
+  </div></section>`;
+}
 function learnProgressKey(){return "rota-uneb-lessons-v1:"+encodeURIComponent(S.user||"anon")}
 function readLearnProgress(){try{const data=JSON.parse(localStorage.getItem(learnProgressKey())||"{}");return data&&typeof data==="object"&&!Array.isArray(data)?data:{}}catch{return {}}}
 function isLessonCompleted(id){return readLearnProgress()[id]===true}
@@ -620,7 +750,7 @@ async function loadLessons(){if(L.length)return true;try{const r=await fetch("/c
 /* ===== ARMAZENAMENTO E FILA OFFLINE (Parte 2) ===== */
 // A função API é declarada após as rotinas da fila local.
 // Part 2: offline queue of respostas pendentes, separated by account.
-const S={d:null,view:"home",quiz:null,user:null,syncing:false};
+const S={d:null,view:"home",quiz:null,user:null,syncing:false,studyFilters:null,learnFilters:null,plannerDate:null};
 const QUEUE_PREFIX="rota-uneb-outbox-v2:";
 const UUID_PATTERN=/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 function createAttemptId(){
@@ -792,11 +922,35 @@ function studyPool(){
   const level=$("#difficulty")?.value||"",source=$("#source-type")?.value||"",priority=$("#priority-type")?.value||"";
   return Q.filter(q=>(!a||q.area===a)&&(!d||q.disciplina===d)&&(!t||q.topic===t)&&(!level||q.dificuldade===level)&&(!source||(q.origemTipo||"autoral")===source)&&(!priority||(q.prioridadeTreino||"nucleo")===priority)&&(!term||`${q.q} ${q.topic} ${q.disciplina||""} ${q.area} ${q.fonte||""} ${(q.perfilCobranca||[]).join(" ")}`.toLocaleLowerCase("pt-BR").includes(term)));
 }
+const studyFilterDefaults={area:"",discipline:"",topic:"",difficulty:"",quantity:"10",qsearch:"","source-type":"","priority-type":""};
+const advancedStudyFilters=["qsearch","area","source-type","priority-type"];
+function applyStudyFilters(values=studyFilterDefaults){
+  for(const [id,defaultValue] of Object.entries(studyFilterDefaults)){
+    if(id==="topic")continue;
+    const control=$("#"+id),value=values[id]??defaultValue;
+    control.value=control.options&&![...control.options].some(option=>option.value===value)?defaultValue:value;
+  }
+  fillTopics();
+  const topic=$("#topic");
+  if([...topic.options].some(option=>option.value===values.topic))topic.value=values.topic;
+  else topic.value="";
+  updatePoolCount();
+}
+function clearStudyFilters(){
+  applyStudyFilters();
+  $("#discipline").focus();
+}
 function updatePoolCount(){
   const el=$("#pool-count");if(!el)return;
-  const pool=studyPool(),qty=$("#quantity")?.value||"10";
+  const values=Object.fromEntries(Object.keys(studyFilterDefaults).map(id=>[id,$("#"+id).value]));
+  S.studyFilters={owner:S.user,values};
+  const active=advancedStudyFilters.filter(id=>values[id].trim()).length;
+  $("#extra-filter-count").textContent=active?" · "+active+(active===1?" ativo":" ativos"):"";
+  $("#clear-study-filters").hidden=Object.entries(studyFilterDefaults).every(([id,value])=>values[id]===value);
+  const pool=studyPool(),qty=values.quantity;
   const n=qty==="all"?pool.length:Math.min(Number(qty)||10,pool.length);
-  el.textContent=pool.length?`${pool.length} questões correspondem aos filtros. Seu treino terá ${n}.`:"Nenhuma questão encontrada. Altere os filtros ou a busca.";
+  $("#start-study").disabled=pool.length===0;
+  el.textContent=pool.length?`${pool.length} questões correspondem aos filtros. Seu treino terá ${n}.`:"Nenhuma questão encontrada. Altere ou limpe os filtros.";
 }
 function weight(q){
   const r=S.d.s[q.id],acc=areaAcc(q.area);
@@ -842,12 +996,15 @@ async function record(q,selected,elapsedMs,mode="study"){
 
 /* ===== TELAS ===== */
 function login(msg){
+  S.studyFilters=null;
+  S.learnFilters=null;
+  S.plannerDate=null;
   $("#who").innerHTML="";
-  $("#app").innerHTML=`<div class="card"><h1>Prepare-se para a UNEB com um plano adaptado a você</h1>
+  $("#app").innerHTML=`<div class="card auth-card" id="main-content" tabindex="-1"><h1>Prepare-se para a UNEB com um plano adaptado a você</h1>
   <p class="m">Ferramentas gratuitas de estudo com acompanhamento do seu progresso.</p>
-  <input id="u" placeholder="Usuário" autocomplete="username">
-  <input id="p" type="password" placeholder="Senha (mínimo de 10 caracteres para novas contas)" autocomplete="current-password" maxlength="128">
-  <p id="msg" style="color:var(--no)" role="alert">${esc(msg||"")}</p>
+  <label for="u">Usuário</label><input id="u" autocomplete="username">
+  <label for="p">Senha</label><input id="p" type="password" autocomplete="current-password" maxlength="128">
+  <p class="m">Novas contas precisam de uma senha com pelo menos 10 caracteres.</p><p id="msg" style="color:var(--no)" role="alert">${esc(msg||"")}</p>
   <div class="row"><button class="p" onclick="auth(1)">Entrar</button><button onclick="auth(0)">Criar conta</button></div></div>`;
 }
 async function auth(isLogin){
@@ -911,35 +1068,85 @@ function changeFont(delta){
   if(larger)larger.disabled=UI_PREFS.fontScale>=1.2;
 }
 function toggleFocus(){
-  UI_PREFS.focus=!UI_PREFS.focus;saveUiPrefs();applyUiPrefs();
+  UI_PREFS.focus=!UI_PREFS.focus;
+  if(UI_PREFS.focus&&$("#app-menu")?.hasAttribute("data-mobile-open"))toggleStudyMenu(false);
+  saveUiPrefs();applyUiPrefs();
   const btn=$("#focus-toggle");
   if(btn){btn.textContent=UI_PREFS.focus?"Mostrar navegação":"Modo foco";btn.setAttribute("aria-pressed",String(UI_PREFS.focus))}
   if(UI_PREFS.focus){
     const target=$("#app h1, #app h2, #app h3");
-    if(target){target.setAttribute("tabindex","-1");target.focus()}
+    if(target){target.setAttribute("tabindex","-1");target.focus({preventScroll:true})}
   }else{
-    const navButton=document.querySelector("nav[aria-label='Navegação principal'] button");
-    if(navButton)navButton.focus()
+    const active=document.querySelector(".app-shortcuts [aria-current='page'], #app-menu [aria-current='page']");
+    if(active?.getClientRects().length)active.focus();
+    else ($("#menu-toggle")?.getClientRects().length?$("#menu-toggle"):document.querySelector("#app-menu button"))?.focus();
+  }
+}
+const studyRoutes={
+  home:["Início","⌂","Início"],plan:["Plano de estudos","▦"],
+  learn:["Aulas","▤","Aulas"],videos:["Videoaulas","▶","Vídeos"],study:["Banco de questões","✎","Questões"],
+  sim:["Simulados","◷"],review:["Revisões","↻"],flash:["Flashcards","▣"],
+  formulas:["Fórmulas","ƒ"],glossary:["Glossário","≡"],archive:["Provas anteriores","▧"],
+  prog:["Desempenho","▥"],favorites:["Favoritos","☆"],backup:["Exportar dados","⇩"],account:["Minha conta","○"]
+};
+const studyGroups=[
+  ["Estudar",["home","learn","videos","plan"]],
+  ["Praticar",["study","sim","review","flash"]],
+  ["Consultar",["archive","formulas","glossary"]],
+  ["Acompanhar",["prog","favorites","backup","account"]]
+];
+const studyShortcuts=Object.keys(studyRoutes).filter(view=>studyRoutes[view][2]);
+function navigateStudy(view,options){
+  if(S.quiz?.finalizing)return;
+  go(view,options);
+  focusStudyContent();
+}
+function focusStudyContent(){
+  $("#main-content")?.focus({preventScroll:true});
+  window.scrollTo({top:0,behavior:"instant"});
+}
+function toggleStudyMenu(open){
+  const button=$("#menu-toggle"),menu=$("#app-menu");
+  const expanded=open??!menu.hasAttribute("data-mobile-open");
+  menu.toggleAttribute("data-mobile-open",expanded);
+  button.setAttribute("aria-expanded",String(expanded));
+  if(expanded){
+    const active=menu.querySelector("[aria-current='page']");
+    (active?.getClientRects().length?active:menu.querySelector(".nav-entry:not([data-shortcut])"))?.focus();
+  }else button.focus();
+}
+function studyMenuKeys(event){
+  const button=$("#menu-toggle");
+  if(event.key==="Escape"&&button?.getClientRects().length&&button.getAttribute("aria-expanded")==="true"){
+    event.preventDefault();
+    toggleStudyMenu(false);
   }
 }
 function shell(inner){
-  const groups=[
-    {label:"Visão geral",tabs:[["home","Início"],["plan","Plano de estudos"]]},
-    {label:"Aprendizagem",tabs:[["learn","Aulas"],["videos","Videoaulas"],["study","Banco de questões"],["formulas","Fórmulas"],["glossary","Glossário"]]},
-    {label:"Prática",tabs:[["sim","Simulados"],["review","Revisões"],["flash","Flashcards"]]},
-    {label:"Progresso",tabs:[["prog","Desempenho"],["favorites","Favoritos"]]},
-    {label:"Biblioteca",tabs:[["archive","Provas anteriores"],["backup","Exportar dados"]]},
-    {label:"Conta",tabs:[["account","Minha conta"]]}
-  ];
   applyUiPrefs();
-  const nav=groups.map(group=>`<div class="nav-group"><span class="nav-group-label">${group.label}</span>${group.tabs.map(t=>`<button type="button" class="${S.view===t[0]?"on":""}" ${S.view===t[0]?'aria-current="page"':""} onclick="go('${t[0]}')">${t[1]}</button>`).join("")}</div>`).join("");
-  $("#app").innerHTML=`<nav aria-label="Navegação principal">${nav}</nav>
-  <div class="settings-toolbar" role="group" aria-label="Preferências de exibição">
-    <span class="setting-label">Tema:</span><button type="button" onclick="cycleTheme()" aria-label="Alterar tema">Tema: ${UI_PREFS.theme==="system"?"Sistema":UI_PREFS.theme==="light"?"Claro":"Escuro"}</button>
-    <span class="setting-label">Tamanho do texto:</span><button type="button" onclick="changeFont(-.1)" aria-label="Diminuir tamanho do texto" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button><button type="button" onclick="changeFont(.1)" aria-label="Aumentar tamanho do texto" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
-    <button id="focus-toggle" type="button" onclick="toggleFocus()" aria-pressed="${String(UI_PREFS.focus)}">${UI_PREFS.focus?"Mostrar navegação":"Modo foco"}</button>
-  </div>
+  const restoreContentFocus=document.activeElement===$("#main-content");
+  const activeView=S.view==="quiz"?(S.quiz?.mode==="sim"?"sim":"study"):S.view;
+  const button=(view,shortcut=false)=>{
+    const [name,icon,shortName]=studyRoutes[view];
+    return `<button type="button" class="nav-entry" ${shortName?"data-shortcut":""} ${activeView===view?'aria-current="page"':""} aria-label="${name}" onclick="navigateStudy('${view}')"><span class="nav-symbol" aria-hidden="true">${icon}</span><span>${shortcut?shortName:name}</span></button>`;
+  };
+  const nav=studyGroups.map(([label,views])=>`<div class="nav-group" role="group" aria-label="${label}"><span class="nav-group-label" aria-hidden="true">${label}</span>${views.map(view=>button(view)).join("")}</div>`).join("");
+  $("#app").innerHTML=`<nav class="app-shortcuts" aria-label="Atalhos de estudo" onkeydown="studyMenuKeys(event)">
+    ${studyShortcuts.map(view=>button(view,true)).join("")}<button id="menu-toggle" class="${studyRoutes[activeView]&&!studyShortcuts.includes(activeView)?"on":""}" type="button" aria-controls="app-menu" aria-expanded="false" onclick="toggleStudyMenu()"><span class="nav-symbol" aria-hidden="true">⋯</span><span>Mais</span></button>
+  </nav>
+  <div class="menu-scrim" aria-hidden="true" onclick="toggleStudyMenu(false)"></div>
+  <nav id="app-menu" aria-label="Navegação principal" onkeydown="studyMenuKeys(event)">${nav}
+    <details class="settings-menu"><summary>Preferências de exibição</summary>
+      <div class="settings-toolbar" role="group" aria-label="Preferências de exibição">
+        <button type="button" onclick="cycleTheme()" aria-label="Alterar tema">Tema: ${UI_PREFS.theme==="system"?"Sistema":UI_PREFS.theme==="light"?"Claro":"Escuro"}</button>
+        <button type="button" onclick="changeFont(-.1)" aria-label="Diminuir tamanho do texto" ${UI_PREFS.fontScale<=.9?"disabled":""}>A−</button>
+        <button type="button" onclick="changeFont(.1)" aria-label="Aumentar tamanho do texto" ${UI_PREFS.fontScale>=1.2?"disabled":""}>A+</button>
+        <button id="focus-toggle" type="button" onclick="toggleFocus()" aria-pressed="${String(UI_PREFS.focus)}">Modo foco</button>
+      </div>
+    </details>
+  </nav>
   <div class="focus-exit"><button type="button" onclick="toggleFocus()">Sair do modo foco</button></div><section class="app-content" id="main-content" tabindex="-1">${inner}</section>`;
+  if(restoreContentFocus)$("#main-content").focus({preventScroll:true});
 }
 
 function profileStorageKey(user=S.user){return "rota-uneb-profile-v1:"+encodeURIComponent(user||"anon")}
@@ -1103,7 +1310,7 @@ async function loadVideoRecommendations(){
   if(active())target.innerHTML='<h3>Videoaulas recomendadas</h3><p role="alert">Não foi possível carregar as recomendações. Seus dados de estudo foram preservados.</p><button onclick="go(\'videos\')">Abrir catálogo</button>';
  }
 }
-async function renderVideoTrails(){
+async function renderVideoTrails(resumeClassroom=false){
  const owner=S.user;
  shell('<section class="card" id="video-trails-root"><h1>Videoaulas</h1><p role="status">Carregando trilhas de aprendizagem…</p></section>');
  const root=document.getElementById("video-trails-root");
@@ -1114,40 +1321,91 @@ async function renderVideoTrails(){
   const initial=videoTopicSelection?.owner===owner?videoTopicSelection:null;
   videoTopicSelection=null;
   mod.mountVideoTrails(root,catalog,{matrix:EDITAL_MATRIX,questions:Q,lessons:L,storage:localStorage,user:owner,isActive:active,api:API,initial,
-   onLesson:id=>{go("learn");openLesson(id)},
-   onPractice:q=>{go("study");$("#area").value=q.area;$("#discipline").value=q.disciplina;fillTopics();$("#topic").value=q.topic;updatePoolCount()}
+   resumeClassroom,onLesson:openLesson,
+   onPractice:q=>navigateStudy("study",{filters:{area:q.area,discipline:q.disciplina,topic:q.topic}})
   });
+  root.classList.remove("card");
  }catch(error){
   console.error("Rota UNEB: falha nas trilhas de vídeo",error);
   if(active())root.innerHTML='<h1>Videoaulas</h1><p role="alert">Não foi possível carregar o catálogo. As demais seções continuam disponíveis.</p><button onclick="go(\'videos\')">Tentar novamente</button>';
  }
 }
 
+function normalizeLearnSearch(text){
+  return text.normalize("NFD").replace(/\p{M}/gu,"").toLocaleLowerCase("pt-BR");
+}
 function renderLearn(){
-  const areas=["All",...AREAS];
-  const disciplines=["All",...[...new Set(L.map(l=>l.disciplina))].sort((a,b)=>a.localeCompare(b,"pt-BR"))];
-  const completed=L.filter(l=>isLessonCompleted(l.id)).length;
-  const percent=Math.round(completed/Math.max(1,L.length)*100);
-  const term=learnSearch.trim().toLocaleLowerCase("pt-BR");
-  const list=L.filter(l=>(learnArea==="All"||l.area===learnArea)&&(learnDiscipline==="All"||l.disciplina===learnDiscipline)&&(!term||[l.title,l.topic,l.summary,l.disciplina,...l.concepts].join(" ").toLocaleLowerCase("pt-BR").includes(term)));
+  const saved=S.learnFilters||{};
+  const progress=readLearnProgress();
+  const completed=L.filter(l=>progress[l.id]===true).length;
+  const percent=L.length?Math.round(completed/L.length*100):0;
+  const topicKey=(area,topic)=>JSON.stringify([area,topic]);
+  const questionCounts=new Map();
+  for(const q of Q){
+    const key=topicKey(q.area,q.topic);
+    questionCounts.set(key,(questionCounts.get(key)||0)+1);
+  }
+  const items=L.map(lesson=>({
+    lesson,
+    done:progress[lesson.id]===true,
+    related:questionCounts.get(topicKey(lesson.area,lesson.topic))||0,
+    search:normalizeLearnSearch([lesson.title,lesson.topic,lesson.summary,lesson.disciplina,...lesson.concepts].join(" "))
+  }));
   shell(`<div class="learn-page">
-    <div class="learn-heading"><div><p class="eyebrow">BIBLIOTECA DE AULAS</p><h1>Aprenda passo a passo</h1><p class="m">Estude a teoria, compreenda os exemplos e pratique cada assunto.</p></div><div class="learn-progress"><b>${percent}%</b><span>da biblioteca concluída</span></div></div>
-    <section class="card learn-controls">
-      <div class="learn-progress-line"><div><b>Seu progresso</b><span>${completed} de ${L.length} aulas concluídas</span></div><div class="bar"><i style="width:${percent}%"></i></div></div>
-      <div class="section-heading"><div><p class="eyebrow">ENCONTRE UM ASSUNTO</p><h2>Filtrar biblioteca</h2></div><span class="filter-tag">${list.length} resultado(s)</span></div>
+    <div class="learn-heading"><h1>Aulas</h1><p class="m">Teoria, exemplos resolvidos e prática por assunto.</p></div>
+    <section class="card learn-controls" aria-label="Progresso e filtros da biblioteca">
+      <div class="learn-progress-line"><div><b>Seu progresso</b><span class="m">${completed} de ${L.length} aulas concluídas</span></div>
+        <div class="bar" role="progressbar" aria-label="Progresso das aulas" aria-valuemin="0" aria-valuemax="${L.length}" aria-valuenow="${completed}"><i style="width:${percent}%"></i></div></div>
       <div class="learn-filters">
-        <label>Área<select id="learn-area" onchange="learnArea=this.value;renderLearn()">${areas.map(a=>`<option value="${esc(a)}" ${a===learnArea?"selected":""}>${esc(a==="All"?"Todas":a)}</option>`).join("")}</select></label>
-        <label>Disciplina<select id="learn-discipline" onchange="learnDiscipline=this.value;renderLearn()">${disciplines.map(d=>`<option value="${esc(d)}" ${d===learnDiscipline?"selected":""}>${esc(d==="All"?"Todas":d)}</option>`).join("")}</select></label>
-        <label class="learn-search">Buscar assuntos<input id="learn-search" type="search" placeholder="Digite um assunto, conceito ou título" value="${esc(learnSearch)}" oninput="updateLearnSearch(this.value)"></label>
+        <label>Buscar aulas<input id="learn-search" type="search" placeholder="Ex. proporção" value="${esc(saved.search||"")}"></label>
+        <label>Área<select id="learn-area" aria-label="Área"><option value="">Todas</option>${AREAS.map(a=>`<option>${esc(a)}</option>`).join("")}</select></label>
+        <label>Disciplina<select id="learn-discipline" aria-label="Disciplina"></select></label>
+        <label>Situação<select id="learn-status" aria-label="Situação"><option value="">Todas</option><option value="pending">Pendentes</option><option value="done">Concluídas</option></select></label>
       </div>
     </section>
-    <div class="learn-results-heading"><div><p class="eyebrow">TRILHAS DE ESTUDO</p><h2>Conteúdo disponível</h2></div><span class="m">${list.length} de ${L.length} assuntos</span></div>
-    <div class="grid lesson-grid">${list.map(l=>{const done=isLessonCompleted(l.id);const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;return `<article class="card lesson-card"><div class="lesson-tags"><span>${esc(l.area)}</span><span>${esc(l.disciplina)}</span></div><div class="lesson-card-title"><h3>${esc(l.title)}</h3><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div><p>${esc(l.summary)}</p><div class="lesson-card-footer"><span class="m">${related} questões relacionadas</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Estudar conteúdo"} <span aria-hidden="true">→</span></button></div></article>`}).join("")}</div>
-    ${list.length?"":'<div class="card learn-empty"><h3>Nenhum conteúdo encontrado</h3><p class="m">Altere a área, disciplina ou termo de busca.</p><button onclick="learnArea=\u0027All\u0027;learnDiscipline=\u0027All\u0027;learnSearch=\u0027\u0027;renderLearn()">Limpar filtros</button></div>'}
-    <p class="m learn-footnote">O progresso das aulas é salvo neste dispositivo, separado por conta. As respostas das questões continuam sincronizadas.</p>
+    <div class="learn-results-heading"><div><h2>Resultados</h2><p class="m" id="learn-result-count" role="status"></p></div><button id="learn-clear" type="button" hidden>Limpar filtros</button></div>
+    <div id="learn-results"></div>
+    <p class="m learn-footnote">O progresso das aulas é salvo neste dispositivo, separado por conta.</p>
   </div>`);
+  const area=$("#learn-area"),discipline=$("#learn-discipline"),search=$("#learn-search"),status=$("#learn-status");
+  const results=$("#learn-results"),count=$("#learn-result-count"),clear=$("#learn-clear");
+  function updateDisciplines(preferred){
+    const available=[...new Set(L.filter(l=>!area.value||l.area===area.value).map(l=>l.disciplina))].sort((a,b)=>a.localeCompare(b,"pt-BR"));
+    discipline.replaceChildren(new Option("Todas",""),...available.map(d=>new Option(d,d)));
+    if(available.includes(preferred))discipline.value=preferred;
+  }
+  function updateResults(){
+    const filters={area:area.value,discipline:discipline.value,search:search.value,status:status.value};
+    const term=normalizeLearnSearch(filters.search.trim());
+    const list=items.filter(({lesson,done,search})=>
+      (!filters.area||lesson.area===filters.area)&&(!filters.discipline||lesson.disciplina===filters.discipline)&&
+      (!filters.status||done===(filters.status==="done"))&&search.includes(term)
+    );
+    count.textContent=list.length===1?"1 aula encontrada":list.length+" aulas encontradas";
+    S.learnFilters=filters;
+    clear.hidden=!Object.values(filters).some(Boolean);
+    results.innerHTML=list.length?`<div class="grid lesson-grid">${list.map(({lesson:l,done,related})=>`
+      <article class="card lesson-card">
+        <div class="lesson-tags"><span>${esc(l.disciplina)}</span><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div>
+        <h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p>
+        <div class="lesson-card-footer"><span class="m">${related} ${related===1?"questão relacionada":"questões relacionadas"}</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Abrir aula"} <span aria-hidden="true">→</span></button></div>
+      </article>`).join("")}</div>`:'<div class="card learn-empty"><h3>Nenhuma aula encontrada</h3><p class="m">Altere a busca ou limpe os filtros para ver mais aulas.</p></div>';
+  }
+  area.value=saved.area||"";
+  status.value=saved.status||"";
+  updateDisciplines(saved.discipline);
+  area.addEventListener("change",()=>{updateDisciplines(discipline.value);updateResults()});
+  discipline.addEventListener("change",updateResults);
+  status.addEventListener("change",updateResults);
+  search.addEventListener("input",updateResults);
+  clear.addEventListener("click",()=>{
+    area.value=status.value=search.value="";
+    updateDisciplines();
+    updateResults();
+    search.focus();
+  });
+  updateResults();
 }
-function updateLearnSearch(value){learnSearch=value;renderLearn();const input=$("#learn-search");if(input){input.focus();input.setSelectionRange(learnSearch.length,learnSearch.length)}}
 function officialPracticePdf(url,page){
   if(typeof url!=="string"||!/^https:\/\/vestibular[0-9]{4}\.uneb\.br\/wp-content\/uploads\/[a-zA-Z0-9_./%-]+\.pdf$/.test(url)||
      !Number.isInteger(page)||page<1)return "";
@@ -1174,14 +1432,28 @@ function lessonPractice(l){
       <ol>${review.solution.map(step=>`<li>${esc(step)}</li>`).join("")}</ol></details></section>`:"");
 }
 function openLesson(id){
-  const l=L.find(x=>x.id===id);if(!l)return renderLearn();currentLesson=id;
+  const l=L.find(x=>x.id===id);
+  if(!l)return navigateStudy("learn");
+  S.view="learn";
+  try{localStorage.setItem(lastWrittenLessonKey(),id)}catch{}
   const done=isLessonCompleted(id);
   const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;
-  shell(`<div class="card"><button onclick="renderLearn()">← Voltar aos assuntos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questões relacionadas</p><h2>${esc(l.title)}</h2><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h3>Conceitos essenciais</h3><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h3>Exemplo resolvido</h3><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
+  shell(`<article class="card written-lesson"><button type="button" onclick="navigateStudy('learn')">← Voltar aos assuntos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questões relacionadas</p><h1>${esc(l.title)}</h1><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h2>Conceitos essenciais</h2><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h2>Exemplo resolvido</h2><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
   ${lessonPractice(l)}
-  ${noteEditor("lesson:"+l.id,"Notes for this lesson")}<div class="row"><button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button><button onclick="toggleLessonCompleted('${esc(l.id)}')">${done?"Mark as incomplete":"Mark as complete"}</button></div><p class="m" role="status">${done?"This lesson is marked as completed.":"Mark this lesson as completed when you finish studying."}</p></div>`);
+  <details class="lesson-notes"><summary>Anotações</summary>${noteEditor("lesson:"+l.id,"Anotações sobre a aula")}</details><div class="row lesson-actions">${related?`<button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button>`:""}<button type="button" id="lesson-complete" aria-pressed="${done}" onclick="toggleLessonCompleted('${esc(l.id)}')">Marcar como concluída</button></div><p class="m" id="lesson-completion-status" role="status">${done?"Aula concluída.":""}</p></article>`);
+  focusStudyContent();
 }
-function toggleLessonCompleted(id){const next=!isLessonCompleted(id);if(!setLessonCompleted(id,next)){alert("Unable to save progress on this device. Check your browser storage.");return}openLesson(id)}
+function toggleLessonCompleted(id){
+  const next=!isLessonCompleted(id);
+  const button=$("#lesson-complete"),status=$("#lesson-completion-status");
+  if(!button||!status)return;
+  if(!setLessonCompleted(id,next)){
+    status.textContent="Não foi possível salvar a conclusão. Confira o espaço disponível no navegador.";
+    return;
+  }
+  button.setAttribute("aria-pressed",String(next));
+  status.textContent=next?"Aula concluída.":"Aula marcada como pendente.";
+}
 function dueList(){return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.due<=Date.now()})}
 function errorList(){
   return Q.filter(q=>{const r=S.d.s[q.id];return r&&r.n>r.c})
@@ -1342,7 +1614,7 @@ function createFlashcard(){
     const id="custom:"+((crypto.randomUUID&&crypto.randomUUID())||Date.now()+"-"+Math.random().toString(16).slice(2));
     data.customCards.push({id,topic,area,front,back,created:Date.now()});
   }
-  if(!writeFlashData(data)){alert("Unable to save. Check your available browser storage.");return}
+  if(!writeFlashData(data)){alert("Não foi possível salvar. Confira o espaço disponível no navegador.");return}
   editingFlashcardId=null;flashSearch="";flashArea="All";renderFlashcards();
 }
 function editFlashcard(id){
@@ -1415,7 +1687,7 @@ function gradeFlashcard(grade){
 
 
 /* ===== PLANEJAMENTO SEMANAL ===== */
-const PLAN_DAYS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const PLAN_DAYS=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
 function plannerKey(){return "rota-uneb-planner-v1:"+encodeURIComponent(S.user||"anon")}
 function defaultPlanner(){return {days:[1,2,3,4,5],minutes:90,plan:null}}
 function readPlanner(){
@@ -1432,9 +1704,11 @@ function writePlanner(data){
   try{localStorage.setItem(plannerKey(),JSON.stringify(data));return true}
   catch{return false}
 }
-function plannerDateLabel(date){
+function plannerDateLabel(date,short=false){
   const [y,m,d]=date.split("-").map(Number);
-  return new Intl.DateTimeFormat("en-US",{weekday:"long",day:"2-digit",month:"short"}).format(new Date(y,m-1,d,12));
+  const format=short?{day:"2-digit",month:"short"}:{weekday:"short",day:"2-digit",month:"short"};
+  const label=new Intl.DateTimeFormat("pt-BR",format).format(new Date(y,m-1,d,12));
+  return label.charAt(0).toUpperCase()+label.slice(1);
 }
 function plannerTaskId(day,type,ref){return day+"|"+type+"|"+(ref||"")}
 function plannerTasksForDay(date,minutes,lessonIndex){
@@ -1452,10 +1726,10 @@ function plannerTasksForDay(date,minutes,lessonIndex){
   }
   const lessonMinutes=Math.min(30,Math.max(15,Math.round(minutes*.35)));
   if(lesson){
-    tasks.push({type:"lesson",ref:lesson.id,title:"Study: "+lesson.title,detail:lesson.disciplina+" · "+lesson.area,minutes:lessonMinutes,done:false});
+    tasks.push({type:"lesson",ref:lesson.id,title:"Estudar "+lesson.title,detail:lesson.disciplina+" · "+lesson.area,minutes:lessonMinutes,done:false});
     remaining-=lessonMinutes;
   }
-  tasks.push({type:"practice",ref:area,title:"Practice: "+area,detail:"Smart practice prioritizing topics with lower accuracy",minutes:Math.max(10,remaining),done:false});
+  tasks.push({type:"practice",ref:area,title:"Praticar "+area,detail:"Questões da área no Banco de questões",minutes:Math.max(10,remaining),done:false});
   const total=tasks.reduce((sum,t)=>sum+t.minutes,0);
   if(total>minutes)tasks[tasks.length-1].minutes=Math.max(5,tasks[tasks.length-1].minutes-(total-minutes));
   return tasks;
@@ -1465,9 +1739,9 @@ function plannerAddDays(date,offset){
   return new Date(Date.UTC(year,month-1,day+offset)).toISOString().slice(0,10);
 }
 function generatePlanner(startDate=today()){
-  if(typeof startDate!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(startDate)){alert("Invalid start date.");return}
+  if(typeof startDate!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(startDate)){plannerSettingsMessage("Informe uma data de início válida.");return}
   const settings=readPlanner();
-  if(!settings.days.length){alert("Select at least one study day.");return}
+  if(!settings.days.length){plannerSettingsMessage("Selecione pelo menos um dia de estudo.");return}
   const old=settings.plan,oldDone=new Set();
   if(old)old.days.forEach(day=>day.tasks.forEach(task=>{if(task.done)oldDone.add(plannerTaskId(day.date,task.type,task.ref))}));
   const days=[];
@@ -1480,18 +1754,28 @@ function generatePlanner(startDate=today()){
     days.push({date,tasks});
   }
   settings.plan={weekStart:startDate,startDate,periodDays:28,generatedAt:Date.now(),days};
-  if(!writePlanner(settings)){alert("Unable to save your study plan in this browser.");return}
+  if(!writePlanner(settings)){plannerSettingsMessage("Não foi possível salvar o plano neste navegador.");return}
+  S.plannerDate=null;
   renderPlanner();
+  $("#planner-day-title")?.focus();
+}
+function plannerSettingsMessage(message){
+  const status=$("#planner-settings-status");if(status)status.textContent=message;
 }
 function plannerToggleDay(day){
   const settings=readPlanner(),index=settings.days.indexOf(day);
   if(index>=0)settings.days.splice(index,1);else settings.days.push(day);
   settings.days.sort((a,b)=>a-b);
-  writePlanner(settings);
+  if(!writePlanner(settings))plannerSettingsMessage("Não foi possível salvar os dias de estudo.");
+  else plannerSettingsMessage("");
 }
 function plannerSetMinutes(value){
   const settings=readPlanner(),minutes=Number(value);
-  if(Number.isInteger(minutes)&&minutes>=30&&minutes<=240){settings.minutes=minutes;writePlanner(settings)}
+  if(Number.isInteger(minutes)&&minutes>=30&&minutes<=240){
+    settings.minutes=minutes;
+    if(!writePlanner(settings))plannerSettingsMessage("Não foi possível salvar o tempo por dia.");
+    else plannerSettingsMessage("");
+  }
 }
 function plannerToggleTask(date,index){
   const settings=readPlanner();
@@ -1499,36 +1783,84 @@ function plannerToggleTask(date,index){
   const day=settings.plan.days.find(item=>item.date===date),task=day?.tasks[index];
   if(!task)return;
   task.done=!task.done;
-  if(!writePlanner(settings)){alert("Unable to save task progress.");return}
-  renderPlanner();
+  if(!writePlanner(settings)){alert("Não foi possível salvar o progresso da tarefa.");}
+  renderPlannerSchedule(readPlanner().plan,"planner-task-"+index);
 }
 function plannerOpenTask(date,index){
   const settings=readPlanner(),day=settings.plan?.days.find(item=>item.date===date),task=day?.tasks[index];
   if(!task)return;
-  if(task.type==="review"){go("review");return}
+  if(task.type==="review"){navigateStudy("review");return}
   if(task.type==="lesson"){openLesson(task.ref);return}
-  if(task.type==="practice"){go("study");const area=$("#area");if(area){area.value=task.ref;fillTopics();updatePoolCount()}return}
+  if(task.type==="practice")navigateStudy("study",{filters:{area:task.ref}});
+}
+function renderPlannerSchedule(plan,focusId){
+  const host=$("#planner-schedule");
+  if(!host||!plan)return;
+  const start=plan.startDate||plan.weekStart||today();
+  const length=Math.max(1,Math.min(28,Number(plan.periodDays)||7));
+  const end=plannerAddDays(start,length-1),now=today();
+  const dates=new Map(plan.days.map(day=>[day.date,day.tasks]));
+  const inside=date=>typeof date==="string"&&date>=start&&date<=end;
+  const date=inside(S.plannerDate)?S.plannerDate:now<start?start:now>end?end:now;
+  S.plannerDate=date;
+  const weekStarts=Array.from({length:Math.ceil(length/7)},(_,index)=>plannerAddDays(start,index*7));
+  const weekStart=weekStarts.findLast(value=>value<=date);
+  const weekDates=Array.from({length:7},(_,index)=>plannerAddDays(weekStart,index)).filter(inside);
+  const tasks=dates.get(date)||[];
+  const completed=tasks.filter(task=>task.done).length;
+  const allTasks=plan.days.flatMap(day=>day.tasks);
+  const totalDone=allTasks.filter(task=>task.done).length;
+  const percent=allTasks.length?Math.round(totalDone/allTasks.length*100):0;
+  const totalMinutes=allTasks.reduce((sum,task)=>sum+task.minutes,0);
+  const options=weekStarts.map((value,index)=>`<option value="${value}" ${value===weekStart?"selected":""}>Semana ${index+1} · ${esc(plannerDateLabel(value,true))}</option>`).join("");
+  const days=weekDates.map(value=>{
+    const dayTasks=dates.get(value)||[],dayDone=dayTasks.filter(task=>task.done).length;
+    return `<li><button type="button" aria-pressed="${value===date}" onclick="plannerShowDate('${value}','planner-day-title')"><span>${esc(plannerDateLabel(value))}${value===now?" · Hoje":""}</span><span class="m">${dayTasks.length?dayDone+"/"+dayTasks.length:"Livre"}</span></button></li>`;
+  }).join("");
+  const rows=tasks.map((task,index)=>{
+    const action=task.type==="lesson"?"Abrir aula":task.type==="review"?"Abrir revisões":"Abrir treino";
+    const title=task.title.replace(/^Study: /,"Estudar ").replace(/^Practice: /,"Praticar ");
+    const detail=task.type==="practice"?"Questões da área no Banco de questões":task.detail;
+    return `<li class="planner-task"><label><input id="planner-task-${index}" type="checkbox" ${task.done?"checked":""} onchange="plannerToggleTask('${date}',${index})"><span class="${task.done?"planner-done":""}"><b>${esc(title)}</b><span class="m">${esc(detail)} · ${task.minutes} min</span></span></label><button type="button" onclick="plannerOpenTask('${date}',${index})">${action}</button></li>`;
+  }).join("");
+  const next=plan.days.find(day=>day.date>date&&day.tasks.length);
+  const empty=next?`<p>Sem tarefas neste dia.</p><button class="p" type="button" onclick="plannerShowDate('${next.date}','planner-day-title')">Ir para o próximo dia de estudo</button>`:'<p>Sem tarefas neste dia.</p>';
+  host.innerHTML=`<div class="planner-layout">
+    <section class="card" aria-labelledby="planner-day-title">
+      <div class="planner-summary"><div><span class="planner-day-status">${date===now?"Hoje":"Tarefas do dia"}</span><h2 id="planner-day-title" tabindex="-1">${esc(plannerDateLabel(date))}</h2></div><p class="m" role="status">${tasks.length?completed+" de "+tasks.length+" concluídas":""}</p></div>
+      ${rows?`<ul class="planner-task-list">${rows}</ul>`:empty}
+    </section>
+    <section class="card planner-calendar" aria-labelledby="planner-calendar-title">
+      <h2 id="planner-calendar-title">Calendário</h2><p class="m">${totalDone} de ${allTasks.length} tarefas concluídas · ${totalMinutes} min planejados</p>
+      <div class="bar" role="progressbar" aria-label="Progresso do plano" aria-valuemin="0" aria-valuemax="${Math.max(1,allTasks.length)}" aria-valuenow="${totalDone}"><i style="width:${percent}%"></i></div>
+      <label for="planner-week">Semana<select id="planner-week" aria-label="Semana" onchange="plannerShowDate(this.value,'planner-week')">${options}</select></label>
+      <ul class="planner-date-list">${days}</ul>
+      ${inside(now)&&date!==now?`<button class="planner-jump" type="button" onclick="plannerShowDate('${now}','planner-day-title')">Voltar para hoje</button>`:""}
+    </section>
+  </div>`;
+  if(focusId)document.getElementById(focusId)?.focus({preventScroll:focusId!=="planner-day-title"});
+}
+function plannerShowDate(date,focusId){
+  S.plannerDate=date;
+  renderPlannerSchedule(readPlanner().plan,focusId);
 }
 function renderPlanner(){
   const settings=readPlanner(),plan=settings.plan;
-  const selectedDays=PLAN_DAYS.map((name,index)=>'<label class="planner-day"><input type="checkbox" '+(settings.days.includes(index)?"checked":"")+' onchange="plannerToggleDay('+index+');renderPlanner()">'+name+'</label>').join("");
-  const progress=plan?plan.days.reduce((sum,day)=>sum+day.tasks.filter(task=>task.done).length,0):0;
-  const total=plan?plan.days.reduce((sum,day)=>sum+day.tasks.length,0):0;
-  const pct=total?Math.round(progress/total*100):0;
-  const periodStart=plan?(plan.startDate||plan.weekStart||today()):today();
-  const daysHtml=plan?Array.from({length:Math.ceil((plan.periodDays||7)/7)},(_,weekIndex)=>{
-    const weekStart=plannerAddDays(periodStart,weekIndex*7),weekEnd=plannerAddDays(weekStart,6);
-    const weekDays=plan.days.filter(day=>day.date>=weekStart&&day.date<=weekEnd);
-    const content=weekDays.map(day=>{
-      const completed=day.tasks.filter(task=>task.done).length;
-      return '<section class="card planner-date"><div class="row" style="justify-content:space-between"><h3>'+esc(plannerDateLabel(day.date))+'</h3><span class="m">'+completed+'/'+day.tasks.length+' completed</span></div>'+day.tasks.map((task,index)=>{
-        const action=task.type==="lesson"?"Open lesson":task.type==="review"?"Abrir revisões":"Open practice";
-        return '<div class="planner-task"><label><input type="checkbox" '+(task.done?"checked":"")+' onchange="plannerToggleTask(\''+day.date+'\','+index+')"> <span class="'+(task.done?"planner-done":"")+'"><b>'+esc(task.title)+'</b><span class="m">'+esc(task.detail)+' · '+task.minutes+' min</span></span></label><button onclick="plannerOpenTask(\''+day.date+'\','+index+')">'+action+'</button></div>';
-      }).join("")+'</section>';
-    }).join("");
-    return '<section class="card"><h3>Week '+(weekIndex+1)+' · '+esc(weekStart)+' to '+esc(weekEnd)+'</h3>'+ (content||'<p class="m">Nenhum dia de estudo selecionado nesta semana.</p>')+'</section>';
-  }).join(""):'<div class="card"><p>Seu calendário ainda não foi gerado. Defina os dias disponíveis e crie as próximas quatro semanas.</p></div>';
-  shell('<div class="card"><h2>Planejador de estudos</h2><p>Organize as próximas quatro semanas com metas realistas, aulas, questões e revisões pendentes. O plano é editável: marque tarefas concluídas e ajuste sua disponibilidade.</p><div class="planner-settings"><b>Dias disponíveis</b><div class="planner-days">'+selectedDays+'</div><label for="planner-minutes">Tempo de estudo por dia</label><select id="planner-minutes" onchange="plannerSetMinutes(this.value)">'+[30,45,60,90,120,150,180,240].map(n=>'<option value="'+n+'" '+(settings.minutes===n?"selected":"")+'>'+n+' minutos</option>').join("")+'</select><div class="row"><button class="p" onclick="generatePlanner()">Gerar / atualizar 4 semanas</button>'+(plan?'<button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),-28))">Período anterior</button><button onclick="generatePlanner(plannerAddDays((readPlanner().plan?.startDate||readPlanner().plan?.weekStart||today()),28))">Próximas 4 semanas</button>':'')+'</div></div></div>'+(plan?'<div class="card"><div class="row" style="justify-content:space-between"><b>Meta do período</b><span class="n">'+pct+'%</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><p class="m">'+progress+' de '+total+' tarefas concluídas · '+plan.days.length+' dias planejados · '+plan.days.length*settings.minutes+' minutos previstos</p><p class="m">Início do período: '+esc(plan.startDate||plan.weekStart)+' · gerado em '+new Date(plan.generatedAt).toLocaleString("pt-BR")+'</p></div>':'')+daysHtml+'<div class="card"><h3>Como o plano é montado</h3><p>O sistema agenda aulas não concluídas, treino nas áreas de menor aproveitamento e revisões pendentes. Tarefas e configurações são salvas neste navegador, separadas por conta.</p><p class="m">Concluir uma tarefa do calendário não substitui o registro de respostas ou a conclusão de uma aula. Abra a atividade e registre o estudo normalmente.</p></div>');
+  const selectedDays=PLAN_DAYS.map((name,index)=>`<label class="planner-day"><input type="checkbox" ${settings.days.includes(index)?"checked":""} onchange="plannerToggleDay(${index})">${name}</label>`).join("");
+  const minutes=[...new Set([30,45,60,90,120,150,180,240,settings.minutes])].sort((a,b)=>a-b);
+  const minuteOptions=minutes.map(n=>`<option value="${n}" ${settings.minutes===n?"selected":""}>${n} minutos</option>`).join("");
+  const config=`<form class="planner-settings" onsubmit="event.preventDefault();generatePlanner(this.elements['planner-start'].value)">
+    <fieldset><legend>Dias de estudo</legend><div class="planner-days">${selectedDays}</div></fieldset>
+    <div class="planner-fields"><label for="planner-minutes">Tempo por dia<select id="planner-minutes" onchange="plannerSetMinutes(this.value)">${minuteOptions}</select></label>
+    <label for="planner-start">Início do período<input id="planner-start" name="planner-start" type="date" required value="${esc(plan?.startDate||plan?.weekStart||today())}"></label></div>
+    ${plan?'<p class="m">Gerar um plano substitui o calendário atual. O progresso de tarefas que permanecerem no mesmo dia é preservado.</p>':""}
+    <button class="p" type="submit">${plan?"Gerar novo calendário":"Gerar plano"}</button><p role="status" id="planner-settings-status"></p></form>`;
+  shell(`<section class="planner-page">
+    <div class="planner-heading"><h1>Plano de estudos</h1><p class="m">Organize aulas, questões e revisões em um calendário de quatro semanas.</p></div>
+    <div id="planner-schedule" ${plan?"":"hidden"}></div>
+    ${plan?`<details class="card"><summary>Configurar plano</summary>${config}</details>`:`<section class="card"><h2>Crie seu calendário</h2>${config}</section>`}
+  </section>`);
+  renderPlannerSchedule(plan);
 }
 
 /* ===== FAVORITOS ===== */
@@ -1545,11 +1877,11 @@ function toggleFavorite(type,id){
  catch{alert("Could not save this favorite. Check the available browser storage.");return}
  if(S.view==="favorites"){renderFavorites();return}
  const button=document.getElementById("favorite-"+type+"-"+id);
- if(button){button.textContent=exists?"☆ Add to favorites":"★ Remove from favorites";button.setAttribute("aria-pressed",String(!exists))}
+ if(button){button.textContent=exists?"☆ Adicionar aos favoritos":"★ Remover dos favoritos";button.setAttribute("aria-pressed",String(!exists))}
 }
 function favoriteButton(type,id){
  const safeId=esc(id),active=isFavorite(type,id);
- return `<button type="button" id="favorite-${type}-${safeId}" aria-pressed="${String(active)}" onclick="toggleFavorite('${type}','${safeId}')">${active?"★ Remove from favorites":"☆ Add to favorites"}</button>`;
+ return `<button type="button" id="favorite-${type}-${safeId}" aria-pressed="${String(active)}" onclick="toggleFavorite('${type}','${safeId}')">${active?"★ Remover dos favoritos":"☆ Adicionar aos favoritos"}</button>`;
 }
 function openFavorite(type,id){
  if(type==="lesson"){if(L.some(x=>x.id===id))openLesson(id);return}
@@ -1578,7 +1910,7 @@ function readNotes(){
 function noteEditor(key,label){
  const value=readNotes()[key]||"";
  const safeKey=esc(key);
- return `<section class="card"><h3>Anotação pessoal</h3><label for="note-${safeKey}">${esc(label||"Your notes")}</label><textarea id="note-${safeKey}" rows="3" maxlength="3000" placeholder="Write down questions, reminders, or notes...">${esc(value)}</textarea><div class="row"><button type="button" class="p" onclick="saveNote('${safeKey}','note-${safeKey}')">Salvar anotação</button><span id="note-status-${safeKey}" class="m" role="status" aria-live="polite"></span></div></section>`;
+ return `<section class="card"><h3>Anotação pessoal</h3><label for="note-${safeKey}">${esc(label||"Suas anotações")}</label><textarea id="note-${safeKey}" rows="3" maxlength="3000" placeholder="Escreva dúvidas, lembretes ou observações…">${esc(value)}</textarea><div class="row"><button type="button" class="p" onclick="saveNote('${safeKey}','note-${safeKey}')">Salvar anotação</button><span id="note-status-${safeKey}" class="m" role="status" aria-live="polite"></span></div></section>`;
 }
 function saveNote(key,fieldId){
  const field=document.getElementById(fieldId);if(!field)return;
@@ -1793,31 +2125,43 @@ function renderBackup(){
   void mountBackupRestore();
 }
 
-function go(v){
+function go(v,options={}){
   if(S.quiz?.finalizing)return;
   if(S.quiz&&S.quiz.mode==="sim"){trackSimTime();saveSimDraft();stopSimClock()}
   S.view=v;S.quiz=null;
   if(v==="home"){
     const accs=AREAS.map(a=>[a,areaAcc(a)]).filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1]);
     const weak=accs[0],due=dueList().length,hoje=S.d.log[today()]||0;
-    const completedLessons=L.filter(l=>isLessonCompleted(l.id)).length;
-    const recommendation=due
-      ? `Você tem <b>${due}</b> questões pendentes de revisão. Comece por elas para consolidar o aprendizado.`
-      : weak
-        ? `Seu menor aproveitamento registrado está em <b>${esc(weak[0])}</b> (${Math.round(weak[1]*100)}%). Um treino focado pode reforçar essa área.`
-        : "Conclua seu primeiro treino para identificar pontos fortes e assuntos que precisam de atenção.";
-    const quick=[["learn","▤","Aprender","Teoria, exemplos e assuntos organizados."],["videos","▶","Videoaulas","Trilhas de aprendizagem organizadas pelo edital."],["study","✎","Banco de questões","Monte listas por disciplina, assunto e dificuldade."],["sim","◷","Simulados","Treine com a estrutura e o tempo da prova."],["review","↻","Revisões","Revise questões pendentes e erros anteriores."],["flash","▣","Flashcards","Revise conceitos com repetição espaçada."],["prog","▥","Meu desempenho","Acompanhe acertos e evolução por área."]];
+    const progress=readLearnProgress();
+    const completedLessons=L.filter(l=>progress[l.id]===true).length;
+    const draft=readSimDraft();
+    const pendingSim=draft?summarizeSimDraft(draft):null;
+    const recommendation=pendingSim
+      ? `${pendingSim.progress}${pendingSim.expired||!draft.deadlineAt?" · "+pendingSim.time:""}.`
+      : due
+        ? `Você tem <b>${due}</b> questões pendentes de revisão. Comece por elas para consolidar o aprendizado.`
+        : weak
+          ? `Seu menor aproveitamento registrado está em <b>${esc(weak[0])}</b> (${Math.round(weak[1]*100)}%). Um treino focado pode reforçar essa área.`
+          : "Conclua seu primeiro treino para identificar pontos fortes e assuntos que precisam de atenção.";
+    const heroTitle=pendingSim?(pendingSim.expired?"Simulado com tempo encerrado":"Continue seu simulado"):due?"Hora de revisar":weak?"Reforce sua área prioritária":"Comece seu primeiro treino";
+    const heroAction=pendingSim?"resumeSim()":due?"navigateStudy('review')":'startQuiz("adapt")';
+    const heroLabel=pendingSim?pendingSim.action:due?"Revisar agora":"Iniciar treino adaptativo";
+    const secondaryView=pendingSim&&due?"review":"plan";
+    const secondaryLabel=secondaryView==="review"?"Ver revisões pendentes":"Ver plano de estudos";
     shell(`<div class="dashboard">
-      <div class="dashboard-heading"><div><p class="eyebrow">ROTA UNEB · PAINEL DE ESTUDOS</p><h1>Planeje sua próxima sessão de estudos</h1><p class="m">Um ponto de partida para estudar, praticar e acompanhar seu progresso.</p></div><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>
-      <section class="dashboard-hero"><div class="hero-copy"><span class="hero-kicker">PRÓXIMO PASSO</span><h2>${due?"Hora de revisar":weak?"Reforce sua área prioritária":"Start with smart practice"}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${due?"go('review')":'startQuiz("adapt")'}">${due?"Revisar agora":"Iniciar treino adaptativo"}</button><button class="hero-secondary" onclick="go('plan')">Ver plano de estudos</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
+      <div class="dashboard-heading"><h1>Painel de estudos</h1><span class="dashboard-date">${new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long"})}</span></div>
+      <section class="dashboard-hero"><div class="hero-copy"><h2>${heroTitle}</h2><p>${recommendation}</p><div class="row"><button class="hero-primary" onclick="${heroAction}">${heroLabel}</button><button class="hero-secondary" onclick="navigateStudy('${secondaryView}')">${secondaryLabel}</button></div></div><div class="hero-mark" aria-hidden="true"><span>R</span><i></i><b></b></div></section>
+      ${recentLessonLinks()}
       <div class="dashboard-metrics">
-        <article class="metric-card"><span class="metric-icon">✓</span><div class="n">${hoje}</div><div class="m">Questões hoje</div></article>
-        <article class="metric-card"><span class="metric-icon">↗</span><div class="n">${S.d.streak}</div><div class="m">Dias consecutivos</div></article>
-        <article class="metric-card"><span class="metric-icon">✦</span><div class="n">${S.d.xp}</div><div class="m">Pontos acumulados</div></article>
-        <article class="metric-card"><span class="metric-icon">▤</span><div class="n">${completedLessons}<small> / ${L.length}</small></div><div class="m">Aulas concluídas</div></article>
+        <article class="metric-card"><span class="metric-icon" aria-hidden="true">✓</span><div class="n">${hoje}</div><div class="m">Questões hoje</div></article>
+        <article class="metric-card"><span class="metric-icon" aria-hidden="true">↗</span><div class="n">${S.d.streak}</div><div class="m">Dias consecutivos</div></article>
+        <article class="metric-card"><span class="metric-icon" aria-hidden="true">✦</span><div class="n">${S.d.xp}</div><div class="m">Pontos acumulados</div></article>
+        <article class="metric-card"><span class="metric-icon" aria-hidden="true">▤</span><div class="n">${completedLessons}<small> / ${L.length}</small></div><div class="m">Aulas concluídas</div></article>
       </div>
-      <div class="section-heading"><div><p class="eyebrow">ACESSO RÁPIDO</p><h2>O que deseja fazer?</h2></div><span class="m">Escolha uma seção para continuar</span></div>
-      <div class="quick-grid">${quick.map(([view,icon,title,description])=>`<button type="button" class="quick-card" onclick="go('${view}')"><span class="quick-icon" aria-hidden="true">${icon}</span><span class="quick-title">${title}</span><span class="quick-description">${description}</span><span class="quick-link">Abrir <span aria-hidden="true">→</span></span></button>`).join("")}</div>
+      <section aria-labelledby="quick-title">
+        <div class="section-heading"><h2 id="quick-title">Ferramentas de estudo</h2></div>
+        <div class="quick-grid">${[["learn","Teoria e exemplos resolvidos."],["videos","Trilhas organizadas pelo edital."],["study","Listas por assunto e dificuldade."],["sim","Prática cronometrada no formato da prova."],["review","Questões pendentes e erros anteriores."],["flash","Conceitos com repetição espaçada."]].map(([view,description])=>{const [title,icon]=studyRoutes[view];return `<button type="button" class="quick-card" onclick="navigateStudy('${view}')"><span class="quick-icon" aria-hidden="true">${icon}</span><span><span class="quick-title">${title}</span><span class="quick-description">${description}</span></span><span class="quick-link" aria-hidden="true">→</span></button>`}).join("")}</div>
+      </section>
       <section class="dashboard-lower"><div class="card"><div class="section-heading"><div><p class="eyebrow">PROGRESSO</p><h2>Áreas de estudo</h2></div><button onclick="go('prog')">Ver progresso</button></div>${accs.length?accs.map(([area,value])=>`<div class="area-progress"><div><b>${esc(area)}</b><span>${Math.round(value*100)}%</span></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,value*100))}%"></i></div></div>`).join(""):'<p class="m">Seu desempenho por área aparecerá após as primeiras respostas.</p>'}</div>
       <div class="card next-card"><p class="eyebrow">SUA ROTINA</p><h2>Planejador de estudos</h2><p>Organize assuntos, acompanhe tarefas e mantenha uma rotina sustentável.</p><button class="p" onclick="go('plan')">Abrir plano de estudos</button><div class="next-divider"></div><p class="eyebrow">REVISÕES PENDENTES</p><div class="next-number">${due}</div><p class="m">${due?"questões prontas para revisão":"Nenhuma revisão pendente agora"}</p><button onclick="go('review')">Abrir revisões</button></div></section>
     </div>`);
@@ -1825,14 +2169,14 @@ function go(v){
   if(v==="account")renderAccount();
   if(v==="plan")renderPlanner();
   if(v==="learn")renderLearn();
-  if(v==="videos")void renderVideoTrails();
+  if(v==="videos")void renderVideoTrails(options.resumeClassroom===true);
   if(v==="formulas")renderFormulas();
   if(v==="glossary")renderGlossary();
   if(v==="favorites")renderFavorites();
   if(v==="flash")renderFlashcards(); 
   if(v==="study"){
     shell(`<div class="study-page">
-    <div class="study-heading"><div><p class="eyebrow">TREINO PERSONALIZADO</p><h1>Banco de questões</h1><p class="m">Encontre questões alinhadas ao edital, escolha o foco do treino e receba feedback.</p></div><div class="study-total"><b>${Q.length}</b><span>questões no banco</span></div></div>
+    <div class="study-heading"><div><h1>Banco de questões</h1><p class="m">Filtre por assunto, escolha a quantidade e comece a praticar.</p></div><div class="study-total"><b>${Q.length}</b><span>questões no banco</span></div></div>
     <div class="study-stats">
       <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b><span>Oficiais da UNEB</span></div>
       <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="vestibular").length}</b><span>Outros vestibulares</span></div>
@@ -1840,23 +2184,29 @@ function go(v){
       <div><b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b><span>Estilo UNEB</span></div>
     </div>
     <section class="card study-filter-card">
-      <div class="section-heading"><div><p class="eyebrow">CONFIGURE SEU TREINO</p><h2>Monte sua sessão de treino</h2><p class="m">Combine filtros para treinar o que precisa.</p></div><span class="filter-tag">Filtros dinâmicos</span></div>
+      <div class="section-heading"><h2>Filtros do treino</h2><button type="button" id="clear-study-filters" onclick="clearStudyFilters()" hidden>Limpar filtros</button></div>
       <div class="filter-grid">
-        <label>Área<select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select></label>
         <label>Disciplina<select id="discipline" aria-label="Disciplina" onchange="fillTopics();updatePoolCount()"><option value="">Todas as disciplinas</option>${[...new Set(Q.map(q=>q.disciplina).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(d=>`<option>${esc(d)}</option>`).join("")}</select></label>
         <label>Assunto<select id="topic" aria-label="Assunto" onchange="updatePoolCount()"><option value="">Todos os assuntos</option></select></label>
         <label>Dificuldade<select id="difficulty" aria-label="Dificuldade" onchange="updatePoolCount()"><option value="">Todas as dificuldades</option><option value="Fácil">Fácil</option><option value="Intermediária">Intermediária</option><option value="Difícil">Difícil</option></select></label>
-        <label class="filter-search">Buscar questões<input id="qsearch" type="search" placeholder="Question wording or topic" aria-label="Buscar questões" oninput="updatePoolCount()"></label>
-        <label>Fonte<select id="source-type" aria-label="Question source" onchange="updatePoolCount()"><option value="">Todas as fontes</option><option value="uneb">Provas anteriores da UNEB</option><option value="vestibular">Outros vestibulares</option><option value="autoral">Autorais</option></select></label>
-        <label>Prioridade<select id="priority-type" aria-label="UNEB priority" onchange="updatePoolCount()"><option value="">Todas as prioridades</option><option value="nucleo">Conteúdo nuclear da UNEB 2027</option><option value="complementar">Conteúdo complementar</option></select></label>
-        <label>Quantidade<select id="quantity" aria-label="Número de questões" onchange="updatePoolCount()"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="20">20 questions</option><option value="all">Todas disponíveis</option></select></label>
+        <label>Quantidade<select id="quantity" aria-label="Número de questões" onchange="updatePoolCount()"><option value="5">5 questões</option><option value="10" selected>10 questões</option><option value="20">20 questões</option><option value="all">Todas disponíveis</option></select></label>
       </div>
-      <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" onclick="startQuiz('area')">Iniciar treino</button></div>
-      <p class="m study-note">Smart practice prioritizes unanswered questions, weaker topics, and overdue reviews. Questions from the UNEB 2027 core syllabus receive greater weight; supplementary topics remain available without taking the same share of the main practice session.</p>
+      <details class="extra-filters">
+        <summary>Mais filtros<span id="extra-filter-count"></span></summary>
+        <div class="filter-grid">
+          <label class="filter-search">Buscar questões<input id="qsearch" type="search" placeholder="Enunciado ou assunto" aria-label="Buscar questões" oninput="updatePoolCount()"></label>
+          <label>Área<select id="area" aria-label="Área" onchange="fillTopics();updatePoolCount()"><option value="">Todas as áreas</option>${AREAS.map(a=>`<option>${a}</option>`).join("")}</select></label>
+          <label>Fonte<select id="source-type" aria-label="Fonte da questão" onchange="updatePoolCount()"><option value="">Todas as fontes</option><option value="uneb">Provas anteriores da UNEB</option><option value="vestibular">Outros vestibulares</option><option value="autoral">Autorais</option></select></label>
+          <label>Prioridade<select id="priority-type" aria-label="Prioridade no edital" onchange="updatePoolCount()"><option value="">Todas as prioridades</option><option value="nucleo">Conteúdo nuclear da UNEB 2027</option><option value="complementar">Conteúdo complementar</option></select></label>
+        </div>
+      </details>
+      <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" id="start-study" onclick="startQuiz('area')">Iniciar treino</button></div>
+      <p class="m study-note">O treino prioriza questões ainda sem resposta, assuntos com menor aproveitamento e revisões pendentes.</p>
     </section>
     ${renderCoverageMatrix()}
   </div>`);
-    fillTopics();updatePoolCount();
+    const previous=S.studyFilters?.owner===S.user?S.studyFilters.values:undefined;
+    applyStudyFilters(options.filters??previous);
   }
   if(v==="review")renderReview();
   if(v==="sim")renderSimSetup();
@@ -1943,16 +2293,27 @@ function formatSimTime(ms){
   const seconds=Math.max(0,Math.floor(ms/1000));
   return String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0");
 }
+
+function summarizeSimDraft(draft){
+  const answered=Object.keys(draft.answers).length;
+  const remaining=draft.deadlineAt?Math.max(0,draft.deadlineAt-Date.now()):0;
+  const expired=!!draft.deadlineAt&&remaining===0;
+  return {
+    progress:answered+" de "+draft.items.length+" respondidas",
+    time:expired?"tempo encerrado":draft.deadlineAt?"tempo restante "+formatSimTime(remaining):"sem limite de tempo",
+    expired,
+    action:expired?"Ver resultado do simulado":"Retomar simulado"
+  };
+}
 function renderSimSetup(){
   const draft=readSimDraft();
   let saved="";
   if(!draft&&hasSimDraft())saved='<div class="card" role="alert"><h3>Simulado salvo requer atenção</h3><p>O simulado salvo é incompatível com o banco atual ou não pôde ser lido. O rascunho original foi preservado. Exporte um backup antes de descartá-lo.</p><div class="row"><button onclick="downloadStudyBackup()">Baixar backup</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
   if(draft){
-    const answered=draft.items.filter(id=>Object.prototype.hasOwnProperty.call(draft.answers,id)).length;
-    const remaining=draft.deadlineAt?Math.max(0,draft.deadlineAt-Date.now()):0;
-    saved='<div class="card"><h3>Há um simulado salvo</h3><p>'+draft.items.length+' questions · '+answered+' respondidas · '+draft.marked.length+' marcadas para revisão</p><p class="m">'+(draft.deadlineAt?'Tempo restante salvo: '+formatSimTime(remaining):'Sem limite de tempo')+'</p><div class="row"><button class="p" onclick="resumeSim()">Retomar simulado</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
+    const status=summarizeSimDraft(draft);
+    saved='<div class="card"><h3>Há um simulado salvo</h3><p>'+status.progress+' · '+draft.marked.length+' marcadas para revisão</p><p class="m">'+status.time+'</p><div class="row"><button class="p" onclick="resumeSim()">'+status.action+'</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
   }
-  shell('<div class="card"><h2>Simulados</h2><p>Monte um simulado com questões das quatro áreas, cronômetro opcional e navegação livre.</p><p class="m">The current bank contains '+Q.length+' original questions. Custom mock exams are practice exercises. Below are also objective exam sessions arranged according to the UNEB 2027 format.</p><div class="card"><h3>Treino no formato UNEB 2027</h3><p><b>Dia 1 · 13/12/2026</b> — 15 questions in Língua Portuguesa e Literatura, 10 in English, and 20 in Humanities. Time: 4h30.</p><p><b>Dia 2 · 14/12/2026</b> — 15 questions in Mathematics and 25 in Natural Sciences. Time: 4h.</p><p class="m">The bank identifies the source of each item. Questions are selected in proportion to the available bank composition; this internal distribution is a practice feature, not an official quota by subject. Currently, available questions are author-created; past official exams remain separate for reference. Essay writing is not included.</p><div class="row"><button class="p" onclick="startUnebSim(1)">Iniciar dia 1 · 45 questões</button><button class="p" onclick="startUnebSim(2)">Iniciar dia 2 · 40 questões</button><button onclick="startQuiz(&quot;uneb-style&quot;)">Treinar estilo UNEB · questões autorais</button></div></div><div class="card"><h3>Provas anteriores e fontes oficiais</h3><p>Use past exam papers to become familiar with the exam board style. The platform does not reproduce those papers without permission; questions added to the bank must retain their institution, year, exam, and source reference.</p><ul><li><a href="https://vestibular2022.uneb.br/provas-vestibulares-anteriores/" target="_blank" rel="noopener noreferrer">Acervo oficial de provas anteriores da UNEB</a></li><li><a href="https://vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial do vestibular UNEB e edições anteriores</a></li><li><a href="https://vestibular2024.uneb.br/2023/" target="_blank" rel="noopener noreferrer">UNEB 2024 — publicação oficial do gabarito</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 1º dia (Inglês)</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 2º dia</a></li><li><a href="https://vestibular2025.uneb.br/?p=149" target="_blank" rel="noopener noreferrer">UNEB 2025 — gabaritos definitivos pós-recursos</a></li><li><a href="https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf" target="_blank" rel="noopener noreferrer">UNEB 2025 — caderno oficial de Inglês e Humanas</a></li><li><a href="https://vestibular2026.uneb.br/?p=608" target="_blank" rel="noopener noreferrer">UNEB 2026 — gabaritos definitivos pós-recursos</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 1º dia</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 2º dia</a></li><li><a href="https://www.fuvest.br/acervo-vestibular/" target="_blank" rel="noopener noreferrer">FUVEST — acervo oficial de provas e gabaritos</a></li><li><a href="https://vestibular.unesp.br/index.php" target="_blank" rel="noopener noreferrer">UNESP/VUNESP — arquivo oficial de vestibulares</a></li><li><a href="https://www.revista.vestibular.uerj.br/questao/" target="_blank" rel="noopener noreferrer">UERJ — questões oficiais comentadas</a></li></ul><p class="m">UNESP/VUNESP, FUVEST e UERJ são referências complementares. A seleção deve respeitar o conteúdo do edital da UNEB e o nível de dificuldade: questions muito específicas ou significativamente mais difíceis não entram automaticamente no treino principal.</p></div><div class="card"><h3>Padrões de cobrança para treinar</h3><p>Esta análise inicial utiliza exemplos das provas oficiais de 2024 e 2026. Identifica padrões qualitativos, não um ranking estatístico de todas as edições. A matriz de auditoria está em <code>analise_uneb_historico.json</code>.</p><ul><li><b>Português e Inglês:</b> understand texts, locate information, infer meaning, recognize relationships between sections, and interpret language in context.</li><li><b>História:</b> place processes in time, compare movements, and connect causes, actors, interests, and consequences, with attention to the history of Bahia.</li><li><b>Geografia e Atualidades:</b> interpret maps, scales, charts, and socio-environmental issues; connect territory, population, economy, politics, and the environment.</li><li><b>Matemática:</b> translate problem statements into mathematical relationships, interpret data, and justify methods rather than applying formulas in isolation.</li><li><b>Ciências da Natureza:</b> apply concepts to phenomena, interpret representations, and connect principles from Physics, Chemistry, and Biology.</li></ul><p><b>Padrões observados em 2025 e 2026:</b> reading and inference; English questions combining reading comprehension, vocabulary, and grammar in context; interpretation of maps, images, and historical sources; mathematical modeling; and applying Natural Sciences concepts to real-world situations.</p><p class="m">O treino de padrões de cobrança seleciona apenas questões autorais elaboradas para praticar esses formatos, com cinco alternativas no padrão recente.</p></div><label for="sim-quantity">Número de questões</label><select id="sim-quantity"><option value="10">10 questions</option><option value="20">20 questions</option><option value="40">40 questions</option><option value="60">60 questions</option><option value="'+Q.length+'">Entire bank ('+Q.length+')</option></select><label for="sim-duration">Tempo disponível</label><select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutes</option><option value="60" selected>60 minutes</option><option value="90">90 minutes</option><option value="120">120 minutes</option></select><p class="m">For exams with fewer than '+Q.length+' questions, questions, selection is balanced across Mathematics, Languages, Natural Sciences, and Humanities, without repeating questions.</p><button class="p" onclick="startSim()">Iniciar simulado</button></div>'+saved+'<div class="card"><h3>Como funciona</h3><p>Você pode alterar respostas, voltar às questões anteriores, marcar questões para revisão e entregar quando terminar. As respostas entram no progresso após a entrega ou o fim do tempo.</p><p class="m">A tentativa atual é salva neste navegador e pode ser retomada nesta conta e dispositivo.</p></div>');
+  shell('<section class="study-page"><div class="study-heading"><h1>Simulados</h1></div>'+saved+'<section class="card sim-setup"><h2>Simulado personalizado</h2><div class="filter-grid"><label for="sim-quantity">Número de questões<select id="sim-quantity"><option value="10">10 questões</option><option value="20">20 questões</option><option value="40">40 questões</option><option value="60">60 questões</option><option value="'+Q.length+'">Banco completo ('+Q.length+')</option></select></label><label for="sim-duration">Tempo disponível<select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutos</option><option value="60" selected>60 minutos</option><option value="90">90 minutos</option><option value="120">120 minutos</option></select></label></div><p class="m">As questões são distribuídas entre as quatro áreas, sem repetir itens.</p><button class="p" onclick="startSim()">Iniciar simulado</button></section><div class="card"><p class="m">O banco reúne '+Q.length+' questões autorais. Também é possível praticar com a distribuição de questões e o tempo de cada dia da UNEB 2027.</p><div class="card"><h3>Treino no formato UNEB 2027</h3><p><b>Dia 1 · 13/12/2026</b> — 15 questões de Língua Portuguesa e Literatura, 10 de Inglês e 20 de Ciências Humanas. Duração de 4h30.</p><p><b>Dia 2 · 14/12/2026</b> — 15 questões de Matemática e 25 de Ciências da Natureza. Duração de 4h.</p><p class="m">O simulador seleciona questões autorais na proporção disponível no banco. A distribuição por disciplina é própria do simulador. Os cadernos oficiais estão em Provas anteriores.</p><div class="row"><button class="p" onclick="startUnebSim(1)">Iniciar dia 1 · 45 questões</button><button class="p" onclick="startUnebSim(2)">Iniciar dia 2 · 40 questões</button><button onclick="startQuiz(&quot;uneb-style&quot;)">Treinar estilo UNEB · questões autorais</button></div></div><details class="card"><summary>Provas anteriores e fontes oficiais</summary><p>Use past exam papers to become familiar with the exam board style. The platform does not reproduce those papers without permission; questions added to the bank must retain their institution, year, exam, and source reference.</p><ul><li><a href="https://vestibular2022.uneb.br/provas-vestibulares-anteriores/" target="_blank" rel="noopener noreferrer">Acervo oficial de provas anteriores da UNEB</a></li><li><a href="https://vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial do vestibular UNEB e edições anteriores</a></li><li><a href="https://vestibular2024.uneb.br/2023/" target="_blank" rel="noopener noreferrer">UNEB 2024 — publicação oficial do gabarito</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 1º dia (Inglês)</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 2º dia</a></li><li><a href="https://vestibular2025.uneb.br/?p=149" target="_blank" rel="noopener noreferrer">UNEB 2025 — gabaritos definitivos pós-recursos</a></li><li><a href="https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf" target="_blank" rel="noopener noreferrer">UNEB 2025 — caderno oficial de Inglês e Humanas</a></li><li><a href="https://vestibular2026.uneb.br/?p=608" target="_blank" rel="noopener noreferrer">UNEB 2026 — gabaritos definitivos pós-recursos</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 1º dia</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 2º dia</a></li><li><a href="https://www.fuvest.br/acervo-vestibular/" target="_blank" rel="noopener noreferrer">FUVEST — acervo oficial de provas e gabaritos</a></li><li><a href="https://vestibular.unesp.br/index.php" target="_blank" rel="noopener noreferrer">UNESP/VUNESP — arquivo oficial de vestibulares</a></li><li><a href="https://www.revista.vestibular.uerj.br/questao/" target="_blank" rel="noopener noreferrer">UERJ — questões oficiais comentadas</a></li></ul><p class="m">UNESP/VUNESP, FUVEST e UERJ são referências complementares. A seleção deve respeitar o conteúdo do edital da UNEB e o nível de dificuldade: questions muito específicas ou significativamente mais difíceis não entram automaticamente no treino principal.</p></details><details class="card"><summary>Padrões de cobrança para treinar</summary><p>Esta análise inicial utiliza exemplos das provas oficiais de 2024 e 2026. Identifica padrões qualitativos, não um ranking estatístico de todas as edições. A matriz de auditoria está em <code>analise_uneb_historico.json</code>.</p><ul><li><b>Português e Inglês:</b> understand texts, locate information, infer meaning, recognize relationships between sections, and interpret language in context.</li><li><b>História:</b> place processes in time, compare movements, and connect causes, actors, interests, and consequences, with attention to the history of Bahia.</li><li><b>Geografia e Atualidades:</b> interpret maps, scales, charts, and socio-environmental issues; connect territory, population, economy, politics, and the environment.</li><li><b>Matemática:</b> translate problem statements into mathematical relationships, interpret data, and justify methods rather than applying formulas in isolation.</li><li><b>Ciências da Natureza:</b> apply concepts to phenomena, interpret representations, and connect principles from Physics, Chemistry, and Biology.</li></ul><p><b>Padrões observados em 2025 e 2026:</b> reading and inference; English questions combining reading comprehension, vocabulary, and grammar in context; interpretation of maps, images, and historical sources; mathematical modeling; and applying Natural Sciences concepts to real-world situations.</p><p class="m">O treino de padrões de cobrança seleciona apenas questões autorais elaboradas para praticar esses formatos, com cinco alternativas no padrão recente.</p></details></div>'+'<div class="card"><h3>Como funciona</h3><p>Você pode alterar respostas, voltar às questões anteriores, marcar questões para revisão e entregar quando terminar. As respostas entram no progresso após a entrega ou o fim do tempo.</p><p class="m">A tentativa atual é salva neste navegador e pode ser retomada nesta conta e dispositivo.</p></div></section>');
 }
 function pickExamGroup(pool,count,label){
   if(pool.length<count)throw new Error("Not enough questions for "+label+": required: "+count+" questions, but only "+pool.length+".");
@@ -1997,7 +2358,7 @@ function startUnebSim(day){
   const now=Date.now(),duration=day===1?270:240;
   S.quiz={mode:"sim",examLabel:"Vestibular UNEB 2027 · Dia "+day,examDay:day,items:shuffleQuestionListOptions(items),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:now+duration*60000,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
   if(!saveSimDraft()){S.quiz=null;alert("Could not save this attempt in this browser. Check available storage and try again.");renderSimSetup();return}
-  S.view="quiz";renderSimQuestion();startSimClock();
+  S.view="quiz";renderSimQuestion();startSimClock();focusStudyContent();
 }
 function startSim(){
   const saved=hasSimDraft();
@@ -2006,15 +2367,15 @@ function startSim(){
   const duration=Math.max(0,Number($("#sim-duration")?.value)||0),now=Date.now();
   S.quiz={mode:"sim",items:shuffleQuestionListOptions(balancedSimItems(quantity)),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:duration?now+duration*60000:0,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
   if(!saveSimDraft()){S.quiz=null;alert("Could not save this attempt in this browser. Check available storage and try again.");renderSimSetup();return}
-  S.view="quiz";renderSimQuestion();startSimClock();
+  S.view="quiz";renderSimQuestion();startSimClock();focusStudyContent();
 }
 function resumeSim(){
-  const d=readSimDraft();if(!d){renderSimSetup();return}
+  const d=readSimDraft();if(!d){navigateStudy("sim");return}
   const byId=new Map(Q.map(q=>[q.id,q])),now=Date.now();
   S.quiz={mode:"sim",items:d.items.map(id=>restoreQuestionOptions(byId.get(id),d.optionShuffleVersion===1?d.optionOrders[id]:byId.get(id).o.map((_,i)=>i))),answers:d.answers,attemptIds:d.attemptIds,marked:d.marked,i:d.currentIndex,ok:0,t0:d.startedAt,startedAt:d.startedAt,durationMinutes:d.durationMinutes,deadlineAt:d.deadlineAt,timeSpent:d.timeSpent,examLabel:d.examLabel||"",examDay:d.examDay||null,currentEnteredAt:now,done:false,finalizing:false};
   S.view="quiz";
   if(S.quiz.deadlineAt&&S.quiz.deadlineAt<=now){finalizeSim(true);return}
-  renderSimQuestion();startSimClock();
+  renderSimQuestion();startSimClock();focusStudyContent();
 }
 function discardSimDraft(){
   if(!confirm("Descartar definitivamente a tentativa salva?"))return;
@@ -2038,7 +2399,7 @@ function trackSimTime(){
 }
 function simGo(index){
   const z=S.quiz;if(!z||z.mode!=="sim"||!Number.isInteger(index)||index<0||index>=z.items.length)return;
-  trackSimTime();z.i=index;saveSimDraft();renderSimQuestion();
+  trackSimTime();z.i=index;saveSimDraft();renderSimQuestion();focusStudyContent();
 }
 function simSelect(option){
   const z=S.quiz;if(!z||z.mode!=="sim"||z.finalizing)return;
@@ -2062,10 +2423,10 @@ function renderSimQuestion(){
   const selected=z.answers[q.id],flagged=z.marked.includes(q.id);
   const palette=z.items.map((item,index)=>{
     const answered=Object.prototype.hasOwnProperty.call(z.answers,item.id);
-    return '<button class="sim-nav '+(index===z.i?'current ':'')+(answered?'answered ':'')+(z.marked.includes(item.id)?'flagged':'')+'" aria-label="Ir para a questão '+(index+1)+(answered?', answered':' unanswered')+(z.marked.includes(item.id)?', flagged for review':'')+'" onclick="simGo('+index+')">'+(index+1)+'</button>';
+    return '<button class="sim-nav '+(index===z.i?'current ':'')+(answered?'answered ':'')+(z.marked.includes(item.id)?'flagged':'')+'" aria-label="Ir para a questão '+(index+1)+(answered?', respondida':', em branco')+(z.marked.includes(item.id)?', marcada para revisão':'')+'" onclick="simGo('+index+')">'+(index+1)+'</button>';
   }).join("");
-  const options=q.o.map((option,index)=>'<button class="opt '+(selected===index?'selected':'')+'" aria-pressed="'+(selected===index)+'" onclick="simSelect('+index+')">'+("ABCDE"[index])+') '+esc(option)+'</button>').join("");
-  shell('<div class="card"><div class="row" style="justify-content:space-between"><b>'+(z.examLabel?esc(z.examLabel)+' · ':'Practice exam · ')+'questão '+(z.i+1)+' de '+z.items.length+'</b><b id="sim-clock" aria-live="off"></b></div><div class="bar"><i style="width:'+Math.round(Object.keys(z.answers).length/z.items.length*100)+'%"></i></div><p class="m">'+esc(q.area)+' · '+esc(q.disciplina)+' · '+esc(q.topic)+'</p>'+(q.perfilCobranca?'<p class="m">Habilidade praticada: '+esc(q.perfilCobranca.join(" · "))+'</p>':'')+(q.apoio?'<div class="card"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':'')+(q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"></figure>':'')+'<h3>'+esc(q.q)+'</h3><div id="opts">'+options+'</div><div class="row"><button onclick="simGo(Math.max(0,S.quiz.i-1))" '+(z.i===0?'disabled':'')+'>Anterior</button><button onclick="simToggleFlag()">'+(flagged?'Desmarcar questão':'Marcar para revisão')+'</button>'+(selected!==undefined?'<button onclick="simClearAnswer()">Limpar resposta</button>':'')+'<button class="p" onclick="simGo(Math.min(S.quiz.items.length-1,S.quiz.i+1))" '+(z.i===z.items.length-1?'disabled':'')+'>Próxima</button></div></div><div class="card"><h3>Navegação da prova</h3><div class="sim-palette">'+palette+'</div><p class="m">Borda verde: respondida · detalhe amarelo: marcada para revisão · azul: questão atual</p><div class="row"><button class="p" onclick="confirmFinishSim()" >Entregar simulado</button></div></div>');
+  const options=q.o.map((option,index)=>'<button class="opt '+(selected===index?'selected':'')+'" aria-pressed="'+(selected===index)+'" onclick="simSelect('+index+')">'+optionLabel(option,index)+'</button>').join("");
+  shell('<div class="exam-layout"><div class="card practice-card"><div class="practice-meta"><strong>'+(z.examLabel?esc(z.examLabel)+' · ':'Simulado · ')+'questão '+(z.i+1)+' de '+z.items.length+'</strong><strong id="sim-clock" aria-live="off"></strong></div><div class="bar"><i style="width:'+Math.round(Object.keys(z.answers).length/z.items.length*100)+'%"></i></div><p class="m">'+esc(q.area)+' · '+esc(q.disciplina)+' · '+esc(q.topic)+'</p>'+(q.perfilCobranca?'<p class="m">Habilidade praticada: '+esc(q.perfilCobranca.join(" · "))+'</p>':'')+(q.apoio?'<div class="card"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':'')+(q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"></figure>':'')+'<h1 class="question-title" id="question-title">'+esc(q.q)+'</h1><div id="opts" class="practice-options" role="group" aria-labelledby="question-title">'+options+'</div><div class="row exam-actions"><button onclick="simGo(Math.max(0,S.quiz.i-1))" '+(z.i===0?'disabled':'')+'>Anterior</button><button onclick="simToggleFlag()">'+(flagged?'Desmarcar questão':'Marcar para revisão')+'</button>'+(selected!==undefined?'<button onclick="simClearAnswer()">Limpar resposta</button>':'')+'<button class="p" onclick="simGo(Math.min(S.quiz.items.length-1,S.quiz.i+1))" '+(z.i===z.items.length-1?'disabled':'')+'>Próxima</button></div></div><div class="card exam-sidebar"><h2>Navegação da prova</h2><div class="sim-palette">'+palette+'</div><p class="m">Borda verde: respondida · detalhe amarelo: marcada para revisão · azul: questão atual</p><div class="row"><button class="p" onclick="confirmFinishSim()" >Entregar simulado</button></div></div></div>');
 }
 function makeSimAttemptId(){return createAttemptId()}
 async function confirmFinishSim(){
@@ -2141,9 +2502,12 @@ function startQuiz(mode){
   if(mode==="uneb-style"){pool=Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-"));n=Math.min(10,pool.length)}
    if(mode==="review")pool=dueList();
   const items=pick(pool,n);
-  if(!items.length){if(mode==="area"){updatePoolCount();$("#pool-count").textContent="No questions match the selected filters.";}return;}
+  if(!items.length){if(mode==="area")updatePoolCount();return;}
   S.quiz={mode,items,i:0,ok:0,ans:[],t0:Date.now(),done:false};
   S.view="quiz";renderQ();
+}
+function optionLabel(option,index){
+  return '<span class="option-letter">'+"ABCDE"[index]+'</span><span class="option-text">'+esc(option)+'</span>';
 }
 function renderQ(){
   const z=S.quiz;
@@ -2151,11 +2515,12 @@ function renderQ(){
   let q=z.items[z.i];
   if(!Array.isArray(q._optionOrder)){q=shuffleQuestionOptions(q);z.items[z.i]=q}
   z.qStart=Date.now();
-  shell(`<div class="card"><div class="m">${z.i+1} de ${z.items.length} · ${esc(q.area)} · ${esc(q.topic)} · ${q.origemTipo==="uneb"?"Oficiais da UNEB exam question":q.origemTipo==="vestibular"?"Official question from another entrance exam":q.estiloBanca&&q.estiloBanca.startsWith("uneb-")?"Original question · Estilo UNEB "+q.estiloBanca.slice(5):"Original question"}${q.instituicao?" · "+esc(q.instituicao):""}${q.ano?" · "+q.ano:""}</div>
+  shell(`<div class="card practice-card"><div class="practice-meta"><strong>Questão ${z.i+1} de ${z.items.length}</strong><span>${esc(q.area)} · ${esc(q.topic)}</span></div><div class="bar" role="progressbar" aria-label="Progresso do treino" aria-valuenow="${z.i+1}" aria-valuemin="0" aria-valuemax="${z.items.length}"><i style="width:${(z.i+1)/z.items.length*100}%"></i></div><div class="m practice-source">${q.origemTipo==="uneb"?"Questão oficial da UNEB":q.origemTipo==="vestibular"?"Questão de outro vestibular":q.estiloBanca&&q.estiloBanca.startsWith("uneb-")?"Questão autoral · Estilo UNEB "+q.estiloBanca.slice(5):"Questão autoral"}${q.instituicao?" · "+esc(q.instituicao):""}${q.ano?" · "+q.ano:""}</div>
   ${q.apoio?'<div class="card" style="background:var(--bg)"><b>Texto de apoio</b><p>'+esc(q.apoio)+'</p></div>':""}
   ${q.imagemUrl&&/^https:\/\//i.test(q.imagemUrl)?'<figure><img src="'+esc(q.imagemUrl)+'" alt="'+esc(q.imagemAlt||"Imagem de apoio da questão")+'" loading="lazy" style="max-width:100%;height:auto;border-radius:8px"><figcaption class="m">'+esc(q.imagemAlt||"Imagem de apoio")+'</figcaption></figure>':""}
-  <p class="m">Habilidade praticada: ${esc((q.perfilCobranca||[]).join(" · "))}</p><p class="m"><b>${q.prioridadeTreino==="nucleo"?"Conteúdo nuclear da UNEB 2027":"Conteúdo complementar"}</b> · ${esc(q.justificativaPrioridade||"")}</p><h3>${esc(q.q)}</h3><div class="row">${favoriteButton("question",q.id)}</div>${noteEditor("question:"+q.id,"Notes about this question")}<div id="opts">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${"ABCDE"[k]}) ${esc(o)}</button>`).join("")}</div>
-  <div id="fb"></div></div>`);
+  <h1 class="question-title" id="question-title">${esc(q.q)}</h1><div id="opts" class="practice-options" role="group" aria-labelledby="question-title">${q.o.map((o,k)=>`<button class="opt" onclick="answer(${k})">${optionLabel(o,k)}</button>`).join("")}</div>
+  <div id="fb" aria-live="polite"></div><div class="practice-tools">${favoriteButton("question",q.id)}<details><summary>Anotações</summary>${noteEditor("question:"+q.id,"Anotações sobre a questão")}</details><details><summary>Detalhes da questão</summary><p class="m">Habilidade praticada: ${esc((q.perfilCobranca||[]).join(" · "))}</p><p class="m"><b>${q.prioridadeTreino==="nucleo"?"Conteúdo nuclear da UNEB 2027":"Conteúdo complementar"}</b> · ${esc(q.justificativaPrioridade||"")}</p></details></div></div>`);
+  focusStudyContent();
 }
 async function answer(k){
   const z=S.quiz,q=z.items[z.i],ok=k===q.a;
@@ -2168,7 +2533,7 @@ async function answer(k){
     z.ans.push(ok);
     document.querySelectorAll(".opt").forEach((b,i)=>{if(i===q.a)b.classList.add("ok");else if(i===k)b.classList.add("no")});
     $("#fb").innerHTML=`<div class="exp"><b>${ok?"Correta! +10":"Incorreta. +2 pela tentativa"}</b><br>${esc(q.e)}${sync.rejected?`<p class="m" role="alert">O servidor rejeitou esta resposta. Ela foi preservada no backup local, mas não entrou nas estatísticas da conta.</p>`:sync.synced?"":`<p class="m">Resposta salva neste dispositivo; aguardando sincronização (${sync.pending} pendentes).</p>`}</div>
-    <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Próxima":"View results"}</button></p>`;
+    <p><button class="p" onclick="next()">${z.i+1<z.items.length?"Próxima":"Ver resultado"}</button></p>`;
   }catch(error){
     z.locked=false;
     document.querySelectorAll(".opt").forEach(b=>b.disabled=false);
@@ -2182,7 +2547,8 @@ function finish(){
   const pending=readQueue().length;
   shell(`<div class="card"><h2>Resultado: ${z.ok} de ${z.items.length}</h2><p class="m">Tempo: ${m||"<1"} min</p>${pending?`<p class="m" role="status">${pending} respostas aguardando sincronização. Estão salvas neste dispositivo.</p>`:""}
   ${Object.entries(por).map(([a,v])=>`<p>${a}: ${v[0]}/${v[1]}</p>`).join("")}
-  <div class="row"><button class="p" onclick="startQuiz('${z.mode==="sim"?"sim":"adapt"}')">Mais um</button><button onclick="go('home')">Início</button></div></div>`);
+  <div class="row">${z.mode==="area"?'<button class="p" onclick="navigateStudy(&quot;study&quot;)">Voltar aos filtros</button>':'<button class="p" onclick="startQuiz(&quot;adapt&quot;)">Mais um</button>'}<button onclick="navigateStudy('home')">Início</button></div></div>`);
+  focusStudyContent();
   S.view="done";
 }
 
@@ -2224,7 +2590,7 @@ function prog(){
       <div class="row" style="justify-content:space-between"><b>${esc(v.key)}</b><span class="m">${v.acc==null?"Sem dados":Math.round(v.acc*100)+"%"} · ${v.seen}/${v.total} vistas</span></div>
       <div class="m">${v.avgSeconds==null?"Average time unavailable":"Average time: "+(v.avgSeconds<60?Math.round(v.avgSeconds)+" s":Math.floor(v.avgSeconds/60)+" min "+Math.round(v.avgSeconds%60)+" s")+" per question"}</div>
       <div class="bar"><i style="width:${v.acc==null?0:Math.round(v.acc*100)}%"></i></div>
-      <button style="margin-top:7px" onclick='go("study");document.querySelector("#area").value=${JSON.stringify(v.area)};document.querySelector("#discipline").value=${JSON.stringify(v.discipline)};fillTopics();updatePoolCount()'>Praticar disciplina</button>
+      <button style="margin-top:7px" onclick="navigateStudy('study',${esc(JSON.stringify({filters:{area:v.area,discipline:v.discipline}}))})">Praticar disciplina</button>
     </div>`).join("")}</div>`;
 
   const T={};
