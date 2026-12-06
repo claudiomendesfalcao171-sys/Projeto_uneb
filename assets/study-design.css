@@ -533,3 +533,88 @@ body:has(#app-menu):not(.focus-mode) .site-search {
 .planner-task label { min-width: 0; overflow-wrap: anywhere; }
 .planner-task button { padding-inline: 10px; }
 .planner-date-list button[aria-pressed="true"] { box-shadow: inset 3px 0 var(--az); }
+
+/* Public access */
+#app:has(.auth-layout) {
+  display: block;
+  width: min(100%, 1100px);
+  margin-inline: auto;
+  padding: clamp(14px, 4vw, 54px) clamp(12px, 3vw, 36px);
+}
+.auth-layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.auth-intro {
+  padding: clamp(18px, 4vw, 44px);
+  border-radius: 14px;
+  background: linear-gradient(105deg, #142235, #142235ec 68%, #14223576),
+    #142235 url("./study-desk.webp") center / cover no-repeat;
+  color: #f6f8fc;
+}
+.auth-intro h1 { max-width: 17ch; margin: 0; font-size: clamp(1.55em, 4vw, 2.75em); line-height: 1.13; }
+.auth-intro p { max-width: 36ch; margin: .8em 0 0; }
+.auth-card { margin: 0; padding: clamp(16px, 3vw, 30px); }
+.auth-card h2 { margin: 0 0 14px; }
+.auth-fields { display: grid; gap: 4px; }
+.auth-fields label { font-weight: 750; }
+.auth-fields input { min-height: 44px; margin: 0; }
+.auth-fields p { margin: 2px 0 9px; }
+.auth-fields input[aria-invalid="true"] { border-color: var(--no); }
+.auth-message { color: var(--no); font-weight: 700; }
+.auth-message:empty, .auth-status:empty { margin: 0; }
+.auth-actions { margin-top: 12px; }
+.auth-actions button { flex: 1 1 130px; }
+@media (min-width: 800px) {
+  .auth-layout { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  .auth-intro { display: flex; flex-direction: column; justify-content: center; }
+}
+
+/* Focus and study history */
+:root { --focus-ring: #254fbb; }
+:root[data-theme="dark"] { --focus-ring: #efc978; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { --focus-ring: #efc978; }
+}
+.site-header, .dashboard-hero { --focus-ring: #d2ea9b; }
+:focus-visible { outline-color: var(--focus-ring) !important; }
+
+:is(.review-page, .flash-page, .progress-page) .card { margin: 0; }
+:is(.review-page, .flash-page, .progress-page) h2 { margin-top: 0; }
+:is(.review-page, .flash-page, .progress-page, .flash-session) button { min-height: 44px; }
+.review-choices, .flash-results, .progress-areas { display: grid; gap: 12px; }
+.review-choices > .card:first-child, .progress-next { background: var(--accent-soft); }
+.review-choices h2, .review-choices .m { margin: 0; }
+.review-count { margin: .3em 0 .55em; font-size: 1.2em; font-weight: 750; }
+.review-error-list article + article { border-top: 1px solid var(--bd); margin-top: 16px; padding-top: 16px; }
+.review-error-list h3 { margin: 0; }
+.review-error-list p { margin: 3px 0 8px; }
+.review-error-list summary { width: fit-content; padding-block: 9px; color: var(--az); }
+
+.flash-start .study-stats { grid-template-columns: repeat(auto-fit, minmax(min(100%, 128px), 1fr)); margin-bottom: 15px; }
+.flash-start .study-stats > div { background: var(--surface); }
+.flash-start > p:last-child { margin-bottom: 0; }
+.flash-fields { display: grid; gap: 4px; }
+.flash-fields label { font-weight: 700; }
+.flash-fields :is(input, textarea, select) { margin: 0 0 8px; min-height: 44px; }
+.flash-library .filter-grid { grid-template-columns: minmax(0, 1fr); }
+.flash-results > article, .progress-area { border-radius: 10px; background: var(--surface); padding: 13px; overflow-wrap: anywhere; }
+.flash-results h3, .flash-results p, .progress-area h3, .progress-area p { margin: 0 0 5px; }
+.flash-session { max-width: 780px; margin-inline: auto; padding: clamp(15px, 3vw, 30px); }
+.flash-session .flash-progress { display: block; width: 100%; height: 10px; accent-color: var(--az); }
+.flash-face { margin: 16px 0; padding: clamp(16px, 3vw, 36px); background: var(--accent-soft); border-radius: 12px; }
+.flash-face p { margin: 0 0 7px; }
+.flash-face h1 { margin: 0; font-size: clamp(1.15em, 3vw, 1.7em); line-height: 1.45; overflow-wrap: anywhere; white-space: pre-wrap; }
+.flash-end { margin-top: 12px; }
+.flash-session > button + button { margin-inline-start: 5px; }
+
+.progress-totals span, .flash-start .study-stats span { font-size: .85em; }
+.progress-totals b { font-size: 1.28em; }
+.progress-totals > div { min-width: 0; padding: 10px; }
+.progress-area .bar { margin-top: 9px; }
+.progress-area h3 { font-size: 1.05em; }
+@media (min-width: 610px) {
+  .review-choices, .flash-results, .progress-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .flash-library .filter-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr); }
+}

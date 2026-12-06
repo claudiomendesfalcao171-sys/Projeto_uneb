@@ -42,6 +42,145 @@ function localServer() {
   });
 }
 
+test("Acesso valida campos, envia pelo teclado e mantém o usuário após erro", { timeout: 30000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+
+  for (const width of [320, 1440]) {
+    await t.test(`largura ${width}`, async t => {
+      const page = await browser.newPage({ viewport: { width, height: 900 }, colorScheme: width < 500 ? "dark" : "light" });
+      t.after(() => page.close());
+      const attempts = [];
+      await page.route("**/*", route => {
+        const request = route.request();
+        if (!request.url().startsWith(origin + "/")) return route.abort();
+        if (request.url().endsWith("/api/me")) return route.fulfill({ status: 401, json: {error: "Sessão expirada"} });
+        if (request.url().endsWith("/api/login") || request.url().endsWith("/api/register")) {
+          attempts.push({ action: new URL(request.url()).pathname, data: request.postDataJSON() });
+          return route.fulfill({ status: 401, json: {error: "Confira seus dados de acesso."} });
+        }
+        return route.continue();
+      });
+      await page.addInitScript(() => localStorage.setItem("rota-uneb-ui-preferences-v1", JSON.stringify({fontScale: 1.2})));
+      await page.goto(origin);
+      const username = page.getByRole("textbox", { name: "Usuário" });
+      const password = page.getByLabel("Senha", { exact: true });
+      const alert = page.getByRole("alert");
+      await username.fill("inv@lido");
+      await password.fill("senha");
+      await password.press("Enter");
+      await alert.getByText("Confira os caracteres e o tamanho do usuário.").waitFor();
+      assert.equal(await username.evaluate(input => input === document.activeElement), true);
+      await username.fill("Teste-Visual");
+      await page.getByRole("button", { name: "Criar conta" }).click();
+      await alert.getByText("Confira o tamanho da senha.").waitFor();
+      assert.equal(await password.getAttribute("aria-invalid"), "true");
+      assert.equal(attempts.length, 0);
+      await password.press("Enter");
+      await alert.getByText("Confira seus dados de acesso.").waitFor();
+      assert.deepEqual(attempts, [{action: "/api/login", data: {u: "teste-visual", p: "senha"}}]);
+      assert.equal(await username.inputValue(), "Teste-Visual");
+      assert.equal(await password.inputValue(), "");
+      assert.equal(await password.evaluate(input => input === document.activeElement), true);
+      assert.equal(await password.getAttribute("aria-invalid"), null);
+      await password.fill("senha-ficticia");
+      await page.getByRole("button", { name: "Criar conta" }).press("Enter");
+      await alert.getByText("Confira seus dados de acesso.").waitFor();
+      assert.equal(attempts.at(-1).action, "/api/register");
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    });
+  }
+});
+
+test("Revisões, flashcards e desempenho funcionam com texto ampliado", { timeout: 45000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+
+  for (const width of [320, 1440]) {
+    await t.test(`largura ${width}`, async t => {
+      const theme = width < 500 ? "dark" : "light";
+      const page = await browser.newPage({ viewport: { width, height: 900 } });
+      t.after(() => page.close());
+      const errors = [];
+      page.on("pageerror", error => errors.push(error.message));
+      await page.addInitScript(theme => localStorage.setItem("rota-uneb-ui-preferences-v1", JSON.stringify({theme, fontScale: 1.2})), theme);
+      await page.route("**/*", route => {
+        const request = route.request();
+        if (!request.url().startsWith(origin + "/")) return route.abort();
+        if (width < 500 && request.url().endsWith("/api/me")) {
+          return route.fulfill({ json: {user: "teste-video", d: {s: {q1: {n: 2, c: 1, due: 0}}, log: {}, timing: {}, xp: 0, streak: 0}} });
+        }
+        return route.continue();
+      });
+      await page.goto(origin);
+      const noOverflow = async () => assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+      await openNavigation(page, "Revisões");
+      const content = page.locator("#main-content");
+      const due = content.getByRole("region", { name: "Revisão espaçada" });
+      if (width < 500) {
+        await due.getByRole("button", { name: "Revisar agora (1 no treino)", exact: true }).waitFor();
+        const toggle = content.getByText("Ver explicação", { exact: true });
+        assert.equal(await content.locator(".review-error-list .exp").isVisible(), false);
+        await toggle.press("Enter");
+        await content.locator(".review-error-list .exp").waitFor();
+      } else {
+        await due.getByText("0 questões pendentes", { exact: true }).waitFor();
+      }
+      await noOverflow();
+
+      await openNavigation(page, "Flashcards");
+      await content.getByText("Criar cartão pessoal", { exact: true }).press("Enter");
+      const draft = content.getByRole("textbox", { name: "Frente · pergunta" });
+      await draft.fill("Rascunho preservado");
+      const search = content.getByRole("searchbox", { name: "Buscar cartões" });
+      await search.fill("termo inexistente");
+      await content.getByRole("status").getByText("Nenhum cartão encontrado.").waitFor();
+      assert.equal(await draft.inputValue(), "Rascunho preservado");
+      assert.equal(await search.evaluate(input => input === document.activeElement), true);
+      await content.getByRole("button", { name: /Estudar cartões pendentes e novos/ }).press("Enter");
+      const heading = content.getByRole("heading", { level: 1 });
+      assert.equal(await heading.evaluate(h => h === document.activeElement), true);
+      await content.getByRole("button", { name: "Revelar resposta" }).press("Enter");
+      await content.getByText("Verso · resposta", { exact: true }).waitFor();
+      assert.equal(await heading.evaluate(h => h === document.activeElement), true);
+      await content.getByRole("button", { name: "Bom", exact: true }).press("Enter");
+      await content.getByText(/^Cartão 2 de /).waitFor();
+      const reviewed = await page.evaluate(() => JSON.parse(localStorage.getItem("rota-uneb-flashcards-v1:teste-video")).progress);
+      assert.equal(Object.values(reviewed).at(0).reps, 1);
+      await noOverflow();
+
+      await openNavigation(page, "Desempenho");
+      const areas = content.getByRole("region", { name: "Desempenho por área" });
+      assert.equal(await areas.getByRole("heading", { level: 3 }).count(), 4);
+      if (width < 500) await areas.getByText("50% de acertos", { exact: true }).waitFor();
+      else assert.equal(await areas.getByText("Sem tentativas", { exact: true }).count(), 4);
+      const breakdown = content.getByText("Desempenho por disciplina", { exact: true });
+      await breakdown.press("Enter");
+      const outline = await breakdown.evaluate(el => getComputedStyle(el).outlineColor);
+      assert.equal(outline, theme === "dark" ? "rgb(239, 201, 120)" : "rgb(37, 79, 187)");
+      await content.getByRole("button", { name: "Praticar disciplina" }).first().press("Enter");
+      await content.getByRole("heading", { name: "Banco de questões" }).waitFor();
+      assert.ok(await content.getByLabel("Disciplina", {exact: true}).inputValue());
+      await noOverflow();
+      assert.deepEqual(errors, []);
+    });
+  }
+});
+
 test("Painel abre áreas e a busca superior encontra aulas", { timeout: 30000 }, async t => {
   const server = localServer();
   await new Promise((resolve, reject) => {

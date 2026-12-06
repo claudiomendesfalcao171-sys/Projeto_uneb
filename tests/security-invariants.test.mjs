@@ -238,8 +238,8 @@ test("flashcards pessoais podem ser editados e a agenda antiga é reiniciada", (
 
 test("IDs de cartões pessoais são validados antes de entrar no HTML interativo", () => {
   assert.match(app, /\/\^custom:\[a-zA-Z0-9-\]\{1,80\}\$\/\.test\(c\.id\)/);
-  assert.match(app, /editFlashcard\('"\+esc\(c\.id\)\+"'\)/);
-  assert.match(app, /deleteFlashcard\('"\+esc\(c\.id\)\+"'\)/);
+  assert.match(app, /editFlashcard\('\$\{esc\(c\.id\)\}'\)/);
+  assert.match(app, /deleteFlashcard\('\$\{esc\(c\.id\)\}'\)/);
 });
 
 
