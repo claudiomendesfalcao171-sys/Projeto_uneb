@@ -225,8 +225,6 @@ a:hover{text-decoration-thickness:2px}
 .settings-toolbar button{min-height:44px;padding:6px 9px;font-size:.84em}
 .app-shortcuts,.focus-exit,.menu-scrim{display:none}
 #app>.app-content{grid-column:2;min-width:0;width:100%;overflow-wrap:anywhere}
-#app>.auth-card{grid-column:1/-1;width:min(100%,500px);margin:clamp(12px,4vw,56px) auto}
-.auth-card label{display:block;font-weight:700}
 body.focus-mode #app{grid-template-columns:minmax(0,1fr);row-gap:10px}
 body.focus-mode #app :is(#app-menu,.app-shortcuts,.menu-scrim){display:none}
 body.focus-mode #app:has(.app-shortcuts){padding-bottom:30px}
@@ -1004,24 +1002,65 @@ function login(msg){
   S.learnFilters=null;
   S.plannerDate=null;
   $("#who").innerHTML="";
-  $("#app").innerHTML=`<div class="card auth-card" id="main-content" tabindex="-1"><h1>Prepare-se para a UNEB com um plano adaptado a você</h1>
-  <p class="m">Ferramentas gratuitas de estudo com acompanhamento do seu progresso.</p>
-  <label for="u">Usuário</label><input id="u" autocomplete="username">
-  <label for="p">Senha</label><input id="p" type="password" autocomplete="current-password" maxlength="128">
-  <p class="m">Novas contas precisam de uma senha com pelo menos 10 caracteres.</p><p id="msg" style="color:var(--no)" role="alert">${esc(msg||"")}</p>
-  <div class="row"><button class="p" onclick="auth(1)">Entrar</button><button onclick="auth(0)">Criar conta</button></div></div>`;
+  $("#app").innerHTML=`<section class="auth-layout" id="main-content" tabindex="-1">
+    <div class="auth-intro">
+      <h1>Prepare-se para a UNEB com um plano adaptado a você</h1>
+      <p>Organize o estudo por assunto, pratique questões, acompanhe simulados e revise seu progresso.</p>
+    </div>
+    <form class="card auth-card" aria-labelledby="auth-title" onsubmit="event.preventDefault();auth(event)">
+      <h2 id="auth-title">Acesse sua conta</h2>
+      <div class="auth-fields">
+        <label for="u">Usuário</label>
+        <input id="u" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="30" aria-describedby="auth-user-hint">
+        <p class="m" id="auth-user-hint">De 3 a 30 caracteres. Use letras, números, ponto, hífen ou sublinhado.</p>
+        <label for="p">Senha</label>
+        <input id="p" name="password" type="password" autocomplete="current-password" required maxlength="128" aria-describedby="auth-password-hint">
+        <p class="m" id="auth-password-hint">Para criar conta, use uma senha com pelo menos 10 caracteres.</p>
+      </div>
+      <p class="auth-message" id="msg" role="alert">${esc(msg||"")}</p>
+      <p class="auth-status m" role="status"></p>
+      <div class="row auth-actions">
+        <button class="p" type="submit" value="login">Entrar</button>
+        <button type="submit" value="register">Criar conta</button>
+      </div>
+    </form>
+  </section>`;
+  if(msg)focusStudyContent();
 }
-async function auth(isLogin){
-  const u=$("#u").value.trim().toLowerCase(),p=$("#p").value;
-  if(!/^[a-z0-9_.-]{3,30}$/.test(u)||p.length<1||p.length>128)return login("Informe um usuário válido e uma senha de até 128 caracteres.");
-  const buttons=$("#app").querySelectorAll("button");
+async function auth(event){
+  const form=event.currentTarget;
+  const username=form.elements.username,password=form.elements.password;
+  const u=username.value.trim().toLowerCase(),p=password.value;
+  const action=event.submitter?.value==="register"?"register":"login";
+  const message=form.querySelector("#msg"),status=form.querySelector(".auth-status");
+  const buttons=form.querySelectorAll("button");
+  if(Array.from(buttons).some(button=>button.disabled))return;
+  for(const field of [username,password])field.removeAttribute("aria-invalid");
+  message.textContent="";
+  const invalidField=!/^[a-z0-9_.-]{3,30}$/.test(u)?username:
+    p.length>128||p.length<(action==="register"?10:1)?password:null;
+  if(invalidField){
+    message.textContent=invalidField===username?"Confira os caracteres e o tamanho do usuário.":
+      "Confira o tamanho da senha.";
+    invalidField.setAttribute("aria-invalid","true");
+    invalidField.focus();
+    return;
+  }
   buttons.forEach(button=>button.disabled=true);
-  const message=$("#msg");if(message)message.textContent="Conectando ao servidor…";
+  status.textContent="Conectando ao servidor…";
   try{
-    const r=await API(isLogin?"login":"register",{u,p});
-    if(!r.ok){login(r.error||"Não foi possível entrar. Tente novamente.");return}
-    S.user=r.user;S.d=r.d;await boot();
+    const result=await API(action,{u,p});
+    if(!result.ok){
+      message.textContent=result.error||"Não foi possível acessar sua conta. Tente novamente.";
+      password.value="";
+      password.focus();
+      return;
+    }
+    S.user=result.user;S.d=result.d;
+    await boot();
+    if(!form.isConnected)focusStudyContent();
   }finally{
+    status.textContent="";
     buttons.forEach(button=>button.disabled=false);
   }
 }

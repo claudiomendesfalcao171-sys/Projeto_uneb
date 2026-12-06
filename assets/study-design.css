@@ -533,3 +533,40 @@ body:has(#app-menu):not(.focus-mode) .site-search {
 .planner-task label { min-width: 0; overflow-wrap: anywhere; }
 .planner-task button { padding-inline: 10px; }
 .planner-date-list button[aria-pressed="true"] { box-shadow: inset 3px 0 var(--az); }
+
+/* Public access */
+#app:has(.auth-layout) {
+  display: block;
+  width: min(100%, 1100px);
+  margin-inline: auto;
+  padding: clamp(14px, 4vw, 54px) clamp(12px, 3vw, 36px);
+}
+.auth-layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.auth-intro {
+  padding: clamp(18px, 4vw, 44px);
+  border-radius: 14px;
+  background: linear-gradient(105deg, #142235, #142235ec 68%, #14223576),
+    #142235 url("./study-desk.webp") center / cover no-repeat;
+  color: #f6f8fc;
+}
+.auth-intro h1 { max-width: 17ch; margin: 0; font-size: clamp(1.55em, 4vw, 2.75em); line-height: 1.13; }
+.auth-intro p { max-width: 36ch; margin: .8em 0 0; }
+.auth-card { margin: 0; padding: clamp(16px, 3vw, 30px); }
+.auth-card h2 { margin: 0 0 14px; }
+.auth-fields { display: grid; gap: 4px; }
+.auth-fields label { font-weight: 750; }
+.auth-fields input { min-height: 44px; margin: 0; }
+.auth-fields p { margin: 2px 0 9px; }
+.auth-fields input[aria-invalid="true"] { border-color: var(--no); }
+.auth-message { color: var(--no); font-weight: 700; }
+.auth-message:empty, .auth-status:empty { margin: 0; }
+.auth-actions { margin-top: 12px; }
+.auth-actions button { flex: 1 1 130px; }
+@media (min-width: 800px) {
+  .auth-layout { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  .auth-intro { display: flex; flex-direction: column; justify-content: center; }
+}

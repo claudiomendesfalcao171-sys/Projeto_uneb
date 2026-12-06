@@ -42,6 +42,63 @@ function localServer() {
   });
 }
 
+test("Acesso valida campos, envia pelo teclado e mantém o usuário após erro", { timeout: 30000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+
+  for (const width of [320, 1440]) {
+    await t.test(`largura ${width}`, async t => {
+      const page = await browser.newPage({ viewport: { width, height: 900 }, colorScheme: width < 500 ? "dark" : "light" });
+      t.after(() => page.close());
+      const attempts = [];
+      await page.route("**/*", route => {
+        const request = route.request();
+        if (!request.url().startsWith(origin + "/")) return route.abort();
+        if (request.url().endsWith("/api/me")) return route.fulfill({ status: 401, json: {error: "Sessão expirada"} });
+        if (request.url().endsWith("/api/login") || request.url().endsWith("/api/register")) {
+          attempts.push({ action: new URL(request.url()).pathname, data: request.postDataJSON() });
+          return route.fulfill({ status: 401, json: {error: "Confira seus dados de acesso."} });
+        }
+        return route.continue();
+      });
+      await page.addInitScript(() => localStorage.setItem("rota-uneb-ui-preferences-v1", JSON.stringify({fontScale: 1.2})));
+      await page.goto(origin);
+      const username = page.getByRole("textbox", { name: "Usuário" });
+      const password = page.getByLabel("Senha", { exact: true });
+      const alert = page.getByRole("alert");
+      await username.fill("inv@lido");
+      await password.fill("senha");
+      await password.press("Enter");
+      await alert.getByText("Confira os caracteres e o tamanho do usuário.").waitFor();
+      assert.equal(await username.evaluate(input => input === document.activeElement), true);
+      await username.fill("Teste-Visual");
+      await page.getByRole("button", { name: "Criar conta" }).click();
+      await alert.getByText("Confira o tamanho da senha.").waitFor();
+      assert.equal(await password.getAttribute("aria-invalid"), "true");
+      assert.equal(attempts.length, 0);
+      await password.press("Enter");
+      await alert.getByText("Confira seus dados de acesso.").waitFor();
+      assert.deepEqual(attempts, [{action: "/api/login", data: {u: "teste-visual", p: "senha"}}]);
+      assert.equal(await username.inputValue(), "Teste-Visual");
+      assert.equal(await password.inputValue(), "");
+      assert.equal(await password.evaluate(input => input === document.activeElement), true);
+      assert.equal(await password.getAttribute("aria-invalid"), null);
+      await password.fill("senha-ficticia");
+      await page.getByRole("button", { name: "Criar conta" }).press("Enter");
+      await alert.getByText("Confira seus dados de acesso.").waitFor();
+      assert.equal(attempts.at(-1).action, "/api/register");
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    });
+  }
+});
+
 test("Painel abre áreas e a busca superior encontra aulas", { timeout: 30000 }, async t => {
   const server = localServer();
   await new Promise((resolve, reject) => {
