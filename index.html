@@ -2793,7 +2793,10 @@ function prog(){
   const attempts=answered.reduce((n,q)=>n+S.d.s[q.id].n,0);
   const correct=answered.reduce((n,q)=>n+S.d.s[q.id].c,0);
   const accuracy=attempts?Math.round(correct/attempts*100):null;
-  const coverage=Math.round(answered.length/Math.max(1,Q.length)*100);
+  const coverage=answered.length/Math.max(1,Q.length)*100;
+  let coverageLabel=Math.round(coverage)+"%";
+  if(coverage>0&&coverage<1)coverageLabel="&lt;1%";
+  if(coverage>99&&coverage<100)coverageLabel="&gt;99%";
   const rows=AREAS.map(area=>{
     const accuracy=areaAcc(area),items=Q.filter(q=>q.area===area);
     const seen=items.filter(q=>S.d.s[q.id]).length;
@@ -2884,11 +2887,11 @@ function prog(){
   <div class="study-stats progress-totals">
     <div><b>${attempts}</b><span>Tentativas registradas</span></div>
     <div><b>${accuracy==null?"Sem dados":accuracy+"%"}</b><span>Aproveitamento geral</span></div>
-    <div><b>${coverage}%</b><span>Do banco de questões explorado</span></div>
+    <div><b>${coverageLabel}</b><span>Do banco de questões explorado</span></div>
     <div><b>${mastered.length}</b><span>Assuntos com domínio estimado</span></div>
   </div>
   <section class="card progress-next"><h2>Seu próximo passo</h2><p>${next}</p>
-    <p class="m">${untouched} questões ainda não respondidas · ${due} revisões pendentes.</p>
+    <p class="m">${untouched===1?"1 questão ainda não respondida":untouched+" questões ainda não respondidas"} · ${due===1?"1 revisão pendente":due+" revisões pendentes"}.</p>
     <div class="row"><button class="p" onclick="startQuiz('adapt')">Treino adaptativo</button><button onclick="navigateStudy('review')">Abrir revisões</button></div>
   </section>
   <section class="card" aria-labelledby="progress-areas-title">

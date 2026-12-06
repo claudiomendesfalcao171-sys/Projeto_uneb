@@ -166,8 +166,14 @@ test("Revisões, flashcards e desempenho funcionam com texto ampliado", { timeou
       await openNavigation(page, "Desempenho");
       const areas = content.getByRole("region", { name: "Desempenho por área" });
       assert.equal(await areas.getByRole("heading", { level: 3 }).count(), 4);
-      if (width < 500) await areas.getByText("50% de acertos", { exact: true }).waitFor();
-      else assert.equal(await areas.getByText("Sem tentativas", { exact: true }).count(), 4);
+      if (width < 500) {
+        await areas.getByText("50% de acertos", { exact: true }).waitFor();
+        await content.getByText("<1%", { exact: true }).waitFor();
+        await content.getByText(/· 1 revisão pendente\./).waitFor();
+      } else {
+        assert.equal(await areas.getByText("Sem tentativas", { exact: true }).count(), 4);
+        await content.getByText("0%", { exact: true }).waitFor();
+      }
       const breakdown = content.getByText("Desempenho por disciplina", { exact: true });
       await breakdown.press("Enter");
       const outline = await breakdown.evaluate(el => getComputedStyle(el).outlineColor);
