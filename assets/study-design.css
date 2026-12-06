@@ -43,7 +43,7 @@ h1, h2, h3, .site-brand, .area-card strong {
 }
 .header-inner {
   display: grid;
-  grid-template-columns: minmax(180px, 230px) minmax(0, 390px) minmax(0, 1fr);
+  grid-template-columns: minmax(max-content, 230px) minmax(0, 390px) minmax(max-content, 1fr);
   align-items: center;
   gap: clamp(10px, 2.5vw, 32px);
   width: 100%;
@@ -122,7 +122,7 @@ body:has(#app-menu):not(.focus-mode) .site-search {
   background: currentColor;
   transform: rotate(45deg);
 }
-.site-header #who { grid-column: 3; justify-content: flex-end; color: #d6e1ef; }
+.site-header #who { grid-column: 3; justify-content: flex-end; flex-wrap: nowrap; color: #d6e1ef; }
 .site-header #who button, .site-header .sync-pill {
   color: inherit;
   background: #18263b;
@@ -148,12 +148,12 @@ body:has(#app-menu):not(.focus-mode) .site-search {
   }
   #app-menu {
     top: 64px;
-    border-width: 0 1px 0 0;
-    border-radius: 0;
+    border-width: 0 1px 1px 0;
+    border-radius: 0 0 12px 0;
     box-shadow: none;
     padding: 22px 14px;
-    min-height: min(600px, calc(100dvh - 64px));
-    max-height: calc(100dvh - 64px);
+    min-height: min(600px, calc(100dvh - 80px));
+    max-height: calc(100dvh - 80px);
     gap: 9px;
   }
   #app > .app-content { padding-top: 28px; max-width: 1240px; margin-inline: auto; }
@@ -167,7 +167,7 @@ body:has(#app-menu):not(.focus-mode) .site-search {
 }
 @media (max-width: 760px) {
   .header-inner { grid-template-columns: auto minmax(0, 1fr); gap: 8px; min-height: 60px; }
-  .site-header #who { grid-column: 2; }
+  .site-header #who { grid-column: 2; flex-wrap: wrap; }
   body:has(#app-menu):not(.focus-mode) .site-search { display: none; }
   .site-brand { gap: 6px; }
   .brand-mark { width: 30px; height: 30px; }
