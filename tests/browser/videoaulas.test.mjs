@@ -96,7 +96,7 @@ test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular",
       await page.getByRole("searchbox").fill("Porcentagem: parte, todo e variação");
       const lessonTitle = "Porcentagem: parte, todo e variação";
       await page.locator(".lesson-card").filter({ has: page.getByRole("heading", { name: lessonTitle, exact: true }) })
-        .getByRole("button", { name: /Estudar conteúdo/ }).click();
+        .getByRole("button", { name: /Abrir aula/ }).click();
       const lesson = page.locator(".written-lesson");
       await lesson.getByRole("heading", { name: lessonTitle, level: 1 }).waitFor();
       await lesson.getByText("Anotações", { exact: true }).click();
@@ -105,6 +105,39 @@ test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular",
       await lesson.getByRole("button", { name: "Marcar como concluída" }).click();
       assert.equal(await lesson.getByRole("status").getByText("Aula concluída.").count(), 1);
       assert.equal(await notes.inputValue(), "Exemplo para revisar");
+      await lesson.getByRole("button", { name: "Voltar aos assuntos" }).click();
+      const search = page.getByRole("searchbox", { name: "Buscar aulas" });
+      const status = page.getByLabel("Situação");
+      assert.equal(await search.inputValue(), lessonTitle);
+      await status.selectOption("pending");
+      await page.getByRole("heading", { name: "Nenhuma aula encontrada" }).waitFor();
+      await status.selectOption("done");
+      await page.getByRole("heading", { name: lessonTitle, level: 3 }).waitFor();
+      assert.equal(await page.locator("#learn-result-count").textContent(), "1 aula encontrada");
+      await openNavigation(page, "Início");
+      await openNavigation(page, "Aulas");
+      assert.equal(await status.inputValue(), "done");
+      await page.getByRole("button", { name: "Limpar filtros" }).click();
+      assert.equal(await status.inputValue(), "");
+      assert.equal(await search.evaluate(input => input === document.activeElement), true);
+
+      const field = await search.elementHandle();
+      await search.fill("proporcao");
+      await page.getByRole("heading", { name: "Razão, proporção e regra de três", exact: true }).waitFor();
+      await search.press("ArrowLeft");
+      await search.press("ArrowLeft");
+      await search.press("x");
+      assert.equal(await field.evaluate(input => input === document.activeElement && input.selectionStart === 8), true);
+      await page.getByRole("heading", { name: "Nenhuma aula encontrada" }).waitFor();
+      await page.getByRole("button", { name: "Limpar filtros" }).click();
+      const area = page.getByLabel("Área", { exact: true });
+      const discipline = page.getByLabel("Disciplina", { exact: true });
+      await discipline.selectOption("Geografia");
+      await area.selectOption("Matemática");
+      assert.equal(await discipline.inputValue(), "");
+      assert.deepEqual(await discipline.locator("option").evaluateAll(options => options.map(option => option.value)), ["", "Matemática"]);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+
       if (viewport.width === 390) {
         await page.evaluate(() => {
           const key = "rota-uneb-classroom-v1:teste-video";
