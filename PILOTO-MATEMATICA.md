@@ -14,3 +14,9 @@ A [prova de 2023, caderno 2, página física 4](https://vestibular2023.uneb.br/w
 As dez obras e os respectivos autores do catálogo foram confrontados com a [página física 87, Anexo III](https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf#page=87). A conferência cobre a lista de obras e a seção 5 de Matemática. Os demais objetivos continuam em revisão. A validação de escopo dos vídeos também permanece pendente.
 
 A integração pode ser revertida por PR sem migração. Os IDs de aulas, questões, módulos e obras permanecem os mesmos.
+
+## Extensão do piloto — operações matriciais
+
+A aula escrita **Sistemas lineares e matrizes** aborda dimensões, operações entrada a entrada, produto linha por coluna e determinantes. O exemplo autoral usa os preços de dois kits para montar e resolver um sistema. Para revisar, use o treino **Sistemas lineares e matrizes**. As questões autorais q158 e q226 exercitam modelagem e eliminação.
+
+A [auditoria curricular](auditoria_lacunas_curriculares.json) associa a lacuna 08 ao item 3.5. A consulta ao PDF oficial retornou HTTP 403 nesta rodada. A conferência direta do item, a prática específica de operações matriciais e a revisão audiovisual continuam pendentes. O aprofundamento da aula pode ser revertido por PR sem migração.

@@ -2504,14 +2504,19 @@
       "A matriz dos coeficientes organiza os números que multiplicam as incógnitas; a matriz aumentada inclui também os termos independentes.",
       "Um sistema pode ser possível e determinado (uma solução), possível e indeterminado (infinitas soluções) ou impossível (nenhuma solução).",
       "O determinante da matriz dos coeficientes, em sistemas quadrados, ajuda a identificar solução única quando é diferente de zero.",
-      "A interpretação contextual exige associar cada incógnita a uma quantidade e verificar se os valores obtidos são compatíveis com o problema."
+      "A interpretação contextual exige associar cada incógnita a uma quantidade e verificar se os valores obtidos são compatíveis com o problema.",
+      "Some ou subtraia matrizes de mesma dimensão entrada a entrada. Para multiplicar por um número, multiplique cada entrada por esse número.",
+      "Se A tem dimensão m × n e B tem dimensão n × p, o produto AB tem dimensão m × p. A entrada (i, j) é a soma dos produtos dos termos correspondentes da linha i de A e da coluna j de B.",
+      "A ordem do produto importa: AB e BA podem ter dimensões diferentes, e um deles pode nem estar definido.",
+      "O determinante da matriz 2 × 2 com linhas (a, b) e (c, d) é ad − bc. Em uma matriz triangular quadrada, multiplique os elementos da diagonal principal.",
+      "Se o determinante dos coeficientes de um sistema quadrado é zero, examine o sistema aumentado. Uma linha 0 = k, com k diferente de zero, indica incompatibilidade. Sem contradição, uma variável livre indica infinitas soluções."
     ],
-    "example": "No sistema x+y=10 e x−y=2, somando as equações obtém-se 2x=12, então x=6 e y=4.",
+    "example": "Dois kits usam 2 cadernos e 1 caneta por kit A e 1 caderno e 2 canetas por kit B. Os preços unitários dos kits são R$ 11 e R$ 10. Quanto custam um caderno e uma caneta?",
     "solution": [
-      "Defina as incógnitas e escreva as relações do enunciado como equações lineares.",
-      "Escolha substituição ou eliminação para reduzir o número de incógnitas.",
-      "Resolva o sistema e substitua os valores nas equações originais para verificar.",
-      "Interprete os resultados no contexto e avalie se são possíveis, como quantidades não negativas ou inteiras."
+      "Chame os preços do caderno e da caneta de x e y. A matriz A tem linhas (2, 1) e (1, 2). Ao multiplicá-la pela coluna dos preços unitários, obtemos a coluna dos preços dos kits: 2x + y = 11 e x + 2y = 10.",
+      "Calcule det(A) = 2 × 2 − 1 × 1 = 3. Como é diferente de zero, o sistema tem uma única solução.",
+      "Subtraia a segunda equação do dobro da primeira. Assim, 3x = 12, então x = 4 e y = 11 − 2 × 4 = 3.",
+      "Verifique os dois preços pelo produto linha por coluna: (2 × 4 + 1 × 3, 1 × 4 + 2 × 3) = (11, 10). O caderno custa R$ 4 e a caneta, R$ 3."
     ],
     "tip": "Um par de valores que satisfaz apenas uma das equações não resolve o sistema; deve satisfazer todas simultaneamente.",
     "matrixTopics": [
