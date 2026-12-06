@@ -482,11 +482,16 @@
     "solution": [
       "Some 5 aos dois membros: 3x = 21.",
       "Divida os dois membros por 3: x = 7.",
-      "Verifique: 3 · 7 − 5 = 16.",
-      "Exemplo complementar: x³−4x=0 equivale a x(x−2)(x+2)=0; as raízes são −2, 0 e 2.",
-      "Verificação: P(2)=8−8=0."
+      "Verifique: 3 · 7 − 5 = 16."
     ],
     "tip": "Leia o enunciado e defina o que a incógnita representa antes de montar a equação.",
+    "review": {
+      "prompt": "Fatore P(x) = x³ − 4x e encontre todas as raízes.",
+      "solution": [
+        "Coloque x em evidência e fatore a diferença de quadrados: P(x) = x(x² − 4) = x(x − 2)(x + 2).",
+        "O produto é zero quando algum fator é zero. As raízes são −2, 0 e 2."
+      ]
+    },
     "matrixTopics": [
       "Equações"
     ]
@@ -2403,11 +2408,16 @@
       "Observe a forma de representação do número: fração, decimal finito, periódico ou decimal não periódico.",
       "Identifique o menor conjunto numérico ao qual ele pertence.",
       "Use as inclusões para reconhecer também os conjuntos mais amplos que o contêm.",
-      "Ao resolver uma equação, confira se o resultado pertence ao domínio exigido pelo enunciado.",
-      "Exemplo complementar: z = 1+i tem módulo √2 e argumento π/4, portanto z = √2(cos π/4 + i sen π/4).",
-      "(1+i)² = 1+2i+i² = 2i."
+      "Ao resolver uma equação, confira se o resultado pertence ao domínio exigido pelo enunciado."
     ],
     "tip": "Todo inteiro é racional, pois pode ser escrito com denominador 1; nem todo real é racional.",
+    "review": {
+      "prompt": "Escreva z = 1 + i na forma polar. Depois calcule z² e confira o resultado na forma algébrica.",
+      "solution": [
+        "O módulo é √(1² + 1²) = √2. Como as duas componentes são positivas e iguais, um argumento é π/4. Assim, z = √2(cos π/4 + i sen π/4).",
+        "Ao elevar ao quadrado, o módulo fica 2 e o argumento passa a π/2. Logo, z² = 2i. Pela forma algébrica, (1 + i)² = 1 + 2i + i² = 2i."
+      ]
+    },
     "matrixTopics": [
       "Conjuntos numéricos"
     ]
