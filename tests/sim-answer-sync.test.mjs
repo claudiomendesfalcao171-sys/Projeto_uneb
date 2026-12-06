@@ -72,6 +72,32 @@ test("falha ao preservar rascunho impede envio prematuro",async()=>{
   assert.equal(ctx.S.quiz.finalizing,false);
   assert.match(html[0],/Não foi possível preservar/);
 });
+test("falha ao inserir respostas na fila mantém o simulado pronto para nova tentativa", async () => {
+  const { ctx, queue, html } = setup();
+  const question = { id: "q1", area: "Natureza", disciplina: "Física", topic: "Óptica", q: "Exemplo", e: "Explicação", o: ["A", "B", "C", "D", "E"], a: 4 };
+  const draft = { mode: "sim", items: [question], answers: { q1: 4 }, marked: [], timeSpent: {}, startedAt: Date.now() };
+  ctx.S.quiz = draft;
+  const writeQueue = ctx.writeQueue;
+  let cleared = false;
+  ctx.clearSimDraft = () => { cleared = true; };
+  ctx.writeQueue = () => { throw new Error("Conecte-se à internet para sincronizar antes de continuar."); };
+
+  await ctx.submit(false);
+  assert.equal(ctx.S.quiz, draft);
+  assert.equal(draft.finalizing, false);
+  assert.equal(queue.length, 0);
+  assert.equal(cleared, false);
+  assert.match(html[0], /Conecte-se à internet para sincronizar/);
+  assert.doesNotMatch(html[0], /Libere espaço/);
+  assert.match(html[0], /A tentativa permanece salva/);
+
+  const attemptId = draft.attemptIds.q1;
+  ctx.writeQueue = writeQueue;
+  await ctx.submit(false);
+  assert.equal(queue.length, 1);
+  assert.equal(queue[0].attemptId, attemptId);
+  assert.equal(cleared, true);
+});
 function draftHarness(){
   const storage=new Map();
   const q={id:"q1",revision:"v1-current",o:["A","B","C","D","E"],a:4};
