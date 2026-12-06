@@ -84,10 +84,8 @@ a,button,input,select,textarea,[tabindex]:not([tabindex="-1"]){scroll-margin-top
 .recent-lessons h2{font-size:1.25rem;margin:0 0 8px}
 .recent-lessons-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:10px}
 .recent-lesson{min-height:68px;align-items:center}
-.written-lesson{max-width:840px;margin-inline:auto}
-.written-lesson :is(h2,h3){margin-top:1.25em}
-.written-lesson li+li{margin-top:.4em}
-.written-lesson button,.lesson-notes summary{min-height:44px}
+.lesson-body li+li{margin-top:.4em}
+.lesson-reader button,.lesson-notes summary{min-height:44px}
 .lesson-notes summary{padding-block:10px;width:fit-content}
 .lesson-actions{margin-top:14px}
 #lesson-complete[aria-pressed="true"]{background:color-mix(in srgb,var(--ok) 12%,var(--card));border-color:var(--ok)}
@@ -124,13 +122,9 @@ a,button,input,select,textarea,[tabindex]:not([tabindex="-1"]){scroll-margin-top
 .filter-grid label{display:flex;flex-direction:column;gap:5px;color:var(--mut);font-size:12px;font-weight:750}
 .filter-grid select,.filter-grid input{width:100%;min-width:0;margin:0;color:var(--ink);font-weight:500}
 .filter-grid .filter-search{grid-column:span 2}
-.pool-summary{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:17px;padding:13px 14px;border:1px solid var(--bd);border-radius:13px;background:var(--surface)}
-.pool-summary p{margin:0}
-.pool-summary button{flex:0 0 auto}
-.study-note{margin:14px 0 0}
 .study-page>details.card{margin:0}
 @media(max-width:850px){.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.study-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.study-heading{align-items:flex-start}.study-total{min-width:82px;padding:9px}.study-total b{font-size:24px}.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pool-summary{align-items:stretch;flex-direction:column}.pool-summary button{width:100%}}
+@media(max-width:560px){.study-heading{align-items:flex-start}.study-total{min-width:82px;padding:9px}.study-total b{font-size:24px}.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 
 .learn-page{display:flex;flex-direction:column;gap:16px}
@@ -958,7 +952,9 @@ function updatePoolCount(){
   const pool=studyPool(),qty=values.quantity;
   const n=qty==="all"?pool.length:Math.min(Number(qty)||10,pool.length);
   $("#start-study").disabled=pool.length===0;
-  el.textContent=pool.length?`${pool.length} questões correspondem aos filtros. Seu treino terá ${n}.`:"Nenhuma questão encontrada. Altere ou limpe os filtros.";
+  el.textContent=pool.length?
+    `${n===1?"1 questão":n+" questões"} no treino · ${pool.length} ${pool.length===1?"disponível":"disponíveis"} com os filtros atuais.`:
+    "Nenhuma questão encontrada. Altere ou limpe os filtros.";
 }
 function weight(q){
   const r=S.d.s[q.id],acc=areaAcc(q.area);
@@ -1408,7 +1404,7 @@ function renderLearn(){
     S.learnFilters=filters;
     clear.hidden=!Object.values(filters).some(Boolean);
     results.innerHTML=list.length?`<div class="grid lesson-grid">${list.map(({lesson:l,done,related})=>`
-      <article class="card lesson-card">
+      <article class="card lesson-card" data-area="${esc(l.area)}">
         <div class="lesson-tags"><span>${esc(l.disciplina)}</span><span class="lesson-state ${done?"is-done":"is-open"}">${done?"Concluída":"Pendente"}</span></div>
         <h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p>
         <div class="lesson-card-footer"><span class="m">${related} ${related===1?"questão relacionada":"questões relacionadas"}</span><button class="p" onclick="openLesson('${esc(l.id)}')">${done?"Revisar aula":"Abrir aula"} <span aria-hidden="true">→</span></button></div>
@@ -1449,9 +1445,9 @@ function lessonPractice(l){
     </section>`;
   }).join("");
   const review=l.review;
-  return (items?`<h3>Prática com provas oficiais</h3>${items}`:"")+
+  return (items?`<section aria-labelledby="lesson-official"><h2 id="lesson-official" tabindex="-1">Prática com provas oficiais</h2>${items}</section>`:"")+
     (typeof review?.prompt==="string"&&Array.isArray(review.solution)&&review.solution.length?
-      `<section class="card"><h3>Revisão rápida</h3><p>${esc(review.prompt)}</p><details><summary>Conferir resolução</summary>
+      `<section aria-labelledby="lesson-review"><h2 id="lesson-review" tabindex="-1">Revisão rápida</h2><p>${esc(review.prompt)}</p><details><summary>Conferir resolução</summary>
       <ol>${review.solution.map(step=>`<li>${esc(step)}</li>`).join("")}</ol></details></section>`:"");
 }
 function openLesson(id){
@@ -1461,9 +1457,49 @@ function openLesson(id){
   try{localStorage.setItem(lastWrittenLessonKey(),id)}catch{}
   const done=isLessonCompleted(id);
   const related=Q.filter(q=>q.area===l.area&&q.topic===l.topic).length;
-  shell(`<article class="card written-lesson"><button type="button" onclick="navigateStudy('learn')">← Voltar aos assuntos</button><p class="m">${esc(l.area)} · ${esc(l.disciplina)} · ${esc(l.topic)} · ${related} questões relacionadas</p><h1>${esc(l.title)}</h1><div class="row">${favoriteButton("lesson",l.id)}</div><p>${esc(l.summary)}</p><h2>Conceitos essenciais</h2><ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul><h2>Exemplo resolvido</h2><p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol><div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
-  ${lessonPractice(l)}
-  <details class="lesson-notes"><summary>Anotações</summary>${noteEditor("lesson:"+l.id,"Anotações sobre a aula")}</details><div class="row lesson-actions">${related?`<button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button>`:""}<button type="button" id="lesson-complete" aria-pressed="${done}" onclick="toggleLessonCompleted('${esc(l.id)}')">Marcar como concluída</button></div><p class="m" id="lesson-completion-status" role="status">${done?"Aula concluída.":""}</p></article>`);
+  const classification=[...new Set([l.area,l.disciplina,l.topic])].filter(value=>value!==l.title).join(" · ");
+  shell(`<article class="lesson-reader written-lesson">
+    <div class="card lesson-reader-header">
+      <div class="row lesson-reader-actions">
+        <button type="button" onclick="navigateStudy('learn')">← Voltar aos assuntos</button>
+        ${favoriteButton("lesson",l.id)}
+      </div>
+      <p class="lesson-reader-topic">${esc(classification)}</p>
+      <h1>${esc(l.title)}</h1>
+      <p class="lesson-reader-intro">${esc(l.summary)}</p>
+    </div>
+    <div class="lesson-reading-layout">
+      <nav class="card lesson-outline" aria-label="Nesta aula"><b>Nesta aula</b><ul></ul></nav>
+      <div class="card lesson-body">
+        <section aria-labelledby="lesson-concepts">
+          <h2 id="lesson-concepts" tabindex="-1">Conceitos essenciais</h2>
+          <ul>${l.concepts.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>
+        </section>
+        <section aria-labelledby="lesson-example">
+          <h2 id="lesson-example" tabindex="-1">Exemplo resolvido</h2>
+          <p>${esc(l.example)}</p><ol>${l.solution.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>
+          <div class="exp"><b>Dica de estudo</b><p>${esc(l.tip)}</p></div>
+        </section>
+        ${lessonPractice(l)}
+        <details class="lesson-notes"><summary>Anotações</summary>${noteEditor("lesson:"+l.id,"Anotações sobre a aula")}</details>
+        <div class="row lesson-actions">${related?`<button class="p" onclick="startTopicQuiz('${esc(l.area)}','${esc(l.topic)}')">Praticar questões deste assunto</button>`:""}<button type="button" id="lesson-complete" aria-pressed="${done}" onclick="toggleLessonCompleted('${esc(l.id)}')">Marcar como concluída</button></div>
+        <p class="m" id="lesson-completion-status" role="status">${done?"Aula concluída.":""}</p>
+      </div>
+    </div>
+  </article>`);
+  const outline=$(".lesson-outline ul");
+  for(const heading of document.querySelectorAll(".lesson-body > section > h2[id]")){
+    const item=document.createElement("li"),link=document.createElement("a");
+    link.href="#"+heading.id;
+    link.textContent=heading.textContent;
+    link.addEventListener("click",event=>{
+      event.preventDefault();
+      heading.focus({preventScroll:true});
+      heading.scrollIntoView({block:"start"});
+    });
+    item.append(link);
+    outline.append(item);
+  }
   focusStudyContent();
 }
 function toggleLessonCompleted(id){
@@ -1831,6 +1867,7 @@ function renderPlannerSchedule(plan,focusId){
   const weekDates=Array.from({length:7},(_,index)=>plannerAddDays(weekStart,index)).filter(inside);
   const tasks=dates.get(date)||[];
   const completed=tasks.filter(task=>task.done).length;
+  const dayMinutes=tasks.reduce((sum,task)=>sum+task.minutes,0);
   const allTasks=plan.days.flatMap(day=>day.tasks);
   const totalDone=allTasks.filter(task=>task.done).length;
   const percent=allTasks.length?Math.round(totalDone/allTasks.length*100):0;
@@ -1849,8 +1886,11 @@ function renderPlannerSchedule(plan,focusId){
   const next=plan.days.find(day=>day.date>date&&day.tasks.length);
   const empty=next?`<p>Sem tarefas neste dia.</p><button class="p" type="button" onclick="plannerShowDate('${next.date}','planner-day-title')">Ir para o próximo dia de estudo</button>`:'<p>Sem tarefas neste dia.</p>';
   host.innerHTML=`<div class="planner-layout">
-    <section class="card" aria-labelledby="planner-day-title">
-      <div class="planner-summary"><div><span class="planner-day-status">${date===now?"Hoje":"Tarefas do dia"}</span><h2 id="planner-day-title" tabindex="-1">${esc(plannerDateLabel(date))}</h2></div><p class="m" role="status">${tasks.length?completed+" de "+tasks.length+" concluídas":""}</p></div>
+    <section class="card planner-day-panel" aria-labelledby="planner-day-title">
+      <div class="planner-summary">
+        <div>${date===now?'<span class="planner-day-status">Hoje</span>':""}<h2 id="planner-day-title" tabindex="-1">${esc(plannerDateLabel(date))}</h2></div>
+        ${tasks.length?`<p class="planner-day-totals" role="status"><strong>${dayMinutes} min</strong> <span>${completed} de ${tasks.length} concluídas</span></p>`:""}
+      </div>
       ${rows?`<ul class="planner-task-list">${rows}</ul>`:empty}
     </section>
     <section class="card planner-calendar" aria-labelledby="planner-calendar-title">
@@ -2220,12 +2260,7 @@ function go(v,options={}){
   if(v==="study"){
     shell(`<div class="study-page">
     <div class="study-heading"><div><h1>Banco de questões</h1><p class="m">Filtre por assunto, escolha a quantidade e comece a praticar.</p></div><div class="study-total"><b>${Q.length}</b><span>questões no banco</span></div></div>
-    <div class="study-stats">
-      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b><span>Oficiais da UNEB</span></div>
-      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="vestibular").length}</b><span>Outros vestibulares</span></div>
-      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="autoral").length}</b><span>Autorais</span></div>
-      <div><b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b><span>Estilo UNEB</span></div>
-    </div>
+    <div class="study-workspace">
     <section class="card study-filter-card">
       <div class="section-heading"><h2>Filtros do treino</h2><button type="button" id="clear-study-filters" onclick="clearStudyFilters()" hidden>Limpar filtros</button></div>
       <div class="filter-grid">
@@ -2243,9 +2278,20 @@ function go(v,options={}){
           <label>Prioridade<select id="priority-type" aria-label="Prioridade no edital" onchange="updatePoolCount()"><option value="">Todas as prioridades</option><option value="nucleo">Conteúdo nuclear da UNEB 2027</option><option value="complementar">Conteúdo complementar</option></select></label>
         </div>
       </details>
-      <div class="pool-summary"><p class="m" id="pool-count" aria-live="polite"></p><button class="p" id="start-study" onclick="startQuiz('area')">Iniciar treino</button></div>
-      <p class="m study-note">O treino prioriza questões ainda sem resposta, assuntos com menor aproveitamento e revisões pendentes.</p>
     </section>
+    <section class="card pool-summary" aria-labelledby="study-summary-title">
+      <h2 id="study-summary-title">Seu treino</h2>
+      <p id="pool-count" aria-live="polite"></p>
+      <button class="p" id="start-study" type="button" onclick="startQuiz('area')">Iniciar treino</button>
+      <p class="m study-note">A seleção prioriza questões sem resposta, assuntos com menor aproveitamento e revisões pendentes.</p>
+    </section>
+    </div>
+    <div class="study-stats">
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="uneb").length}</b><span>Oficiais da UNEB</span></div>
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="vestibular").length}</b><span>Outros vestibulares</span></div>
+      <div><b>${Q.filter(q=>(q.origemTipo||"autoral")==="autoral").length}</b><span>Autorais</span></div>
+      <div><b>${Q.filter(q=>q.estiloBanca&&q.estiloBanca.startsWith("uneb-")).length}</b><span>Estilo UNEB</span></div>
+    </div>
     ${renderCoverageMatrix()}
   </div>`);
     const previous=S.studyFilters?.owner===S.user?S.studyFilters.values:undefined;
@@ -2356,7 +2402,61 @@ function renderSimSetup(){
     const status=summarizeSimDraft(draft);
     saved='<div class="card"><h3>Há um simulado salvo</h3><p>'+status.progress+' · '+draft.marked.length+' marcadas para revisão</p><p class="m">'+status.time+'</p><div class="row"><button class="p" onclick="resumeSim()">'+status.action+'</button><button onclick="discardSimDraft()">Descartar tentativa</button></div></div>';
   }
-  shell('<section class="study-page"><div class="study-heading"><h1>Simulados</h1></div>'+saved+'<section class="card sim-setup"><h2>Simulado personalizado</h2><div class="filter-grid"><label for="sim-quantity">Número de questões<select id="sim-quantity"><option value="10">10 questões</option><option value="20">20 questões</option><option value="40">40 questões</option><option value="60">60 questões</option><option value="'+Q.length+'">Banco completo ('+Q.length+')</option></select></label><label for="sim-duration">Tempo disponível<select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutos</option><option value="60" selected>60 minutos</option><option value="90">90 minutos</option><option value="120">120 minutos</option></select></label></div><p class="m">As questões são distribuídas entre as quatro áreas, sem repetir itens.</p><button class="p" onclick="startSim()">Iniciar simulado</button></section><div class="card"><p class="m">O banco reúne '+Q.length+' questões autorais. Também é possível praticar com a distribuição de questões e o tempo de cada dia da UNEB 2027.</p><div class="card"><h3>Treino no formato UNEB 2027</h3><p><b>Dia 1 · 13/12/2026</b> — 15 questões de Língua Portuguesa e Literatura, 10 de Inglês e 20 de Ciências Humanas. Duração de 4h30.</p><p><b>Dia 2 · 14/12/2026</b> — 15 questões de Matemática e 25 de Ciências da Natureza. Duração de 4h.</p><p class="m">O simulador seleciona questões autorais na proporção disponível no banco. A distribuição por disciplina é própria do simulador. Os cadernos oficiais estão em Provas anteriores.</p><div class="row"><button class="p" onclick="startUnebSim(1)">Iniciar dia 1 · 45 questões</button><button class="p" onclick="startUnebSim(2)">Iniciar dia 2 · 40 questões</button><button onclick="startQuiz(&quot;uneb-style&quot;)">Treinar estilo UNEB · questões autorais</button></div></div><details class="card"><summary>Provas anteriores e fontes oficiais</summary><p>Use past exam papers to become familiar with the exam board style. The platform does not reproduce those papers without permission; questions added to the bank must retain their institution, year, exam, and source reference.</p><ul><li><a href="https://vestibular2022.uneb.br/provas-vestibulares-anteriores/" target="_blank" rel="noopener noreferrer">Acervo oficial de provas anteriores da UNEB</a></li><li><a href="https://vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial do vestibular UNEB e edições anteriores</a></li><li><a href="https://vestibular2024.uneb.br/2023/" target="_blank" rel="noopener noreferrer">UNEB 2024 — publicação oficial do gabarito</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 1º dia (Inglês)</a></li><li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 2º dia</a></li><li><a href="https://vestibular2025.uneb.br/?p=149" target="_blank" rel="noopener noreferrer">UNEB 2025 — gabaritos definitivos pós-recursos</a></li><li><a href="https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf" target="_blank" rel="noopener noreferrer">UNEB 2025 — caderno oficial de Inglês e Humanas</a></li><li><a href="https://vestibular2026.uneb.br/?p=608" target="_blank" rel="noopener noreferrer">UNEB 2026 — gabaritos definitivos pós-recursos</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 1º dia</a></li><li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 2º dia</a></li><li><a href="https://www.fuvest.br/acervo-vestibular/" target="_blank" rel="noopener noreferrer">FUVEST — acervo oficial de provas e gabaritos</a></li><li><a href="https://vestibular.unesp.br/index.php" target="_blank" rel="noopener noreferrer">UNESP/VUNESP — arquivo oficial de vestibulares</a></li><li><a href="https://www.revista.vestibular.uerj.br/questao/" target="_blank" rel="noopener noreferrer">UERJ — questões oficiais comentadas</a></li></ul><p class="m">UNESP/VUNESP, FUVEST e UERJ são referências complementares. A seleção deve respeitar o conteúdo do edital da UNEB e o nível de dificuldade: questions muito específicas ou significativamente mais difíceis não entram automaticamente no treino principal.</p></details><details class="card"><summary>Padrões de cobrança para treinar</summary><p>Esta análise inicial utiliza exemplos das provas oficiais de 2024 e 2026. Identifica padrões qualitativos, não um ranking estatístico de todas as edições. A matriz de auditoria está em <code>analise_uneb_historico.json</code>.</p><ul><li><b>Português e Inglês:</b> understand texts, locate information, infer meaning, recognize relationships between sections, and interpret language in context.</li><li><b>História:</b> place processes in time, compare movements, and connect causes, actors, interests, and consequences, with attention to the history of Bahia.</li><li><b>Geografia e Atualidades:</b> interpret maps, scales, charts, and socio-environmental issues; connect territory, population, economy, politics, and the environment.</li><li><b>Matemática:</b> translate problem statements into mathematical relationships, interpret data, and justify methods rather than applying formulas in isolation.</li><li><b>Ciências da Natureza:</b> apply concepts to phenomena, interpret representations, and connect principles from Physics, Chemistry, and Biology.</li></ul><p><b>Padrões observados em 2025 e 2026:</b> reading and inference; English questions combining reading comprehension, vocabulary, and grammar in context; interpretation of maps, images, and historical sources; mathematical modeling; and applying Natural Sciences concepts to real-world situations.</p><p class="m">O treino de padrões de cobrança seleciona apenas questões autorais elaboradas para praticar esses formatos, com cinco alternativas no padrão recente.</p></details></div>'+'<div class="card"><h3>Como funciona</h3><p>Você pode alterar respostas, voltar às questões anteriores, marcar questões para revisão e entregar quando terminar. As respostas entram no progresso após a entrega ou o fim do tempo.</p><p class="m">A tentativa atual é salva neste navegador e pode ser retomada nesta conta e dispositivo.</p></div></section>');
+  shell(`<div class="study-page sim-page">
+    <div class="study-heading"><div><h1>Simulados</h1><p class="m">Monte uma prova ou pratique com o tempo e a distribuição da UNEB.</p></div></div>
+    ${saved}
+    <section class="card sim-setup" aria-labelledby="sim-custom">
+      <h2 id="sim-custom">Simulado personalizado</h2>
+      <p class="m">As questões são distribuídas entre as quatro áreas, sem repetir itens.</p>
+      <div class="filter-grid"><label for="sim-quantity">Número de questões<select id="sim-quantity"><option value="10">10 questões</option><option value="20">20 questões</option><option value="40">40 questões</option><option value="60">60 questões</option><option value="${Q.length}">Banco completo (${Q.length})</option></select></label>
+        <label for="sim-duration">Tempo disponível<select id="sim-duration"><option value="0">Sem limite de tempo</option><option value="30">30 minutos</option><option value="60" selected>60 minutos</option><option value="90">90 minutos</option><option value="120">120 minutos</option></select></label></div>
+      <button class="p" type="button" onclick="startSim()">Iniciar simulado</button>
+    </section>
+    <section class="card sim-format" aria-labelledby="sim-format-title">
+      <h2 id="sim-format-title">Treino no formato UNEB 2027</h2>
+      <p class="m">A distribuição por disciplina é própria do simulador, com questões na proporção disponível no banco de treino.</p>
+      <div class="sim-days">
+        <section>
+          <h3>Dia 1</h3><p class="sim-day-time"><time datetime="2026-12-13">13 dez. 2026</time> · 4h30</p>
+          <ul><li>15 questões de Língua Portuguesa e Literatura</li><li>10 de Inglês</li><li>20 de Ciências Humanas</li></ul>
+          <button type="button" onclick="startUnebSim(1)">Iniciar dia 1 · 45 questões</button>
+        </section>
+        <section>
+          <h3>Dia 2</h3><p class="sim-day-time"><time datetime="2026-12-14">14 dez. 2026</time> · 4h</p>
+          <ul><li>15 questões de Matemática</li><li>25 de Ciências da Natureza</li></ul>
+          <button type="button" onclick="startUnebSim(2)">Iniciar dia 2 · 40 questões</button>
+        </section>
+      </div>
+      <button type="button" onclick="startQuiz('uneb-style')">Treinar estilo UNEB · questões autorais</button>
+    </section>
+    <details class="card"><summary>Provas anteriores e fontes oficiais</summary><p>Consulte as provas anteriores para conhecer o estilo de cobrança. O acervo da plataforma organiza os cadernos oficiais por edição.</p><ul>
+        <li><a href="https://vestibular2022.uneb.br/provas-vestibulares-anteriores/" target="_blank" rel="noopener noreferrer">Acervo oficial de provas anteriores da UNEB</a></li>
+        <li><a href="https://vestibular.uneb.br/" target="_blank" rel="noopener noreferrer">Portal oficial do vestibular UNEB e edições anteriores</a></li>
+        <li><a href="https://vestibular2024.uneb.br/2023/" target="_blank" rel="noopener noreferrer">UNEB 2024 — publicação oficial do gabarito</a></li>
+        <li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2023/12/PROVA-MATRIZ-DIA-1-1-INGLES-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 1º dia (Inglês)</a></li>
+        <li><a href="https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2024 — caderno do 2º dia</a></li>
+        <li><a href="https://vestibular2025.uneb.br/?p=149" target="_blank" rel="noopener noreferrer">UNEB 2025 — gabaritos definitivos pós-recursos</a></li>
+        <li><a href="https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24470-VESTIBULAR-1-MATRIZ-Ingles.pdf" target="_blank" rel="noopener noreferrer">UNEB 2025 — caderno oficial de Inglês e Humanas</a></li>
+        <li><a href="https://vestibular2026.uneb.br/?p=608" target="_blank" rel="noopener noreferrer">UNEB 2026 — gabaritos definitivos pós-recursos</a></li>
+        <li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28265-VESTIBULAR-UNEB-2026-1-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 1º dia</a></li>
+        <li><a href="https://vestibular2026.uneb.br/wp-content/uploads/2026/02/28264-VESTIBULAR-UNEB-2026-2-DIA-1-MATRIZ.pdf" target="_blank" rel="noopener noreferrer">UNEB 2026 — caderno do 2º dia</a></li>
+        <li><a href="https://www.fuvest.br/acervo-vestibular/" target="_blank" rel="noopener noreferrer">FUVEST — acervo oficial de provas e gabaritos</a></li>
+        <li><a href="https://vestibular.unesp.br/index.php" target="_blank" rel="noopener noreferrer">UNESP/VUNESP — arquivo oficial de vestibulares</a></li>
+        <li><a href="https://www.revista.vestibular.uerj.br/questao/" target="_blank" rel="noopener noreferrer">UERJ — questões oficiais comentadas</a></li>
+      </ul><p class="m">UNESP/VUNESP, FUVEST e UERJ são referências complementares. A seleção deve respeitar o conteúdo do edital da UNEB e o nível de dificuldade: questões muito específicas ou significativamente mais difíceis não entram automaticamente no treino principal.</p></details>
+    <details class="card"><summary>Padrões de cobrança para treinar</summary><p>Esta análise inicial utiliza exemplos das provas oficiais de 2024 e 2026. Identifica padrões qualitativos, não um ranking estatístico de todas as edições. A matriz de auditoria está na <a href="/analise_uneb_historico.json">análise histórica da UNEB</a>.</p><ul>
+        <li><b>Português e Inglês:</b> compreender textos, localizar informações, fazer inferências, reconhecer relações entre trechos e interpretar a linguagem no contexto.</li>
+        <li><b>História:</b> situar processos no tempo, comparar movimentos e relacionar causas, agentes, interesses e consequências, com atenção à história da Bahia.</li>
+        <li><b>Geografia e Atualidades:</b> interpretar mapas, escalas e gráficos e relacionar questões socioambientais a território, população, economia e política.</li>
+        <li><b>Matemática:</b> traduzir enunciados em relações matemáticas, interpretar dados e justificar estratégias de resolução.</li>
+        <li><b>Ciências da Natureza:</b> aplicar conceitos a fenômenos, interpretar representações e relacionar princípios de Física, Química e Biologia.</li>
+      </ul><p><b>Padrões observados em 2025 e 2026:</b> leitura e inferência, vocabulário e gramática de inglês em contexto, interpretação de mapas e fontes históricas, modelagem matemática e aplicação de conceitos de Ciências da Natureza a situações reais.</p><p class="m">O treino de padrões de cobrança seleciona apenas questões autorais elaboradas para praticar esses formatos, com cinco alternativas no padrão recente.</p></details>
+    <details class="card">
+      <summary>Como funciona o simulado</summary>
+      <p>Você pode alterar respostas, voltar às questões anteriores, marcar questões para revisão e entregar quando terminar. As respostas entram no progresso após a entrega ou o fim do tempo.</p>
+      <p class="m">A tentativa atual é salva neste navegador e pode ser retomada nesta conta e dispositivo.</p>
+    </details>
+  </div>`);
 }
 function pickExamGroup(pool,count,label){
   if(pool.length<count)throw new Error("Questões insuficientes para "+label+". São necessárias "+count+", mas há "+pool.length+" disponíveis.");
@@ -2382,13 +2482,13 @@ function unebExamItems(day){
     return shuffleList([
       ...pickExamProportionalGroup(Q.filter(q=>["Língua Portuguesa","Literatura"].includes(q.disciplina)),15,["Língua Portuguesa","Literatura"],"Língua Portuguesa e Literatura"),
       ...pickExamGroup(Q.filter(q=>q.disciplina==="Inglês"),10,"Inglês como língua estrangeira"),
-      ...pickExamProportionalGroup(Q.filter(q=>["História","Geografia","Atualidades"].includes(q.disciplina)),20,["História","Geografia","Atualidades"],"Humanities — History, Geography, and Current Affairs")
+      ...pickExamProportionalGroup(Q.filter(q=>["História","Geografia","Atualidades"].includes(q.disciplina)),20,["História","Geografia","Atualidades"],"Ciências Humanas — História, Geografia e Atualidades")
     ]);
   }
   if(day===2){
     return shuffleList([
-      ...pickExamGroup(Q.filter(q=>q.disciplina==="Matemática"),15,"Mathematics"),
-      ...pickExamProportionalGroup(Q.filter(q=>q.area==="Natureza"),25,["Biologia","Física","Química"],"Natural Sciences")
+      ...pickExamGroup(Q.filter(q=>q.disciplina==="Matemática"),15,"Matemática"),
+      ...pickExamProportionalGroup(Q.filter(q=>q.area==="Natureza"),25,["Biologia","Física","Química"],"Ciências da Natureza")
     ]);
   }
   throw new Error("Dia de prova inválido.");
@@ -2400,7 +2500,7 @@ function startUnebSim(day){
   try{items=unebExamItems(day)}catch(error){alert(error.message);renderSimSetup();return}
   const now=Date.now(),duration=day===1?270:240;
   S.quiz={mode:"sim",examLabel:"Vestibular UNEB 2027 · Dia "+day,examDay:day,items:shuffleQuestionListOptions(items),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:now+duration*60000,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
-  if(!saveSimDraft()){S.quiz=null;alert("Could not save this attempt in this browser. Check available storage and try again.");renderSimSetup();return}
+  if(!saveSimDraft()){S.quiz=null;alert("Não foi possível salvar a tentativa. Confira o espaço disponível no navegador e tente novamente.");renderSimSetup();return}
   S.view="quiz";renderSimQuestion();startSimClock();focusStudyContent();
 }
 function startSim(){
@@ -2409,7 +2509,7 @@ function startSim(){
   const quantity=Math.max(1,Math.min(Q.length,Number($("#sim-quantity")?.value)||10));
   const duration=Math.max(0,Number($("#sim-duration")?.value)||0),now=Date.now();
   S.quiz={mode:"sim",items:shuffleQuestionListOptions(balancedSimItems(quantity)),answers:{},marked:[],i:0,ok:0,t0:now,startedAt:now,durationMinutes:duration,deadlineAt:duration?now+duration*60000:0,timeSpent:{},currentEnteredAt:now,done:false,finalizing:false};
-  if(!saveSimDraft()){S.quiz=null;alert("Could not save this attempt in this browser. Check available storage and try again.");renderSimSetup();return}
+  if(!saveSimDraft()){S.quiz=null;alert("Não foi possível salvar a tentativa. Confira o espaço disponível no navegador e tente novamente.");renderSimSetup();return}
   S.view="quiz";renderSimQuestion();startSimClock();focusStudyContent();
 }
 function resumeSim(){
