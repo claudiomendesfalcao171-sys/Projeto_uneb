@@ -25,6 +25,23 @@ test("Humanas e Matemática têm objetivos específicos localizáveis sem altera
  assert.ok(coverage(c).covered<=coverage(c).topics);
 });
 
+test("a trilha de finanças torna pesquisáveis os quatro itens conferidos no edital",()=>{
+ const catalog=prepareCatalog(raw);
+ const finance=raw.modules.find(m=>m.id==="mod-matematica-06");
+ assert.deepEqual(finance.objectives.map(o=>o.label.split(" ",1)[0]),["5.1","5.2","5.3","5.4"]);
+ assert.ok(finance.objectives.every(o=>o.status==="mapped-from-primary"&&o.sourcePages.length===1&&o.sourcePages[0]===77));
+ for(const query of ["capitalização simples","capitalização composta"]){
+  assert.ok(filterTrails(catalog,{discipline:"Matemática",query}).some(m=>m.id===finance.id),query);
+ }
+ const durations=[636,527,859,690];
+ assert.equal(finance.lessonPlan.length,durations.length);
+ for(const [index,{videoId}] of finance.lessonPlan.entries()){
+  const video=[...catalog.topics.values()].flatMap(t=>t.videos).find(v=>v.youtubeId===videoId);
+  assert.equal(video.durationSeconds,durations[index],videoId);
+  assert.equal(video.metadataSourceUrl,`https://www.youtube-nocookie.com/embed/${videoId}`);
+ }
+});
+
 test("Ciências da Natureza possui objetivos pesquisáveis e ressalvas de escopo",()=>{
  const c=prepareCatalog(raw);
  for(const [discipline,query] of [["Física","hidrostática"],["Física","capacitores"],["Química","propriedades coligativas"],["Biologia","biotecnologia"]])assert.ok(filterTrails(c,{discipline,query}).length>0,discipline+" / "+query);

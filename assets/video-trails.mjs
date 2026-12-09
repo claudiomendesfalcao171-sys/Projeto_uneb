@@ -39,7 +39,7 @@ export function prepareCatalog(raw){
   ids.add(m.id);
   const items=m.topicIds.map(id=>{const t=topics.get(id);if(!t||t.discipline!==m.discipline)throw Error("Vínculo curricular inválido.");referenced.add(id);return t});
   const objectives=Array.isArray(m.objectives)?m.objectives.map(o=>{
-   if(!o||!idPattern.test(o.id||"")||typeof o.label!=="string"||!o.label.trim()||!Array.isArray(o.sourcePages)||!o.sourcePages.length||!o.sourcePages.every(p=>Number.isInteger(p)&&p>0)||o.status!=="mapped-from-mirror")throw Error("Objetivo curricular inválido.");
+   if(!o||!idPattern.test(o.id||"")||typeof o.label!=="string"||!o.label.trim()||!Array.isArray(o.sourcePages)||!o.sourcePages.length||!o.sourcePages.every(p=>Number.isInteger(p)&&p>0)||!["mapped-from-mirror","mapped-from-primary"].includes(o.status))throw Error("Objetivo curricular inválido.");
    return {id:o.id,label:o.label,sourcePages:o.sourcePages};
   }):[];
   if(new Set(objectives.map(o=>o.id)).size!==objectives.length)throw Error("Objetivos duplicados.");
