@@ -1970,19 +1970,35 @@
       "objectives": [
         {
           "id": "mod-matematica-06-obj-01",
-          "label": "Resolver problemas de porcentagem, aumentos e reduções.",
+          "label": "5.1 Porcentagem — identificar a base e calcular partes e variações.",
           "sourcePages": [
             77
           ],
-          "status": "mapped-from-mirror"
+          "status": "mapped-from-primary"
+        },
+        {
+          "id": "mod-matematica-06-obj-03",
+          "label": "5.2 Acréscimos e descontos — aplicar fatores percentuais simples e sucessivos.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-primary"
         },
         {
           "id": "mod-matematica-06-obj-02",
-          "label": "Comparar juros simples e compostos.",
+          "label": "5.3 Capitalização simples — calcular juros e montante sobre o capital inicial.",
           "sourcePages": [
             77
           ],
-          "status": "mapped-from-mirror"
+          "status": "mapped-from-primary"
+        },
+        {
+          "id": "mod-matematica-06-obj-04",
+          "label": "5.4 Capitalização composta — calcular o montante sobre o saldo acumulado.",
+          "sourcePages": [
+            77
+          ],
+          "status": "mapped-from-primary"
         }
       ],
       "prerequisites": [
@@ -2005,7 +2021,8 @@
           "videoId": "o8uvnk7Flt8",
           "stage": "study"
         }
-      ]
+      ],
+      "curriculumNote": "Objetivos conferidos na página 77 do edital. Os temas dos vídeos foram identificados pelo player, com reprodução e revisão didática ainda pendentes. As aulas escritas e o treino de cada assunto também estão disponíveis nesta sala."
     },
     {
       "id": "mod-matematica-07",
@@ -6109,15 +6126,16 @@
           "youtubeId": "mKm-asQ7iLs",
           "title": "Razão e proporção — Matemática básica",
           "channel": "Professora Angela Matemática",
-          "durationSeconds": 600,
-          "durationApproximate": true,
+          "durationSeconds": 636,
+          "durationApproximate": false,
           "role": "principal",
           "status": "verified",
           "free": true,
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-09",
           "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://summarizer.tube/summary/mKm-asQ7iLs",
-          "scopeNote": "Revisão de conceitos de razão e proporção com exemplos; aprofundamento será selecionado separadamente."
+          "metadataSourceUrl": "https://www.youtube-nocookie.com/embed/mKm-asQ7iLs",
+          "scopeNote": "Pré-requisito de razão e proporção para identificar a base dos cálculos percentuais.",
+          "playbackVerified": false
         }
       ]
     },
@@ -6432,16 +6450,17 @@
         {
           "youtubeId": "azedx0uou64",
           "title": "Aprenda porcentagem em 8 minutos | Fácil e rápido",
-          "channel": "Dicasdemat — Sandro Curió",
-          "durationSeconds": 540,
-          "durationApproximate": true,
+          "channel": "Dicasdemat Sandro Curió",
+          "durationSeconds": 527,
+          "durationApproximate": false,
           "role": "principal",
           "status": "verified",
           "free": true,
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-09",
           "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://leituradevalor.com.br/concursos/",
-          "scopeNote": "Introdução ao cálculo percentual; aumentos sucessivos e juros precisam de recursos próprios."
+          "metadataSourceUrl": "https://www.youtube-nocookie.com/embed/azedx0uou64",
+          "scopeNote": "Item 5.1 do edital. O título identifica uma introdução à porcentagem. A aula escrita inclui variação percentual e recuperação do valor inicial.",
+          "playbackVerified": false
         }
       ]
     },
@@ -6452,17 +6471,17 @@
       "videos": [
         {
           "youtubeId": "o8uvnk7Flt8",
-          "title": "Diferença entre juros simples e compostos",
+          "title": "Juros simples e compostos: a diferença que você precisa saber",
           "channel": "Gis com Giz",
           "role": "principal",
-          "durationSeconds": null,
+          "durationSeconds": 690,
           "durationApproximate": false,
           "status": "verified",
           "free": true,
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-09",
           "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://summarizer.tube/summary/o8uvnk7Flt8",
-          "scopeNote": "Comparação matemática dos dois regimes e cálculos; material de estudo, não recomendação financeira.",
+          "metadataSourceUrl": "https://www.youtube-nocookie.com/embed/o8uvnk7Flt8",
+          "scopeNote": "Itens 5.3 e 5.4 do edital. O player identifica a comparação dos regimes. A aula escrita demonstra os cálculos sobre a base fixa e o saldo acumulado.",
           "playbackVerified": false
         }
       ]
@@ -6475,16 +6494,16 @@
         {
           "youtubeId": "RI1h1KFGvKE",
           "title": "Aumentos e descontos percentuais sucessivos",
-          "channel": "Matemática do Zero — Raffaías Santos",
+          "channel": "Matemática do Zero - Raffaías Santos",
           "role": "principal",
-          "durationSeconds": null,
+          "durationSeconds": 859,
           "durationApproximate": false,
           "status": "verified",
           "free": true,
-          "checkedAt": "2026-12-04",
+          "checkedAt": "2026-12-09",
           "verificationLevel": "metadata",
-          "metadataSourceUrl": "https://www.youtube.com/watch?v=RI1h1KFGvKE",
-          "scopeNote": "Fatores multiplicativos e variações sucessivas; aprofundar modelagem de crescimento.",
+          "metadataSourceUrl": "https://www.youtube-nocookie.com/embed/RI1h1KFGvKE",
+          "scopeNote": "Item 5.2 do edital. O título identifica acréscimos e descontos sucessivos. A aula escrita explica a mudança de base e a composição de fatores.",
           "playbackVerified": false
         }
       ]
@@ -8696,10 +8715,10 @@
       "free": true,
       "status": "verified",
       "verificationLevel": "exact-question",
-      "checkedAt": "2026-12-04",
-      "matchEvidence": "Identidade da questão conferida por número, assunto e descrição do exercício no vídeo, confrontados com o trecho indexado do caderno oficial retificado, página 3. A letra corresponde ao registro oficial; a resolução falada e a reprodução não foram verificadas.",
+      "checkedAt": "2026-12-09",
+      "matchEvidence": "O player identifica UNEB 2024, questão 1 e porcentagem. O espelho pós-recursos da matriz do segundo dia confirma a questão e a alternativa A na página física 3. A resolução falada e a reprodução seguem pendentes.",
       "matchEvidenceUrl": "https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf#page=3",
-      "metadataSourceUrl": "https://www.youtube.com/watch?v=lztHcYLWmF8",
+      "metadataSourceUrl": "https://www.youtube-nocookie.com/embed/lztHcYLWmF8",
       "playbackVerified": false
     },
     {

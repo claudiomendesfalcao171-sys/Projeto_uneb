@@ -314,6 +314,19 @@ test("O piloto de finanças apresenta a cobertura e a resolução da questão de
       await page.getByText(/5\.4 Capitalização composta — UNEB 2025, dia 2, questão 4/).waitFor();
       await page.getByText(/5\.2 Acréscimos e descontos — UNEB 2025, dia 2, questão 6/).waitFor();
 
+      await openNavigation(page, "Videoaulas");
+      await page.locator("#video-quick-search").fill("juros simples e compostos");
+      await page.locator("#video-quick-results").getByRole("button", { name: /Juros simples e compostos/i }).click();
+      const room = page.locator("#video-classroom");
+      await room.getByText("Objetivos e pré-requisitos", { exact: true }).click();
+      await room.getByText(/5\.4 Capitalização composta/).waitFor();
+      assert.equal(await room.locator("iframe").count(), 0);
+      await room.getByRole("button", { name: "Reproduzir aqui" }).click();
+      assert.equal(await room.locator("iframe").getAttribute("src"),
+        "https://www.youtube-nocookie.com/embed/o8uvnk7Flt8");
+      await room.getByRole("button", { name: "Fechar vídeo" }).click();
+      assert.equal(await room.locator("iframe").count(), 0);
+
       await openNavigation(page, "Aulas");
       await page.getByRole("searchbox", { name: "Buscar aulas" }).fill("juros compostos");
       const title = "Juros simples e compostos";

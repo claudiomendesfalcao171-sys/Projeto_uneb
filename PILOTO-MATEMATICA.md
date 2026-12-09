@@ -17,6 +17,19 @@ As dez obras e os respectivos autores do catálogo foram confrontados com a [pá
 
 A integração pode ser revertida por PR sem migração. Os IDs de aulas, questões, módulos e obras permanecem os mesmos.
 
+## Conferência das videoaulas
+
+O módulo **Porcentagem, juros e proporcionalidade** agora mostra os quatro objetivos conferidos na página física 77. O player incorporado do YouTube respondeu que os quatro vídeos permitem incorporação e informou os títulos, canais e durações abaixo. [Edital da UNEB](https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf#page=77)
+
+| Objetivo | Vídeo e duração informada pelo player | Evidência e lacuna |
+|---|---|---|
+| Pré-requisito | [Razão e proporção · 10:36](https://www.youtube.com/watch?v=mKm-asQ7iLs) | Identificação pelo título. Reprodução ainda pendente. |
+| 5.1 Porcentagem | [Aprenda porcentagem em 8 minutos · 8:47](https://www.youtube.com/watch?v=azedx0uou64) | O título indica uma introdução. Falta conferir se o vídeo aborda variação percentual e recuperação do valor inicial. |
+| 5.2 Acréscimos e descontos | [Aumentos e descontos percentuais sucessivos · 14:19](https://www.youtube.com/watch?v=RI1h1KFGvKE) | O título confirma o tema. O player na sala ficou em 0:00 após acionar a reprodução. Falta conferir os exemplos. |
+| 5.3 e 5.4 Capitalização simples e composta | [Juros simples e compostos · 11:30](https://www.youtube.com/watch?v=o8uvnk7Flt8) | O player exibiu a comparação dos regimes no título e no capítulo de introdução. O resumo disponível menciona fórmulas e cálculos. O player na sala ficou em 0:00 após acionar a reprodução. [Resumo consultado](https://summarizer.tube/summary/o8uvnk7Flt8) |
+
+Em **Provas anteriores**, o título do vídeo de resolução confirma UNEB 2024, questão 1 e porcentagem. O espelho oficial da matriz do segundo dia marca A. A reprodução e o cálculo apresentado no vídeo seguem pendentes. [Player da resolução](https://www.youtube.com/watch?v=lztHcYLWmF8) · [Espelho pós-recursos](https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf#page=3)
+
 ## Revisão de polinômios e números complexos
 
 Na aula **Equações: encontrar valores desconhecidos**, a revisão pede que o estudante fatore um polinômio cúbico e encontre as três raízes. Em **Conjuntos numéricos e propriedades operatórias**, a revisão pede a conversão de um número complexo para a forma polar e a verificação de seu quadrado pela forma algébrica. Nas duas aulas, a resolução fica disponível em **Conferir resolução**.
