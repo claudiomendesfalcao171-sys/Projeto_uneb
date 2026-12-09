@@ -743,7 +743,27 @@ async function loadQ(){if(Q.length)return true;try{
 }catch(error){console.error("Rota UNEB: question bank could not be loaded",error);$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar um banco de questões válido. Recarregue a página ou contate o administrador. <button type="button" onclick="location.reload()">Recarregar</button></div>';return false}}
 
 async function loadEditalMatrix(){try{const r=await fetch("/matriz_edital.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data.disciplines)||!data.disciplines.length)throw new Error();EDITAL_MATRIX=data;return true}catch{EDITAL_MATRIX=null;return false}}
-function renderCoverageMatrix(){if(!EDITAL_MATRIX)return "";return '<details class="card"><summary><b>Matriz de cobertura do edital UNEB 2027</b> · ver assuntos e lacunas</summary><p class="m">'+esc(EDITAL_MATRIX.note)+'</p>'+EDITAL_MATRIX.disciplines.map(d=>'<h4>'+esc(d.name)+'</h4><ul>'+d.items.map(item=>{const allowedDisciplines=d.disciplines||[d.name];const matches=Q.filter(q=>allowedDisciplines.includes(q.disciplina)&&item.topics.includes(q.topic));const n=matches.length;return '<li><b>'+esc(item.label)+'</b> — '+n+' questões relacionadas'+(n===0?' · lacuna':n<3?' · cobertura inicial':' · cobertura existente')+'<p class="m">'+esc(item.pattern)+'</p></li>'}).join('')+'</ul>').join('')+'<p class="m">A associação usa os assuntos cadastrados no banco; itens com zero correspondências são lacunas prioritárias para novas questões e aulas.</p><a href="'+esc(EDITAL_MATRIX.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Consultar o Anexo II do edital</a></details>'}
+function renderCoverageMatrix(){
+ if(!EDITAL_MATRIX)return "";
+ const disciplines=EDITAL_MATRIX.disciplines.map(d=>{
+  const items=d.items.map(item=>{
+   const allowedDisciplines=d.disciplines||[d.name];
+   const n=Q.filter(q=>allowedDisciplines.includes(q.disciplina)&&item.topics.includes(q.topic)).length;
+   const status=n===0?"lacuna":n<3?"cobertura inicial":"cobertura existente";
+   const objectives=item.objectives?.map(objective=>{
+    const references=objective.officialPractice.map(q=>`UNEB ${q.year}, dia ${q.day}, questão ${q.number}`).join(" · ");
+    return `<li>${esc(objective.item)} ${esc(objective.label)} — ${esc(references)}</li>`;
+   }).join("");
+   return `<li><b>${esc(item.label)}</b> — ${n} questões relacionadas · ${status}<p class="m">${esc(item.pattern)}</p>
+    ${objectives?`<p class="m">Questões oficiais comentadas nas aulas</p><ul>${objectives}</ul>`:""}</li>`;
+  }).join("");
+  return `<h4>${esc(d.name)}</h4><ul>${items}</ul>`;
+ }).join("");
+ return `<details class="card"><summary><b>Matriz de cobertura do edital UNEB 2027</b> · ver assuntos e lacunas</summary>
+  <p class="m">${esc(EDITAL_MATRIX.note)}</p>${disciplines}
+  <p class="m">A associação usa os assuntos cadastrados no banco; itens com zero correspondências são lacunas prioritárias para novas questões e aulas.</p>
+  <a href="${esc(EDITAL_MATRIX.sourceUrl)}" target="_blank" rel="noopener noreferrer">Consultar o Anexo II do edital</a></details>`;
+}
 
 async function loadLessons(){if(L.length)return true;try{const r=await fetch("/conteudos.json",{cache:"no-store"});if(!r.ok)throw new Error();const data=await r.json();if(!Array.isArray(data)||!data.length)throw new Error();const ids=new Set();for(const l of data){if(!l||typeof l.id!=="string"||ids.has(l.id)||!AREAS.includes(l.area)||typeof l.disciplina!=="string"||typeof l.topic!=="string"||typeof l.title!=="string"||typeof l.summary!=="string"||!Array.isArray(l.concepts)||!l.concepts.length||typeof l.example!=="string"||!Array.isArray(l.solution)||!l.solution.length||typeof l.tip!=="string")throw new Error();ids.add(l.id)}L=data;return true}catch{$("#app").innerHTML='<div class="card" role="alert">Não foi possível carregar as aulas. Recarregue a página ou contate o administrador.</div>';return false}}
 

@@ -8013,5 +8013,75 @@
     "prioridadeTreino": "nucleo",
     "justificativaPrioridade": "Prática de Trigonometria vinculada ao item 4.4 na matriz do projeto.",
     "formatoAlternativas": "cinco-opcoes"
+  },
+  {
+    "id": "q232",
+    "revision": "v1-4c29908f6132d4e7",
+    "area": "Matemática",
+    "topic": "Juros",
+    "fonte": "Autoral",
+    "q": "Uma cooperativa investiu uma quantia a juros compostos de 5% ao trimestre. Sem novos depósitos ou retiradas, o saldo após seis meses foi de R$ 1.323,00. Qual foi a quantia inicialmente investida?",
+    "o": [
+      "R$ 1.102,50",
+      "R$ 1.215,00",
+      "R$ 1.260,00",
+      "R$ 1.202,73",
+      "R$ 1.200,00"
+    ],
+    "a": 4,
+    "e": "Seis meses correspondem a dois trimestres. A cada trimestre, o saldo é multiplicado por 1,05. Portanto, 1.323 = C × 1,05² = C × 1,1025. Divida 1.323 por 1,1025 para encontrar o capital inicial de R$ 1.200,00.",
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "Recuperar o capital inicial em dois períodos de juros compostos"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão autoral inédita, sem reproduzir enunciado, dados ou alternativas de prova oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Prática vinculada ao item 5.4 do Anexo II do edital da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
+  },
+  {
+    "id": "q233",
+    "revision": "v1-ff20932e84b21a1e",
+    "area": "Matemática",
+    "topic": "Porcentagem sucessiva e crescimento",
+    "fonte": "Autoral",
+    "q": "Duas lojas vendem uma cadeira pelo preço de etiqueta de R$ 480,00. A loja A dá 10% de desconto e aplica mais 15% de desconto sobre o preço já reduzido. A loja B dá um desconto único de 25%. Qual loja tem o menor preço final e qual é a diferença?",
+    "o": [
+      "Os preços são iguais",
+      "Loja A, por R$ 7,20",
+      "Loja B, por R$ 12,00",
+      "Loja B, por R$ 7,20",
+      "Loja A, por R$ 12,00"
+    ],
+    "a": 3,
+    "e": "Na loja A, os fatores de desconto são 0,90 e 0,85. O preço final é 480 × 0,90 × 0,85 = R$ 367,20. Na loja B, o preço é 480 × 0,75 = R$ 360,00. A loja B custa R$ 7,20 a menos. Somar 10% e 15% ignora que o segundo desconto da loja A incide sobre um preço menor.",
+    "disciplina": "Matemática",
+    "dificuldade": "Intermediária",
+    "ano": null,
+    "instituicao": null,
+    "referencia": null,
+    "apoio": null,
+    "imagemUrl": null,
+    "imagemAlt": null,
+    "origemTipo": "autoral",
+    "perfilCobranca": [
+      "Comparar descontos sucessivos com um desconto único"
+    ],
+    "prioridadeEdital": "alinhada",
+    "estiloBanca": "uneb-2024-2026",
+    "notaProveniencia": "Questão autoral inédita, sem reproduzir enunciado, dados ou alternativas de prova oficial.",
+    "prioridadeTreino": "nucleo",
+    "justificativaPrioridade": "Prática vinculada ao item 5.2 do Anexo II do edital da UNEB 2027.",
+    "formatoAlternativas": "cinco-opcoes"
   }
 ]

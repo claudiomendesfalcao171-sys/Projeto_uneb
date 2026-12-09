@@ -9,7 +9,7 @@ O redesenho segue uma identidade própria do Rota UNEB. O padrão da plataforma 
 1. Estrutura compartilhada, painel, cursos e acervo redesenhados na primeira entrega. Conferir buscas, filtros, retorno de foco e ausência de rolagem horizontal.
 2. A segunda entrega organiza o banco em filtros e resumo do treino, inclui um índice navegável nas aulas e separa o simulado personalizado dos dois dias no formato UNEB. O plano destaca minutos previstos e tarefas concluídas por data. Critérios de integração: verificar a seleção e os estados vazios, a persistência, a navegação por teclado e as larguras de 320 a 1440 px. Os PRs registram as evidências e a publicação de cada fase.
 3. A terceira entrega cobre foco, contraste e texto ampliado na tela de acesso, nas revisões, nos cartões e no desempenho. Conferir estados vazios, com histórico e com textos longos. A publicação de cada entrega fica registrada no PR e no manifesto do Cloudflare.
-4. Próxima etapa: retomar o piloto de Educação Financeira em Matemática. Revisar questões e fontes primárias por objetivo, conferir o percurso teoria, exemplo, prática e revisão, e registrar a cobertura comprovada na matriz. A recuperação dos demais dados locais segue na tabela abaixo.
+4. O [piloto de proporcionalidade e finanças](PILOTO-MATEMATICA.md) passou a cobrir os quatro objetivos da seção 5 na matriz com teoria, exemplos, revisão e prática. A próxima etapa é conferir se os vídeos vinculados demonstram as habilidades de cada objetivo e registrar as lacunas de escopo ou reprodução. A recuperação dos demais dados locais segue na tabela abaixo.
 
 | Prioridade | Entrega | Critério de conclusão |
 |---|---|---|

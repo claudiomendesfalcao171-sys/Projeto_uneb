@@ -1,15 +1,17 @@
 # Piloto de Matemática — proporcionalidade e finanças
 
-Conferência de 5 de dezembro de 2026. Na página física 77 da [republicação hospedada pela UNEB](https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf#page=77), o Anexo II apresenta quatro itens na seção 5. Os recursos abaixo permitem estudar e praticar os quatro. A amostra de provas serviu para escolher exemplos de aplicação e não mede frequência de cobrança.
+O Anexo II apresenta quatro objetivos na seção 5, conferidos na página física 77 da republicação. A matriz vincula cada objetivo à aula, à revisão, ao treino autoral e à prática oficial comentada. A amostra de provas serviu para escolher exemplos de aplicação. [Edital da UNEB](https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf#page=77) · [Matriz curricular](matriz_edital.json)
 
 | Item | Teoria e exemplo | Prática e revisão |
 |---|---|---|
-| 5.1 — Porcentagem | Aula Porcentagem. Identificar a base, calcular variação e recuperar o todo a partir de uma parte. | UNEB 2024, dia 2, matriz, questão 1, com queda percentual a partir de gráfico. UNEB 2023, dia 2, caderno 2, questão 9, com média ponderada e inversão de porcentagem. |
-| 5.2 — Acréscimos e descontos | Aulas Porcentagem e Porcentagem sucessiva. Exemplo resolvido com desconto e multiplicação de fatores sucessivos. | Treino do banco nos mesmos assuntos, incluindo q0, q1 e q63. A amostra oficial vinculada ao piloto não contém um item selecionado de descontos sucessivos. |
-| 5.3 — Capitalização simples | Aula Juros simples e compostos. Exemplo com taxa mensal e base fixa. | UNEB 2023, dia 2, caderno 2, questão 7. A resolução separa multa e juros simples e recupera o valor inicial da fatura. |
-| 5.4 — Capitalização composta | Aulas Juros e Porcentagem sucessiva. Comparar as bases de cálculo e compor fatores. | Revisão autoral com a mesma taxa e o mesmo prazo nos dois regimes. Falta vincular uma questão oficial de capitalização composta. |
+| 5.1 — Porcentagem | Aula Porcentagem. Identificar a base e calcular a variação. | Recuperar o preço inicial na revisão e praticar no banco (q0). UNEB 2024, dia 2, matriz, questão 1, sobre queda percentual. UNEB 2023, dia 2, caderno 2, questão 9, sobre média ponderada e inversão de porcentagem. |
+| 5.2 — Acréscimos e descontos | Aula Porcentagem sucessiva. Multiplicar fatores sobre valores atualizados. | Recuperar o preço inicial na revisão e comparar descontos no banco (q233). UNEB 2025, dia 2, matriz, questão 6, sobre a base do desconto e do lucro. |
+| 5.3 — Capitalização simples | Aula Juros simples e compostos. Calcular o rendimento mensal sobre o capital inicial. | Comparar os regimes na revisão e calcular juros simples no banco (q29 e q71). UNEB 2023, dia 2, caderno 2, questão 7, sobre multa e juros simples. |
+| 5.4 — Capitalização composta | Aula Juros simples e compostos. Multiplicar o saldo pelo fator de crescimento em cada período. | Comparar os regimes na revisão e recuperar o capital inicial no banco (q232). UNEB 2025, dia 2, matriz, questão 4, sobre o prazo necessário para atingir um montante. |
 
 A [prova de 2023, caderno 2, página física 4](https://vestibular2023.uneb.br/wp-content/uploads/2023/01/UNEB_CADERNO_2_MODELO_2_final.pdf#page=4) foi cotejada com a [página 2 do gabarito definitivo](https://vestibular2023.uneb.br/wp-content/uploads/2023/01/GAB_DEFINITIVO-UNEB_2_DIA.pdf#page=2). O [espelho pós-recursos da matriz de 2024](https://vestibular2024.uneb.br/wp-content/uploads/2024/01/DIA-2-MT-CN-1-MATRIZ.pdf#page=3) traz a resposta ao lado do item. As aulas vinculam os PDFs e oferecem dicas e resoluções próprias.
+
+O PDF público da matriz de 2025 marca A na questão 4 e D na questão 6. A questão 6 começa na página física 5 e termina na 6. O acervo registra essas letras como marcações do PDF. A consulta oficial ao gabarito definitivo individualizado continua disponível no portal da banca. [PDF da matriz de 2025](https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf#page=5)
 
 As dez obras e os respectivos autores do catálogo foram confrontados com a [página física 87, Anexo III](https://vestibular2027.uneb.br/wp-content/uploads/2026/09/edital-082-2026-Republicacao.pdf#page=87). A conferência cobre a lista de obras e a seção 5 de Matemática. Os demais objetivos continuam em revisão. A validação de escopo dos vídeos também permanece pendente.
 

@@ -326,7 +326,75 @@
             "Juros",
             "Porcentagem sucessiva e crescimento"
           ],
-          "pattern": "Comparar grandezas e interpretar acréscimos, descontos e capitalização."
+          "pattern": "Comparar grandezas e interpretar acréscimos, descontos e capitalização.",
+          "objectives": [
+            {
+              "item": "5.1",
+              "label": "Porcentagem",
+              "lessonId": "mat-porcentagem",
+              "practiceQuestionIds": [
+                "q0"
+              ],
+              "officialPractice": [
+                {
+                  "year": 2024,
+                  "day": 2,
+                  "number": 1
+                },
+                {
+                  "year": 2023,
+                  "day": 2,
+                  "number": 9
+                }
+              ]
+            },
+            {
+              "item": "5.2",
+              "label": "Acréscimos e descontos",
+              "lessonId": "mat-porcentagem-sucessiva",
+              "practiceQuestionIds": [
+                "q233"
+              ],
+              "officialPractice": [
+                {
+                  "year": 2025,
+                  "day": 2,
+                  "number": 6
+                }
+              ]
+            },
+            {
+              "item": "5.3",
+              "label": "Capitalização simples",
+              "lessonId": "mat-juros",
+              "practiceQuestionIds": [
+                "q29",
+                "q71"
+              ],
+              "officialPractice": [
+                {
+                  "year": 2023,
+                  "day": 2,
+                  "number": 7
+                }
+              ]
+            },
+            {
+              "item": "5.4",
+              "label": "Capitalização composta",
+              "lessonId": "mat-juros",
+              "practiceQuestionIds": [
+                "q232"
+              ],
+              "officialPractice": [
+                {
+                  "year": 2025,
+                  "day": 2,
+                  "number": 4
+                }
+              ]
+            }
+          ]
         },
         {
           "label": "Estatística, tabelas e gráficos",
