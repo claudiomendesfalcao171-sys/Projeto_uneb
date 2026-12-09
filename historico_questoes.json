@@ -1690,15 +1690,17 @@
           "number": 4,
           "discipline": "Matemática",
           "topic": "Exponenciais e logaritmos",
-          "subtopic": "Equações exponenciais e logarítmicas",
-          "skill": "Aplicar propriedades de potências e logaritmos para resolver uma situação quantitativa.",
+          "subtopic": "Capitalização composta e logaritmos",
+          "skill": "Determinar o prazo para atingir um montante em juros compostos com logaritmos.",
           "officialAnswer": null,
-          "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
+          "answerEvidence": "Letra marcada como correta no PDF matriz público, na página física 5. A consulta ao gabarito definitivo individualizado é separada.",
           "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
           "sourceEvidence": "turn782001search0",
-          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro."
+          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro.",
+          "bookletAnswer": "A",
+          "bookletPdfPage": 5
         },
         {
           "number": 5,
@@ -1721,12 +1723,14 @@
           "subtopic": "Desconto percentual e lucro",
           "skill": "Relacionar preço de custo, preço de venda, lucro e desconto percentual.",
           "officialAnswer": null,
-          "answerEvidence": "Gabarito definitivo individualizado; letra não registrada sem acesso público verificável.",
+          "answerEvidence": "Letra marcada como correta no PDF matriz público, na página física 5. A consulta ao gabarito definitivo individualizado é separada.",
           "confidence": "alta",
           "sourceUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
           "status": "classificada",
           "sourceEvidence": "turn782001search0",
-          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro."
+          "sourceNotes": "Questões 1–6 localizadas diretamente no PDF oficial: anagramas/permutação, volume de pirâmide, PA/PG, juros compostos/logaritmos, matriz inversa e desconto/lucro.",
+          "bookletAnswer": "D",
+          "bookletPdfPage": 5
         },
         {
           "number": 7,
@@ -2194,7 +2198,7 @@
         "publishedAt": "2025-01-24",
         "officialBookletPublicationUrl": "https://vestibular2025.uneb.br/?p=149",
         "individualAnswerUrl": "https://uneb.selecao.net.br/painel/provas/objetiva/html/15/0",
-        "note": "Publicação oficial identificada no índice de pesquisa; tabela individual e PDF não reabertos nesta conferência. Nenhuma nova letra foi inferida."
+        "note": "Publicação do gabarito definitivo identificada no índice de pesquisa. A página física 5 do PDF matriz público foi conferida para registrar as letras impressas nas questões 4 e 6. O gabarito definitivo de cada candidato é consultado individualmente."
       }
     },
     {

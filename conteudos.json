@@ -59,7 +59,15 @@
           "Divida 2,55 por 0,40: P = R$ 6,375, ou aproximadamente R$ 6,38. Alternativa B."
         ]
       }
-    ]
+    ],
+    "review": {
+      "prompt": "Após um acréscimo de 18%, um preço chegou a R$ 354,00. Qual era o preço inicial?",
+      "solution": [
+        "O preço final equivale a 118% do inicial. Se P é o preço inicial, então 1,18 × P = 354.",
+        "Ao dividir por 1,18, obtemos P = 354 ÷ 1,18 = R$ 300,00.",
+        "Para conferir, calcule 18% de R$ 300,00. O acréscimo de R$ 54,00 leva o preço a R$ 354,00."
+      ]
+    }
   },
   {
     "id": "ling-interpretação",
@@ -530,11 +538,12 @@
       "Taxa e tempo precisam estar expressos na mesma unidade temporal.",
       "Se multa e juros simples incidem sobre o mesmo capital inicial, some os acréscimos antes de calcular o montante."
     ],
-    "example": "Um capital de R$ 1.000,00 é aplicado a juros simples de 2% ao mês durante 3 meses.",
+    "example": "Compare uma aplicação de R$ 1.000,00 a 2% ao mês por três meses nos regimes simples e composto, sem aportes.",
     "solution": [
-      "Identifique C = 1.000, i = 0,02 e t = 3.",
-      "Calcule J = 1.000 · 0,02 · 3 = 60.",
-      "Some os juros ao capital: M = 1.000 + 60 = R$ 1.060,00."
+      "Identifique o capital inicial de R$ 1.000,00, a taxa mensal de 0,02 e o prazo de três meses.",
+      "Nos juros simples, cada mês rende 1.000 × 0,02 = R$ 20,00. O montante é 1.000 + 3 × 20 = R$ 1.060,00.",
+      "Nos juros compostos, multiplique o saldo por 1,02 em cada mês. Após três meses, M = 1.000 × 1,02³ = R$ 1.061,21, após arredondar aos centavos.",
+      "A diferença de R$ 1,21 surge porque, a partir do segundo mês, os juros compostos incidem também sobre o rendimento acumulado."
     ],
     "tip": "Não use a fórmula de juros simples em situações de capitalização composta; observe como o enunciado descreve o crescimento.",
     "matrixTopics": [
@@ -556,6 +565,22 @@
           "Os juros simples acumulam 5 × 11,20% = 56% do valor inicial.",
           "A multa é de 10% sobre a mesma base. O valor pago equivale a 100% + 56% + 10% = 166% da fatura inicial.",
           "Para encontrar a fatura inicial, divida R$ 1.500,00 por 1,66. O resultado é aproximadamente R$ 903,61, ou R$ 904 na alternativa C."
+        ]
+      },
+      {
+        "year": 2025,
+        "day": 2,
+        "version": "Matriz",
+        "number": 4,
+        "paperUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+        "paperPage": 5,
+        "answer": "A",
+        "hint": "Divida o montante desejado pelo capital inicial. Depois use um logaritmo para isolar o número de anos.",
+        "solution": [
+          "A taxa anual de 6% dá o fator 1,06. Depois de t anos, o montante é 80.000 × 1,06ᵗ.",
+          "A meta é 320.000 ÷ 80.000 = 4 vezes o capital inicial. Logo, 1,06ᵗ = 4.",
+          "Ao aplicar logaritmos, obtemos t × log(1,06) = log(4) = 2 × log(2). Com as aproximações do enunciado, t ≈ 0,6 ÷ 0,025 = 24 anos.",
+          "O espelho da matriz indica a alternativa A."
         ]
       }
     ],
@@ -2702,7 +2727,32 @@
     "tip": "Não some percentuais sucessivos quando cada um incide sobre um valor já modificado; use fatores multiplicativos.",
     "matrixTopics": [
       "Porcentagem sucessiva e crescimento"
-    ]
+    ],
+    "officialPractice": [
+      {
+        "year": 2025,
+        "day": 2,
+        "version": "Matriz",
+        "number": 6,
+        "paperUrl": "https://vestibular2025.uneb.br/wp-content/uploads/2025/01/24469-VESTIBULAR-1-MATRIZ-1.pdf",
+        "paperPage": 5,
+        "answer": "D",
+        "hint": "Escolha um preço de compra de referência. Calcule os dois preços de venda e descubra sobre qual deles o desconto incide.",
+        "solution": [
+          "Tome R$ 100,00 como custo de referência. Com lucro de 50%, o primeiro preço de venda seria R$ 150,00.",
+          "Com lucro de 20% sobre o custo, o novo preço de venda seria R$ 120,00.",
+          "Divida a redução de R$ 30,00 pelo preço de venda anterior. Como 30 ÷ 150 = 0,20, o desconto é de 20%. O espelho indica a alternativa D."
+        ]
+      }
+    ],
+    "review": {
+      "prompt": "Após um desconto de 25% e um acréscimo de 10% sobre o preço já reduzido, um produto ficou em R$ 198,00. Qual era o preço inicial?",
+      "solution": [
+        "O desconto multiplica o preço por 0,75. O acréscimo seguinte multiplica o resultado por 1,10.",
+        "O fator acumulado é 0,75 × 1,10 = 0,825. O preço final equivale a 82,5% do inicial.",
+        "A divisão do preço final pelo fator acumulado dá o preço inicial, 198 ÷ 0,825 = R$ 240,00."
+      ]
+    }
   },
   {
     "id": "soc-teorias-classicas",

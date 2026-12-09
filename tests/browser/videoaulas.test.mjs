@@ -289,6 +289,53 @@ test("A revisão de matrizes revela a resolução sob demanda", { timeout: 30000
   }
 });
 
+test("O piloto de finanças apresenta a cobertura e a resolução da questão de juros compostos", { timeout: 30000 }, async t => {
+  const server = localServer();
+  await new Promise((resolve, reject) => {
+    server.once("error", reject);
+    server.listen(0, "127.0.0.1", resolve);
+  });
+  t.after(() => server.close());
+  const origin = `http://127.0.0.1:${server.address().port}`;
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+  t.after(() => browser.close());
+
+  for (const width of [390, 1440]) {
+    await t.test(`largura ${width}`, { timeout: 10000 }, async t => {
+      const page = await browser.newPage({ viewport: { width, height: 900 } });
+      t.after(() => page.close());
+      page.setDefaultTimeout(5000);
+      await page.route("**/*", route => route.request().url().startsWith(origin + "/")
+        ? route.continue()
+        : route.abort());
+      await page.goto(origin);
+      await openNavigation(page, "Banco de questões");
+      await page.getByText("Matriz de cobertura do edital UNEB 2027", { exact: true }).click();
+      await page.getByText(/5\.4 Capitalização composta — UNEB 2025, dia 2, questão 4/).waitFor();
+      await page.getByText(/5\.2 Acréscimos e descontos — UNEB 2025, dia 2, questão 6/).waitFor();
+
+      await openNavigation(page, "Aulas");
+      await page.getByRole("searchbox", { name: "Buscar aulas" }).fill("juros compostos");
+      const title = "Juros simples e compostos";
+      await page.locator(".lesson-card").filter({ has: page.getByRole("heading", { name: title, exact: true }) })
+        .getByRole("button", { name: /Abrir aula/ }).click();
+      const practice = page.getByRole("region", { name: "Prática com provas oficiais" });
+      const question = practice.locator("section").filter({
+        has: page.getByRole("heading", { name: "UNEB 2025 · Dia 2 · Caderno Matriz · Questão 4", exact: true })
+      });
+      const pdf = question.getByRole("link", { name: "Abrir espelho oficial com a resposta" });
+      assert.match(await pdf.getAttribute("href"), /24469-VESTIBULAR-1-MATRIZ-1\.pdf#page=5$/);
+      const solution = question.getByText(/24 anos/);
+      assert.equal(await solution.isVisible(), false);
+      await question.getByText("Ver resolução comentada", { exact: true }).press("Enter");
+      await solution.waitFor();
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+      await page.getByRole("button", { name: "Praticar questões deste assunto" }).click();
+      await page.getByText("Questão 1 de 3", { exact: true }).waitFor();
+    });
+  }
+});
+
 test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular", { timeout: 45000 }, async (t) => {
   const server = localServer();
   await new Promise((resolve, reject) => {
@@ -354,7 +401,7 @@ test("Videoaulas abre e mantém a conclusão de Stevin no desktop e no celular",
       await lesson.getByRole("heading", { name: lessonTitle, level: 1 }).waitFor();
       await lesson.getByText("Anotações", { exact: true }).click();
       assert.deepEqual(await lesson.getByRole("navigation", { name: "Nesta aula" }).getByRole("link").allTextContents(),
-        ["Conceitos essenciais", "Exemplo resolvido", "Prática com provas oficiais"]);
+        ["Conceitos essenciais", "Exemplo resolvido", "Prática com provas oficiais", "Revisão rápida"]);
       const notes = lesson.getByLabel("Anotações sobre a aula", { exact: true });
       await notes.fill("Exemplo para revisar");
       await lesson.getByRole("button", { name: "Marcar como concluída" }).click();
